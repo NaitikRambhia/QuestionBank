@@ -1,0 +1,796 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Every year, cities remove thousands of trees, including aged elms, storm-damaged oaks, and trees weakened by disease. For decades, most of that wood went to mulch or landfill. Now a growing number of municipalities are milling the felled trees themselves, turning trunks into lumber for park benches, boardwalks, and furniture. The wood is often denser and more stable than plantation lumber because city trees grew slowly in competitive shade. Critics note that urban timber can carry pollutants absorbed over decades, so some projects require testing. Still, supporters argue that reclaiming the wood keeps it local, preserves a tree's embodied history, and reduces demand for imported lumber."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Cities are removing fewer trees each year because urban timber has become profitable.",
+      "A growing number of cities are reclaiming removed trees as usable lumber for local projects.",
+      "Urban timber is too polluted for use in parks and public furniture.",
+      "Plantation lumber is denser and more stable than lumber from city trees."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The passage describes how cities increasingly mill removed trees into lumber for benches, boardwalks, and furniture. Choice B captures that main idea, including the 'growing number of municipalities' framing.",
+      "wrong": {
+        "A": "The text says nothing about cities removing fewer trees; it concerns what happens to removed wood.",
+        "C": "Pollution is mentioned only as a caveat requiring testing, not as a barrier making urban timber unusable.",
+        "D": "Reversed: the text says urban timber is 'often denser and more stable than plantation lumber.'"
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Hedgerows, dense lines of shrubs and trees planted along field edges, once crisscrossed the English countryside, sheltering crops and livestock. In the twentieth century, farmers removed many of them to consolidate fields and run larger machinery. Today a revival is underway, driven less by farming than by conservation: hedgerows host nesting birds, pollinators, and small mammals, and they connect fragmented habitats into corridors. The craft of laying a hedge, which involves partially cutting stems and bending them horizontally so they interlock and root, has likewise returned to demand. What began as an agricultural necessity has become, in many counties, a deliberate effort to rebuild the countryside's ecological backbone."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Farmers are removing hedgerows again to make room for larger machinery.",
+      "Hedgerows were originally planted to shelter wildlife rather than crops and livestock.",
+      "A traditional hedgerow-laying craft is being revived as part of a broader effort to restore hedgerows for their ecological benefits.",
+      "Most counties have abandoned hedgerow restoration because it is too labor-intensive."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The passage explains that hedgerows were removed for farming but are now being restored for conservation, and that the craft of laying hedges has 'returned to demand.' Choice C links the revived craft to the ecological restoration effort, which is the text's central point.",
+      "wrong": {
+        "A": "Describes the twentieth-century removal, not the current revival the text emphasizes.",
+        "B": "Reverses the text: hedgerows originally sheltered 'crops and livestock,' not wildlife.",
+        "D": "Contradicted: restoration is described as a 'deliberate effort' underway in many counties, not abandoned."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For much of the twentieth century, the passenger pigeon's extinction was attributed almost entirely to market hunting: flocks that once darkened the American sky were shot for meat and feathers until the species vanished in 1914. More recent scholarship, however, has complicated that picture. Pigeon populations had already declined sharply before the heaviest hunting years, and the clearing of the eastern forests had eliminated the mast, the acorns and beechnuts that sustained the flocks in winter. Some historians now argue that hunting finished off a species that habitat loss had already weakened, while others caution that the two pressures cannot be cleanly separated. What is clear is that the old story of a single cause has given way to a messier, more contested account."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The passenger pigeon's extinction resulted primarily from habitat loss rather than from hunting.",
+      "Market hunting had little effect on passenger pigeon populations before the species' extinction.",
+      "The passenger pigeon would have survived had the eastern forests not been cleared.",
+      "The passenger pigeon's extinction is now understood as the product of interacting pressures rather than a single cause."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The passage contrasts the old single-cause explanation (hunting) with newer scholarship emphasizing habitat loss and the interaction of both pressures. The final sentence states the main idea directly: the single-cause story 'has given way to a messier, more contested account.' Choice D reflects that synthesis.",
+      "wrong": {
+        "A": "Swaps one monocausal explanation for another; the text explicitly says the pressures 'cannot be cleanly separated.'",
+        "B": "Contradicted: the passage says flocks 'were shot for meat and feathers until the species vanished.'",
+        "C": "Unsupported counterfactual: the text never claims habitat loss alone would not have been fatal."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2022, the town of Pellston's public library began lending portable chess sets to its branches free of charge. Librarian June Ferro claims the program has drawn more patrons to the branches on weekend afternoons, when chess games and spectators fill the reading rooms. Ferro points to rising weekend foot traffic as evidence that the sets have made the library a social destination, not just a quiet study space."
+    },
+    "stem": "Which finding, if true, would most directly support Ferro's claim that the chess sets increased weekend attendance?",
+    "answer_type": "mc",
+    "choices": [
+      "Chess club membership rose 40 percent across the state during the same period.",
+      "The library paid $900 for the chess sets, drawn from its programming budget.",
+      "Branches that lent chess sets saw weekend attendance rise 18 percent over the previous year, while branches that did not stayed flat.",
+      "A survey found that most weekend patrons came to the library to borrow fiction."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Ferro claims the chess sets caused higher weekend attendance. A controlled comparison, where branches with sets gained attendance and branches without did not, most directly supports a causal claim by ruling out a townwide trend.",
+      "wrong": {
+        "A": "A statewide rise in chess club membership does not connect the sets to this library's weekend attendance.",
+        "B": "The cost of the sets says nothing about whether they increased attendance.",
+        "D": "This describes what patrons borrow, not whether the sets drew them in; it does not test the claim."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A ski resort recorded average weekly snowfall and the average number of lift tickets sold on Saturdays during January.",
+      "columns": [
+        "Average weekly snowfall (cm)",
+        "Average Saturday lift tickets sold (thousands)"
+      ],
+      "rows": [
+        ["10", "36"],
+        ["15", "41"],
+        ["22", "49"],
+        ["30", "58"],
+        ["38", "67"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Snowfall amounts had no consistent relationship to Saturday ticket sales.",
+      "Saturday ticket sales caused the week's snowfall to increase.",
+      "Ticket sales would be identical on Sundays and Saturdays.",
+      "Higher weekly snowfall was associated with higher Saturday ticket sales."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "As weekly snowfall rises from 10 cm to 38 cm, Saturday ticket sales rise steadily from 36 to 67 thousand. The data support a positive association between snowfall and ticket sales.",
+      "wrong": {
+        "A": "The values move together consistently, so 'no consistent relationship' is contradicted.",
+        "B": "Reverses the plausible direction of cause and effect; snowfall drives demand for skiing, not the reverse.",
+        "C": "The table contains only Saturday data, so it says nothing about Sundays."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the Union Street transit terminal added secure, covered bike racks in 2021, the share of morning commuters arriving by bicycle rose from 4 percent to 11 percent within a year. The number of cars using the terminal's parking lots, meanwhile, stayed essentially unchanged."
+    },
+    "stem": "Which statement is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The terminal's parking lots have been reduced since the bike racks were installed.",
+      "The new bike racks likely removed a barrier that had kept some cyclists from using the terminal.",
+      "Most morning commuters now arrive at the terminal by bicycle.",
+      "Bicycle commuters are more likely than drivers to pay the terminal's parking fees."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Cycling's share tripled after secure racks were added while car use held steady, suggesting the racks made cycling more practical. Choice B states this reasonable inference without overreaching.",
+      "wrong": {
+        "A": "Contradicted: car use of the parking lots 'stayed essentially unchanged,' not reduced.",
+        "C": "Overstates the data: cyclists rose to 11 percent, still far from a majority.",
+        "D": "Introduces parking fees, which the text never mentions, and is unsupported."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the Riverton public library introduced appointments for research help in 2021, the average session grew from eight minutes to twenty, and the number of sessions doubled within a year. Previously, patrons could ask questions at the reference desk, but staff often lacked time to assist between other duties."
+    },
+    "stem": "Which conclusion is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Librarians now spend less time on research help than they did before 2021.",
+      "Most patrons prefer borrowing books to receiving research assistance.",
+      "The appointment system likely made it easier for patrons to receive extended research help.",
+      "The library reduced its reference desk hours after introducing appointments."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Session length grew from eight to twenty minutes and sessions doubled after appointments replaced the walk-up desk, where staff 'lacked time to assist.' The most reasonable inference is that scheduling removed a barrier to getting help. Choice C captures this.",
+      "wrong": {
+        "A": "Contradicted: total help time rose sharply since both session length and session count increased.",
+        "B": "Unsupported: the text says nothing about patrons' preference for borrowing over help.",
+        "D": "Unsupported: the text describes a scheduling change, not reduced hours."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The mayor's concession speech was deliberately ______: she praised her opponent's campaign and urged supporters to accept the result with grace."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "combative",
+      "boastful",
+      "perfunctory",
+      "gracious"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The colon signals that the following description defines the blank: praising an opponent and urging graceful acceptance is the definition of a gracious speech. 'Gracious' is the precise fit.",
+      "wrong": {
+        "A": "'Combative' means confrontational, the opposite of praising an opponent.",
+        "B": "'Boastful' means self-aggrandizing, contradicted by the praise of the opponent.",
+        "C": "'Perfunctory' means done carelessly or minimally, but the speech shows deliberate courtesy."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new hire was ______ to ask questions during meetings, preferring to observe silently for her first few weeks on the job."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "eager",
+      "insistent",
+      "reluctant",
+      "compelled"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Choosing to observe silently rather than ask questions shows unwillingness or hesitation, which is 'reluctant.'",
+      "wrong": {
+        "A": "'Eager' means keenly wanting to, the opposite of her silence.",
+        "B": "'Insistent' means demanding to speak up, contradicted by her quiet observation.",
+        "D": "'Compelled' means forced by external pressure; nothing suggests she was forced to stay silent."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In her deposition, the witness was deliberately ______: asked directly whether she had seen the defendant near the warehouse, she described only the color of his jacket."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "candid",
+      "evasive",
+      "precise",
+      "forthcoming"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Asked a direct question about seeing the defendant, the witness answered only an adjacent detail (the jacket's color), dodging the question itself. That is the definition of 'evasive.'",
+      "wrong": {
+        "A": "'Candid' means truthful and direct, contradicted by the refusal to answer the question asked.",
+        "C": "'Precise' describes accuracy of detail, but the problem is what she declined to answer, not how accurately she answered it.",
+        "D": "'Forthcoming' means open and communicative, the opposite of her behavior."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Before a vintage carousel can be restored to working order, conservators must first dismantle it completely. Each horse and panel is removed, photographed, and cataloged by its original position. Next, workers strip layers of old paint and repair cracked wood before any new finishes are applied. Only after every piece has been stabilized does the reassembly begin, with artists matching each element to its documented place in the round."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It compares two different approaches to restoring carousels.",
+      "It argues that vintage carousels should be preserved in museums.",
+      "It recounts the history of carousel rides in America.",
+      "It presents the steps involved in restoring a carousel."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The passage is organized as a sequence: dismantle and catalog, strip and repair, then reassemble. That is a process description.",
+      "wrong": {
+        "A": "Only one restoration approach is described; nothing is compared.",
+        "B": "The text is descriptive, not argumentative, and says nothing about museums.",
+        "C": "No history of carousels is given; the passage describes a contemporary procedure."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1898, the town of Alder Creek installed a clock tower at the center of its square, its four faces keeping time for shopkeepers and farmers. By the 1960s, however, the mechanism had seized and the faces had faded to gray. For two decades the tower stood as a landmark nobody could read. In 1994, a retired machinist named Ada Wren led a volunteer crew that rebuilt the works by hand, and today the clock keeps time to within a minute. Wren, now in her nineties, still winds the mechanism every Sunday."
+    },
+    "stem": "How does the final sentence contribute to the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It introduces new evidence that other volunteers helped rebuild the mechanism.",
+      "It shows that the tower's restoration is a living tradition sustained by the person who led it.",
+      "It concedes that the rebuilt clock is no longer reliable.",
+      "It shifts the focus from the clock tower to the town's tourism industry."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The final sentence reveals that Ada Wren, who led the 1994 restoration, still winds the clock weekly. It closes the arc from neglect to revival by showing the restoration is personally sustained, not a one-time fix.",
+      "wrong": {
+        "A": "No new volunteers are introduced; the sentence concerns only Wren.",
+        "C": "The clock 'keeps time to within a minute,' so the sentence affirms, not concedes, reliability.",
+        "D": "Tourism is never mentioned; the sentence stays on the clock's upkeep."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Each winter, workers in northern Norway carve a full-size hotel from the ice of a frozen river. The process begins in November, when blocks of ice are cut from the riverbed and stacked into walls. Carpenters then hollow out rooms, fit in ice beds, and sculpt furniture from the same frozen blocks. When the hotel opens in December, guests sleep on reindeer hides over ice slabs kept at minus five degrees Celsius. The entire structure melts in April, and the cycle begins again the following November."
+    },
+    "stem": "What is the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To argue that ice hotels harm the rivers where they are built.",
+      "To compare ice hotels in different Arctic communities.",
+      "To describe how a seasonal attraction made of ice is created and operated.",
+      "To explain how river ice forms during Arctic winters."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The passage walks through the hotel's construction, operation, and seasonal melting. Its purpose is descriptive: to explain how this ice attraction is made and run.",
+      "wrong": {
+        "A": "No environmental harm is argued; the text is neutral and descriptive.",
+        "B": "Only one hotel is described; there is no comparison.",
+        "D": "Ice formation is not explained; the passage starts with ice already cut from the riverbed."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nElementary schools should introduce coding lessons because computational thinking is increasingly valuable in nearly every career. Children who learn to break problems into steps and debug their own mistakes develop habits of logical reasoning that transfer to math, science, and writing. Schools that delay coding until middle school miss a window when young minds absorb new skills most easily.\n\nText 2\nIntroducing coding in elementary school is premature. Young children can mimic commands but rarely grasp underlying concepts, so lessons become rote clicking rather than real learning. The hours spent on coding also come out of reading and writing instruction, where early mastery pays far larger dividends. Coding belongs in middle school, when students can actually understand what they are doing."
+    },
+    "stem": "Which choice best describes the difference between the two texts' positions?",
+    "answer_type": "mc",
+    "choices": [
+      "Text 1 argues that coding should replace reading instruction, while Text 2 defends reading instruction.",
+      "Text 1 regards early coding instruction as a valuable use of class time, while Text 2 regards it as developmentally inappropriate.",
+      "Text 1 claims coding skills are easy for young children to master, while Text 2 claims they are impossible for young children to learn.",
+      "Both texts agree that coding should be taught only in high school."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Text 1 supports early coding for transferable reasoning skills; Text 2 opposes it as premature and costly to reading instruction. Choice B states this disagreement precisely.",
+      "wrong": {
+        "A": "Neither text proposes replacing reading instruction; Text 1 lists reading among beneficiaries of coding.",
+        "C": "Overstates both sides: Text 1 never calls coding easy, and Text 2 calls it 'premature,' not impossible.",
+        "D": "Text 2 suggests middle school, not high school, and Text 1 wants elementary lessons."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe city should commission murals on the blank walls along the freight corridor. In three pilot blocks, sanctioned murals were followed by a 60 percent drop in graffiti over two years. When artists claim walls legally, the argument goes, would-be taggers lose both the excuse and the audience for illegal work. Public art is also simply more pleasant than bare concrete, so the proposal pays dividends either way.\n\nText 2\nMurals do make the corridor more attractive, and I would support them on aesthetic grounds alone. But the claim that they reduce vandalism rests on a flawed comparison: the pilot blocks also received brighter lighting and doubled police patrols during the same period. The decline in graffiti cannot be credited to art when three changes happened at once."
+    },
+    "stem": "How would the author of Text 2 most likely respond to the proposal described in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "She would endorse the murals enthusiastically, agreeing with Text 1 that art alone reduced vandalism.",
+      "She would argue that murals increase vandalism by marking walls as suitable canvases.",
+      "She would claim the pilot blocks' decline in graffiti proves nothing because no murals were ever painted there.",
+      "She would welcome the murals' aesthetic benefits while disputing whether they, rather than lighting and patrols, caused the drop in vandalism."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Text 2 explicitly says she 'would support them on aesthetic grounds alone' but calls the vandalism claim a 'flawed comparison' because lighting and patrols changed simultaneously. Choice D mirrors both halves of her position.",
+      "wrong": {
+        "A": "She accepts the aesthetic benefit but explicitly rejects crediting the art alone for less graffiti.",
+        "B": "She never argues murals increase vandalism; she questions only the causal claim.",
+        "C": "Factually wrong within the texts: murals were painted in the pilot blocks."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a flyer, a student has taken the following notes:\n- The Pine Hollow Gear Library lends camping and paddling equipment to members.\n- Membership costs $30 per year.\n- The library owns more than 400 items, most purchased within the last three years.\n- Members can reserve items online up to two weeks in advance.\n- It operates out of a donated garage on Main Street.\n\nThe student wants to persuade a friend that joining is worth the membership fee."
+    },
+    "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The Pine Hollow Gear Library operates out of a donated garage on Main Street, where members can browse the equipment in person.",
+      "For a $30 annual fee, a member gains access to more than 400 items, including camping and paddling gear that can be reserved online up to two weeks ahead.",
+      "The library owns more than 400 items, most of which were purchased within the last three years.",
+      "Members can reserve library items online up to two weeks in advance of their planned trips."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "To convince a friend the fee is worth it, the choice must weigh the $30 cost against the benefit: access to 400+ items with easy reservation. Only choice B does that.",
+      "wrong": {
+        "A": "The garage location says nothing about whether membership is worth the fee.",
+        "C": "The item count alone omits the cost side of the equation and the convenience of reserving.",
+        "D": "Reservation convenience is a perk but, without the fee and the scale of the collection, it does not make the value case."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a proposal, a student has taken the following notes:\n- The Ashford Potters' Cooperative shares a single gas kiln among twelve member artists.\n- Each artist pays a monthly slot fee, and firing the kiln costs about $85 in gas.\n- The cooperative's waiting list for kiln time has grown to eight months.\n- The city offers small-business grants of up to $25,000.\n\nThe student wants to persuade the city council to fund an additional kiln for the cooperative."
+    },
+    "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Each of the cooperative's twelve member artists pays a monthly slot fee, and firing the kiln costs about $85 in gas.",
+      "With kiln-time demand now producing an eight-month waiting list, the Ashford Potters' Cooperative could put a city grant of up to $25,000 toward building a second kiln.",
+      "The cooperative's single gas kiln is shared among twelve member artists who take turns firing their work.",
+      "Potters who join the cooperative gain access to a kiln they would otherwise have to build themselves."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Persuading the council requires showing unmet demand (the eight-month wait) plus a concrete funding mechanism (the $25,000 grant) aimed at the solution (a second kiln). Choice B combines all three.",
+      "wrong": {
+        "A": "Lists costs without connecting them to a funding request or demonstrated need.",
+        "C": "Describes the status quo; it gives the council no reason to fund a new kiln.",
+        "D": "Unsupported by the notes and still does not make the case for public funding."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a newsletter article, a student has taken the following notes:\n- Northgate Middle School's Uniform Exchange lets families swap outgrown uniforms for new-to-them ones.\n- Last year the exchange redistributed 1,200 items and charged nothing.\n- About 30 percent of families participate, and the PTA runs the exchange on donated labor.\n- A new grant would fund a second exchange day each semester.\n\nThe student wants to convince parents to donate gently used uniforms."
+    },
+    "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "A new grant would allow the Uniform Exchange to hold a second exchange day each semester.",
+      "About 30 percent of Northgate Middle School families participate in the Uniform Exchange, which the PTA runs entirely on donated labor.",
+      "Last year the Uniform Exchange redistributed 1,200 items at no cost, so every donated uniform helps a family that cannot afford new ones.",
+      "The Uniform Exchange lets families swap outgrown uniforms for new-to-them ones at no charge."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "To persuade parents to donate, the strongest choice shows the program's reach (1,200 items), its costlessness, and the direct benefit to families. Choice C does this; the others describe logistics or participation without motivating donations.",
+      "wrong": {
+        "A": "About future grant funding, not about why parents should donate.",
+        "B": "Participation statistics and staffing do not appeal to a parent's motive to donate.",
+        "D": "States the basic mechanic but omits the scale and benefit that would persuade."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The community garden added twelve new plots last spring. ______, the waiting list for garden spaces doubled by June."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "As a result,",
+      "In contrast,",
+      "For example,",
+      "Similarly,"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The doubled waiting list is a consequence of adding only twelve plots against existing demand. A cause-and-effect transition is needed: 'As a result.'",
+      "wrong": {
+        "B": "'In contrast' signals opposition, but the second sentence continues the same idea of unmet demand.",
+        "C": "'For example' introduces an illustration, but the waiting list is an outcome, not an example of new plots.",
+        "D": "'Similarly' compares like things, but no parallel case is being drawn."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The aquarium's new touch-tank exhibit drew record crowds on weekend afternoons in its first month. ______, weekday attendance barely changed from the previous year."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Therefore,",
+      "For instance,",
+      "In addition,",
+      "However,"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The second sentence qualifies the first: despite record weekend crowds, weekday attendance stayed flat. That contrast calls for 'However.'",
+      "wrong": {
+        "A": "'Therefore' signals a consequence, but flat weekday attendance does not follow from weekend success.",
+        "B": "'For instance' introduces an example; the weekday statistic is a contrast, not an illustration.",
+        "C": "'In addition' adds a parallel fact, but the sentence undercuts the implied success rather than extending it."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The packing list includes rope flares and a first-aid kit."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The packing list includes rope; flares, and a first-aid kit.",
+      "The packing list, includes rope, flares, and a first-aid kit.",
+      "The packing list includes rope, flares, and a first-aid kit.",
+      "The packing list includes rope flares, and a first-aid kit."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The sentence contains a series of three items that must be separated by commas, including the comma before 'and.' Choice C punctuates the series correctly.",
+      "wrong": {
+        "A": "A semicolon cannot appear inside a series; it joins independent clauses only.",
+        "B": "A comma after the verb 'includes' wrongly separates the subject-verb unit.",
+        "D": "The first comma is misplaced: 'rope' and 'flares' run together without a separating comma."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Yes the results will be announced on Friday."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "Yes; the results will be announced on Friday.",
+      "Yes: the results will be announced on Friday.",
+      "Yes the results will be announced, on Friday.",
+      "Yes, the results will be announced on Friday."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "An introductory 'Yes' or 'No' is set off by a comma before the main clause. Choice D applies that rule.",
+      "wrong": {
+        "A": "A semicolon cannot follow 'Yes'; the word is not an independent clause.",
+        "B": "A colon cannot introduce the main clause here; a comma is required after 'Yes.'",
+        "C": "Leaves 'Yes' unpunctuated and misplaces the comma before 'on Friday.'"
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The town's three oldest families, the Okafors, the Delgados, and the Parkers, still operate the mercantile on Main Street."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The town's three oldest families — the Okafors, the Delgados, and the Parkers — still operate the mercantile on Main Street.",
+      "The town's three oldest families; the Okafors, the Delgados, and the Parkers; still operate the mercantile on Main Street.",
+      "The town's three oldest families (the Okafors, the Delgados, and the Parkers still operate the mercantile on Main Street.",
+      "The town's three oldest families: the Okafors, the Delgados, and the Parkers still operate the mercantile on Main Street."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The appositive naming the three families is nonrestrictive and itself contains commas, so paired dashes are the clearest correct punctuation, avoiding ambiguity with the list's internal commas.",
+      "wrong": {
+        "B": "Semicolons cannot set off an appositive; they join independent clauses only.",
+        "C": "The parenthesis is never closed and wrongly swallows the rest of the sentence.",
+        "D": "A colon incorrectly suggests the families are a definition of 'families'; it also fails to set off the nonrestrictive appositive."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The actors stored their costumes in the performers lounge."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The actors stored their costumes in the performers' lounge.",
+      "The actors stored their costumes in the performers's lounge.",
+      "The actors stored their costumes in the performer's lounge.",
+      "The actors stored their costumes in the performers lounge."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The lounge belongs to multiple performers, so the plural possessive of 'performers' takes an apostrophe after the final s: 'performers'.' Choice A forms it correctly.",
+      "wrong": {
+        "B": "Adding 's after a plural noun already ending in s ('performers's') is nonstandard; the apostrophe alone marks possession.",
+        "C": "'Performer's' is singular possessive, implying the lounge belongs to one performer; the costumes belong to the whole cast.",
+        "D": "No apostrophe leaves 'performers' as a plain plural noun modifying 'lounge,' which does not show possession."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The collection of antique maps, along with several letters from the explorer, _______ stored in the archive's climate-controlled vault."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "is",
+      "are",
+      "were",
+      "have been"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The subject is the singular 'collection'; 'along with several letters' is an intervening phrase that does not change the number. Present-tense singular 'is' agrees.",
+      "wrong": {
+        "B": "'Are' is plural and does not agree with the singular subject 'collection.'",
+        "C": "'Were' is plural and past tense; neither the number nor the intended present context fits.",
+        "D": "'Have been' requires a plural subject (or a singular treated as plural); 'collection' takes 'has been.'"
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new filing system generated _______ errors than the paper process did."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "fewer",
+      "less",
+      "least",
+      "fewest"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "'Errors' is a countable plural noun, so the comparative form 'fewer' is required before 'than.'",
+      "wrong": {
+        "B": "'Less' modifies uncountable quantities; countable items like errors take 'fewer.'",
+        "C": "'Least' is a superlative, but the sentence compares two things with 'than.'",
+        "D": "'Fewest' is also a superlative and does not fit the two-item comparison."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The twins kept ______ offices in different cities."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "their",
+      "they're",
+      "there",
+      "its"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The blank needs a possessive determiner showing that the offices belong to the twins. 'Their' is the correct possessive pronoun.",
+      "wrong": {
+        "B": "'They're' is a contraction of 'they are,' which cannot modify 'offices.'",
+        "C": "'There' indicates location, not possession.",
+        "D": "'Its' is singular possessive; the subject 'twins' is plural."
+      }
+    }
+  }
+]
