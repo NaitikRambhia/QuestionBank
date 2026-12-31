@@ -1,0 +1,424 @@
+[
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the median of the following nine daily rainfall totals, in millimeters?\n\n3, 5, 5, 7, 9, 11, 12, 14, 20",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "9",
+    "accepted_answers": ["9"],
+    "explanation": {
+      "solution": "The data are already in order, and with nine values the median is the 5th value. Counting: 3, 5, 5, 7, 9 — the 5th value is 9.\n\nCheck: there are four values below 9 and four above it, so 9 is indeed the middle value."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Five numbers have a mean of 18. If a sixth number is added to the set, the mean of all six numbers becomes 20. What is the sixth number?",
+    "answer_type": "mc",
+    "choices": ["20", "30", "36", "120"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The five original numbers sum to 5 × 18 = 90. The six numbers sum to 6 × 20 = 120. The sixth number is 120 − 90 = 30.",
+      "wrong": {
+        "A": "20 is just the new mean, not the value of the added number.",
+        "C": "36 comes from multiplying the new mean by the old count or similar misuse of the means.",
+        "D": "120 is the sum of all six numbers, not the sixth number itself."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Each value in a data set is increased by 5. How do the mean and the range of the data set change?",
+    "answer_type": "mc",
+    "choices": [
+      "The mean increases by 5, and the range stays the same.",
+      "The mean increases by 5, and the range increases by 5.",
+      "The mean stays the same, and the range stays the same.",
+      "The mean increases by 25, and the range stays the same."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Adding a constant to every value shifts the whole data set by that constant. The mean increases by 5. The range is the difference between the largest and smallest values, and both endpoints shift by 5, so the range is unchanged.",
+      "wrong": {
+        "B": "The range does not change because both the maximum and minimum increase by the same amount, keeping their difference constant.",
+        "C": "The mean does change: adding 5 to every value adds 5 to the sum and hence to the mean.",
+        "D": "25 confuses the shift of 5 with the effect of multiplying each value by 5; adding 5 increases the mean by exactly 5."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The five test scores 61, 74, 78, 82, and 85 have a median of 78. If the score of 61 is removed and a new score of 90 is added, what is the median of the new set of five scores?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "82",
+    "accepted_answers": ["82"],
+    "explanation": {
+      "solution": "Remove 61 and add 90. The new ordered set is 74, 78, 82, 85, 90. With five values the median is the 3rd value, which is 82.\n\nCheck: 82 is the middle value with two scores below it (74, 78) and two above it (85, 90)."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows the distribution of weekly overtime hours worked by the 20 employees of a small bakery.",
+      "columns": ["Overtime hours worked", "Number of employees"],
+      "rows": [
+        ["0", "4"],
+        ["1", "6"],
+        ["2", "8"],
+        ["3", "2"]
+      ]
+    },
+    "stem": "What is the mean number of overtime hours worked per employee?",
+    "answer_type": "mc",
+    "choices": ["1.2", "1.4", "1.6", "1.8"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Total overtime hours = (0 × 4) + (1 × 6) + (2 × 8) + (3 × 2) = 0 + 6 + 16 + 6 = 28. There are 4 + 6 + 8 + 2 = 20 employees. Mean = 28 ÷ 20 = 1.4 hours.",
+      "wrong": {
+        "A": "1.2 would result from miscounting the total hours or employees, e.g. using 24 hours instead of 28.",
+        "C": "1.6 comes from dividing by a smaller employee count or overcounting the hours in the \"2\" and \"3\" rows.",
+        "D": "1.8 results from summing the row values incorrectly, such as treating the counts as hours."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A laptop is on sale for $450 after a 25% discount. What was the original price of the laptop?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "600",
+    "accepted_answers": ["600", "600 dollars", "$600"],
+    "explanation": {
+      "solution": "The sale price is 75% of the original price. So 0.75 × original = 450, giving original = 450 ÷ 0.75 = 600.\n\nCheck: 25% of 600 is 150, and 600 − 150 = 450, which matches the sale price."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A $200 jacket is discounted by 30%. At checkout, an additional 10% discount is applied to the already-reduced price. What is the final price of the jacket?",
+    "answer_type": "mc",
+    "choices": ["$116", "$120", "$126", "$130"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "After the 30% discount the price is 200 × 0.70 = $140. Applying the additional 10% discount: 140 × 0.90 = $126.",
+      "wrong": {
+        "A": "$116 results from applying the 10% discount to the original $200 price in the wrong order or mixing the bases.",
+        "B": "$120 assumes the discounts are additive (30% + 10% = 40% off $200 = $120), but successive percentages multiply instead of adding.",
+        "D": "$130 applies only a 35% total discount or averages the two discounts incorrectly."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a town, 45% of all residents own a bicycle. Of the residents who own a bicycle, 60% also own a helmet. What percent of all residents own both a bicycle and a helmet?",
+    "answer_type": "mc",
+    "choices": ["105%", "27%", "15%", "33%"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "This is a percent of a percent: 60% of the 45% who own bicycles. Compute 0.60 × 0.45 = 0.27, or 27% of all residents.",
+      "wrong": {
+        "A": "105% adds the two percentages (45% + 60%), but they refer to different groups — 60% applies only to bicycle owners, not to all residents.",
+        "C": "15% comes from subtracting or otherwise miscombining the percentages instead of multiplying them.",
+        "D": "33% is roughly the average of the two percentages, but percents of different bases must be multiplied, not averaged."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 20% of 35% of a number equals 7, what is the number?",
+    "answer_type": "mc",
+    "choices": ["100", "50", "200", "35"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Convert to decimals: 20% of 35% is 0.20 × 0.35 = 0.07. So 0.07 × number = 7, and number = 7 ÷ 0.07 = 100.",
+      "wrong": {
+        "B": "50 treats 20% of 35% as 14% instead of 7%, or drops one of the percentage steps.",
+        "C": "200 comes from dividing by 0.035 (using 35% alone) or halving the correct value.",
+        "D": "35 uses one of the given percentages as the answer rather than solving the equation."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A store raises the price of every item by 25%. Two months later, it reduces all prices by 20%. Compared with the original prices, the current prices are…",
+    "answer_type": "mc",
+    "choices": [
+      "5% higher",
+      "5% lower",
+      "10% lower",
+      "the same"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Multiply the scale factors: 1.25 × 0.80 = 1.00. The two changes exactly cancel, so current prices equal the original prices.",
+      "wrong": {
+        "A": "The percentages do not simply add or subtract; 25% − 20% = 5% ignores that the 20% reduction applies to the already-increased price.",
+        "B": "A 5% decrease would result from adding the signed percentages, but the discount applies to a larger base.",
+        "C": "10% has no basis; the true net factor is exactly 1.00."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Two fair six-sided dice are rolled at the same time. What is the probability that the sum of the two numbers showing is 7?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "1/6",
+    "accepted_answers": ["1/6", "6/36", "0.1667", ".1667"],
+    "explanation": {
+      "solution": "There are 6 × 6 = 36 equally likely outcomes. The pairs that sum to 7 are (1,6), (2,5), (3,4), (4,3), (5,2), and (6,1) — six outcomes. Probability = 6/36 = 1/6.\n\nCheck: 1/6 ≈ 0.167, a reasonable value for one of eleven possible sums centered on 7."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows how 250 students at a high school travel to school each day.",
+      "columns": ["Grade", "Drive to school", "Do not drive"],
+      "rows": [
+        ["9", "30", "60"],
+        ["10", "45", "45"],
+        ["11", "20", "50"]
+      ]
+    },
+    "stem": "If a student is selected at random from Grade 10, what is the probability that the student drives to school?",
+    "answer_type": "mc",
+    "choices": ["1/5", "1/4", "1/2", "2/5"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Grade 10 has 45 + 45 = 90 students, of whom 45 drive. Probability = 45/90 = 1/2.",
+      "wrong": {
+        "A": "1/5 uses the total number of Grade 10 drivers (45) over the entire school population (250) instead of conditioning on Grade 10.",
+        "B": "1/4 comes from dividing drivers by the wrong row total, such as using 180 or 200 students.",
+        "D": "2/5 results from dividing by the combined drive column or misreading which row to condition on."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "On any given day, the probability of rain in a city is 0.3, and whether it rains on one day is independent of whether it rains on any other day. What is the probability that it rains on at least one of two consecutive days?",
+    "answer_type": "mc",
+    "choices": ["0.60", "0.51", "0.42", "0.09"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Use the complement: the probability it does NOT rain on a given day is 1 − 0.3 = 0.7. By independence, the probability it does not rain on either day is 0.7 × 0.7 = 0.49. So P(at least one rainy day) = 1 − 0.49 = 0.51.",
+      "wrong": {
+        "A": "0.60 adds the daily probabilities (0.3 + 0.3), double-counting the day when it rains both days.",
+        "C": "0.42 double-counts differently, e.g. adding 0.3 + 0.3 × 0.7 without the second-day correction.",
+        "D": "0.09 is the probability it rains on BOTH days (0.3 × 0.3), the opposite of \"at least one.\""
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A box contains 5 red cards and 4 blue cards. Two cards are drawn at random without replacement. What is the probability that both cards drawn are red?",
+    "answer_type": "mc",
+    "choices": ["5/18", "5/9", "25/81", "4/9"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "P(first red) = 5/9. After one red is removed, P(second red) = 4/8 = 1/2. Multiply: (5/9)(1/2) = 5/18.\n\nCheck: C(5,2)/C(9,2) = 10/36 = 5/18.",
+      "wrong": {
+        "B": "5/9 is only the probability the first card is red; it ignores the second draw.",
+        "C": "25/81 treats the draws as independent with replacement-style probabilities (5/9 × 5/9), but the cards are not replaced.",
+        "D": "4/9 is the probability the second draw is red given nothing was removed, or the probability of one red and one blue in some orders."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For events A and B, P(A) = 0.5, P(B) = 0.4, and P(A and B) = 0.2. What is P(B given A), the probability that event B occurs given that event A has occurred?",
+    "answer_type": "mc",
+    "choices": ["0.5", "0.2", "0.8", "0.4"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Conditional probability: P(B given A) = P(A and B) ÷ P(A) = 0.2 ÷ 0.5 = 0.4.",
+      "wrong": {
+        "A": "0.5 is P(A) itself, not the conditional probability.",
+        "B": "0.2 is the joint probability P(A and B), which still needs to be divided by P(A).",
+        "C": "0.8 adds the probabilities without subtracting the overlap: P(A or B) = 0.5 + 0.4 − 0.2 = 0.7, so 0.8 overstates the union."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A recipe uses 3 cups of flour to make 24 muffins. At this rate, how many cups of flour are needed to make 40 muffins?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "5",
+    "accepted_answers": ["5", "5 cups"],
+    "explanation": {
+      "solution": "Flour per muffin = 3 ÷ 24 = 1/8 cup. For 40 muffins: 40 × 1/8 = 5 cups.\n\nCheck: 40 muffins is 40/24 = 5/3 times the recipe, and 3 × 5/3 = 5 cups."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A cyclist rides at a constant speed of 72 kilometers per hour. What is this speed in meters per second? (1 kilometer = 1,000 meters; 1 hour = 3,600 seconds)",
+    "answer_type": "mc",
+    "choices": ["7.2", "20", "24", "259"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "72 km/h = 72,000 meters per hour. Divide by 3,600 seconds: 72,000 ÷ 3,600 = 20 meters per second.",
+      "wrong": {
+        "A": "7.2 divides 72,000 by 10,000 or drops a factor of 10 somewhere in the conversion.",
+        "C": "24 multiplies instead of dividing by the seconds-per-hour factor or misplaces a decimal.",
+        "D": "259 results from multiplying 72 by about 3.6 instead of dividing 72,000 by 3,600."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Pipe A can fill a water tank in 6 hours, and Pipe B can fill the same tank in 3 hours. If both pipes are opened at the same time, how many hours will it take to fill the tank?",
+    "answer_type": "mc",
+    "choices": ["4.5", "3", "2", "1.5"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Pipe A fills 1/6 of the tank per hour and Pipe B fills 1/3 per hour. Together: 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 of the tank per hour. Time to fill = 1 ÷ 1/2 = 2 hours.",
+      "wrong": {
+        "A": "4.5 averages the two times (6 + 3)/2, but combined rates add rather than average.",
+        "B": "3 is just Pipe B's solo time; it ignores the contribution of Pipe A.",
+        "D": "1.5 halves Pipe B's time without accounting for Pipe A's rate correctly."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The ratio of juniors to seniors on a debate team is 5 to 2. If 4 seniors join the team, the ratio of juniors to seniors becomes 5 to 3. How many juniors are on the team?",
+    "answer_type": "mc",
+    "choices": ["16", "20", "24", "25"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let the numbers be 5k juniors and 2k seniors. After 4 seniors join: (2k + 4)/5k = 3/5. Cross-multiply: 5(2k + 4) = 15k → 10k + 20 = 15k → k = 4. Juniors = 5 × 4 = 20.\n\nCheck: original ratio 20:8 = 5:2 ✓; after 4 seniors join, 20:12 = 5:3 ✓.",
+      "wrong": {
+        "A": "16 comes from solving for the wrong variable or mis-setting up the proportion.",
+        "C": "24 treats k as the junior count directly or uses the senior count in place of juniors.",
+        "D": "25 results from setting juniors equal to 5k with k = 5, an arithmetic slip in solving 10k + 20 = 15k."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A train travels 180 kilometers in 2 hours and 15 minutes at a constant speed. What is the train's average speed, in kilometers per hour?",
+    "answer_type": "mc",
+    "choices": ["80", "90", "60", "72"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Convert the time to hours: 2 hours 15 minutes = 2 + 15/60 = 2.25 hours. Speed = distance ÷ time = 180 ÷ 2.25 = 80 km/h.",
+      "wrong": {
+        "B": "90 divides 180 by 2, ignoring the extra 15 minutes of travel time.",
+        "C": "60 divides 180 by 3, treating 2 hours 15 minutes as 3 hours.",
+        "D": "72 comes from a decimal or unit error, such as dividing 180 by 2.5."
+      }
+    }
+  }
+]
