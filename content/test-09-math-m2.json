@@ -1,0 +1,470 @@
+[
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If (3x + 4)/5 = x − 2, what is the value of x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "7",
+  "accepted_answers": ["7"],
+  "source": "test",
+  "explanation": {
+   "solution": "Multiply both sides by 5: 3x + 4 = 5x − 10. Subtract 3x from both sides: 4 = 2x − 10. Add 10: 14 = 2x, so x = 7. Check: (3(7) + 4)/5 = 25/5 = 5 and 7 − 2 = 5."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 5x − 8 = 3x + 10, what is the value of x?",
+  "answer_type": "mc",
+  "choices": ["−9", "9", "12", "3"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Subtract 3x from both sides: 2x − 8 = 10. Add 8: 2x = 18. Divide by 2: x = 9. Check: 5(9) − 8 = 37 and 3(9) + 10 = 37.",
+   "wrong": {
+    "A": "Comes from a sign error when moving terms, solving 2x = −18.",
+    "C": "Comes from an arithmetic error when adding 8 to 10 or dividing incorrectly.",
+    "D": "Comes from dividing 18 by 6 instead of by the correct coefficient 2, or from combining 5x and 3x incorrectly."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If the line y = mx + 7 passes through the point (4, −5), what is the value of m?",
+  "answer_type": "mc",
+  "choices": ["−3", "−1/3", "1/3", "3"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Substitute x = 4 and y = −5 into the equation: −5 = 4m + 7. Subtract 7: −12 = 4m. Divide by 4: m = −3.",
+   "wrong": {
+    "B": "Comes from inverting the fraction when dividing −12 by 4.",
+    "C": "Comes from a sign error, solving 12 = 4m and getting a positive reciprocal.",
+    "D": "Comes from dividing −12 by −4 or reporting the value of 4m without dividing."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The number of subscribers S(t) to a newsletter t weeks after its launch is modeled by a linear function. The newsletter had 400 subscribers at week 2 and 900 subscribers at week 6. How many subscribers did the newsletter have at week 10?",
+  "answer_type": "mc",
+  "choices": ["1100", "1250", "1400", "1600"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The rate of change is (900 − 400)/(6 − 2) = 500/4 = 125 subscribers per week. From week 6 to week 10 is 4 weeks, so S(10) = 900 + 4(125) = 900 + 500 = 1400.",
+   "wrong": {
+    "A": "Comes from using only 4 weeks of growth from week 2, computing 400 + 4(125) = 900 and then stopping or mis-extending.",
+    "B": "Comes from an arithmetic error, such as adding only 350 to 900.",
+    "D": "Comes from extrapolating too far or using a rate of 175 subscribers per week."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The linear function f satisfies f(−1) = 4 and f(5) = 16. What is the value of f(0)?",
+  "answer_type": "mc",
+  "choices": ["2", "4", "6", "8"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The slope is (16 − 4)/(5 − (−1)) = 12/6 = 2, so f(x) = 2x + b. Using f(−1) = 4: 4 = −2 + b, so b = 6 and f(0) = 6. Alternatively, x = 0 is 1 unit after x = −1, so f(0) = 4 + 2(1) = 6.",
+   "wrong": {
+    "A": "Comes from reporting the slope instead of f(0).",
+    "C": "Comes from using the slope of 2 with the wrong starting value, such as computing 4 + 2(1) as 8 or finding b incorrectly.",
+    "D": "Comes from adding 4 to the slope or evaluating f at the wrong input."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 4x + 3y = 24 and 2x − 3y = −6, what is the value of x + y in the solution to the system?",
+  "answer_type": "mc",
+  "choices": ["4", "5", "6", "7"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Add the two equations to eliminate y: 6x = 18, so x = 3. Substitute into 2x − 3y = −6: 6 − 3y = −6, so 3y = 12 and y = 4. Then x + y = 3 + 4 = 7. Check: 4(3) + 3(4) = 24 and 2(3) − 3(4) = −6.",
+   "wrong": {
+    "A": "This is the value of y, not x + y.",
+    "B": "Comes from an arithmetic error after finding x = 3 and y = 4.",
+    "C": "Comes from computing 2x instead of x + y, or from a sign error when solving for y."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The sum of two numbers is 33. One of the numbers is 3 more than twice the other number. What is the larger of the two numbers?",
+  "answer_type": "mc",
+  "choices": ["10", "13", "20", "23"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Let x be the smaller number, so the larger is 2x + 3. Then x + (2x + 3) = 33, so 3x = 30 and x = 10. The larger number is 2(10) + 3 = 23. Check: 10 + 23 = 33 and 23 is 3 more than twice 10.",
+   "wrong": {
+    "A": "This is the smaller number, not the larger one.",
+    "B": "Comes from solving 3x = 39 or from adding the relation incorrectly.",
+    "C": "Comes from doubling the smaller number without adding 3, or from a sign error in the sum."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear inequalities in 1 or 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If −5x + 8 ≤ 3x − 22, what is the least integer value of x that satisfies the inequality?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "4",
+  "accepted_answers": ["4"],
+  "source": "test",
+  "explanation": {
+   "solution": "Add 5x to both sides: 8 ≤ 8x − 22. Add 22: 30 ≤ 8x. Divide by 8: x ≥ 30/8 = 3.75. The least integer greater than or equal to 3.75 is 4. Check: −5(4) + 8 = −12 and 3(4) − 22 = −10, and −12 ≤ −10."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following is equivalent to (4x − 3)(2x + 5) + 5x²?",
+  "answer_type": "mc",
+  "choices": ["13x² − 14x − 15", "13x² + 14x + 15", "13x² + 14x − 15", "8x² + 14x − 15"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Expand the product: (4x − 3)(2x + 5) = 8x² + 20x − 6x − 15 = 8x² + 14x − 15. Adding 5x² gives 13x² + 14x − 15.",
+   "wrong": {
+    "A": "Comes from a sign error on the x term when expanding (4x − 3)(2x + 5), producing −14x instead of +14x.",
+    "B": "Comes from a sign error on the constant term, keeping +15 instead of −15.",
+    "D": "Comes from forgetting to add the 5x² term to the 8x² from the expansion."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "For a ≠ 0 and b ≠ 0, which of the following is equivalent to (a⁴b⁻³)/(a⁻²b)?",
+  "answer_type": "mc",
+  "choices": ["a⁶b⁴", "a⁶/b⁴", "a²/b²", "b⁴/a⁶"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Subtract exponents for each base: a^(4−(−2)) = a⁶ and b^(−3−1) = b⁻⁴ = 1/b⁴. The expression equals a⁶/b⁴.",
+   "wrong": {
+    "A": "Comes from a sign error on the b exponent, treating b⁻³/b as b⁴ instead of b⁻⁴.",
+    "C": "Comes from adding exponents incorrectly or dividing 4 by 2 rather than subtracting exponents.",
+    "D": "Comes from inverting the entire fraction or placing the negative exponent on the wrong variable."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The equation 4x² − 4x − 15 = 0 has two solutions. What is the sum of the two solutions?",
+  "answer_type": "mc",
+  "choices": ["1", "−1", "4", "15/4"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Factor: 4x² − 4x − 15 = (2x − 5)(2x + 3) = 0, giving x = 5/2 and x = −3/2. The sum is 5/2 − 3/2 = 1. Equivalently, by Vieta's formulas the sum is −(−4)/4 = 1.",
+   "wrong": {
+    "B": "Comes from a sign error, reporting −b/a with the wrong sign to get −1.",
+    "C": "Comes from confusing the sum of solutions with a coefficient of the equation.",
+    "D": "This is the product of the solutions (c/a = −15/4 up to sign), not the sum."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If x + √x − 6 = 0, what is the value of x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "4",
+  "accepted_answers": ["4"],
+  "source": "test",
+  "explanation": {
+   "solution": "Let u = √x, so u ≥ 0 and x = u². The equation becomes u² + u − 6 = 0, which factors as (u + 3)(u − 2) = 0, giving u = −3 or u = 2. Since u = √x must be nonnegative, u = 2, so x = 4. Check: 4 + √4 − 6 = 4 + 2 − 6 = 0."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 3 is a solution to the equation x² + px + 12 = 0, where p is a constant, what is the value of p?",
+  "answer_type": "mc",
+  "choices": ["5", "7", "−5", "−7"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Substitute x = 3: 3² + p(3) + 12 = 0, so 9 + 3p + 12 = 0 and 3p = −21, giving p = −7. Check: 9 − 21 + 12 = 0.",
+   "wrong": {
+    "A": "Comes from a sign error when solving 3p = −21 or moving terms incorrectly.",
+    "B": "Comes from solving 3p = 21, dropping the negative sign.",
+    "C": "Comes from an arithmetic error in 9 + 12 = 21, such as getting 3p = −15."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x² − 1 if x < 3 and f(x) = 2x + 1 if x ≥ 3. What is the value of f(−2) + f(4)?",
+  "answer_type": "mc",
+  "choices": ["12", "6", "15", "18"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Since −2 < 3, f(−2) = (−2)² − 1 = 3. Since 4 ≥ 3, f(4) = 2(4) + 1 = 9. The sum is 3 + 9 = 12.",
+   "wrong": {
+    "B": "Comes from using the linear branch for x = −2 as well, giving f(−2) = −3 and a sum of 6.",
+    "C": "Comes from evaluating f(4) with the quadratic branch, getting 15, and adding 3 incorrectly or using f(−2) = 0.",
+    "D": "Comes from using the quadratic branch for both inputs, giving (−2)² − 1 + 4² − 1 = 3 + 15 = 18."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = 4 · 3ˣ. If f(a) = 108, what is the value of f(a + 1)?",
+  "answer_type": "mc",
+  "choices": ["36", "108", "324", "972"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "From f(a) = 4 · 3ᵃ = 108, we get 3ᵃ = 27, so a = 3. Then f(a + 1) = f(4) = 4 · 3⁴ = 4 · 81 = 324. Equivalently, f(a + 1) = f(a) · 3 = 108 · 3 = 324.",
+   "wrong": {
+    "A": "Comes from solving 3ᵃ = 27 incorrectly or dividing 108 by 3.",
+    "B": "This is the value of f(a) given in the problem, not f(a + 1).",
+    "D": "Comes from multiplying by 9 (the factor for two steps of the exponential) instead of 3."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Functions f and g are defined by f(x) = x + 4 and g(x) = x² − 1. If h(x) = f(g(x)), what is the value of h(2)?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "7",
+  "accepted_answers": ["7"],
+  "source": "test",
+  "explanation": {
+   "solution": "First evaluate the inner function: g(2) = 2² − 1 = 3. Then h(2) = f(g(2)) = f(3) = 3 + 4 = 7. Check: h(2) = f(3) = 7."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A car travels 342 miles on 9 gallons of gasoline. At this rate, how many miles does the car travel on 12 gallons of gasoline?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "456",
+  "accepted_answers": ["456"],
+  "source": "test",
+  "explanation": {
+   "solution": "The car's fuel efficiency is 342/9 = 38 miles per gallon. On 12 gallons it travels 38 × 12 = 456 miles. Check: (342/9) × 12 = 38 × 12 = 456."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Two-variable data: Models and scatterplots",
+  "difficulty": 2,
+  "stimulus_type": "table",
+  "stimulus": {
+   "body": "The table shows the number of weeks x of training and the maximum number y of push-ups a trainee could complete.",
+   "columns": ["Weeks of training (x)", "Maximum push-ups (y)"],
+   "rows": [["1", "15"], ["2", "25"], ["3", "35"], ["4", "45"]]
+  },
+  "stem": "What is the slope of the line of best fit for these data?",
+  "answer_type": "mc",
+  "choices": ["5", "10", "15", "30"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The data lie on a line: each additional week adds 10 push-ups. Using two points, such as (1, 15) and (4, 45), the slope is (45 − 15)/(4 − 1) = 30/3 = 10.",
+   "wrong": {
+    "A": "This is the y-intercept of the line (the value of y when x = 0), not the slope.",
+    "C": "Comes from an arithmetic error, such as dividing the change in y by the wrong change in x.",
+    "D": "This is the total change in y from week 1 to week 4 (45 − 15 = 30), not divided by the change in x."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Evaluating statistical claims: Observational studies and experiments",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "To test whether a new soil additive increases tomato yield, a gardener applies the additive to the north half of a garden and leaves the south half untreated. After one season, the treated half produces more tomatoes. Which of the following is the most serious potential flaw in this design?",
+  "answer_type": "mc",
+  "choices": [
+   "The gardener already expected the additive to work, so the results may be biased.",
+   "The two halves of the garden may differ in sunlight, water, or soil quality, so the yield difference may not be caused by the additive.",
+   "Tomatoes from the two halves were not counted using the same method.",
+   "The additive may not work on plants other than tomatoes."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Because the two halves of the garden were not randomly assigned or otherwise controlled, any pre-existing differences between them — such as sunlight exposure, drainage, or soil composition — are confounding variables. A higher yield on the treated half cannot be attributed to the additive alone.",
+   "wrong": {
+    "A": "The gardener's expectation alone does not invalidate a yield count; the real problem is the lack of control over conditions.",
+    "C": "The problem states the yields were compared after the season, and no counting difference is given; the systematic flaw is the uncontrolled halves.",
+    "D": "Generalizability to other plants is a separate concern and does not affect whether the additive caused the observed yield difference in this garden."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A right circular cylinder has a base radius of 6 centimeters and a height of 5 centimeters. What is the volume of the cylinder, in terms of π?",
+  "answer_type": "mc",
+  "choices": ["60π", "120π", "180π", "360π"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The volume of a cylinder is πr²h = π(6²)(5) = π(36)(5) = 180π cubic centimeters.",
+   "wrong": {
+    "A": "This is the lateral surface area, 2πrh = 2π(6)(5) = 60π, not the volume.",
+    "B": "Comes from an arithmetic error when computing 36 × 5, such as getting 120 instead of 180.",
+    "D": "Comes from using the diameter 12 as the radius, giving π(12²)(5)/2 = 360π, or doubling the correct volume."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "In triangle ABC, point D lies on side AB and point E lies on side AC such that segment DE is parallel to side BC. If AD = 4, DB = 6, and AE = 6, what is the length of EC?",
+  "answer_type": "mc",
+  "choices": ["9", "8", "6", "12"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Because DE ∥ BC, triangles ADE and ABC are similar, so AD/DB = AE/EC (the smaller triangle is to the larger as the cut-off segment is to the remainder). Thus 4/6 = 6/EC, so 4·EC = 36 and EC = 9. Check: AD/AB = 4/10 = 2/5 and AE/AC = 6/15 = 2/5.",
+   "wrong": {
+    "B": "Comes from setting up the proportion AD/AE = DB/EC incorrectly or an arithmetic slip.",
+    "C": "This is the length of AE given in the problem, not EC.",
+    "D": "Comes from using AB/AD = AC/AE incorrectly or doubling the correct segment length."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "In right triangle ABC, the right angle is at C, and tan A = 8/15. What is the value of cos B?",
+  "answer_type": "mc",
+  "choices": ["15/17", "8/15", "17/8", "8/17"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Since the right angle is at C, angles A and B are complementary, so cos B = sin A. From tan A = 8/15 = opposite/adjacent, the side opposite A (BC) and the side adjacent to A (AC) are in ratio 8:15, making the hypotenuse AB = √(8² + 15²) = 17 (in units of k). Then sin A = opposite/hypotenuse = 8/17, so cos B = 8/17.",
+   "wrong": {
+    "A": "This is cos A (adjacent/hypotenuse = 15/17), not cos B.",
+    "B": "This is tan A itself; tangent is a ratio of legs, not involving the hypotenuse.",
+    "C": "This inverts the correct ratio, giving secant-like value rather than cosine."
+   }
+  }
+ }
+]
