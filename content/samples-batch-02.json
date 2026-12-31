@@ -1,0 +1,402 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A researcher claims that towns with higher annual rainfall tend to spend more on road repair, since rain accelerates pavement deterioration.",
+      "columns": ["Town", "Annual rainfall (inches)", "Road repair spending ($ thousands)"],
+      "rows": [
+        ["Millbrook", "38", "410"],
+        ["Cedar Falls", "45", "520"],
+        ["Dunmore", "29", "300"],
+        ["Eastvale", "52", "610"],
+        ["Fairport", "41", "460"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "There is no consistent relationship between rainfall and road repair spending.",
+      "Higher rainfall causes towns to spend more on road repair.",
+      "Dunmore spends the least on road repair because it has the lowest rainfall.",
+      "There is a positive association between annual rainfall and road repair spending."
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "solution": "Reading down the table, both rainfall and spending increase together across all five towns — a positive association. The data alone cannot prove causation, but association is exactly what is supported.",
+      "wrong": {
+        "A": "The relationship is consistent: every increase in rainfall corresponds to higher spending. \"No consistent relationship\" contradicts the data.",
+        "B": "The table shows correlation, not causation; other factors (town size, road age) could drive both. Causal claims go beyond the data.",
+        "C": "Dunmore does spend the least, but the option claims this is because of low rainfall — again asserting causation the data cannot establish, and it only describes one town."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": { "body": "The team's conclusion was unavoidable the data contradicted the hypothesis." },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The team's conclusion was unavoidable; the data contradicted the hypothesis.",
+      "The team's conclusion was unavoidable: the data contradicted the hypothesis.",
+      "The team's conclusion was unavoidable, the data contradicted the hypothesis.",
+      "The team's conclusion was unavoidable. The data contradicted the hypothesis."
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "The second clause explains why the conclusion was unavoidable — a classic colon use: what follows illustrates or explains what precedes.",
+      "wrong": {
+        "A": "A semicolon joins two independent clauses of equal weight, but here the second clause is subordinate in function — it explains the first, so a colon is more precise.",
+        "C": "A comma alone cannot join two independent clauses (comma splice).",
+        "D": "Two separate sentences are grammatically possible but weaker; the colon best captures the explanatory relationship the context demands."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": { "body": "The assembly instructions were ___: each step was numbered, illustrated, and written in plain language." },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": ["ambiguous", "tedious", "explicit", "redundant"],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "The colon introduces evidence — numbered, illustrated, plain-language steps — all of which show the instructions were explicit (clearly expressed).",
+      "wrong": {
+        "A": "\"Ambiguous\" means open to multiple interpretations, the opposite of what numbered, illustrated steps provide.",
+        "B": "\"Tedious\" describes boring length; nothing suggests the instructions were dull, only that they were clear.",
+        "D": "\"Redundant\" means needlessly repetitive; the description emphasizes clarity, not repetition."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": { "body": "When reviewers demanded revisions to her manuscript, Dr. Chen called the process \"excruciating.\" She spent four months rewriting two chapters, and the published version differed substantially from her original. \"The process was frustrating,\" she admitted, \"but the paper is undeniably better for it.\"" },
+    "stem": "It can most reasonably be inferred that Dr. Chen views the peer-review process as:",
+    "answer_type": "mc",
+    "choices": [
+      "a necessary bureaucratic hurdle with little real value",
+      "beneficial in outcome despite being painful in experience",
+      "unfair to authors whose work is substantially changed",
+      "something she would refuse to submit to again"
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "She calls it \"excruciating\" and \"frustrating\" (painful) yet says the paper is \"undeniably better for it\" (beneficial outcome) — holding both views at once.",
+      "wrong": {
+        "A": "She explicitly credits the process with improving the paper, contradicting \"little real value.\"",
+        "C": "She never calls the changes unfair; she calls them an improvement.",
+        "D": "Nothing indicates she would refuse future submissions; her verdict is ambivalent, not rejecting."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": { "body": "Most economists once assumed that a city's economic growth depended primarily on its manufacturing base. The author first summarizes this long-held view, then presents three studies showing that cities with diversified service economies grew faster even after controlling for manufacturing output. She closes by arguing that the evidence calls for a broader definition of what drives urban prosperity." },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It presents a claim, offers supporting evidence, and draws a conclusion.",
+      "It describes a widely held belief, complicates it with evidence, and proposes a revised view.",
+      "It compares two competing economic theories and declares a winner.",
+      "It outlines a problem, lists several solutions, and evaluates each one."
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "The text moves from the old assumption → complicating studies → a call to redefine the concept. That is belief, complication, revision.",
+      "wrong": {
+        "A": "Too generic and misses the key move: the studies do not simply support a claim — they undercut a prior belief.",
+        "C": "Only one theory (the old assumption) is described; there is no head-to-head comparison of two theories.",
+        "D": "No solutions are proposed or evaluated; the text is about evidence and definitions, not remedies."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": { "body": "A report finds that remote-work adoption rose sharply in 2020 and remained high in 2022, but average commute times in major metros fell only modestly. The writer wants to emphasize the contrast between these two trends." },
+    "stem": "Which sentence most effectively emphasizes the contrast described in the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Remote-work adoption increased substantially after 2020.",
+      "Although remote work stayed widespread through 2022, commute times in major metros declined only slightly.",
+      "Commute times in major metropolitan areas are an important measure of worker wellbeing.",
+      "The report examined remote-work adoption and commuting patterns."
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "Only choice B places the two trends in explicit contrast using \"although\": widespread remote work versus barely changed commutes.",
+      "wrong": {
+        "A": "States only one trend and drops the contrast entirely.",
+        "C": "Introduces a value judgment about commute times that the text never makes.",
+        "D": "Merely announces the report's topics without conveying either trend or their contrast."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": { "body": "Text 1: Policy analyst Ana Ruiz argues that a carbon tax is the most efficient way to reduce emissions because it puts a price on pollution and lets the market decide where cuts are cheapest.\n\nText 2: Economist Paul Dent agrees that pricing carbon is efficient in theory but argues that in practice the revenue should be returned to households as dividends, making the policy politically durable." },
+    "stem": "Based on the texts, the authors would most likely agree that:",
+    "answer_type": "mc",
+    "choices": [
+      "carbon taxes are politically impossible to implement",
+      "emissions can only be reduced through government mandates",
+      "putting a price on carbon is an effective mechanism for reducing emissions",
+      "household dividends matter more than emission reductions"
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "Ruiz endorses carbon pricing as efficient; Dent agrees it is \"efficient in theory\" and disputes only its political durability — so both accept pricing carbon as the mechanism.",
+      "wrong": {
+        "A": "Neither author calls the policy impossible; Dent's concern is durability, not feasibility.",
+        "B": "Both favor market pricing over mandates — the opposite claim.",
+        "D": "Dent values dividends for political reasons, but neither author ranks dividends above emission cuts."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": { "body": "The drug showed promise in early small-scale trials; ___, large-scale studies produced mixed results." },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": ["confirming this promise", "by contrast", "for example", "similarly"],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "Early promise versus mixed large-scale results is a contrast between expectation and outcome — \"by contrast\" marks it.",
+      "wrong": {
+        "A": "\"Confirming this promise\" asserts the opposite of what happened; the large studies did not confirm it.",
+        "C": "The second clause is not an example of the first; it is a different, contrasting finding.",
+        "D": "\"Similarly\" signals agreement; mixed results diverge from the earlier promise."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stem": "If 2x + 3y = 12 and x − y = 1, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["1", "2", "3", "5"],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "From x − y = 1, x = y + 1. Substitute: 2(y + 1) + 3y = 12 → 5y + 2 = 12 → y = 2, so x = 3. Check: 2(3) + 3(2) = 12 ✓.",
+      "wrong": {
+        "A": "x = 1 would give y = 0 from the second equation, and 2(1) + 0 = 2 ≠ 12.",
+        "B": "x = 2 gives y = 1; 2(2) + 3(1) = 7 ≠ 12.",
+        "D": "x = 5 gives y = 4; 2(5) + 3(4) = 22 ≠ 12."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stem": "A factory produces 480 widgets in 8 hours. At this rate, how many widgets does the factory produce in 15 hours?",
+    "answer_type": "spr",
+    "correct_answer": "900",
+    "accepted_answers": ["900", "900 widgets"],
+    "explanation": {
+      "solution": "Rate = 480 ÷ 8 = 60 widgets per hour. In 15 hours: 60 × 15 = 900 widgets."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows values of x and y collected in an experiment. A linear model is being considered.",
+      "columns": ["x", "y"],
+      "rows": [["1", "3"], ["2", "5"], ["3", "7"], ["4", "9"]]
+    },
+    "stem": "Which equation best models the relationship between x and y shown in the table?",
+    "answer_type": "mc",
+    "choices": ["y = 2x", "y = x + 2", "y = 2x + 1", "y = 3x"],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "Each time x increases by 1, y increases by 2, and when x = 1, y = 3. So y = 2x + 1: check x = 4 → 2(4) + 1 = 9 ✓.",
+      "wrong": {
+        "A": "y = 2x gives y = 2 when x = 1, but the table shows y = 3 — the intercept is wrong.",
+        "B": "y = x + 2 has slope 1; the data's slope is 2 (y rises by 2 for each +1 in x).",
+        "D": "y = 3x gives y = 3 when x = 1 (matches) but y = 6 when x = 2 (table shows 5) — slope is too steep."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stem": "A poll of 1,000 likely voters estimates that Candidate A leads Candidate B by 4 percentage points, with a margin of error of ±4 percentage points. Which conclusion is best supported?",
+    "answer_type": "mc",
+    "choices": [
+      "Candidate A is definitely ahead of Candidate B.",
+      "Candidate B is likely to win the election.",
+      "The poll cannot establish that A is ahead because the lead is within the margin of error.",
+      "Exactly 48% of all voters support Candidate A."
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "A 4-point lead with a ±4-point margin of error means the true difference could plausibly be zero or even favor B. The poll does not establish a lead.",
+      "wrong": {
+        "A": "\"Definitely\" is too strong — the margin of error swallows the lead.",
+        "B": "The data show a nominal A lead; nothing supports predicting a B win.",
+        "D": "The poll estimates a sample proportion with sampling error; it does not state an exact population figure."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stem": "A researcher stands outside a gym and surveys people leaving about their exercise habits, then concludes that most adults in the city exercise daily. Which choice best identifies the flaw in this study?",
+    "answer_type": "mc",
+    "choices": [
+      "The sample size of gym-goers is too small to support any conclusion.",
+      "The survey questions were likely biased toward exercise.",
+      "The sample is not representative because it only includes people who already exercise at a gym.",
+      "The researcher should have used a margin of error instead of percentages."
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "Sampling only gym attendees guarantees an overestimate of exercise rates — a classic selection/voluntary-response bias. The sample cannot generalize to all adults.",
+      "wrong": {
+        "A": "Sample size isn't the core flaw; even a huge gym sample would still exclude non-gym-goers.",
+        "B": "The text gives no evidence the questions themselves were biased; the flaw is who was sampled.",
+        "D": "Margin of error quantifies sampling variability; it cannot fix a fundamentally unrepresentative sample."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stem": "In triangle ABC, the measure of angle A is 52° and the measure of angle B is 61°. What is the measure of angle C, in degrees?",
+    "answer_type": "mc",
+    "choices": ["58°", "67°", "113°", "71°"],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "Triangle angles sum to 180°: angle C = 180° − 52° − 61° = 67°.",
+      "wrong": {
+        "A": "58° results from arithmetic slips such as 180 − 122; recompute: 52 + 61 = 113, and 180 − 113 = 67.",
+        "C": "113° is the sum of angles A and B, not angle C.",
+        "D": "71° does not follow from the angle sum; it may come from subtracting only one angle."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stem": "A circle has a circumference of 10π. What is the area of the circle, in square units?",
+    "answer_type": "mc",
+    "choices": ["10π", "100π", "25π", "20π"],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "Circumference C = 2πr = 10π → r = 5. Area = πr² = π(25) = 25π.",
+      "wrong": {
+        "A": "10π is the circumference itself, not the area.",
+        "B": "100π results from using r = 10 (confusing diameter with radius) — if r were 10 the circumference would be 20π.",
+        "D": "20π may come from πr² with r ≈ 4.5 or from doubling the radius incorrectly; with r = 5 the area is 25π."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stem": "What is the minimum value of f(x) = x² − 6x + 5?",
+    "answer_type": "mc",
+    "choices": ["−5", "4", "−4", "5"],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "The vertex of a parabola x² − 6x + 5 occurs at x = −b/(2a) = 6/2 = 3. f(3) = 9 − 18 + 5 = −4.",
+      "wrong": {
+        "A": "−5 is f(0) (the y-intercept), not the minimum.",
+        "B": "4 may come from sign errors in evaluating f(3): 9 − 18 + 5 = −4, not 4.",
+        "D": "5 is the constant term / y-intercept value f(0) = 5, not the vertex value."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stem": "The data set 4, 6, 8, 10, 12, 14, 16 has a mean of 10. If the value 10 is replaced with 24, what is the new mean?",
+    "answer_type": "mc",
+    "choices": ["10", "11", "13", "12"],
+    "correct_answer": "D",
+    "explanation": {
+      "solution": "The sum increases by 24 − 10 = 14, so the new sum is 70 + 14 = 84 and the new mean is 84 ÷ 7 = 12.",
+      "wrong": {
+        "A": "10 is the original mean; the replacement raises the sum.",
+        "B": "11 would require a sum increase of only 7; the actual increase is 14.",
+        "C": "13 would require adding 21 to the sum — likely from adding 24 without removing the original 10."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stem": "A right circular cylinder has a radius of 3 and a height of 8. What is its volume, in terms of π?",
+    "answer_type": "mc",
+    "choices": ["24π", "36π", "144π", "72π"],
+    "correct_answer": "D",
+    "explanation": {
+      "solution": "V = πr²h = π(3²)(8) = π(9)(8) = 72π.",
+      "wrong": {
+        "A": "24π uses πrh or similar — forgetting to square the radius.",
+        "B": "36π = π(3)(12) or πr² with wrong height; the correct product is π·9·8.",
+        "C": "144π doubles the correct value, possibly from using diameter (6) in place of radius: π·36·8 = 288π is even larger — 144π has no clean derivation and is simply incorrect."
+      }
+    }
+  }
+]
