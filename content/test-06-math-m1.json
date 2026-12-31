@@ -1,0 +1,456 @@
+[
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 8x − 13 = 35, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["48", "6", "22", "8"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add 13 to both sides: 8x = 48. Divide both sides by 8: x = 6. Check: 8(6) − 13 = 48 − 13 = 35.",
+      "wrong": {
+        "A": "48 is the value of 8x after adding 13, not the value of x; dividing by 8 is still needed.",
+        "C": "22 comes from computing 35 − 13, which ignores that 13 was subtracted on the other side and that x must be isolated.",
+        "D": "8 is the coefficient of x, not the solution; the coefficient is what you divide by."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (2/3)x + 8 = 20, what is the value of x?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "18",
+    "accepted_answers": ["18"],
+    "explanation": {
+      "solution": "Subtract 8 from both sides: (2/3)x = 12. Multiply both sides by 3/2: x = 12 · (3/2) = 18. Check: (2/3)(18) + 8 = 12 + 8 = 20."
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the slope of the line that passes through the points (−2, 5) and (4, −7)?",
+    "answer_type": "mc",
+    "choices": ["2", "−1/2", "−12", "−2"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Slope = (change in y)/(change in x) = (−7 − 5)/(4 − (−2)) = −12/6 = −2.",
+      "wrong": {
+        "A": "2 drops the negative sign; the line falls from left to right, so the slope must be negative.",
+        "B": "−1/2 reverses the rise and run, computing Δx/Δy instead of Δy/Δx.",
+        "C": "−12 is the difference in y-values only; the slope requires dividing by the difference in x-values."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A gym charges a one-time enrollment fee of $45 plus $28 per month. Which function gives the total cost C, in dollars, for a member who stays for m months?",
+    "answer_type": "mc",
+    "choices": ["45m + 28", "28(m + 45)", "28m + 45", "73m"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The monthly rate $28 multiplies the number of months m, and the one-time fee $45 is added once: C(m) = 28m + 45.",
+      "wrong": {
+        "A": "This multiplies the one-time fee by the number of months and treats the monthly rate as the constant term, reversing the roles of 28 and 45.",
+        "B": "28(m + 45) would charge $28 for each month plus $28 for each of the 45 fee dollars, which is not what the plan describes.",
+        "D": "73m adds the two numbers and multiplies by m, charging $73 every month and ignoring the one-time fee structure."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The linear function f satisfies f(3) = 11 and f(7) = 3. What is the value of f(10)?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "-3",
+    "accepted_answers": ["-3"],
+    "explanation": {
+      "solution": "The slope is (3 − 11)/(7 − 3) = −8/4 = −2, so f(x) = 11 − 2(x − 3) = 17 − 2x. Then f(10) = 17 − 20 = −3. Check: f(3) = 17 − 6 = 11 and f(7) = 17 − 14 = 3."
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x + y = 23 and x − y = 9, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["16", "7", "14", "32"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add the two equations: 2x = 32, so x = 16. Check: y = 23 − 16 = 7, and 16 − 7 = 9.",
+      "wrong": {
+        "B": "7 is the value of y, not x; it is the difference between the two equations rather than the sum.",
+        "C": "14 comes from halving 28, which results from subtracting 9 from 23 instead of adding the equations.",
+        "D": "32 is the value of 2x before dividing by 2."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A garden center sells rose bushes for $6 each and shrubs for $9 each. On Saturday it sold 35 plants and collected $240. How many shrubs were sold?",
+    "answer_type": "mc",
+    "choices": ["25", "15", "20", "10"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let r be rose bushes and s be shrubs. Then r + s = 35 and 6r + 9s = 240. Substituting r = 35 − s gives 6(35 − s) + 9s = 240, so 210 + 3s = 240 and s = 10. Check: 25 bushes at $6 plus 10 shrubs at $9 gives $150 + $90 = $240 for 35 plants.",
+      "wrong": {
+        "A": "25 is the number of rose bushes sold, not shrubs; it satisfies the plant count but gives 10 shrubs in the revenue check only if the roles are swapped.",
+        "B": "15 shrubs would mean 20 bushes, collecting 20(6) + 15(9) = 120 + 135 = $255, not $240.",
+        "C": "20 shrubs would mean 15 bushes, collecting 15(6) + 20(9) = 90 + 180 = $270, not $240."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution set of the inequality 3x − 5 < 10?",
+    "answer_type": "mc",
+    "choices": ["x > 5", "x < 5", "x < 15", "x > 15"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add 5 to both sides: 3x < 15. Divide by 3: x < 5.",
+      "wrong": {
+        "A": "This reverses the inequality sign; dividing by a positive number does not flip the direction.",
+        "C": "x < 15 results from adding 5 to get 3x < 15 and then forgetting to divide by 3, or dividing incorrectly.",
+        "D": "x > 15 both reverses the inequality and skips the division by 3."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to (2x − 5)(x + 3)?",
+    "answer_type": "mc",
+    "choices": ["2x² − 11x − 15", "2x² + 11x − 15", "x² + x − 15", "2x² + x − 15"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expanding: (2x)(x) + (2x)(3) + (−5)(x) + (−5)(3) = 2x² + 6x − 5x − 15 = 2x² + x − 15.",
+      "wrong": {
+        "A": "This treats the middle terms as 6x − 5x = −11x, which is an arithmetic error; 6x − 5x = x.",
+        "B": "This adds 6x and 5x instead of subtracting, giving 11x rather than x.",
+        "C": "This drops the coefficient 2 on x²; the product of the leading terms is (2x)(x) = 2x²."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to x² − 10x + 25?",
+    "answer_type": "mc",
+    "choices": ["(x + 5)²", "(x − 5)(x + 5)", "(x − 5)²", "x² − 10x − 25"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The expression is a perfect square trinomial: x² − 10x + 25 = (x − 5)², since (−5)² = 25 and 2(−5) = −10.",
+      "wrong": {
+        "A": "(x + 5)² expands to x² + 10x + 25, which has the wrong sign on the middle term.",
+        "B": "(x − 5)(x + 5) expands to x² − 25, a difference of squares with no middle term.",
+        "D": "x² − 10x − 25 differs only in the sign of the constant term; 25 must be positive."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is a solution to the equation x² − 7x − 18 = 0?",
+    "answer_type": "mc",
+    "choices": ["6", "9", "3", "−6"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Testing x = 9: 81 − 63 − 18 = 0, so 9 is a solution. (The other solution is x = −2, found by factoring (x − 9)(x + 2) = 0.)",
+      "wrong": {
+        "A": "x = 6 gives 36 − 42 − 18 = −24, not 0.",
+        "C": "x = 3 gives 9 − 21 − 18 = −30, not 0.",
+        "D": "x = −6 gives 36 + 42 − 18 = 60, not 0."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the larger solution to the equation x² − 8x + 15 = 0?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "5",
+    "accepted_answers": ["5"],
+    "explanation": {
+      "solution": "Factor: x² − 8x + 15 = (x − 3)(x − 5) = 0, so the solutions are x = 3 and x = 5. The larger is 5. Check: 25 − 40 + 15 = 0."
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following represents all solutions to the inequality x² − 5x − 14 ≥ 0?",
+    "answer_type": "mc",
+    "choices": ["−2 ≤ x ≤ 7", "x ≥ 7", "x ≤ −2", "x ≤ −2 or x ≥ 7"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Factor: x² − 5x − 14 = (x − 7)(x + 2). The product is ≥ 0 when both factors are nonnegative (x ≥ 7) or both are nonpositive (x ≤ −2).",
+      "wrong": {
+        "A": "This is the region where the product is ≤ 0, the opposite of what the inequality requires; test x = 0 gives −14, which is not ≥ 0.",
+        "B": "This omits the interval x ≤ −2; for example x = −3 gives 9 + 15 − 14 = 10 ≥ 0.",
+        "C": "This omits the interval x ≥ 7; for example x = 8 gives 64 − 40 − 14 = 10 ≥ 0."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x³ − 2x + 5. What is the value of f(2)?",
+    "answer_type": "mc",
+    "choices": ["9", "13", "17", "5"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "f(2) = (2)³ − 2(2) + 5 = 8 − 4 + 5 = 9.",
+      "wrong": {
+        "B": "13 results from omitting the −2x term: 8 + 5 = 13.",
+        "C": "17 results from adding 2x instead of subtracting it: 8 + 4 + 5 = 17.",
+        "D": "5 is the constant term of the function, not its value at x = 2."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = 3x² + 6x + 1. What is the y-coordinate of the vertex of the graph of y = f(x)?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "-2",
+    "accepted_answers": ["-2"],
+    "explanation": {
+      "solution": "The x-coordinate of the vertex is −b/(2a) = −6/6 = −1. Then f(−1) = 3(1) + 6(−1) + 1 = 3 − 6 + 1 = −2."
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = a·b^x, where a and b are positive constants. If f(1) = 10 and f(3) = 40, what is the value of f(4)?",
+    "answer_type": "mc",
+    "choices": ["60", "160", "80", "120"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "From f(1) = ab = 10 and f(3) = ab³ = 40, dividing gives b² = 4, so b = 2 (since b > 0) and a = 5. Then f(4) = 5·2⁴ = 5·16 = 80.",
+      "wrong": {
+        "A": "60 treats the outputs as increasing by a constant difference and extrapolates linearly, which does not model an exponential function.",
+        "B": "160 results from using b = 4 or doubling twice more than appropriate; with b = 2 each step multiplies by 2, giving f(4) = 80.",
+        "D": "120 could come from multiplying 40 by 3 or adding an incorrect increment rather than applying the exponential ratio f(3)/f(1) = b² = 4 consistently."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The mean of five numbers is 20. Four of the numbers are 14, 18, 22, and 25. What is the fifth number?",
+    "answer_type": "mc",
+    "choices": ["19", "23", "100", "21"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A mean of 20 for five numbers means the total is 5 · 20 = 100. The four known numbers sum to 14 + 18 + 22 + 25 = 79, so the fifth number is 100 − 79 = 21.",
+      "wrong": {
+        "A": "19 does not make the total 100; it would give a sum of 98 and a mean of 19.6.",
+        "B": "23 would give a total of 102 and a mean of 20.4, not 20.",
+        "C": "100 is the required sum of all five numbers, not the missing value itself."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A bowl contains 8 red apples and 12 green apples. One apple is selected at random. What is the probability that the apple is red?",
+    "answer_type": "mc",
+    "choices": ["2/5", "3/5", "2/3", "1/2"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "There are 8 + 12 = 20 apples total, so P(red) = 8/20 = 2/5.",
+      "wrong": {
+        "B": "3/5 is the probability of selecting a green apple (12/20), not a red one.",
+        "C": "2/3 compares red to green apples (8:12) as a ratio rather than computing red out of the total of 20.",
+        "D": "1/2 would require equal numbers of red and green apples, but there are 8 red and 12 green."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A delivery drone travels 48 miles in 40 minutes. At this rate, how many miles does the drone travel in 75 minutes?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "90",
+    "accepted_answers": ["90"],
+    "explanation": {
+      "solution": "The drone's rate is 48/40 = 1.2 miles per minute. In 75 minutes it travels 1.2 · 75 = 90 miles. Check: 90/75 = 1.2 miles per minute, matching the given rate."
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle DEF, the measure of angle D is (2x + 5)°, the measure of angle E is (3x + 10)°, and the measure of angle F is (x + 15)°. What is the measure of the largest angle of the triangle?",
+    "answer_type": "mc",
+    "choices": ["40°", "85°", "55°", "95°"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The angles sum to 180°, so (2x + 5) + (3x + 10) + (x + 15) = 180, giving 6x + 30 = 180 and x = 25. The angles are 55°, 85°, and 40°, so the largest is 85°.",
+      "wrong": {
+        "A": "40° is angle F, the smallest angle, not the largest.",
+        "C": "55° is angle D, the middle-sized angle, not the largest.",
+        "D": "95° does not correspond to any of the three angles once x = 25 is substituted."
+      }
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right triangle has legs of length 7 and 24. What is the sine of the angle opposite the leg of length 24?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "24/25",
+    "accepted_answers": ["24/25", "0.96", ".96"],
+    "explanation": {
+      "solution": "The hypotenuse is √(7² + 24²) = √(49 + 576) = √625 = 25. The sine of the angle opposite the leg of length 24 is (opposite leg)/(hypotenuse) = 24/25 = 0.96."
+    }
+  },
+  {
+    "source": "test",
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "An inscribed angle of a circle intercepts an arc that measures 74°. What is the measure of the inscribed angle?",
+    "answer_type": "mc",
+    "choices": ["74°", "148°", "37°", "18°"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An inscribed angle has half the measure of its intercepted arc, so the angle measures 74°/2 = 37°.",
+      "wrong": {
+        "A": "74° is the measure of the arc itself; the inscribed angle is half the arc.",
+        "B": "148° doubles the arc measure; an inscribed angle is half the arc, not twice it.",
+        "D": "18° divides the arc by 4 rather than by 2."
+      }
+    }
+  }
+]
