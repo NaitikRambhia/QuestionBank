@@ -1,0 +1,440 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The glasswort plant, a halophyte native to coastal salt marshes, survives in water twice as salty as the ocean by excreting salt through tiny bladders on its leaves. Farmers in coastal Maine once dismissed glasswort as worthless, but recent research shows the plant's salt-excluding tissues could be used to engineer crops that tolerate brackish irrigation, offering a partial answer to saltwater intrusion caused by rising sea levels."
+    },
+    "stem": "Which statement best summarizes the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Glasswort is Maine's most economically valuable marsh plant.",
+      "Glasswort tolerates extreme salinity and may help engineers develop salt-tolerant crops.",
+      "Rising sea levels are destroying glasswort populations along the Maine coast.",
+      "Farmers now plant glasswort as a substitute for conventional vegetables."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text has two main ideas: glasswort survives very salty conditions, and researchers believe it could help create crops tolerant of brackish water as sea levels rise. Choice B captures both. Choice A exaggerates ('most economically valuable' is not said). Choice C inverts the claim: saltwater intrusion threatens crops, not glasswort. Choice D invents a use for farmers that the text does not mention.",
+      "wrong": {
+        "A": "The text says farmers once dismissed glasswort; it never calls it the most valuable plant.",
+        "C": "The text says sea-level rise threatens crops via saltwater intrusion; it does not say glasswort populations are being destroyed.",
+        "D": "Nothing states that farmers now plant glasswort as a crop substitute."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "To map the ocean floor in the 1800s, survey ships lowered weighted lines overboard and measured how much line it took to reach bottom. These sparse soundings revealed that the Atlantic was far deeper in its middle than anyone had expected, but they covered only narrow tracks, like footprints across a vast carpet. It was not until the 1950s, when echo-sounding equipment let ships record depth continuously, that a full picture of the seafloor emerged."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Echo-sounding technology was invented in the 1800s to replace weighted lines.",
+      "The Atlantic Ocean is deeper than all other oceans.",
+      "Weighted sounding lines produced maps as detailed as modern sonar surveys.",
+      "Early depth measurements were limited, but continuous echo-sounding later revealed the seafloor's full shape."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage contrasts sparse 19th-century line soundings with the complete picture produced by 1950s echo-sounding. Choice D states this arc. A misdates the technology; B is a comparison never made; C contradicts the text, which says the old data covered only narrow tracks.",
+      "wrong": {
+        "A": "The text says echo-sounding appeared in the 1950s, not the 1800s.",
+        "B": "The text never compares the Atlantic's depth to other oceans.",
+        "C": "The text calls the old soundings sparse 'footprints'; it contrasts them unfavorably with continuous echo-sounding."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1912, geologist Alfred Wegener proposed that continents had once formed a single landmass that slowly drifted apart. Geologists of his day largely rejected the idea, partly because Wegener could not explain what force moved the continents. By the 1960s, however, measurements of magnetized rock on the seafloor showed that new crust formed at mid-ocean ridges and spread outward, providing the missing mechanism and transforming continental drift into the theory of plate tectonics."
+    },
+    "stem": "According to the text, why was Wegener's continental drift hypothesis rejected by his contemporaries?",
+    "answer_type": "mc",
+    "choices": [
+      "It contradicted the then-established ages of the continents.",
+      "It lacked a mechanism explaining how continents could move.",
+      "It relied on measurements of magnetized seafloor rock.",
+      "It predicted that new crust would form at mid-ocean ridges."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explicitly states that geologists rejected the idea 'partly because Wegener could not explain what force moved the continents.' Seafloor spreading, discovered decades later, supplied that mechanism. Choice B restates this detail.",
+      "wrong": {
+        "A": "The text gives no mention of the ages of the continents being disputed.",
+        "C": "Magnetic rock measurements came in the 1960s and actually supported the theory later; they were not a basis for rejection.",
+        "D": "Predicting crust formation at mid-ocean ridges describes seafloor spreading, the later evidence that vindicated the idea."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the city of Dunmore installed free public Wi-Fi kiosks in its parks in 2019, officials predicted they would primarily serve tourists and remote workers. Usage data told a different story: the kiosks' heaviest users were local teenagers doing homework, elderly residents checking medical portals, and job seekers filling out applications. By 2023 the program had expanded to twelve more sites, a trajectory that suggests the kiosks functioned less as an amenity for visitors than as infrastructure for residents who lacked reliable home internet."
+    },
+    "stem": "Which choice best describes how the main idea develops over the course of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It begins with the kiosks' technical specifications and ends with their cost to taxpayers.",
+      "It contrasts officials' expectations about the Wi-Fi kiosks with data revealing their actual users and impact.",
+      "It traces the kiosks' history from 2019 to 2023 while noting declining usage.",
+      "It argues that tourists and remote workers have been unfairly excluded from the program."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text sets up officials' prediction (tourists and remote workers) and then overturns it with usage data showing local residents, ending with expansion that confirms the kiosks served as resident infrastructure. Choice B captures this expect-versus-reality structure.",
+      "wrong": {
+        "A": "No technical specifications or cost figures appear in the text.",
+        "C": "The dates frame growth (expansion to twelve sites), not decline.",
+        "D": "The text never suggests tourists or remote workers were excluded; it says they were simply not the main users."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The referee explained that the delayed call had resulted ________ a miscommunication between the two replay officials. (A) from (B) because (C) in (D) of",
+    "answer_type": "mc",
+    "choices": [
+      "from",
+      "because",
+      "in",
+      "of"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The idiomatic phrase is 'resulted in' — the call resulted in a miscommunication (the miscommunication was the outcome). 'Result from' means something caused the result, which reverses the meaning here.",
+      "wrong": {
+        "A": "'Resulted from' would mean the delay was caused by a miscommunication, reversing the sentence's meaning.",
+        "B": "'Because' is a conjunction and cannot follow 'resulted' in this construction.",
+        "D": "'Resulted of' is not an English idiom."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Neither the orchestra's conductor nor its principal musicians ________ rehearsing during the venue's renovation. (A) is (B) are (C) were (D) was",
+    "answer_type": "mc",
+    "choices": [
+      "is",
+      "are",
+      "was",
+      "were"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "With 'neither...nor,' the verb agrees with the nearer subject. The phrase closest to the blank is 'its principal musicians,' which is plural, so the plural past-tense verb 'were' is required.",
+      "wrong": {
+        "A": "'Is' is singular and present; the nearer subject 'musicians' is plural and the context calls for past tense.",
+        "B": "'Are' is plural but present tense; the renovation context requires past tense.",
+        "C": "'Was' is singular and does not agree with the nearer plural subject 'musicians.'"
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The marine biologist's ________ of the reef's recovery surprised even her colleagues, who had expected recovery to take decades. Her five-year dataset showed coral cover had doubled since the sanctuary was established, though she cautioned that one good season does not guarantee the trend will continue."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "assessment",
+      "assessments",
+      "assessing",
+      "assess"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence needs a singular noun as the subject of 'surprised.' 'The marine biologist's assessment' is a possessive + singular noun, so (A) works. Plural (B), gerund (C), and bare verb (D) forms either break agreement or do not function as the needed noun phrase.",
+      "wrong": {
+        "B": "'Assessments' is plural and would not agree with the singular possessive construction's implied single study.",
+        "C": "'Assessing' is a gerund; 'her assessing of the reef's recovery' is not idiomatic Standard English.",
+        "D": "'Assess' is a bare verb and cannot serve as the noun the sentence requires."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The committee members, who had debated the proposal for three hours, finally agreed that ________ needed revision before the final vote. (A) it (B) they (C) them (D) its",
+    "answer_type": "mc",
+    "choices": [
+      "it",
+      "they",
+      "them",
+      "its"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The blank is the subject of 'needed,' so it must be a subject pronoun. 'It' correctly refers to the singular 'proposal.' 'They' is plural (the members did not need revision), 'them' is an object pronoun, and 'its' is possessive.",
+      "wrong": {
+        "B": "'They' would refer to the committee members, but members do not 'need revision'; the proposal does.",
+        "C": "'Them' is an object pronoun and cannot be the subject of 'needed.'",
+        "D": "'Its' is a possessive pronoun and cannot stand alone as a subject."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the Ridgeline Observatory began offering virtual telescope time in 2020, its staff expected the program to attract a few hundred amateur astronomers worldwide. Within a year, requests had exceeded capacity tenfold, and the observatory added weekend slots and a second scheduling platform. The surge included a striking share of requests from rural school districts, where teachers used the slots to let students control a professional-grade telescope for class projects."
+    },
+    "stem": "Based on the text, it can most reasonably be inferred that the virtual telescope program: (A) was less popular with amateur astronomers than expected. (B) proved especially valuable to educators in areas with limited access to telescopes. (C) failed because requests exceeded capacity. (D) primarily served professional researchers rather than students.",
+    "answer_type": "mc",
+    "choices": [
+      "was less popular with amateur astronomers than expected",
+      "proved especially valuable to educators in areas with limited access to telescopes",
+      "failed because requests exceeded capacity",
+      "primarily served professional researchers rather than students"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text highlights 'a striking share' of requests from rural school districts, where teachers used the program for class projects — implying it filled a need in areas without telescope access. B follows directly. A contradicts the tenfold oversubscription; C is false since the program expanded; D is unsupported — the emphasized users were students and teachers, not professional researchers.",
+      "wrong": {
+        "A": "Requests exceeded expectations tenfold, so it was far more popular than anticipated.",
+        "C": "The program expanded (more slots, second platform); it did not fail.",
+        "D": "The text emphasizes students and teachers, not professional researchers."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Before the bakery opened its second location, the owner surveyed customers about delivery preferences. Only 8 percent said they would pay extra for home delivery, yet within a year of launch, delivery orders accounted for 41 percent of revenue. Interviews revealed that customers who had declined delivery in the survey later used it during busy weeks, suggesting the survey captured intentions on ordinary days rather than actual behavior under time pressure."
+    },
+    "stem": "Which inference about customer behavior is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Customers lied in the survey to discourage the bakery from offering delivery.",
+      "Delivery orders were more profitable per order than in-store purchases.",
+      "The bakery should have raised delivery fees to match the higher usage.",
+      "Stated preferences in surveys can underestimate demand that emerges under time pressure."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The survey showed low intent (8%) but real usage was high (41%), and the explanation is that customers declined delivery on ordinary days but used it when busy. D generalizes this correctly. A invents deception; B compares profitability, which is never discussed; C recommends a pricing change unsupported by the text.",
+      "wrong": {
+        "A": "The text attributes the gap to changing circumstances, not dishonesty.",
+        "B": "Revenue share is given, but profit per order is never compared.",
+        "C": "The text offers no evidence about pricing or fees."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city replaced all its downtown bus shelters with enclosed, heated models after a winter survey found that average wait times had grown to twenty-two minutes. Ridership on the affected routes rose 9 percent the following winter, even as the rest of the system's ridership stayed flat."
+    },
+    "stem": "Which statement, if true, would best explain this outcome?",
+    "answer_type": "mc",
+    "choices": [
+      "The enclosed shelters made waiting comfortable, encouraging more riders on those routes.",
+      "The city simultaneously lowered fares on the affected routes.",
+      "Riders avoided the shelters because they were too crowded.",
+      "The routes' schedules were shortened, forcing more frequent service."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The only change described is the shelter upgrade, and ridership rose only on those routes. A connects the intervention to the outcome: comfortable waiting conditions plausibly attract riders. B and D introduce changes not mentioned and would confound the explanation; C contradicts the ridership increase.",
+      "wrong": {
+        "B": "The text mentions no fare change; it would undermine the shelter explanation anyway.",
+        "C": "Crowded shelters would likely deter riders, contradicting the ridership rise.",
+        "D": "More frequent service is never mentioned and would be a confounding factor, not an explanation of the shelter's effect."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A linguist studying a remote island language noticed that the language had no fixed words for numbers beyond 'one,' 'two,' and 'many.' Yet islanders could estimate quantities with striking accuracy — a fisherman might say 'many fish' and then pull in exactly the number needed for a feast of forty. The linguist concluded that the language encoded quantity not in its vocabulary but in the speakers' practiced judgment, honed by daily tasks like dividing catch among households."
+    },
+    "stem": "Which conclusion about the islanders is most strongly supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "They cannot count beyond two because their language lacks number words.",
+      "Their numerical skill depends on vocabulary that was lost over time.",
+      "They possess a practical sense of quantity developed through everyday experience, even without a rich number vocabulary.",
+      "They borrowed number words from a neighboring language for market trade."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage shows accurate quantity estimation ('many fish' → forty needed) explained by 'practiced judgment' from daily tasks. C captures this: practical quantity sense without a rich number vocabulary. A contradicts the accurate estimates; B invents lost vocabulary; D is unsupported — no neighboring language is mentioned.",
+      "wrong": {
+        "A": "The fisherman planned for forty, demonstrating capacity beyond 'two.'",
+        "B": "The text never suggests vocabulary was lost; the language simply encodes quantity differently.",
+        "D": "No neighboring language or borrowing is mentioned in the text."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The museum's new exhibit was deliberately ________: it avoided any mention of the controversy surrounding the artist's early career, focusing only on the technical mastery of the paintings. (A) exhaustive (B) selective (C) redundant (D) impartial",
+    "answer_type": "mc",
+    "choices": [
+      "exhaustive",
+      "selective",
+      "redundant",
+      "impartial"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The exhibit 'avoided' the controversy and focused on technique — it chose a limited range of material. 'Selective' means choosing carefully or restricting to certain things, which fits. 'Impartial' suggests fairness toward all sides, but the exhibit simply omitted the controversy rather than treating it fairly.",
+      "wrong": {
+        "A": "'Exhaustive' means complete and thorough, the opposite of avoiding a topic.",
+        "C": "'Redundant' means repetitive or unnecessary, which the sentence does not suggest.",
+        "D": "'Impartial' implies balanced treatment of all viewpoints; the exhibit omitted the controversy entirely."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Critics praised the young novelist's debut as ________, noting that its spare, uncluttered prose made every sentence feel essential and nothing in the book felt extraneous. Some readers, however, found the same quality austere — charming to admirers of minimalism but thin to those who wanted richer texture."
+    },
+    "stem": "Which choice completes the text with the word that most logically fits the context?",
+    "answer_type": "mc",
+    "choices": [
+      "prolix",
+      "laconic",
+      "ornate",
+      "turgid"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The clues 'spare, uncluttered,' 'every sentence essential,' and 'nothing extraneous' describe prose that uses very few words — laconic, meaning brief and to the point. 'Austere' in the next sentence confirms the minimalist praise. Prolix (wordy) and turgid (pompous) contradict; ornate (elaborately decorated) is the opposite of spare.",
+      "wrong": {
+        "A": "'Prolix' means excessively wordy, contradicting 'spare' and 'uncluttered.'",
+        "C": "'Ornate' means elaborately decorated, the opposite of the minimalist style described.",
+        "D": "'Turgid' means pompously long-winded, also opposite to the praise."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The senator's speech was ________: delivered in a calm, measured tone even as she described the factory fire that had killed six workers. Colleagues later said her composure made the tragedy feel more, not less, devastating. (A) impassioned (B) histrionic (C) equable (D) fervent",
+    "answer_type": "mc",
+    "choices": [
+      "impassioned",
+      "histrionic",
+      "equable",
+      "fervent"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Calm, measured tone' and 'composure' directly define equable — even-keeled and steady. Impassioned, histrionic, and fervent all describe emotional intensity, the opposite of the calm described.",
+      "wrong": {
+        "A": "'Impassioned' means full of intense feeling; the speech was notably calm.",
+        "B": "'Histrionic' means overly dramatic or emotional, contradicting the measured tone.",
+        "D": "'Fervent' means intensely passionate; the senator's composure argues the opposite."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The detective's account of the interrogation was ________: she reported the suspect's exact words, the pauses between them, and the time on the wall clock, but offered almost no interpretation of what any of it meant. A junior officer complained that the report was 'all transcript, no analysis,' while the chief praised it for letting the facts speak for themselves."
+    },
+    "stem": "As used in the text, which choice most nearly means 'objective' in describing the detective's account?",
+    "answer_type": "mc",
+    "choices": [
+      "factual",
+      "interpretive",
+      "speculative",
+      "judgmental"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The account reports exact words, pauses, and times 'but offered almost no interpretation' — that is purely factual reporting, closest to 'objective.' 'Factual' means based on facts without interpretation. Interpretive, speculative, and judgmental all involve adding meaning beyond the facts, which is precisely what the account avoided.",
+      "wrong": {
+        "B": "'Interpretive' means providing analysis or meaning — the opposite of what the account did.",
+        "C": "'Speculative' means conjectural; the account reported recorded facts, not guesses.",
+        "D": "'Judgmental' means evaluative; the chief praised the report precisely because it avoided judgment."
+      }
+    }
+  }
+]
