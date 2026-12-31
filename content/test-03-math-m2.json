@@ -1,0 +1,470 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (2/5)x + 9 = 21, what is the value of x?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "30",
+    "accepted_answers": ["30", "30.0"],
+    "explanation": {
+      "solution": "Subtract 9 from both sides: (2/5)x = 12. Multiply both sides by 5/2: x = 12 · (5/2) = 30. Check: (2/5)(30) + 9 = 12 + 9 = 21."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation (5x - 3)/2 = 2x + 4?",
+    "answer_type": "mc",
+    "choices": ["-11", "5", "11", "9"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Multiply both sides by 2: 5x - 3 = 4x + 8. Subtract 4x from both sides and add 3 to both sides: x = 11. Check: (5(11) - 3)/2 = 52/2 = 26 and 2(11) + 4 = 26.",
+      "wrong": {
+        "A": "This keeps the correct magnitude but reverses the sign; solving x = 11 as x = -11 is a sign error.",
+        "B": "This comes from combining the x terms or constants incorrectly, such as reaching 5x - 4x = 5 instead of 11.",
+        "D": "This results from an arithmetic slip after reaching 5x - 3 = 4x + 8, such as computing x = 8 - 3 + 4."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following equations represents a line with the same slope as the line given by 6x + 4y = 20?",
+    "answer_type": "mc",
+    "choices": ["y = -(3/2)x + 7", "y = (3/2)x - 4", "y = -(2/3)x + 1", "y = 3x - 5"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Solve the given equation for y: 4y = -6x + 20, so y = -(3/2)x + 5. The slope is -3/2. The equation y = -(3/2)x + 7 has the same slope, though a different y-intercept.",
+      "wrong": {
+        "B": "This has slope 3/2, the negative of the required slope.",
+        "C": "This has slope -2/3, the reciprocal of -3/2 rather than the same slope.",
+        "D": "This uses the coefficient 3 alone as the slope instead of solving for y."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of the linear function f passes through the points (-4, 10) and (2, -2) in the xy-plane. What is the y-intercept of the graph?",
+    "answer_type": "mc",
+    "choices": ["-2", "6", "-6", "2"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The slope is (-2 - 10)/(2 - (-4)) = -12/6 = -2. Using (2, -2): -2 = -2(2) + b gives b = 2. The y-intercept is 2, so the line is f(x) = -2x + 2.",
+      "wrong": {
+        "A": "-2 is the slope of the line, not the y-intercept.",
+        "B": "This results from an arithmetic error when solving for b after finding the slope.",
+        "C": "This results from a sign error when solving -2 = -4 + b or from using the wrong point."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The linear function f satisfies f(2) = 7 and f(5) = 19. What is the value of f(8)?",
+    "answer_type": "mc",
+    "choices": ["25", "31", "33", "35"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The slope is (19 - 7)/(5 - 2) = 12/3 = 4. Using f(2) = 7: 7 = 4(2) + b gives b = -1, so f(x) = 4x - 1. Then f(8) = 4(8) - 1 = 31. Equivalently, x increases by 3 from 5 to 8, so f(8) = 19 + 3(4) = 31.",
+      "wrong": {
+        "A": "This uses an incorrect slope of 3: 3(8) + 1 = 25.",
+        "C": "This uses the correct slope but the wrong intercept sign: 4(8) + 1 = 33.",
+        "D": "This uses an incorrect intercept: 4(8) + 3 = 35."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the value of y in the solution to the system of equations x + y = 7 and 2x + 3y = 17?",
+    "answer_type": "mc",
+    "choices": ["4", "17", "7", "3"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "From x + y = 7, x = 7 - y. Substitute into 2x + 3y = 17: 2(7 - y) + 3y = 17, so 14 + y = 17 and y = 3. Then x = 4. Check: 4 + 3 = 7 and 2(4) + 3(3) = 17.",
+      "wrong": {
+        "A": "4 is the value of x, not y.",
+        "B": "17 is the constant term in the second equation, not the value of y.",
+        "C": "7 is the value of x + y, which was given in the first equation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x, y) is the solution to the system of equations 2x + 3y = 12 and 4x - y = 10, what is the value of x^2 + y^2?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "13",
+    "accepted_answers": ["13", "13.0"],
+    "explanation": {
+      "solution": "From 4x - y = 10, y = 4x - 10. Substitute into 2x + 3y = 12: 2x + 3(4x - 10) = 12, so 14x - 30 = 12 and 14x = 42, giving x = 3 and y = 2. Then x^2 + y^2 = 9 + 4 = 13. Check: 2(3) + 3(2) = 12 and 4(3) - 2 = 10."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If the inequality 2x - 5 < ax + 7 has the solution set x > -4, what is the value of a?",
+    "answer_type": "mc",
+    "choices": ["5", "-1", "3", "-3"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract ax from both sides and add 5 to both sides: (2 - a)x < 12. For the solution to be x > -4, division by 2 - a must reverse the inequality, so 2 - a < 0. Dividing gives x > 12/(2 - a). Set 12/(2 - a) = -4: 12 = -4(2 - a), so 12 = -8 + 4a and 4a = 20, giving a = 5. Check: when a = 5, -3x < 12, so x > -4.",
+      "wrong": {
+        "B": "When a = -1, the inequality becomes 3x < 12, whose solution is x < 4, not x > -4.",
+        "C": "When a = 3, the inequality becomes -x < 12, whose solution is x > -12, not x > -4.",
+        "D": "When a = -3, the inequality becomes 5x < 12, whose solution is x < 12/5, not x > -4."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which expression is equivalent to (x + 6)(x - 2) + 3x?",
+    "answer_type": "mc",
+    "choices": ["x^2 + 11x - 12", "x^2 + x - 12", "x^2 + 7x - 12", "x^2 + 4x - 12"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expand the product: (x + 6)(x - 2) = x^2 + 4x - 12. Add 3x: x^2 + 4x - 12 + 3x = x^2 + 7x - 12.",
+      "wrong": {
+        "A": "This combines the x coefficients as 6 + 2 + 3 = 11 instead of 6 - 2 + 3 = 7.",
+        "B": "This subtracts the final 3x term, using coefficient 6 - 2 - 3 = 1 instead of adding it.",
+        "D": "This is the expansion of (x + 6)(x - 2) without adding the final 3x term."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which expression is equivalent to (x - 2)^2 - (x + 1)(x - 3)?",
+    "answer_type": "mc",
+    "choices": ["-2x + 1", "-2x + 7", "2x + 7", "-6x + 7"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "First expand each part: (x - 2)^2 = x^2 - 4x + 4 and (x + 1)(x - 3) = x^2 - 2x - 3. Subtract the second expression: (x^2 - 4x + 4) - (x^2 - 2x - 3) = x^2 - 4x + 4 - x^2 + 2x + 3 = -2x + 7.",
+      "wrong": {
+        "A": "This distributes the subtraction incorrectly, computing the constant as 4 - 3 = 1 instead of 4 - (-3) = 7.",
+        "C": "This has the correct constant but the wrong sign on the x term; -4x - (-2x) = -2x, not 2x.",
+        "D": "This adds the x coefficients -4 and -2 instead of subtracting the product's middle term."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the positive difference between the solutions to the equation x^2 - 11x + 24 = 0?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "5",
+    "accepted_answers": ["5", "5.0"],
+    "explanation": {
+      "solution": "Factor: x^2 - 11x + 24 = (x - 3)(x - 8) = 0, so the solutions are x = 3 and x = 8. The positive difference is 8 - 3 = 5. Check: 9 - 33 + 24 = 0 and 64 - 88 + 24 = 0."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x^2 - bx + 27 = 0 has two solutions, one of which is three times the other, and b is positive, what is the value of b?",
+    "answer_type": "mc",
+    "choices": ["9", "6", "27", "12"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let the solutions be r and 3r. By Vieta's formulas, their product is 3r^2 = 27, so r^2 = 9 and r = 3 for positive solutions. The solutions are 3 and 9, whose sum is 12. For x^2 - bx + 27 = 0, the sum of the solutions is b, so b = 12.",
+      "wrong": {
+        "A": "9 is the larger solution, not the sum of the two solutions.",
+        "B": "6 does not satisfy the product condition; solutions with product 27 and ratio 3 must be 3 and 9.",
+        "C": "27 is the constant term of the equation, not the coefficient b."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the maximum value of g(x) = -2x^2 + 12x - 10?",
+    "answer_type": "mc",
+    "choices": ["8", "10", "-10", "6"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The parabola opens downward, so the maximum occurs at the vertex. The x-coordinate is x = -12/(2(-2)) = 3. Then g(3) = -2(9) + 12(3) - 10 = -18 + 36 - 10 = 8.",
+      "wrong": {
+        "B": "10 treats the constant term as positive when evaluating or mishandles the sign of the linear term.",
+        "C": "-10 is g(0), the y-intercept, not the maximum value.",
+        "D": "6 is g(2) = -8 + 24 - 10, which evaluates the function away from the vertex."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of y = x^2 is translated 4 units to the right and 7 units up, and then the resulting graph is reflected across the x-axis. Which equation represents the final graph?",
+    "answer_type": "mc",
+    "choices": ["y = -(x + 4)^2 - 7", "y = (x - 4)^2 + 7", "y = -(x - 4)^2 - 7", "y = -(x - 4)^2 + 7"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Translating y = x^2 four units right replaces x with x - 4, giving y = (x - 4)^2. Translating seven units up gives y = (x - 4)^2 + 7. Reflecting across the x-axis replaces y with -y, so the equation becomes y = -[(x - 4)^2 + 7] = -(x - 4)^2 - 7.",
+      "wrong": {
+        "A": "This uses x + 4 for the horizontal translation, which shifts the graph left rather than right.",
+        "B": "This is the translated graph before the reflection across the x-axis.",
+        "D": "This reflects the quadratic term but fails to negate the +7 vertical translation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graphs of y = x^2 - 5x + 6 and y = x + 1 intersect at two points. What is the sum of the y-coordinates of the points of intersection?",
+    "answer_type": "mc",
+    "choices": ["6", "8", "12", "5"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Set the expressions equal: x^2 - 5x + 6 = x + 1, so x^2 - 6x + 5 = 0. Factor: (x - 1)(x - 5) = 0, giving x = 1 or x = 5. On y = x + 1, the corresponding y-values are 2 and 6, whose sum is 8.",
+      "wrong": {
+        "A": "6 is the sum of the x-coordinates, 1 + 5, not the sum of the y-coordinates.",
+        "C": "12 is the product of the y-coordinates, 2 · 6, not their sum.",
+        "D": "5 is the larger x-coordinate, not a sum of y-coordinates."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If g(x) = 3x^2 + 2x - 7, what is the value of g(2)?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "9",
+    "accepted_answers": ["9", "9.0"],
+    "explanation": {
+      "solution": "g(2) = 3(2)^2 + 2(2) - 7 = 3(4) + 4 - 7 = 12 + 4 - 7 = 9."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A researcher recorded the number of practice sessions x and the number of puzzles solved y for five students. The line of best fit is y = 0.5x + 8.",
+      "columns": ["Practice sessions (x)", "Puzzles solved (y)"],
+      "rows": [["2", "9"], ["4", "10"], ["6", "12"], ["8", "11"], ["10", "14"]]
+    },
+    "stem": "For the data point with x = 8, what is the residual, defined as actual y minus predicted y?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "-1",
+    "accepted_answers": ["-1", "-1.0"],
+    "explanation": {
+      "solution": "The predicted value at x = 8 is y = 0.5(8) + 8 = 12. The actual value from the table is 11, so the residual is 11 - 12 = -1."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of 800 patients at a clinic had a mean wait time of 24 minutes, with a margin of error of ±3 minutes. Which statement best interprets this result?",
+    "answer_type": "mc",
+    "choices": [
+      "We can be certain that every patient waited between 21 and 27 minutes.",
+      "The true mean wait time for all patients is exactly 24 minutes.",
+      "About 3% of patients waited outside the interval from 21 to 27 minutes.",
+      "A plausible range for the true mean wait time of all patients is 21 to 27 minutes."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The margin of error applies to the estimate of the population mean. The sample estimate is 24 minutes with a margin of error of ±3 minutes, so a plausible interval for the true mean wait time is 21 to 27 minutes.",
+      "wrong": {
+        "A": "The interval describes plausible values for the population mean, not the wait times of individual patients.",
+        "B": "24 minutes is the sample estimate, not a certainty about the population mean.",
+        "C": "The margin of error of ±3 minutes is not a percentage of patients outside an interval."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A company claims that a new delivery app caused a 20% increase in orders after its launch. During the same period, a nearby city that did not have the app experienced a similar increase in orders. Which statement best evaluates the company's claim?",
+    "answer_type": "mc",
+    "choices": [
+      "Because a city without the app had a similar increase, the rise may reflect a broader trend rather than the app, so the causal claim is not well supported.",
+      "The app definitely caused the increase because the company directly observed higher order numbers after the launch.",
+      "The claim is invalid because online order totals cannot be measured accurately.",
+      "The claim is strongly supported because the app was introduced before the increase was measured."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The comparison city provides evidence that orders were rising even without the app. A similar increase in the untreated city suggests another factor, such as a seasonal trend, may explain the rise, so the company's causal conclusion is not well supported.",
+      "wrong": {
+        "B": "Observing an increase after an event does not by itself establish causation, especially when a comparison group also increased.",
+        "C": "Nothing indicates that order totals cannot be measured accurately; the issue is the causal comparison.",
+        "D": "The app launching before the increase establishes only timing, not that the app caused the increase."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A sphere has a volume of (256/3)π cubic centimeters. What is the radius of the sphere, in centimeters?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "4",
+    "accepted_answers": ["4", "4.0"],
+    "explanation": {
+      "solution": "The volume of a sphere is V = (4/3)πr^3. Set (4/3)πr^3 = (256/3)π. Divide both sides by (4/3)π: r^3 = 64, so r = 4. Check: (4/3)π(4^3) = (4/3)π(64) = (256/3)π."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, angle A is 30 degrees greater than angle B, and angle C is 10 degrees greater than twice angle B. What is the measure, in degrees, of the exterior angle at vertex A?",
+    "answer_type": "mc",
+    "choices": ["80", "100", "115", "120"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let angle B = x. Then angle A = x + 30 and angle C = 2x + 10. The interior angles sum to 180: x + (x + 30) + (2x + 10) = 180, so 4x + 40 = 180 and x = 35. Thus angle A = 65 and angle C = 80. The exterior angle at A is 180 - 65 = 115 degrees, which also equals angle B + angle C = 35 + 80 = 115.",
+      "wrong": {
+        "A": "80 is the measure of interior angle C, not the exterior angle at A.",
+        "B": "100 is the exterior angle at C, found from 180 - 80.",
+        "D": "120 does not correspond to any angle or exterior angle in the triangle; it results from an incorrect angle sum."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right triangle has legs of length 9 and 12. What is the length of the hypotenuse?",
+    "answer_type": "mc",
+    "choices": ["13", "15", "17", "21"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "By the Pythagorean theorem, the hypotenuse is sqrt(9^2 + 12^2) = sqrt(81 + 144) = sqrt(225) = 15.",
+      "wrong": {
+        "A": "13 comes from confusing the 9-12-15 triangle with the 5-12-13 triangle or from an incorrect square root.",
+        "C": "17 comes from adding the legs or squares incorrectly rather than using sqrt(225).",
+        "D": "21 comes from adding 9 + 12 instead of applying the Pythagorean theorem."
+      }
+    },
+    "source": "test"
+  }
+]
