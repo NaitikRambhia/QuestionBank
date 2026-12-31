@@ -1,0 +1,798 @@
+[
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The biocrusts of the American West—living soil surfaces woven from cyanobacteria, mosses, and lichens—look like nothing more than dark patches between desert shrubs. Yet these crusts do quiet but vital work. They bind loose soil, reducing erosion by wind and water, and they fix atmospheric nitrogen that nourishes surrounding plants. For decades, biologists assumed the crusts recovered slowly from disturbance. Recent field studies, however, show that plots protected from foot traffic can regain much of their function within a decade. Because biocrusts cover roughly 40 percent of dryland soils worldwide, conservationists increasingly treat them as infrastructure rather than scenery."
+    },
+    "stem": "Which choice best states the main idea of the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "Although easily overlooked, biocrusts perform essential ecological functions and can recover if protected.",
+      "Biocrusts consist mainly of cyanobacteria, mosses, and lichens that grow between desert shrubs.",
+      "Biocrusts cover roughly 40 percent of the world's dryland soils.",
+      "Biologists have long known that biocrusts recover quickly from disturbance."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage's topic sentences establish that biocrusts look insignificant but perform vital work (binding soil, fixing nitrogen), and the second half adds that they can recover within a decade if protected. The main idea must combine both the ecological importance and the recoverability.",
+      "wrong": {
+        "B": "This restates a supporting detail about composition, not the passage's main claim about function and recovery.",
+        "C": "The 40 percent figure is a single statistic used to underscore importance, not the main idea.",
+        "D": "The passage says the opposite: biologists long assumed slow recovery and only recently learned otherwise."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A community land trust is a nonprofit that buys land and holds it permanently, leasing plots to homeowners or farmers at below-market prices. Unlike ordinary affordable-housing programs, a land trust keeps the land itself out of the resale market, so a home built on leased land can be bought cheaply but cannot easily be flipped for profit. Proponents argue that this structure breaks the cycle in which rising land prices push out longtime residents. Critics counter that the model's long-term success depends on a community's ability to raise the millions of dollars needed to acquire parcels in the first place."
+    },
+    "stem": "Which choice best states the main idea of the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "Community land trusts have replaced traditional mortgages in many American cities.",
+      "Community land trusts use permanent land ownership to keep housing affordable, though critics question whether communities can fund them.",
+      "Land trusts were first developed to help farmers purchase agricultural equipment.",
+      "The resale market for housing is the primary obstacle to affordable homeownership."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explains how land trusts work (permanent land ownership, below-market leases), why proponents value them (breaking the displacement cycle), and the main criticism (funding costs). Only choice B captures the mechanism and the debate.",
+      "wrong": {
+        "A": "The passage never claims land trusts replaced mortgages; it says they differ from ordinary programs.",
+        "C": "Farming is mentioned only as one possible use of leased plots, not as the origin or purpose.",
+        "D": "The resale market is described as something land trusts avoid, not as the central obstacle discussed."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Public housing authorities in several U.S. cities have begun replacing gas furnaces with electric heat pumps in aging apartment complexes. The upgrades are expensive—installation costs often run 30 percent above conventional replacements—but officials say the long-term savings justify the outlay. Heat pumps move heat rather than generate it, so they can deliver two to three units of warmth per unit of electricity. Moreover, unlike gas furnaces, they can provide air conditioning in summer, a feature increasingly valued as heat waves intensify. Still, housing advocates warn that without funding for tenant education, some residents may struggle to operate the new systems efficiently."
+    },
+    "stem": "Which choice best states the main idea of the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "Electric heat pumps are too expensive for use in public housing.",
+      "Gas furnaces remain the most efficient way to heat apartment buildings.",
+      "Housing authorities plan to remove all gas lines from public buildings.",
+      "Electric heat-pump retrofits offer efficiency and cooling benefits, but adoption faces cost and usability challenges."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage presents heat pumps' advantages (efficiency, cooling) alongside drawbacks (higher upfront cost, possible tenant difficulties). The main idea must hold both sides together.",
+      "wrong": {
+        "A": "The passage says costs are high but are justified by savings; it does not conclude heat pumps are too expensive.",
+        "B": "The passage states heat pumps deliver two to three units of warmth per unit of electricity, contradicting this.",
+        "C": "Replacing furnaces is described, but no plan to remove gas lines is mentioned."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "At the county animal shelter, adoption rates rose 20 percent in the year after volunteers were allowed to walk dogs during business hours. Director Mara Voss attributes the increase entirely to the volunteer program. 'Visitors now see dogs being walked and played with all day instead of confined to kennels,' she notes, adding that 'adopters want to see energy, not patience.' The shelter received no additional funding or advertising during the same period."
+    },
+    "stem": "Which quotation from the passage most effectively supports Voss's claim that the volunteer program, rather than other factors, explains the rise in adoptions?",
+    "answer_type": "mc",
+    "choices": [
+      "\"The shelter received no additional funding or advertising during the same period.\"",
+      "\"Visitors now see dogs being walked and played with all day instead of confined to kennels.\"",
+      "\"Adopters want to see energy, not patience.\"",
+      "\"Adoption rates rose 20 percent in the year after volunteers were allowed to walk dogs.\""
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Voss's claim is one of attribution: the program alone caused the increase. The strongest evidence rules out alternative explanations. The statement that the shelter received no extra funding or advertising eliminates the most obvious competing cause, directly supporting the attribution claim.",
+      "wrong": {
+        "B": "This describes a mechanism by which the program might work, but it does not address whether other factors caused the increase.",
+        "C": "This is Voss's interpretation of adopter psychology, not evidence ruling out alternative causes.",
+        "D": "This states the outcome (the increase) and its timing, which both sides of the debate would accept; it does not isolate the cause."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A transit analyst argues that the city's new signal-priority system improved on-time performance most on routes where ridership stayed stable, since priority signals matter most when buses are neither overcrowded nor underused.",
+      "columns": [
+        "Route",
+        "Average weekday boardings, 2022 (thousands)",
+        "Average weekday boardings, 2024 (thousands)",
+        "On-time rate, 2022 (%)",
+        "On-time rate, 2024 (%)"
+      ],
+      "rows": [
+        ["Route 11", "12.4", "12.1", "71", "78"],
+        ["Route 22", "30.2", "30.5", "64", "75"],
+        ["Route 35", "8.7", "8.9", "82", "83"],
+        ["Route 47", "21.3", "21.0", "68", "80"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Route 22 saw the largest gain in on-time performance, rising twelve percentage points.",
+      "Route 35's on-time rate improved by the widest margin of any route.",
+      "Route 47's on-time rate rose twelve points while its boardings changed by less than two percent.",
+      "Route 11's boardings fell more sharply than any other route's boardings."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Compute each route's on-time gain and boarding change. Route 11: +7 points, boardings -2.4%. Route 22: +11 points but boardings rose. Route 35: +1 point. Route 47: +12 points with boardings essentially flat (21.3 to 21.0, a 1.4% drop). Route 47 shows the largest reliability gain among routes with stable ridership, matching the analyst's claim.",
+      "wrong": {
+        "A": "Route 22 rose eleven points, not twelve; more importantly, its boardings rose, so it does not fit the stable-ridership condition.",
+        "B": "Route 35's on-time rate rose only one point, the smallest gain in the table.",
+        "D": "Route 11's boardings fell from 12.4 to 12.1 (about 2.4%), while Route 47 fell from 21.3 to 21.0 (about 1.4%); Route 11 did not fall most sharply, and even if it had, this fact does not address reliability gains."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A regional transit agency replaced its printed route maps with a mobile app in 2021. Within a year, the number of riders asking drivers for directions fell by half, and the agency logged fewer 'wrong stop' complaints. The agency did not change its routes, schedules, or fares during that period."
+    },
+    "stem": "Which statement is best supported by the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "The agency plans to eliminate printed schedules entirely.",
+      "The app likely reduced confusion about stops because routes and fares remained unchanged.",
+      "Riders overwhelmingly prefer printed maps to mobile apps.",
+      "The drop in complaints was caused by reduced ridership."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Because routes, schedules, and fares stayed the same while direction-seeking and wrong-stop complaints fell, the only change was the app. The reasonable inference is that the app reduced confusion about stops.",
+      "wrong": {
+        "A": "The passage says printed maps were replaced, but says nothing about eliminating printed schedules or future plans.",
+        "C": "Fewer questions to drivers suggests the app worked; nothing indicates rider preference for print.",
+        "D": "The passage never mentions ridership levels; inventing a ridership decline is unsupported."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After the city of Dunmore installed motion-activated lighting along its riverwalk, reported nighttime incidents in that corridor fell by 35 percent over two years. Police data from the same period, however, show that reports of vehicle break-ins rose in the adjacent parking lots. The lighting contractor observed that brighter paths may have displaced some opportunistic activity to darker areas rather than eliminating it."
+    },
+    "stem": "Which inference about the lighting project is best supported by the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "The lighting eliminated crime throughout the entire city.",
+      "The rise in break-ins proves the lighting project was a failure.",
+      "The lighting may have reduced incidents on the riverwalk by shifting some illegal activity to nearby darker locations.",
+      "Vehicle break-ins increased because the lighting made parking lots more visible to thieves."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage presents two facts: corridor incidents fell 35% and break-ins rose nearby. The contractor's observation explicitly offers displacement as an explanation. Choice C captures both facts and the supported interpretation without overclaiming.",
+      "wrong": {
+        "A": "The data cover one corridor and adjacent lots only; 'throughout the entire city' is unsupported overreach.",
+        "B": "The corridor incidents did fall substantially, so 'failure' overstates the outcome; the passage frames displacement as a partial effect.",
+        "D": "The passage gives no mechanism linking lighting to increased visibility for thieves; the contractor's point is displacement to darker areas, which is the opposite of this claim."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the committee's report was thorough, its conclusions were ___, resting on a single unverified survey."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "exhaustive",
+      "conclusive",
+      "tenuous",
+      "authoritative"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The contrast word 'Although' signals that the conclusions are weak despite the report's thoroughness. 'Tenuous' means flimsy or weakly supported, which matches 'resting on a single unverified survey.'",
+      "wrong": {
+        "A": "'Exhaustive' means thorough and complete; the sentence already grants that the report is thorough, and conclusions resting on one survey cannot be exhaustive.",
+        "B": "'Conclusive' means decisive and convincing, which contradicts the contrast the sentence sets up.",
+        "D": "'Authoritative' means commanding respect; nothing in the sentence supports that the conclusions carry authority."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The two translations were ___ in style: one used short, blunt sentences while the other employed long, ornate clauses."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "uniform",
+      "tedious",
+      "fragmentary",
+      "divergent"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The colon explains the blank by contrasting 'short, blunt sentences' with 'long, ornate clauses.' The styles are different from each other, so 'divergent' (moving apart, differing) is correct.",
+      "wrong": {
+        "A": "'Uniform' means the same throughout, which is the opposite of the contrast described.",
+        "B": "'Tedious' means boring; the sentence describes stylistic difference, not boredom.",
+        "C": "'Fragmentary' describes incomplete or choppy writing; it fits only one of the two styles and does not capture the contrast."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Rather than guess at the missing data, the statistician marked the gaps as ___, refusing to estimate values she could not verify."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "definitive",
+      "erroneous",
+      "indeterminate",
+      "redundant"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The statistician refuses to estimate values she cannot verify, so the gaps are unknown or undetermined. 'Indeterminate' means not fixed or determined, which fits precisely.",
+      "wrong": {
+        "A": "'Definitive' means conclusive and final, the opposite of an unknown value.",
+        "B": "'Erroneous' means incorrect; the data are missing, not known to be wrong.",
+        "D": "'Redundant' means unnecessary or repeated; it says nothing about whether values are known."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Fire lookout towers, staffed by a single observer scanning the horizon, were once the front line of wildfire detection across the western United States. By the 1970s, most towers had been replaced by aircraft patrols, and by the 2000s, satellites could detect heat signatures from space. Yet a handful of tower sites have been restored as staffed observatories—not for detection, but for public education, offering visitors a vantage point from which to learn how fires spread."
+    },
+    "stem": "Which choice best describes the main purpose of the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "To explain how satellites detect wildfires from space",
+      "To compare aircraft patrols and satellite monitoring",
+      "To describe the dangers faced by fire lookouts",
+      "To explain why a seemingly obsolete technology has been preserved for a new use"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage traces the towers' decline as detection tools, then reveals their modern repurposing for education. The arc is about an obsolete technology finding a new purpose.",
+      "wrong": {
+        "A": "Satellite detection is mentioned only as the technology that replaced towers, not explained.",
+        "B": "Aircraft and satellites are listed as replacements, but the passage does not compare them in detail.",
+        "C": "The dangers of lookout work are never described."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When a large mail-order warehouse replaced manual packing with robotic arms, managers phased the change in gradually rather than all at once. First, the robots handled only nonfragile items such as books and clothing. Next, technicians added padded grippers so the machines could manage glassware and ceramics. Only after two years of near-flawless operation did the company extend the robots to its entire inventory. Union representatives, initially opposed to automation, eventually agreed that the staged rollout had protected both jobs and product quality."
+    },
+    "stem": "The passage is primarily concerned with",
+    "answer_type": "mc",
+    "choices": [
+      "describing a conflict between warehouse workers and management",
+      "arguing that automation always improves product quality",
+      "explaining how robotic packing was introduced through staged safeguards",
+      "contrasting manual and robotic methods of packing"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage's structure follows the rollout step by step—nonfragile items first, then grippers for fragile goods, then full deployment—and closes with the union's acceptance. Its primary concern is how the transition was managed through safeguards.",
+      "wrong": {
+        "A": "Workers' initial opposition is mentioned, but the conflict is resolved and is not the passage's focus.",
+        "B": "The passage reports one company's experience; it does not argue automation always improves quality.",
+        "D": "Manual versus robotic methods are not systematically contrasted; the focus is the transition process."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For centuries, ships' logs recorded daily weather observations that modern scientists now mine for climate data. The pages are handwritten and number in the millions, so digitizing them is slow work. Projects such as Old Weather enlist volunteers to transcribe log entries online, letting researchers access centuries of shipboard observations in a fraction of the time."
+    },
+    "stem": "The mention of the Old Weather project serves primarily to",
+    "answer_type": "mc",
+    "choices": [
+      "compare handwritten and printed weather records",
+      "provide an example of one method for accessing historical weather data",
+      "describe the hazards faced by sailors who kept the logs",
+      "argue that volunteers are more accurate than professional archivists"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The paragraph builds toward a problem—millions of handwritten pages are hard to digitize—and Old Weather is introduced as one solution: volunteer transcription. Its function is to exemplify a method of accessing the data.",
+      "wrong": {
+        "A": "No printed records are mentioned; the contrast is handwritten pages versus digital access.",
+        "C": "The hazards sailors faced are irrelevant to the paragraph's focus on data access.",
+        "D": "The passage does not compare volunteer and professional accuracy at all."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: High schools should require every student to complete a personal-finance course. Studies show that young adults who receive such instruction carry less revolving debt and are more likely to maintain savings, so the course would produce measurable benefits for students and society alike.\n\nText 2: A stand-alone finance course would largely repeat what students already absorb in economics classes. Better, civics teachers could weave budgeting and credit exercises into existing lessons, reaching every student at no additional cost."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By agreeing that financial literacy is important but arguing it could be integrated more cheaply into existing classes",
+      "By denying that personal-finance instruction reduces revolving debt",
+      "By supporting a required finance course for all high school students",
+      "By claiming that economics classes cause students to accumulate debt"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 does not dispute the value of financial literacy; it disputes the method. It argues the content is already partly covered and can be delivered through civics classes at no extra cost—an agreement on goals with disagreement on means.",
+      "wrong": {
+        "B": "Text 2 never challenges the research findings; it only questions whether a separate course is needed.",
+        "C": "Text 2 explicitly proposes an alternative to a stand-alone course, so it would not endorse Text 1's proposal.",
+        "D": "The text says economics classes cover similar ground, not that they cause debt."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: City officials argue that the new congestion-pricing zone will cut downtown traffic by discouraging solo driving during peak hours. They cite models projecting a 15 percent reduction in vehicles entering the zone.\n\nText 2: Traffic models routinely overestimate the effect of price incentives because they assume drivers have alternatives. In this city, limited transit frequency and scarce parking mean many commuters have little choice but to pay the toll. Actual reductions may therefore be far smaller than projected."
+    },
+    "stem": "Which choice best describes the relationship between the texts?",
+    "answer_type": "mc",
+    "choices": [
+      "Text 2 agrees with Text 1's prediction and adds evidence that supports it.",
+      "Text 2 challenges Text 1's prediction by questioning the assumption on which it rests.",
+      "Text 2 argues that congestion pricing will increase downtown traffic.",
+      "Both texts agree that the city should expand its transit system."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 predicts a 15 percent reduction based on models. Text 2 does not dispute the goal but attacks the models' core assumption—that drivers can switch to alternatives—and concludes reductions 'may be far smaller.' That is a direct challenge to the prediction's basis.",
+      "wrong": {
+        "A": "Text 2 offers a reason to doubt the projection, not evidence for it.",
+        "C": "Text 2 predicts smaller reductions, not an increase; it never claims traffic would rise.",
+        "D": "Limited transit is mentioned as a reason drivers lack alternatives, but neither text advocates expanding transit."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a flyer, a student has taken the following notes:\n- The Riverton Night Market is held monthly in a public plaza downtown.\n- About 40 local vendors sell food and crafts at each event.\n- Admission is free for all visitors.\n- Average attendance is roughly 2,500 people per market.\n- Profits from vendor fees fund the public library's summer reading program."
+    },
+    "stem": "The student wants to describe how the event supports the community. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The Riverton Night Market charges vendors a fee to participate, and its profits fund the public library's summer reading program.",
+      "The Riverton Night Market, held monthly in a public plaza, attracts about 40 local vendors and roughly 2,500 visitors per event.",
+      "Because the Riverton Night Market charges admission, it generates enough revenue to pay all of its vendors.",
+      "The Riverton Night Market was established to help local craftspeople sell their goods to out-of-town tourists."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To show community support, the sentence must connect the event to a public benefit. Only choice A links vendor fees to funding the library's summer reading program, directly demonstrating community support.",
+      "wrong": {
+        "B": "This describes attendance and vendor count—scale, not community benefit—and omits the library funding.",
+        "C": "The notes say admission is free and profits come from vendor fees; this choice invents both a charge and a payment to vendors.",
+        "D": "The notes never mention tourists or the market's founding purpose."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- A community solar garden lets residents buy shares in a shared solar array.\n- The array opened in 2021 on land leased from a school district.\n- It produces enough electricity for about 300 homes.\n- Members receive credits on their utility bills for the electricity their shares generate."
+    },
+    "stem": "The student wants to explain how participants benefit financially. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The community solar garden, which opened in 2021, produces enough electricity for about 300 homes.",
+      "Residents can buy shares in the community solar garden, which sits on land leased from a school district.",
+      "Participants in the community solar garden receive credits on their utility bills for the electricity generated by their shares.",
+      "The community solar garden lets residents buy shares and produces enough electricity for about 300 homes."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is financial benefit to participants. Only choice C mentions utility bill credits, which is the direct financial benefit described in the notes. The opening date, land lease, and output statistics do not address participant finances.",
+      "wrong": {
+        "A": "This gives the opening date and output—neither explains how participants benefit financially.",
+        "B": "This describes the share structure and land arrangement, not the financial return to members.",
+        "D": "Output for 300 homes describes the array's scale, not participants' bill savings."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a proposal, a student has taken the following notes:\n- The Comal Shared Kitchen is a nonprofit that rents certified commercial kitchen space to food entrepreneurs.\n- Hourly rates are $18, with sliding-scale discounts for early-stage businesses.\n- About 14 food businesses use the kitchen each week.\n- Businesses that complete the kitchen's incubator program have launched 11 food ventures since 2021."
+    },
+    "stem": "The student wants to emphasize how the kitchen lowers barriers to entry for new food businesses. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The Comal Shared Kitchen is a nonprofit that rents certified commercial kitchen space and hosts an incubator program for food entrepreneurs.",
+      "The Comal Shared Kitchen charges $18 per hour, offers sliding-scale discounts for early-stage businesses, and has helped incubator graduates launch 11 food ventures since 2021.",
+      "About 14 food businesses use the Comal Shared Kitchen each week, making it one of the busiest shared kitchens in the region.",
+      "The Comal Shared Kitchen requires all tenants to complete its incubator program before they may rent kitchen space."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Lowering barriers means reducing cost and risk. Choice B combines the affordable pricing (including sliding-scale discounts) with evidence of success (11 launched ventures), directly supporting the claim about reduced barriers.",
+      "wrong": {
+        "A": "This describes what the kitchen is but gives no evidence of lowered barriers.",
+        "C": "High usage shows popularity, not affordability or reduced barriers; 'busiest in the region' is unsupported.",
+        "D": "The notes do not say the incubator is required; this invents a restriction."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The bookstore's loyalty program rewards customers with one point for every dollar spent. ___, members can redeem those points for discounts on future purchases."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Similarly",
+      "However",
+      "Additionally",
+      "Conversely"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence adds another feature of the same program—earning points, then redeeming them. An additive transition is needed, and 'Additionally' fits.",
+      "wrong": {
+        "A": "'Similarly' signals a comparison to something outside the text; there is no parallel case here.",
+        "B": "'However' signals contrast, but redeeming points is consistent with, not opposed to, earning them.",
+        "D": "'Conversely' signals an opposite relationship that does not exist between earning and redeeming points."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city's new e-scooter ordinance caps the number of scooters each company may operate downtown. ___, the number of scooters on city streets has fallen by a third since the cap took effect."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Specifically",
+      "Nevertheless",
+      "For instance",
+      "Consequently"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence presents a result of the ordinance described in the first. A cause-and-effect transition is needed; 'Consequently' correctly signals that the decline followed from the cap.",
+      "wrong": {
+        "A": "'Specifically' introduces a detail or example of a general claim; the decline is a result, not a specification of the cap.",
+        "B": "'Nevertheless' signals contrast or concession, but the decline is the expected outcome of the cap, not an exception.",
+        "C": "'For instance' introduces an example of a general statement; a single statistic about street counts is a result, not an illustration of the ordinance's content."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The town's oldest lighthouse ___ still guides ships safely into the harbor."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "built in 1842 still guides",
+      ", built in 1842, still guides",
+      ", built in 1842 still guides",
+      "built in 1842, still guides"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Built in 1842' is a nonrestrictive modifier—it adds information but is not needed to identify which lighthouse (the oldest one is already identified). Nonrestrictive elements must be set off with a pair of commas, so the correct completion places commas on both sides.",
+      "wrong": {
+        "A": "With no commas, 'built in 1842' reads as a restrictive clause, wrongly implying the lighthouse is identified by its construction date rather than its status as the oldest.",
+        "C": "Only one comma is used; a nonrestrictive element needs closing punctuation as well.",
+        "D": "The comma after '1842' has no matching opening comma, leaving the sentence ungrammatical."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Some residents welcomed the proposal to pedestrianize Main Street ___ others feared it would hurt local businesses."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      ";",
+      ",",
+      ":",
+      "and"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Each side of the blank is an independent clause ('Some residents welcomed...' and 'others feared...'). Two independent clauses must be joined by a semicolon (or a comma plus a coordinating conjunction), so the semicolon is correct.",
+      "wrong": {
+        "B": "A comma alone creates a comma splice between two independent clauses.",
+        "C": "A colon must be followed by an explanation or list, not by a contrasting independent clause.",
+        "D": "'and' with no comma produces 'Main Street and others feared,' which wrongly merges the two subjects into one clause."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The archaeologists unearthed three artifacts at the site ___ a bronze mirror, a clay seal, and a fragment of painted plaster."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      ",",
+      ";",
+      ":",
+      "and"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The words after the blank form a list specifying the 'three artifacts.' A colon correctly introduces the list that explains the preceding clause.",
+      "wrong": {
+        "A": "A comma cannot introduce a three-item list of this length and would produce a run-on, comma-spliced structure.",
+        "B": "A semicolon must join two independent clauses; what follows is a noun phrase, not a clause.",
+        "D": "'and' cannot introduce a list of three items and would leave 'a bronze mirror, a clay seal, and a fragment' ungrammatical after it."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The interns ___ were allowed to handle the equipment."
+    },
+    "stem": "Which choice completes the text so that it conveys that only some of the interns could handle the equipment and conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      ", who had already completed training,",
+      "who had already completed training,",
+      "who had already completed training",
+      ", who had already completed training"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To convey that only a subset of interns qualified, the clause 'who had already completed training' must be restrictive—identifying which interns are meant—so it takes no commas. The completion with no commas does this correctly.",
+      "wrong": {
+        "A": "The paired commas make the clause nonrestrictive, implying all the interns had completed training and losing the 'only some' meaning.",
+        "B": "The trailing comma has no matching opening comma and wrongly separates the subject from its verb.",
+        "D": "A single opening comma without a closing comma is ungrammatical; restrictive clauses take no commas at all."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The collection of first-edition novels ___ donated to the university library last spring."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "were",
+      "was",
+      "are",
+      "have been"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'collection,' a singular noun; 'of first-edition novels' is a prepositional phrase that does not change the number. A singular verb is required, and 'last spring' calls for the simple past: 'was.'",
+      "wrong": {
+        "A": "'Were' agrees with the plural 'novels,' but the subject is the singular 'collection.'",
+        "C": "'Are' is plural and present tense; it agrees with neither the singular subject nor the past time frame.",
+        "D": "'Have been' is plural, and the present perfect does not fit the specific past time 'last spring.'"
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "To prepare for the expedition, the climbers practiced rope work, reviewed safety protocols, and ___."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "checking their gear",
+      "a check of their gear",
+      "they checked their gear",
+      "checked their gear"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence lists three parallel past-tense verb phrases: 'practiced rope work,' 'reviewed safety protocols,' and 'checked their gear.' Parallel structure requires the same verb form in each item.",
+      "wrong": {
+        "A": "'Checking' is a gerund/participle, breaking the parallel series of simple past verbs.",
+        "B": "'A check' is a noun phrase, which cannot complete the series of verb phrases.",
+        "C": "'They checked' introduces a new subject and clause, destroying the parallel structure of the list."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Each of the volunteers ___ required to attend an orientation session before working at the shelter."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'Each,' which is singular even though it refers to multiple volunteers. A singular present-tense verb is required: 'is.'",
+      "wrong": {
+        "A": "'Are' is plural; 'each' is grammatically singular regardless of the plural noun that follows it.",
+        "C": "'Were' is plural and past tense; the sentence needs a singular verb.",
+        "D": "'Have been' is plural; 'each' takes a singular verb such as 'has been' or 'is.'"
+      }
+    }
+  }
+]
