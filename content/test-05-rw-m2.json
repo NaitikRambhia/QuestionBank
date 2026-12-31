@@ -1,0 +1,790 @@
+[
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For decades, restoration ecologists assumed that reversing damage to a stream required active engineering: regrading banks, planting trees by hand, and installing boulders to create riffles. A twelve-year study of forty Colorado watersheds challenged that assumption. In sites where grazing permits were simply withdrawn, willows recolonized headwater channels on their own, and the streams carved new meanders within five years. The slowest recoveries occurred where agencies regraded the banks while grazing continued. The lesson, researchers say, is that removing a pressure can accomplish more than replacing what was lost."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Active engineering of stream channels is always counterproductive to restoration.",
+   "Colorado watersheds recover more quickly than streams in other regions.",
+   "Withdrawing grazing allowed streams to recover faster than engineering that left grazing in place.",
+   "Willow colonization, not human intervention, determines how streams recover."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage's arc is a reversal: active engineering was the assumed method, but the study found that simply removing grazing produced faster recovery, while engineered sites still grazed recovered slowest. C captures that comparison exactly. A is too absolute ('always counterproductive'—the text never says engineering is useless, only that it underperformed), B invents a cross-regional claim, and D overstates willows' role as the sole determinant.",
+   "wrong": {
+    "A": "The text does not say engineering is counterproductive in general, only that it was outperformed when grazing continued.",
+    "B": "The study covered only Colorado watersheds; no comparison with other regions appears.",
+    "D": "Willows are one observed mechanism, not presented as the sole determinant of recovery."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 1690, Massachusetts became the first English colony to issue paper money, printing bills to pay soldiers returning from a failed expedition to Canada. The experiment spread unevenly: southern colonies, distrustful of fiat currency, kept minting coins from foreign silver and gold, while northern colonies embraced paper for wartime payrolls and tax payments. By 1750, however, over-issue had produced inflation in several colonies, and Parliament responded with the Currency Act of 1751, which prohibited paper money as legal tender in most of them. Colonial paper money thus began as a wartime expedient and ended as a regulatory target."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The Currency Act of 1751 successfully ended inflation throughout the colonies.",
+   "Colonial adoption of paper money varied by region and was curtailed by Parliament after inflation eroded its value.",
+   "Massachusetts issued paper money primarily to fund its war against France.",
+   "Southern colonies minted their own coins because paper money was illegal there."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage tracks paper money's uneven adoption (south vs north), the inflation it caused, and Parliament's 1751 prohibition. B synthesizes that arc. A overstates the Act's success, C misstates the purpose (paying returning soldiers, not funding a war—though the war context matters, 'primarily to fund its war' is wrong), and D is anachronistic: paper money was not illegal until after 1750.",
+   "wrong": {
+    "A": "The Act made paper money illegal tender; it did not 'end inflation'—and the passage says inflation had already occurred in several colonies.",
+    "C": "The bills paid soldiers returning from an expedition; they were not issued to fund a war.",
+    "D": "Paper money was not illegal until the Currency Act of 1751, decades after the southern colonies chose coinage."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Across North American cities, food forests—public parks planted with fruit trees, berry shrubs, and nut groves that anyone may harvest—have multiplied in the past decade. Their appeal is democratic: unlike community gardens divided into plots, food forests are commons governed by informal rules about pruning and picking. Yet those rules are unevenly enforced. In cities where harvest festivals and volunteer stewards build community buy-in, the groves thrive and yields are shared. In others, early picking by a few households leaves most trees bare by August, and neighbors complain the forest serves no one. Whether a food forest remains a commons or becomes a free-for-all, ecologists note, depends less on the planting than on the social infrastructure around it."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Food forests succeed as shared resources only where social norms and stewardship are actively maintained.",
+   "Food forests have consistently outperformed community gardens in total yield.",
+   "Cities should restrict harvesting to registered volunteers.",
+   "Most food forests fail because fruit trees cannot survive urban conditions."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage contrasts thriving food forests (buy-in, festivals, stewards) with failing ones (early picking, bare trees) and concludes that success 'depends less on the planting than on the social infrastructure.' A restates that thesis. B is unsupported (no yield comparison), C is a policy suggestion the text never makes, and D is contradicted—trees do thrive where community buy-in exists.",
+   "wrong": {
+    "B": "No comparison of yields between food forests and community gardens appears in the text.",
+    "C": "The passage describes informal rules and stewardship but never recommends restricting harvests to registered volunteers.",
+    "D": "The passage shows food forests thriving in some cities; failure is attributed to social factors, not tree survival."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Acoustic ecologist Dr. Mara Voss argues that the loudest neighborhoods in cities are not necessarily the busiest but the poorest. Voss's team mapped nighttime noise in four cities and found that decibel levels tracked not foot traffic but the absence of it: blocks with shuttered storefronts and vacant lots were louder than adjacent commercial strips, because sound in dense urban canyons reflects rather than dissipates. 'Noise,' Voss writes, 'is less a measure of activity than of disinvestment.'"
+  },
+  "stem": "Which finding, if true, would most directly support Dr. Voss's argument?",
+  "answer_type": "mc",
+  "choices": [
+   "Loudness in urban canyons increases with building height regardless of a neighborhood's wealth.",
+   "Noise complaints to city hotlines are filed more often by renters than by homeowners.",
+   "Daytime noise levels in commercial districts exceed nighttime levels by a wide margin.",
+   "In a fifth city, blocks with high vacancy rates were 8 decibels louder at night than blocks with active storefronts, even after controlling for traffic volume."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Voss's claim has two parts: noise tracks disinvestment, not activity, and her mechanism is that vacant blocks amplify reflected sound. D confirms both—vacant blocks are louder even with traffic controlled, extending the finding to a new city. A offers an alternative explanation (building height) that could undermine rather than support her, B is irrelevant to the disinvestment claim, and C compares day vs night rather than vacant vs active blocks.",
+   "wrong": {
+    "A": "A height-based explanation would offer a competing cause for loudness, not evidence for the disinvestment account.",
+    "B": "Who files complaints says nothing about whether noise indicates disinvestment.",
+    "C": "Comparing daytime and nighttime levels does not test the claim that vacancy drives nighttime loudness."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "difficulty": 2,
+  "stimulus_type": "table",
+  "stimulus": {
+   "body": "A community clinic claims that patients who book appointments online are less likely to miss them than patients who book by phone.",
+   "columns": ["Booking method", "Appointments scheduled", "Appointments missed"],
+   "rows": [
+    ["Online booking", "4,120", "412"],
+    ["Phone booking", "2,860", "572"]
+   ]
+  },
+  "stem": "Which conclusion about the clinic's claim is best supported by the data in the table?",
+  "answer_type": "mc",
+  "choices": [
+   "The data support the claim: online bookers missed about 10 percent of appointments, compared with 20 percent for phone bookers.",
+   "The data do not support the claim because phone bookings produced more total missed appointments.",
+   "The data show that online booking eliminates missed appointments entirely.",
+   "The data cannot address the claim because appointment outcomes were not recorded."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Miss rates must be computed per group: online 412/4,120 = 10%, phone 572/2,860 = 20%. The rate, not the raw count, determines whether online booking reduces no-shows, and it does—supporting the claim. B mistakes totals for rates (phone produced more misses only because the comparison ignores group size... in fact phone had fewer scheduled appointments, making the rate even more lopsided). C is false (412 online misses), and D is contradicted by the table itself.",
+   "wrong": {
+    "B": "Comparing raw counts is misleading; as a rate, phone bookers missed appointments at twice the online rate, which supports the claim.",
+    "C": "412 online appointments were missed, so 'eliminates' is false.",
+    "D": "The table records exactly the outcomes needed: scheduled and missed appointments by booking method."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For eleven years, the Westvale bookmobile visited its twelve stops in order of population density, spending the most time at the busiest stops. In 2023 the library replaced the schedule with a lottery: each month, four of the twelve stops were chosen at random. Ridership at the busiest stops fell slightly, as expected, but total monthly visits rose 18 percent—driven almost entirely by stops that had rarely been visited before. Library staff now assign the lottery stops on rotating weekdays, reasoning that predictability, not proximity to dense neighborhoods, is what brings readers."
+  },
+  "stem": "Which choice is most logically supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Random scheduling is the only way to raise ridership at low-density stops.",
+   "Readers prefer unpredictable service schedules to regular ones.",
+   "The bookmobile's previous route systematically underserved low-density neighborhoods.",
+   "The busiest stops have lost all of their regular readers."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The density-ordered schedule favored busy stops for eleven years, and the rarely visited stops drove nearly all the 18 percent ridership gain once they received regular visits. That pattern supports the inference that the old route underserved them. A is too strong ('only'), B contradicts the staff's reasoning that predictability brings readers, and D is contradicted—busy-stop ridership 'fell slightly,' not to zero.",
+   "wrong": {
+    "A": "The text describes one successful change; it cannot establish that lottery scheduling is the only way.",
+    "B": "Staff explicitly reason that predictability, not unpredictability, brings readers.",
+    "D": "Ridership at busy stops 'fell slightly,' which is not the same as losing all regular readers."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 2019, the Ferrin Observatory moved its public stargazing nights from Fridays to Saturdays, hoping to attract larger crowds. Friday attendance had averaged 140 visitors; Saturday attendance averaged 260. Yet the observatory's membership renewals fell 12 percent that year, and exit surveys showed departing members citing 'crowded, noisy evenings.' Staff had assumed that bigger crowds meant happier members."
+  },
+  "stem": "Which inference is best supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Most new Saturday visitors joined the observatory as members.",
+   "Members value quiet access to the telescopes more than large public events.",
+   "Moving to Saturdays directly caused the decline in membership renewals.",
+   "Friday nights attract more experienced astronomers than Saturdays."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Attendance rose while renewals fell, and departing members blamed crowded, noisy evenings—the direct evidence is that members' satisfaction declined as crowds grew. B states the inference that members prioritize quiet access. A is contradicted by falling renewals (new visitors apparently did not join), C overclaims causation—correlation plus staff's mistaken assumption doesn't prove the move caused the drop—though it is plausible, and D is unsupported (no data on experience levels).",
+   "wrong": {
+    "A": "Membership renewals fell, so the attendance surge did not translate into new members.",
+    "C": "The text shows correlation and staff assumptions, not proof of direct causation.",
+    "D": "Nothing in the text compares the experience levels of Friday and Saturday visitors."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Consumer surveys of the new electric sedan returned ______ results: overall satisfaction held steady at 72 percent, but satisfaction with the charging experience climbed nine points while satisfaction with cargo space fell five."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "unanimous",
+   "volatile",
+   "uniform",
+   "mixed"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Overall satisfaction stayed flat while two subcategories moved in opposite directions—rising for charging, falling for cargo. Results that point in different directions are 'mixed.' 'Unanimous' and 'uniform' require agreement, which the divergent sub-scores contradict, and 'volatile' implies erratic change rather than stable overall satisfaction.",
+   "wrong": {
+    "A": "'Unanimous' means fully in agreement; the subcategories moved in opposite directions.",
+    "B": "'Volatile' implies instability or rapid fluctuation, but overall satisfaction held steady.",
+    "C": "'Uniform' means consistent throughout, contradicted by the nine-point rise and five-point fall."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The prosecutor's questions were so ______ that the witness stopped guarding his answers: each one sounded routine, yet together they contradicted his earlier testimony."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "circuitous",
+   "trenchant",
+   "disarming",
+   "gracious"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Questions that 'sounded routine' yet cumulatively 'contradicted' testimony worked by lowering the witness's guard—an indirect, confidence-building approach. 'Disarming' means tending to remove suspicion or hostility, fitting precisely. 'Circuitous' describes the questions' indirectness but not their effect on the witness, 'trenchant' means sharply incisive (the opposite of sounding routine), and 'gracious' describes politeness, which is not the point.",
+   "wrong": {
+    "A": "'Circuitous' describes roundabout structure but misses the key effect—making the witness drop his guard.",
+    "B": "'Trenchant' means sharply forceful; the questions are described as sounding routine, not incisive.",
+    "D": "'Gracious' means courteous; the passage emphasizes strategic effect, not politeness."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The climbers were ______ equipped: their packs held extra rope, two stoves, and enough food for an extra day."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "sparsely",
+   "generously",
+   "barely",
+   "hastily"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The list—extra rope, two stoves, food for an extra day—shows an abundance of supplies. 'Generously equipped' matches. 'Sparsely' and 'barely' mean hardly equipped at all, and 'hastily' describes speed of packing, not quantity.",
+   "wrong": {
+    "A": "'Sparsely' means thinly or insufficiently supplied—the opposite of the listed abundance.",
+    "C": "'Barely' means only just; the packs held multiple redundant supplies.",
+    "D": "'Hastily' means quickly and carelessly, which the careful redundancy of supplies contradicts."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For most of the twentieth century, astronomers classified spiral nebulae as gas clouds within our own galaxy. In 1924, Edwin Hubble's observations of Cepheid variables in the Andromeda nebula proved it lay far outside the Milky Way, recasting the 'nebulae' as galaxies in their own right. Within a decade, the notion of an island universe—of countless galaxies adrift in space—had replaced the single-galaxy model."
+  },
+  "stem": "Which choice best describes the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It traces how a single astronomical observation helped overturn a longstanding model of the universe's structure.",
+   "It compares two competing theories of how galaxies form.",
+   "It explains the technique Hubble used to measure intergalactic distances.",
+   "It surveys the history of telescope design in the early twentieth century."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text moves from the old classification, through Hubble's 1924 observation, to the new island-universe model—a chronological account of a paradigm shift. A captures that structure. B mislabels it as a comparison of formation theories, C focuses only on the method while the text is about the conceptual shift, and D is about telescopes, which never appear.",
+   "wrong": {
+    "B": "The text describes one accepted model replacing another, not a debate between coexisting theories of galaxy formation.",
+    "C": "Cepheid variables are mentioned only as the evidence; the text does not explain the measurement technique.",
+    "D": "Telescopes and their design are never discussed."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The 1968 Fair Housing Act barred discrimination in the sale and rental of most housing. Its impact, however, was muted in practice: enforcement relied on understaffed agencies, and many landlords shifted discrimination into subtler screening criteria. Legal scholars argue that the Act's true significance lies less in its immediate enforcement than in establishing a federal norm that later courts and agencies could build upon."
+  },
+  "stem": "The second sentence (beginning 'Its impact, however') serves mainly to:",
+  "answer_type": "mc",
+  "choices": [
+   "Introduce evidence that the Act achieved its goals quickly.",
+   "Argue that the Act should have covered all types of housing.",
+   "Qualify the Act's impact by noting the gap between its legal mandate and its practical enforcement.",
+   "Contrast the Act with earlier, weaker housing laws."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "After stating what the Act did, the second sentence qualifies that achievement: impact was 'muted in practice' because of weak enforcement and evasive landlord behavior. That is exactly the gap C describes. A is the opposite (the sentence shows the goals were not quickly achieved), B is a policy critique never made, and D compares nothing—the earlier laws are never mentioned.",
+   "wrong": {
+    "A": "The sentence describes muted impact, the opposite of quick achievement.",
+    "B": "The sentence discusses enforcement gaps, not the Act's coverage of housing types.",
+    "D": "No earlier housing laws are mentioned, so no contrast is drawn."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Cave paintings were long treated as windows into prehistoric daily life, but microscopic analysis of the pigments tells a different story. Many images contain mixtures of minerals unavailable within hundreds of miles of the caves, suggesting they were made during rare journeys or exchanged through trade networks. The paintings, in other words, may record less what people saw than what they traveled to see."
+  },
+  "stem": "Which choice best describes the main purpose of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "To explain how prehistoric artists mixed their pigments.",
+   "To describe the process of microscopic pigment analysis.",
+   "To argue that cave art reflects long-distance connections and journeys rather than simply local observation.",
+   "To compare cave paintings with modern representational art."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text sets up the old interpretation (windows into daily life), then uses pigment analysis to argue the images record journeys and trade—'less what people saw than what they traveled to see.' C captures that argumentative purpose. A and B describe incidental details, not the purpose, and D's comparison never occurs.",
+   "wrong": {
+    "A": "Pigment mixing is evidence, not the text's purpose.",
+    "B": "The analysis is mentioned but not described as a process; the purpose is interpretive.",
+    "D": "Modern art is never mentioned."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nThe city of Alder should convert its vacant lots into community gardens. Vacant land is a blight and a lost opportunity; gardens would provide fresh produce, green space, and neighborhood cohesion at minimal cost.\n\nText 2\nCommunity gardens are a temporary fix. Alder holds 300 vacant parcels that, once the light-rail line reaches the corridor, will be the only sites large enough for mixed-income housing. Spending on gardens now means dismantling them later or pricing out future residents."
+  },
+  "stem": "Based on the texts, how would the author of Text 2 most likely respond to Text 1's proposal?",
+  "answer_type": "mc",
+  "choices": [
+   "By conceding that gardens are inexpensive but arguing that the land's higher-value future use outweighs any short-term benefit.",
+   "By denying that vacant lots harm neighborhoods.",
+   "By suggesting gardens could be sited on parcels the rail line will not reach.",
+   "By arguing that community gardens produce more food than the city needs."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 2 does not dispute that gardens are cheap or useful; it argues the parcels have a more valuable future as mixed-income housing once rail arrives, making garden spending a poor long-term investment. A captures that cost-benefit rebuttal. B misrepresents her—she calls gardens a 'temporary fix,' not the lots harmless. C invents a siting suggestion she never makes, and D is unsupported.",
+   "wrong": {
+    "B": "Text 2 calls gardens a temporary fix but never denies vacant lots are a blight.",
+    "C": "She identifies the parcels themselves as future housing sites; she proposes no alternative garden locations.",
+    "D": "Food production is never discussed in Text 2."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nLight pollution threatens both astronomers and nocturnal ecosystems. Dark-sky reserves that restrict outdoor lighting protect star visibility and migrating birds; cities should expand them.\n\nText 2\nDark-sky reserves impose costs on residents: dimmer streets raise accident rates, and lighting curfews burden small businesses that depend on evening customers. Full-cutoff fixtures achieve most of the ecological benefit without darkness."
+  },
+  "stem": "The author of Text 2 would most likely agree with which claim made in Text 1?",
+  "answer_type": "mc",
+  "choices": [
+   "Outdoor lighting should be restricted wherever possible.",
+   "Cities should adopt strict lighting curfews.",
+   "Astronomers' needs should take priority over residents' safety.",
+   "Light pollution harms nocturnal ecosystems."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 2 accepts that lighting affects ecology—'full-cutoff fixtures achieve most of the ecological benefit' presupposes that benefit exists. She disputes the method (reserves/curfews), not the harm. The other claims describe exactly what she argues against: restricting lighting, curfews, and prioritizing astronomers.",
+   "wrong": {
+    "A": "She opposes broad lighting restrictions, favoring targeted fixture upgrades instead.",
+    "B": "She explicitly criticizes lighting curfews for burdening businesses.",
+    "C": "She prioritizes residents' safety and business vitality over the astronomical goal."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a speech, a student has taken the following notes:\n- The Lakeshore Food Pantry served 12,400 households in 2023, up from 9,800 in 2021.\n- It operates with 340 volunteers and partnerships with seven grocery stores.\n- It extended evening hours from two nights to five nights per week in 2023.\n- Organizers expect demand to grow another 15 percent next year."
+  },
+  "stem": "The student wants to emphasize the pantry's expansion and its capacity to meet rising demand. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The Lakeshore Food Pantry, which relies on volunteers and grocery partners, expects demand to grow 15 percent next year.",
+   "Serving 12,400 households in 2023, the Lakeshore Food Pantry expanded its evening hours and added grocery partnerships to prepare for even greater demand.",
+   "The Lakeshore Food Pantry serves households two nights each week with the help of 340 volunteers.",
+   "Demand at the Lakeshore Food Pantry rose from 9,800 households in 2021 to 12,400 in 2023."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The goal requires both growth and capacity: B pairs the rising household count with concrete capacity measures (expanded hours, partnerships). A mentions capacity vaguely but not the expansion, C gives static details with a factual error (hours were extended to five nights, not two), and D states growth without any capacity element.",
+   "wrong": {
+    "A": "It gestures at capacity but omits the expansion evidence (household growth, added hours).",
+    "C": "It reduces the pantry to two nights per week—outdated—and shows no expansion or capacity.",
+    "D": "It documents growth but says nothing about the pantry's capacity to meet rising demand."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching an article, a student has taken the following notes:\n- The Marlowe Tool Library opened in 2022.\n- Members pay $40 a year and may borrow up to four tools at a time.\n- Its inventory includes 1,200 items, from tile saws to pressure washers.\n- A repair workshop runs twice a month and has fixed more than 300 items since opening."
+  },
+  "stem": "The student wants to describe both the borrowing service and the repair workshop. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "For $40 a year, members of the Marlowe Tool Library may borrow up to four of its 1,200 tools.",
+   "The Marlowe Tool Library lends tools to members and also runs a twice-monthly repair workshop that has fixed more than 300 items.",
+   "The Marlowe Tool Library's inventory of 1,200 items ranges from tile saws to pressure washers.",
+   "A repair workshop at the Marlowe Tool Library has fixed more than 300 items since the library opened in 2022."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Only B covers both required elements: the borrowing service (members borrow tools) and the repair workshop (twice-monthly, 300+ items fixed). A, C, and D each describe only one service or a detail.",
+   "wrong": {
+    "A": "Describes only the borrowing service, not the workshop.",
+    "C": "Describes only the inventory, neither service.",
+    "D": "Describes only the repair workshop."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a report, a student has taken the following notes:\n- The city plans to plant 10,000 street trees over five years.\n- Mature trees can lower summer street-level temperatures by several degrees.\n- The plan requires an estimated 2 million gallons of additional water per year.\n- City arborists warn that planting a single species could invite a pest outbreak like the emerald ash borer."
+  },
+  "stem": "The student wants to present both a benefit and a concern of the plan. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The city's plan to plant 10,000 street trees over five years will require an estimated 2 million gallons of water per year.",
+   "Because mature trees can lower street-level temperatures by several degrees, the city's plan to plant 10,000 trees is purely beneficial.",
+   "City arborists warn that the city's tree plan could invite a pest outbreak similar to the emerald ash borer.",
+   "The city's tree plan promises cooler streets but also demands 2 million gallons of water yearly and risks a single-species pest outbreak."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The goal requires one benefit AND one concern. D pairs the cooling benefit with two concerns (water demand, pest risk). A gives only a concern (water), B gives only a benefit and overclaims ('purely beneficial'), and C gives only a concern.",
+   "wrong": {
+    "A": "Presents a drawback but no benefit.",
+    "B": "Presents a benefit but no concern, and 'purely beneficial' ignores the noted risks.",
+    "C": "Presents a risk but no benefit."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The town replaced the four-way stop at Mill and Cedar with a roundabout last spring. ______, the intersection's crash rate fell by a third in its first year."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "As a result",
+   "For example",
+   "In contrast",
+   "Similarly"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The crash-rate decline is a consequence of installing the roundabout, so a cause-effect transition is needed. 'As a result' fits. 'For example' would require the second sentence to illustrate a claim, 'in contrast' signals opposition, and 'similarly' signals a parallel case—none match.",
+   "wrong": {
+    "B": "The crash decline is an outcome, not an example of a broader claim.",
+    "C": "There is no contrast between the sentences; the second follows from the first.",
+    "D": "No parallel case is being drawn."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "A survey of 2,000 residents found that 70 percent support converting the vacant lot into a park. ______, the council postponed the vote until spring, citing a need for more traffic studies."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "Therefore",
+   "In addition",
+   "Nevertheless",
+   "Specifically"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The council's postponement runs against the expectation created by strong public support—an unexpected outcome. 'Nevertheless' signals that contrast. 'Therefore' would mean support caused the delay, 'in addition' merely adds a fact, and 'specifically' narrows a claim rather than contradicting expectations.",
+   "wrong": {
+    "A": "Postponing the vote is not a consequence of popular support; it works against it.",
+    "B": "The delay contrasts with the support rather than simply adding to it.",
+    "D": "The second sentence does not narrow or specify the first."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The storm knocked out power to three counties ___ repair crews restored service within two days."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "counties, repair",
+   "counties; repair",
+   "counties repair",
+   "counties: repair"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The blank joins two independent clauses ('The storm knocked out power to three counties' and 'repair crews restored service within two days'). Two independent clauses require a semicolon or a conjunction with a comma; a semicolon alone is correct here. A comma alone creates a comma splice, C creates a run-on, and a colon cannot join two independent clauses where the second does not explain the first.",
+   "wrong": {
+    "A": "A comma alone between two independent clauses is a comma splice.",
+    "C": "No punctuation creates a run-on sentence.",
+    "D": "A colon introduces an explanation or list; the second clause is an independent statement, not an elaboration of the first."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The volunteers ___ had trained for months, set up the exhibit in under an hour."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "who",
+   "who,",
+   ", who",
+   ", whom"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The clause 'had trained for months' is nonrestrictive—it adds information about volunteers already identified—and is already followed by a comma in the sentence. A nonrestrictive clause needs a comma before 'who': 'The volunteers, who had trained for months, set up...' Hence ', who'. 'Whom' is wrong because the pronoun is the subject of 'had trained,' not an object.",
+   "wrong": {
+    "A": "'Who' without a preceding comma would make the clause restrictive, but the comma after 'months' then dangles and mismatches.",
+    "B": "'Who,' places a comma after the pronoun where none belongs and still lacks the required comma before it.",
+    "D": "'Whom' is objective case; the pronoun is the subject of 'had trained.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The survey asked residents to rate five city services, and the results ______ showed strong support for the library and the clinic."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "however,",
+   ", however",
+   ", however,",
+   "however"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The interrupting conjunctive adverb 'however' must be set off by a pair of commas: 'the results, however, showed strong support...' The sentence already has a comma after 'services,' so the blank needs the leading comma, the word, and the trailing comma. Option A lacks the opening comma, B lacks the closing comma, and D has neither.",
+   "wrong": {
+    "A": "Only a trailing comma is supplied; the interrupting element also needs a comma before 'however.'",
+    "B": "Only a leading comma is supplied; the element also needs a comma after 'however.'",
+    "D": "No commas around the interrupting 'however' produces a run-on-style mispunctuation."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While the delegates debated the amendment ______ reporters filed their stories."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "amendment, reporters",
+   "amendment; reporters",
+   "amendment reporters",
+   "amendment. Reporters"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The opening phrase 'While the delegates debated the amendment' is a dependent clause; it cannot stand alone, so it must be joined to the main clause with a comma. A comma correctly sets off the introductory dependent clause. B's semicolon cannot join a dependent clause to an independent one, C creates a run-on, and D leaves a sentence fragment.",
+   "wrong": {
+    "B": "A semicolon requires independent clauses on both sides; the 'while' clause is dependent.",
+    "C": "No punctuation produces a run-on.",
+    "D": "The period strands 'While the delegates debated the amendment' as a fragment."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Neither of the proposed sites ______ suitable for the new clinic."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "are",
+   "is",
+   "were",
+   "have been"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Neither' is singular and takes a singular verb, and the sentence is in present tense ('is suitable'). 'Were' and 'have been' are plural/past forms that disagree with 'neither,' and 'are' is plural.",
+   "wrong": {
+    "A": "'Are' is plural; 'neither' requires a singular verb.",
+    "C": "'Were' is both plural and past tense; the sentence needs singular present.",
+    "D": "'Have been' is plural and past; it disagrees with singular 'neither' and the present context."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The internship requires applicants to write a cover letter, to submit two references, and ______ a portfolio of original work."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "to include",
+   "including",
+   "include",
+   "the inclusion of"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The sentence uses a parallel series of infinitives: 'to write,' 'to submit,' and 'to include.' Only 'to include' maintains that structure. 'Including' breaks the infinitive pattern, 'include' drops the 'to,' and 'the inclusion of' changes the grammatical form entirely.",
+   "wrong": {
+    "B": "'Including' is a gerund/participle and breaks the parallel infinitive series.",
+    "C": "'Include' lacks the 'to' needed for the infinitive parallel.",
+    "D": "'The inclusion of' is a noun phrase, not an infinitive, breaking parallelism."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The board voted that each member ______ a signed disclosure before the meeting."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "submitted",
+   "submits",
+   "will submit",
+   "submit"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Verbs in clauses following 'voted that' take the subjunctive mood, which uses the base form of the verb regardless of the subject: 'each member submit.' 'Submitted,' 'submits,' and 'will submit' are all indicative or future forms that violate the subjunctive requirement.",
+   "wrong": {
+    "A": "'Submitted' is past tense; the subjunctive requires the base form.",
+    "B": "'Submits' is third-person singular indicative; the subjunctive uses the base form 'submit.'",
+    "C": "'Will submit' is a future indicative, not the required subjunctive."
+   }
+  },
+  "source": "test"
+ }
+]
