@@ -1,0 +1,376 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation (3x - 5)/2 = x + 4?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "13",
+    "accepted_answers": ["13"],
+    "explanation": {
+      "solution": "Multiply both sides by 2: 3x - 5 = 2x + 8. Subtract 2x from both sides: x - 5 = 8. Add 5: x = 13. Check: (3·13 - 5)/2 = 34/2 = 17, and 13 + 4 = 17."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation 6 - 4(x - 2) = 2x + 10?",
+    "answer_type": "mc",
+    "choices": ["3/2", "-2/3", "2/3", "7/3"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Distribute: 6 - 4x + 8 = 2x + 10, so 14 - 4x = 2x + 10. Subtract 2x: 14 - 6x = 10. Subtract 14: -6x = -4, so x = -4/-6 = 2/3.",
+      "wrong": {
+        "A": "Reverses the final division, computing -6/-4 = 3/2 instead of 2/3.",
+        "B": "Makes a sign error when moving terms, ending with -4x = -6 or similar and getting a negative result.",
+        "D": "Adds 6x and 2x incorrectly to 14x, then solves 14x = 14 or 6x = 14, producing 7/3."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A fitness studio charges a $35 monthly membership fee plus $12 for each drop-in class a member attends. One member paid a total of $95 this month. How many drop-in classes did the member attend?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "5",
+    "accepted_answers": ["5"],
+    "explanation": {
+      "solution": "Let c be the number of classes. Then 35 + 12c = 95. Subtract 35: 12c = 60. Divide by 12: c = 5. Check: 35 + 12(5) = 35 + 60 = 95."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "How many solutions does the equation 2(x + 3) - 3(x - 1) = 11 - x have?",
+    "answer_type": "mc",
+    "choices": ["x = 2", "There is no solution", "Infinitely many solutions", "x = 0"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Simplify the left side: 2x + 6 - 3x + 3 = -x + 9. The equation becomes -x + 9 = 11 - x. Add x to both sides: 9 = 11, which is false for every value of x, so the equation has no solution.",
+      "wrong": {
+        "A": "Comes from a distribution or sign error that produces a solvable-looking equation.",
+        "C": "Choosing infinitely many solutions would require the x terms to cancel AND the constants to be equal; here 9 ≠ 11.",
+        "D": "Arises from incorrectly combining terms, for example treating the constant terms as cancelling and solving -x = 0."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation -(3x - 8)/5 = x - 6?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "19/4",
+    "accepted_answers": ["19/4", "4.75"],
+    "explanation": {
+      "solution": "Multiply both sides by 5: -(3x - 8) = 5x - 30, so -3x + 8 = 5x - 30. Add 3x: 8 = 8x - 30. Add 30: 38 = 8x, so x = 38/8 = 19/4 = 4.75. Check: -(3·19/4 - 8)/5 = -(57/4 - 32/4)/5 = -(25/4)/5 = -5/4, and 19/4 - 6 = -5/4."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If f(x) = 7x - 4, what is the value of f(-3)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-25",
+    "accepted_answers": ["-25"],
+    "explanation": {
+      "solution": "Substitute -3 for x: f(-3) = 7(-3) - 4 = -21 - 4 = -25."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The values of a linear function f are shown in the table.",
+      "columns": ["x", "f(x)"],
+      "rows": [["2", "7"], ["5", "13"], ["8", "19"]]
+    },
+    "stem": "What is the value of f(11)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "25",
+    "accepted_answers": ["25"],
+    "explanation": {
+      "solution": "The slope is (13 - 7)/(5 - 2) = 6/3 = 2. Using (2, 7): f(x) = 2x + 3, since 7 = 2(2) + 3. Check the table: f(8) = 2(8) + 3 = 19. So f(11) = 2(11) + 3 = 25."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A bicycle rental shop charges a one-time membership fee of $20 plus $8 for each hour a member rents a bike. The total cost, in dollars, for h hours of bike use is modeled by c(h) = 20 + 8h. What does the number 20 represent in this context?",
+    "answer_type": "mc",
+    "choices": ["The total cost, in dollars, of renting a bike for 20 hours", "The cost, in dollars, of renting a bike for one hour", "The one-time membership fee, in dollars", "The number of hours of bike use"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "In the linear model c(h) = 20 + 8h, the constant term is the y-intercept, which is the cost when h = 0 hours. That corresponds to the one-time membership fee of $20 charged before any hours are rented.",
+      "wrong": {
+        "A": "Substitutes h = 20 into the model rather than reading the constant term; it confuses the input with the intercept.",
+        "B": "8 is the per-hour rate (the slope), not the constant term 20.",
+        "D": "h is the number of hours; 20 is a dollar amount, not a count of hours."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A line passes through the points (-2, 5) and (4, -7) in the xy-plane. What is the x-coordinate of the x-intercept of the line?",
+    "answer_type": "mc",
+    "choices": ["-0.5", "1", "-2", "0.5"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Slope = (-7 - 5)/(4 - (-2)) = -12/6 = -2. Using (-2, 5): y - 5 = -2(x + 2), so y = -2x + 1. The x-intercept occurs where y = 0: 0 = -2x + 1, so x = 1/2 = 0.5.",
+      "wrong": {
+        "A": "Solves 0 = -2x + 1 as -2x = -1, flipping the sign of the constant incorrectly.",
+        "B": "Reports the y-intercept (y = 1 when x = 0) instead of the x-intercept.",
+        "C": "Reports the slope -2 rather than solving for the x-intercept."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A linear function f satisfies f(3) = 11 and f(-1) = -5. What is the value of f(2)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "7",
+    "accepted_answers": ["7"],
+    "explanation": {
+      "solution": "Slope = (11 - (-5))/(3 - (-1)) = 16/4 = 4. Then f(x) = 4x + b; using f(3) = 11: 11 = 12 + b, so b = -1. Thus f(2) = 4(2) - 1 = 7. Check: f(-1) = -4 - 1 = -5, which matches."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x + y = 11 and 2x + y = 17, what is the value of y in the solution to the system?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "5",
+    "accepted_answers": ["5"],
+    "explanation": {
+      "solution": "Subtract the first equation from the second: x = 6. Substitute into x + y = 11: 6 + y = 11, so y = 5. Check: 2(6) + 5 = 17."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A juice bar sold 60 drinks in one afternoon. Each small drink costs $5 and each large drink costs $8. The total sales for the afternoon were $390. How many large drinks were sold?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "30",
+    "accepted_answers": ["30"],
+    "explanation": {
+      "solution": "Let l be the number of large drinks and s the number of small drinks. Then l + s = 60 and 8l + 5s = 390. From the first equation s = 60 - l. Substitute: 8l + 5(60 - l) = 390, so 8l + 300 - 5l = 390, 3l = 90, and l = 30. Check: 30 large and 30 small drinks give 30(8) + 30(5) = 240 + 150 = 390."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which ordered pair (x, y) is the solution to the system of equations x + y = 9 and 2x - y = 3?",
+    "answer_type": "mc",
+    "choices": ["(4, 5)", "(5, 4)", "(3, 6)", "(6, 3)"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add the two equations: 3x = 12, so x = 4. Substitute into x + y = 9: 4 + y = 9, so y = 5. The solution is (4, 5). Check: 2(4) - 5 = 3.",
+      "wrong": {
+        "B": "Satisfies the first equation but not the second: 2(5) - 4 = 6, not 3.",
+        "C": "Satisfies the first equation but not the second: 2(3) - 6 = 0, not 3.",
+        "D": "Satisfies the first equation but not the second: 2(6) - 3 = 9, not 3."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The solution to the system of equations x + y = 9 and 3x - y = 7 is (x, y). What is the value of 4x + 3y?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "31",
+    "accepted_answers": ["31"],
+    "explanation": {
+      "solution": "Add the equations: 4x = 16, so x = 4. Substitute into x + y = 9: y = 5. Then 4x + 3y = 4(4) + 3(5) = 16 + 15 = 31. Check: 3(4) - 5 = 7, matching the second equation."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "At a theme park, one family buys 4 adult passes and 3 child passes for a total of $50. Another family buys 2 adult passes and 1 child pass for a total of $22. If an adult pass costs a dollars and a child pass costs c dollars, what is the value of a?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "8",
+    "accepted_answers": ["8", "8 dollars"],
+    "explanation": {
+      "solution": "The system is 4a + 3c = 50 and 2a + c = 22. From the second equation c = 22 - 2a. Substitute: 4a + 3(22 - 2a) = 50, so 4a + 66 - 6a = 50, -2a = -16, and a = 8. Check: c = 22 - 16 = 6, and 4(8) + 3(6) = 32 + 18 = 50."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following represents all solutions to the inequality 4x + 7 <= 23?",
+    "answer_type": "mc",
+    "choices": ["x <= 4", "x >= 4", "x <= 16", "x >= 16"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 7 from both sides: 4x <= 16. Divide by 4 (a positive number, so the inequality direction stays the same): x <= 4.",
+      "wrong": {
+        "B": "Reverses the inequality direction even though dividing by a positive number does not require it.",
+        "C": "Stops after subtracting 7, treating 4x <= 16 as x <= 16 without dividing by 4.",
+        "D": "Both fails to divide by 4 and reverses the inequality direction."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following represents all solutions to the inequality -2x + 10 < 4?",
+    "answer_type": "mc",
+    "choices": ["x < 3", "x > -3", "x > 3", "x < -3"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 10 from both sides: -2x < -6. Divide by -2 and reverse the inequality direction: x > 3. Check: x = 4 gives -8 + 10 = 2 < 4, and x = 2 gives -4 + 10 = 6, which is not less than 4.",
+      "wrong": {
+        "A": "Divides by -2 but forgets to reverse the inequality direction.",
+        "B": "Divides -6 by -2 to get 3 but drops the negative sign, and reverses incorrectly.",
+        "D": "Both keeps the wrong direction after dividing by a negative number and mishandles the sign of the result."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "To earn a community service certificate, a volunteer must log at least 120 hours. Jordan has already logged 45 hours and plans to volunteer the same number of hours each week for the next 15 weeks. Which inequality represents the number of hours h Jordan must volunteer each week to earn the certificate?",
+    "answer_type": "mc",
+    "choices": ["45 + 15h > 120", "45h + 15 >= 120", "45 + 15h >= 120", "45 + h >= 120"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Jordan's total will be the 45 hours already logged plus 15h new hours. Earning the certificate requires at least 120 hours, so the model is 45 + 15h >= 120.",
+      "wrong": {
+        "A": "Uses strict >, but 'at least 120 hours' means 120 hours itself qualifies, so the inequality must be >=.",
+        "B": "Multiplies the already-logged 45 hours by h instead of adding the 45 hours once.",
+        "D": "Omits the multiplication by 15 weeks, modeling only one week of volunteering."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which ordered pair (x, y) is a solution to the system of inequalities y < 2x - 1 and y > -x + 5?",
+    "answer_type": "mc",
+    "choices": ["(4, 9)", "(0, 6)", "(-2, 3)", "(3, 3)"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Test (3, 3): 2(3) - 1 = 5, and 3 < 5 is true; -3 + 5 = 2, and 3 > 2 is true. So (3, 3) satisfies both inequalities.",
+      "wrong": {
+        "A": "Fails the first inequality: 2(4) - 1 = 7, and 9 is not less than 7.",
+        "B": "Fails the first inequality: 2(0) - 1 = -1, and 6 is not less than -1.",
+        "C": "Fails the first inequality: 2(-2) - 1 = -5, and 3 is not less than -5."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to the inequality 2(x - 3) >= 5x + 1?",
+    "answer_type": "mc",
+    "choices": ["x >= -7/3", "x <= -7/3", "x <= 7/3", "x >= 7/3"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Distribute: 2x - 6 >= 5x + 1. Subtract 5x: -3x - 6 >= 1. Add 6: -3x >= 7. Divide by -3 and reverse the inequality: x <= -7/3. Check: x = -3 gives -3 <= -7/3 and the original inequality 2(-6) >= -14, i.e. -12 >= -14, which is true.",
+      "wrong": {
+        "A": "Divides by -3 but forgets to reverse the inequality direction.",
+        "C": "Makes a sign error moving terms, arriving at a positive bound of 7/3.",
+        "D": "Both loses the negative sign on the bound and keeps the wrong inequality direction."
+      }
+    }
+  }
+]
