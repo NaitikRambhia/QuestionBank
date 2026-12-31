@@ -1,0 +1,575 @@
+[
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In right triangle PQR, the right angle is at R, and the legs PR and QR measure 20 and 21. What is the length of hypotenuse PQ?",
+    "answer_type": "mc",
+    "choices": [
+      "29",
+      "41",
+      "39",
+      "841"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The legs are 20 and 21, so by the Pythagorean theorem the hypotenuse is sqrt(20^2 + 21^2) = sqrt(400 + 441) = sqrt(841) = 29.",
+      "wrong": {
+        "B": "41 comes from adding the leg lengths (20 + 21), which is not how the Pythagorean theorem works.",
+        "C": "39 results from a subtraction or misapplied computation; 20^2 + 21^2 = 841, whose square root is 29.",
+        "D": "841 is the sum of the squares of the legs; the hypotenuse is the square root of that sum, 29."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a right triangle, the side opposite angle theta has length 8 and the side adjacent to theta has length 15. What is the value of cos(theta)?",
+    "answer_type": "mc",
+    "choices": [
+      "8/17",
+      "15/17",
+      "8/15",
+      "17/15"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The legs 8 and 15 form a 8-15-17 right triangle, so the hypotenuse is 17. Cosine is adjacent over hypotenuse, so cos(theta) = 15/17.",
+      "wrong": {
+        "A": "8/17 is sin(theta), which uses the opposite side instead of the adjacent side.",
+        "C": "8/15 is tan(theta), which divides the two legs instead of using the hypotenuse.",
+        "D": "17/15 inverts the ratio; cosine is always a ratio of a leg to the hypotenuse and cannot exceed 1 for an acute angle."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A 10-foot ladder leans against a vertical wall, making a 60\u00b0 angle with the ground. How high up the wall does the top of the ladder reach?",
+    "answer_type": "mc",
+    "choices": [
+      "5",
+      "10",
+      "5*sqrt(3)",
+      "5*sqrt(2)"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The ladder is the hypotenuse of a right triangle, and the height reached is the side opposite the 60\u00b0 angle. Height = 10 * sin(60\u00b0) = 10 * (sqrt(3)/2) = 5*sqrt(3) feet.",
+      "wrong": {
+        "A": "5 is 10 * cos(60\u00b0) = 10 * 1/2, which gives the horizontal distance from the wall, not the height.",
+        "B": "10 is the full length of the ladder, which is the hypotenuse, not the vertical side.",
+        "D": "5*sqrt(2) would result from using a 45\u00b0 angle; sin(60\u00b0) = sqrt(3)/2, not sqrt(2)/2."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A vertical flagpole 16 feet tall casts a shadow 12 feet long. The angle of elevation from the tip of the shadow to the top of the pole is theta. What is cos(theta)?",
+    "answer_type": "mc",
+    "choices": [
+      "4/5",
+      "4/3",
+      "5/3",
+      "3/5"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The pole (16 feet) is opposite theta, the shadow (12 feet) is adjacent to theta, and the line of sight is the hypotenuse. Since 12-16-20 is a scaled 3-4-5 triangle, the hypotenuse is 20. cos(theta) = adjacent/hypotenuse = 12/20 = 3/5.",
+      "wrong": {
+        "A": "4/5 is sin(theta) = opposite/hypotenuse = 16/20; it uses the pole height instead of the shadow.",
+        "B": "4/3 is tan(theta) = 16/12, which does not use the hypotenuse.",
+        "C": "5/3 inverts and scrambles the ratio; cosine must be a leg divided by the hypotenuse."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In right triangle ABC, the right angle is at C, and AC = 6 and BC = 8. The altitude from C to hypotenuse AB meets AB at point D. What is the length of AD, the segment of the hypotenuse adjacent to A?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "3.6",
+    "accepted_answers": [
+      "18/5",
+      "3.60",
+      "3.60"
+    ],
+    "explanation": {
+      "solution": "The hypotenuse AB = sqrt(6^2 + 8^2) = 10. By the geometric mean (altitude-on-hypotenuse) relationship, each leg is the geometric mean of the hypotenuse and the adjacent segment: AC^2 = AB * AD, so 36 = 10 * AD and AD = 3.6. Equivalently, the altitude CD = AC*BC/AB = 24/5 = 4.8, and AD = sqrt(AC^2 - CD^2) = sqrt(36 - 23.04) = 3.6."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A scatterplot relating x and y has a line of best fit given by y = -2.5x + 60. Which statement best describes the slope of this line?",
+    "answer_type": "mc",
+    "choices": [
+      "For every 1-unit increase in x, the predicted y increases by 2.5.",
+      "When x = 0, the predicted y is -2.5.",
+      "For every 1-unit increase in x, the predicted y decreases by 2.5.",
+      "For every 2.5-unit increase in x, the predicted y decreases by 1."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The slope of y = mx + b is m = -2.5, so each 1-unit increase in x changes the predicted y by -2.5, i.e. a decrease of 2.5.",
+      "wrong": {
+        "A": "This ignores the negative sign; the slope is negative, so y decreases, not increases.",
+        "B": "-2.5 is the slope, not the y-intercept; the y-intercept is 60 (the value of y when x = 0).",
+        "D": "This reverses the ratio; the slope of -2.5 means y changes by -2.5 per 1-unit change in x, equivalently -1 per 0.4 units of x, not -1 per 2.5 units."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows values of x along with the actual and predicted values of y for four data points. The residual for a point is defined as actual y minus predicted y.",
+      "columns": [
+        "x",
+        "actual y",
+        "predicted y"
+      ],
+      "rows": [
+        [
+          "1",
+          "14",
+          "11"
+        ],
+        [
+          "2",
+          "18",
+          "17"
+        ],
+        [
+          "3",
+          "9",
+          "12"
+        ],
+        [
+          "4",
+          "21",
+          "19"
+        ]
+      ]
+    },
+    "stem": "For which value of x is the residual greatest?",
+    "answer_type": "mc",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Compute each residual: x = 1 gives 14 - 11 = 3; x = 2 gives 18 - 17 = 1; x = 3 gives 9 - 12 = -3; x = 4 gives 21 - 19 = 2. The greatest residual is 3, at x = 1.",
+      "wrong": {
+        "B": "x = 2 has residual 1, which is positive but smaller than the residual of 3 at x = 1.",
+        "C": "x = 3 has residual -3; it lies below the line, so its residual is the smallest, not the greatest.",
+        "D": "x = 4 has residual 2, which is less than 3."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The line of best fit for a scatterplot passes through the points (2, 11) and (8, 23). What is the slope of the line of best fit?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "2",
+    "accepted_answers": [
+      "2.0"
+    ],
+    "explanation": {
+      "solution": "Slope = change in y / change in x = (23 - 11) / (8 - 2) = 12 / 6 = 2."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows values of x and y for five data points.",
+      "columns": [
+        "x",
+        "y"
+      ],
+      "rows": [
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "5"
+        ],
+        [
+          "3",
+          "10"
+        ],
+        [
+          "4",
+          "17"
+        ],
+        [
+          "5",
+          "26"
+        ]
+      ]
+    },
+    "stem": "Which type of model best describes the relationship between x and y in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Quadratic",
+      "Linear",
+      "Exponential",
+      "Inverse variation"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "First differences of y are 3, 5, 7, 9 - not constant, so the relationship is not linear. Second differences are 2, 2, 2 - constant - which indicates a quadratic model. The differences themselves do not multiply by a constant factor, so it is not exponential.",
+      "wrong": {
+        "B": "A linear model requires constant first differences; here the first differences are 3, 5, 7, 9, which increase.",
+        "C": "An exponential model would have y values that multiply by a constant factor each step; 2 to 5 to 10 to 17 to 26 does not do that.",
+        "D": "Inverse variation would have y decreasing as x increases; here y increases with x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A scatterplot contains the points (1, 8), (2, 6), (3, 4), (4, 2), and (5, 0), and the slope of the line of best fit is negative. A sixth point will be added to the scatterplot. Which point would most likely make the slope of the new line of best fit positive?",
+    "answer_type": "mc",
+    "choices": [
+      "(8, 40)",
+      "(8, -40)",
+      "(7, 3)",
+      "(9, -5)"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The existing points lie close to the line y = -2x + 10. Point (8, 40) lies far above that line at a large x-value, so it contributes a strongly positive cross-product term to the slope calculation and can flip the slope's sign. Checking each candidate by recomputing the slope of the line of best fit confirms that only (8, 40) produces a positive slope; the other points are near or below the existing trend and keep the slope negative.",
+      "wrong": {
+        "B": "(8, -40) lies far below the trend line at a large x-value, which makes the slope even more negative, not positive.",
+        "C": "(7, 3) is only moderately above the trend line and near the center of the x-range; it does not provide enough leverage to reverse the slope.",
+        "D": "(9, -5) lies below the trend line, which pulls the slope more negative."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A triangle has a base of 12 inches and a height of 7.5 inches. What is the area of the triangle, in square inches?",
+    "answer_type": "mc",
+    "choices": [
+      "90",
+      "45",
+      "84",
+      "36"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Area of a triangle = (1/2) * base * height = (1/2) * 12 * 7.5 = 6 * 7.5 = 45 square inches.",
+      "wrong": {
+        "A": "90 is base times height without the factor of 1/2; that formula gives the area of a parallelogram, not a triangle.",
+        "C": "84 comes from multiplying 12 by 7 (an arithmetic slip on the height), and it still omits the factor of 1/2.",
+        "D": "36 is far too small; even 12 * 7.5 / 2 = 45."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right circular cylinder has a base radius of 3 meters and a height of 10 meters. What is the volume of the cylinder?",
+    "answer_type": "mc",
+    "choices": [
+      "90*pi",
+      "30*pi",
+      "120*pi",
+      "270*pi"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Volume of a cylinder = pi * r^2 * h = pi * 3^2 * 10 = pi * 9 * 10 = 90*pi cubic meters.",
+      "wrong": {
+        "B": "30*pi uses r instead of r^2 in the base area (pi * 3 * 10), forgetting to square the radius.",
+        "C": "120*pi may come from using a diameter of 6 as the radius or another radius error; with r = 3 the volume is 90*pi.",
+        "D": "270*pi results from cubing or otherwise misapplying the radius; the formula uses r^2, not r^3."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right prism has a triangular base with legs of length 9 and 12 and a prism length (height) of 20. What is the volume of the prism?",
+    "answer_type": "mc",
+    "choices": [
+      "540",
+      "1620",
+      "720",
+      "1080"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The triangular base has area (1/2) * 9 * 12 = 54. Volume of a prism = base area * length = 54 * 20 = 1080.",
+      "wrong": {
+        "A": "540 is only half the correct volume, as if the prism length were 10 instead of 20.",
+        "B": "1620 comes from using the wrong base area; the triangular base area is (1/2)(9)(12) = 54, and 54 * 20 = 1080, not 1620.",
+        "C": "720 does not match any straightforward computation with these dimensions."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A storage tank consists of a right circular cylinder of radius 6 meters and height 10 meters with a hemisphere of radius 6 meters attached to the top. What is the total volume of the tank?",
+    "answer_type": "mc",
+    "choices": [
+      "360*pi",
+      "648*pi",
+      "504*pi",
+      "216*pi"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Cylinder volume = pi * 6^2 * 10 = 360*pi. Hemisphere volume = (2/3) * pi * 6^3 = (2/3) * 216*pi = 144*pi. Total = 360*pi + 144*pi = 504*pi cubic meters.",
+      "wrong": {
+        "A": "360*pi is only the cylinder; it omits the hemispherical top.",
+        "B": "648*pi adds a full sphere (288*pi) to the cylinder instead of a hemisphere (144*pi).",
+        "D": "216*pi is just pi * 6^3; it misapplies the sphere formula and omits the cylinder entirely."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right circular cone has a base radius of 6 centimeters and a slant height of 10 centimeters. What is the volume of the cone?",
+    "answer_type": "mc",
+    "choices": [
+      "48*pi",
+      "96*pi",
+      "288*pi",
+      "160*pi"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The slant height, radius, and perpendicular height form a right triangle: h = sqrt(10^2 - 6^2) = sqrt(64) = 8. Volume = (1/3) * pi * r^2 * h = (1/3) * pi * 36 * 8 = 96*pi cubic centimeters.",
+      "wrong": {
+        "A": "48*pi halves the correct volume, likely by using h = 4 or an extra factor of 1/2.",
+        "C": "288*pi is the volume of a cylinder with the same base and height (pi * 36 * 8); it forgets the cone's factor of 1/3.",
+        "D": "160*pi does not correspond to a correct application of the cone volume formula with these dimensions."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A city transportation planner argues that the new network of protected bike lanes, rather than warmer weather or a growing regional cycling culture, caused the recent rise in bicycle commuting downtown."
+    },
+    "stem": "Which finding, if true, would most directly support the planner's argument?",
+    "answer_type": "mc",
+    "choices": [
+      "A survey found that most downtown cyclists said they enjoy riding in the new lanes.",
+      "Bicycle sales at shops near downtown rose sharply during the year the lanes opened.",
+      "In the year after the lanes opened, bicycle counts downtown rose 40 percent, while counts in a nearby city without lanes stayed flat and regional temperatures were average.",
+      "The city spent $2 million building the protected lanes."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The planner's claim is causal: the lanes, not weather or culture, caused the increase. The finding that bicycle counts rose only where lanes were built, during average temperatures, directly rules out the alternative explanations the planner named.",
+      "wrong": {
+        "A": "Enjoyment of the lanes does not show that the lanes caused more people to commute by bicycle.",
+        "B": "Rising bicycle sales do not measure commuting and could reflect other factors.",
+        "D": "The cost of the project says nothing about whether it caused ridership to increase."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A tutoring program director claims that students who regularly attend the program's weekly review sessions earn higher scores on the school's practice exams than students who do not attend."
+    },
+    "stem": "Which finding, if true, would most directly support the director's claim?",
+    "answer_type": "mc",
+    "choices": [
+      "Students who attended at least eight sessions scored, on average, 12 points higher on the practice exam than students with similar prior scores who attended fewer than three sessions.",
+      "Most students who attend the sessions say the sessions are helpful.",
+      "The program's sessions are held in the school library after classes end.",
+      "Students who attend the sessions are also more likely to participate in other school clubs."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The claim is about exam scores. A comparison of scores between attendees and non-attendees with similar prior achievement directly tests the claim while controlling for prior ability.",
+      "wrong": {
+        "B": "Students' subjective opinion that sessions are helpful does not measure exam performance.",
+        "C": "The location of the sessions is irrelevant to whether attendance affects scores.",
+        "D": "Club participation is a confounding factor at best; it does not show that attendance raised exam scores."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A historian argues that as independent local newspapers closed across the United States in the 2010s, voters in the affected counties increasingly turned to national news outlets for their information."
+    },
+    "stem": "Which finding, if true, would most directly support the historian's argument?",
+    "answer_type": "mc",
+    "choices": [
+      "Overall web traffic to national news outlets grew steadily throughout the decade.",
+      "Many voters now get some of their news from social media platforms.",
+      "In counties where two or more local papers closed, subscriptions to national outlets rose sharply within a year, while counties with surviving papers saw little change.",
+      "Local newspapers in the affected counties had been losing readers for years before they closed."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The historian claims a specific causal link: newspaper closures led voters to national outlets. The finding ties the rise in national subscriptions specifically to counties experiencing closures, while comparable counties without closures saw little change, which directly supports the claimed connection.",
+      "wrong": {
+        "A": "National traffic growth everywhere does not connect the increase to local newspaper closures; it could reflect a nationwide trend unrelated to the historian's claim.",
+        "B": "Social media is a different source and may even compete with national outlets; it does not support the claimed shift to national outlets.",
+        "D": "Declining readership before closure is consistent with the closures but says nothing about voters turning to national outlets afterward."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "An app developer claims that her reading app causes users to read more books each year. She notes that the app's users report reading more books now than they did before downloading it."
+    },
+    "stem": "Which finding, if true, would most weaken the developer's claim?",
+    "answer_type": "mc",
+    "choices": [
+      "The app offers discounted prices on ebooks purchased through its store.",
+      "The app has been downloaded more than one million times.",
+      "Users rate the app's interface highly in online reviews.",
+      "About 80 percent of the app's users were already reading more than twenty books per year before they downloaded it."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The developer's evidence is correlational: users read more after downloading. If most users were already avid readers before downloading, their high reading volume likely reflects pre-existing habits rather than the app, which undermines the causal claim.",
+      "wrong": {
+        "A": "Discounts might even support the idea that the app affects reading behavior; they do not weaken it.",
+        "B": "Download numbers say nothing about whether the app causes increased reading.",
+        "C": "High ratings measure satisfaction with the interface, not whether the app increases reading."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A workplace researcher claims that scheduled walking breaks during the workday improve employees' afternoon productivity. A critic counters that the apparent benefit may simply reflect the fact that conscientious employees - who would be productive anyway - are the ones most likely to take breaks."
+    },
+    "stem": "Which finding, if true, would most strengthen the researcher's claim against the critic's objection?",
+    "answer_type": "mc",
+    "choices": [
+      "Employees who take scheduled breaks tend to receive higher performance ratings from their managers.",
+      "In a randomized trial, employees assigned to take two ten-minute walks had higher afternoon output than employees assigned no breaks, with both groups matched on experience and role.",
+      "Scheduled breaks are common in countries with highly productive workforces.",
+      "Employees who prefer taking breaks are more likely to work in creative departments."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The critic's objection is a selection-bias concern: productive people may simply choose breaks. A randomized trial eliminates that concern by assigning breaks rather than letting employees self-select, so a productivity difference between groups can be attributed to the breaks themselves.",
+      "wrong": {
+        "A": "Performance ratings are correlational and could reflect the same conscientiousness the critic describes; they do not rule out the confound.",
+        "C": "A cross-country pattern cannot isolate the effect of breaks from countless other differences between countries.",
+        "D": "This actually reinforces the selection-bias concern by suggesting break-takers differ systematically from others."
+      }
+    }
+  }
+]

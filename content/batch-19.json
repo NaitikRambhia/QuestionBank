@@ -1,0 +1,562 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Long before modern pumps, the farmers of Persia's highlands relied on qanats, gently sloping underground channels that carried water from mountain aquifers to dry valleys. Builders dug vertical shafts every few hundred metres to excavate the channel and provide ventilation, then left the tunnels to move water by gravity alone. The system required no fuel and almost no maintenance; many qanats, excavated more than a thousand years ago, still supply irrigation water today."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Ancient irrigation channels moved water by gravity and have lasted for centuries with little upkeep.",
+      "Vertical shafts were essential for ventilation in underground water tunnels.",
+      "Modern pumps have made qanats obsolete in most regions of the world.",
+      "Persian farmers could only grow crops in valleys located near mountains."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage's main point is that qanats used gravity to move water without fuel or maintenance, and many still work after a thousand years. The vertical shafts are only a supporting detail, and the text never says qanats are obsolete or that mountains were required.",
+      "wrong": {
+        "B": "This states only a detail about how qanats were built, not the passage's central claim about their efficiency and longevity.",
+        "C": "The text says qanats still supply water today, which contradicts this claim.",
+        "D": "The passage mentions valleys and mountains only in describing where qanats operate; it never claims farming was impossible elsewhere."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For decades, builders in earthquake-prone regions avoided bamboo, dismissing it as a humble material fit only for fences and scaffolding. Yet bamboo's fibrous structure makes it remarkably elastic: during shaking, its stems bend rather than snap. Engineers in Colombia and Indonesia have now built multi-storey structures with laminated bamboo frames that have withstood major earthquakes with little damage. Researchers caution, however, that bamboo performs best when properly treated against pests and moisture, so the material's promise depends as much on craftsmanship as on its inherent strength."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Bamboo's elasticity makes it stronger than steel for use in earthquake zones.",
+      "Engineers in Colombia have eliminated earthquake damage in bamboo buildings.",
+      "Bamboo is gaining acceptance as a construction material, though its performance depends on proper treatment.",
+      "Traditional builders correctly rejected bamboo as unsuitable for multi-storey construction."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage balances bamboo's rising acceptance (engineered buildings that survive earthquakes) with the caveat that treatment and craftsmanship matter. The central idea is this qualified reevaluation of bamboo as a building material.",
+      "wrong": {
+        "A": "The text says bamboo bends rather than snaps; it never claims bamboo is stronger than steel.",
+        "B": "The passage says structures sustained 'little damage', not no damage, and reports only two countries' projects.",
+        "D": "The passage presents bamboo as increasingly accepted, which contradicts the claim that rejection was correct."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Archaeologists have discovered pots of honey in Egyptian tombs that are still edible after more than three thousand years. The explanation lies in chemistry rather than preservation techniques. Honey is naturally low in water, which makes it hostile to the microbes that spoil food, and its mild acidity and hydrogen peroxide content discourage bacterial growth. Bees also dehydrate the nectar and add enzymes that further stabilise the mixture. As long as the container stays sealed, honey essentially preserves itself."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Egyptian tombs preserved honey effectively because they were airtight.",
+      "Archaeologists have finally determined how ancient Egyptians produced honey.",
+      "Modern beekeepers have extended honey's shelf life through refrigeration.",
+      "Honey's chemistry allows it to remain edible for millennia."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explains why honey endures: low water content, acidity, hydrogen peroxide, and enzymes all inhibit spoilage. The central idea is that honey's own chemistry, not external preservation, keeps it edible for thousands of years.",
+      "wrong": {
+        "A": "The passage attributes preservation to honey's chemistry; sealed containers are mentioned only as a condition, not the cause of longevity.",
+        "B": "The text never discusses how the honey was produced, only why it survived.",
+        "C": "Refrigeration is never mentioned; the passage says honey preserves itself."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Textbooks once treated the centuries after Rome's fall as a 'Dark Age' marked by lost knowledge and isolation. Some historians now argue the label is misleading. Monasteries copied and preserved Greek and Roman texts; Mediterranean trade continued, if diminished; and regions beyond the empire's old borders, including Ireland, Scandinavia, and the Slavic lands, produced works of art and learning that the old framework ignores. The term persists, these scholars say, partly because 'Dark Age' conveniently captures the era's violence and lost certainty, even if it flattens a more complicated picture."
+    },
+    "stem": "Which choice best states the central idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Monastic scribes managed to preserve nearly all classical texts intact through the period.",
+      "The label 'Dark Age' oversimplifies a period that recent scholarship sees as complex and productive in places.",
+      "Trade across the Mediterranean ceased entirely in the centuries after Rome's fall.",
+      "The term 'Dark Age' has been abandoned by all historians in recent decades."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage's central claim is that 'Dark Age' is a misleading label: it acknowledges the era's violence but argues it ignores preserved texts, continued trade, and artistic production outside the old empire. Choice B captures this qualified critique.",
+      "wrong": {
+        "A": "The text says monasteries preserved texts, but 'nearly all' overstates the claim and misses the passage's actual argument.",
+        "C": "The passage states trade 'continued, if diminished', which directly contradicts this.",
+        "D": "The passage says the term 'persists', not that it has been abandoned."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Community centres in the American Midwest have started pairing retired engineers and teachers with middle-school chess clubs. The programme, now in its fourth year, has produced surprising results: students report improved concentration and patience, while many elders say the club gives their weeks a renewed sense of purpose. Organisers emphasise that the project's real prize is not chess ability but the weekly hour of intergenerational conversation it guarantees."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Chess instruction measurably improves students' academic grades.",
+      "Elderly participants are paid to coach the middle-school chess clubs.",
+      "The chess programme benefits both students and elders through structured interaction.",
+      "Middle-school chess clubs are growing because chess has become fashionable."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage describes benefits on both sides: students gain concentration and patience, elders gain purpose, and organisers value the conversation. The main idea is the mutual benefit of the intergenerational programme.",
+      "wrong": {
+        "A": "The passage mentions concentration and patience, not grades, and frames these as reported benefits rather than academic outcomes.",
+        "B": "Payment is never mentioned; elders participate as volunteers in a community programme.",
+        "D": "The passage attributes the programme's value to intergenerational interaction, not to a chess fad."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Each of the applicants for the museum internship _______ completed the required portfolio."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "have",
+      "has",
+      "had",
+      "are having"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'Each', a singular indefinite pronoun; the phrase 'of the applicants' does not change the number of the subject. 'Each' takes a singular verb, and the present perfect 'has completed' fits the context.",
+      "wrong": {
+        "A": "'Have' is plural and agrees with 'applicants', but the true subject is the singular 'Each'.",
+        "C": "'Had' is singular in form but past perfect, which is not supported by the sentence's timeframe; the intended meaning is a present state.",
+        "D": "'Are having' is plural and progressive; it fails agreement with 'Each' and is awkward with 'completed'."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "By the time the repair crew _______ the bridge, the detour had already rerouted thousands of commuters onto smaller side streets."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "arrives",
+      "will arrive",
+      "has arrived",
+      "arrived"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The 'by the time' clause refers to a completed past event, and the main clause uses the past perfect 'had already rerouted', signalling that the repair happened earlier in the past. The simple past 'arrived' is required.",
+      "wrong": {
+        "A": "'Arrives' is present tense, which clashes with the past perfect 'had rerouted' describing a finished past sequence.",
+        "B": "'Will arrive' is future tense and makes no sense in a sentence describing a completed past detour.",
+        "C": "'Has arrived' is present perfect, which describes a past action with present relevance; the sentence needs a simple past anchor."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The volunteers spent the morning clearing brush from the hiking trail, _______ the overgrown hedges along the fence line, and hauling debris to the collection site."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "trimming",
+      "to trim",
+      "trim",
+      "trimmed"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence uses parallel gerund phrases in a series: 'clearing brush', 'trimming the overgrown hedges', and 'hauling debris'. Each item must be an -ing form to match.",
+      "wrong": {
+        "B": "'To trim' breaks the parallel series of gerunds ('clearing', 'hauling').",
+        "C": "'Trim' is a bare verb form and does not match the -ing structures on either side.",
+        "D": "'Trimmed' is a past participle/past tense and fails to parallel 'clearing' and 'hauling'."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After months of public hearings, the city council is now considering _______ the downtown parking garage into a community centre."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "to convert",
+      "convert",
+      "converting",
+      "converted"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The verb 'consider' takes a gerund (the -ing form) as its object: 'is considering converting'. The infinitive 'to convert', bare 'convert', and participle 'converted' are all ungrammatical here.",
+      "wrong": {
+        "A": "'Consider to convert' is a common error; 'consider' requires a gerund, not an infinitive.",
+        "B": "A bare infinitive cannot serve as the object of 'considering'.",
+        "D": "'Converted' is a participle or past form and cannot function as the object of 'considering'."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Little did the committee members anticipate _______ such strong opposition to the proposal at the public hearing."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "would they face",
+      "they would face",
+      "they had faced",
+      "had they faced"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Little did the committee members anticipate' already contains the required inversion in the main clause. The clause after 'anticipate' is an ordinary noun clause and takes normal subject-verb order in the conditional: 'they would face'.",
+      "wrong": {
+        "A": "'Would they face' wrongly applies inversion a second time inside the noun clause; inversion belongs only to the 'Little did' opening.",
+        "C": "'They had faced' uses past perfect, which does not fit the conditional meaning 'would face' that 'little did' sets up.",
+        "D": "'Had they faced' is inverted past perfect and both misuses inversion and the wrong tense for the anticipated future event."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Engineers testing a new road-surface material found that it stayed much cooler than asphalt on hot afternoons but cracked sooner under heavy trucks. Because of the cracking, the city has restricted its use to footpaths and bicycle lanes, where vehicles rarely travel."
+    },
+    "stem": "Which statement is best supported by the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "The new material will eventually replace asphalt on all major roads.",
+      "The cracking was caused by the material's exposure to summer heat.",
+      "The engineers have abandoned the material after the truck tests.",
+      "The city judged the material's benefits to outweigh its drawbacks where heavy vehicles are absent."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The city kept the material but limited it to paths without heavy vehicles, implying it accepted the cooling benefits while avoiding the cracking weakness. Only D captures that trade-off.",
+      "wrong": {
+        "A": "The passage says the material is restricted to footpaths and bike lanes, the opposite of replacing asphalt on major roads.",
+        "B": "The material stayed cooler than asphalt, so heat is not the implied cause; the cracking is linked to heavy trucks.",
+        "C": "The city still uses the material on paths, so the engineers' work was not abandoned."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Psychologists gave participants either a paper map or a GPS device to navigate an unfamiliar neighbourhood. Map users took longer but later described the area in richer detail and could point out landmarks without the map. GPS users arrived faster but could name fewer of the streets they had travelled."
+    },
+    "stem": "Which conclusion is best supported by the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "GPS users formed stronger memories of the neighbourhood than map users did.",
+      "Navigating with a map may produce a richer mental map of a place than following GPS directions.",
+      "Map users arrived at their destinations more quickly than GPS users did.",
+      "Neither navigation method helped participants learn any of the streets."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Map users took longer but could describe the area in richer detail and identify landmarks; GPS users were faster but knew fewer streets. The supported inference is that map use builds a richer spatial understanding.",
+      "wrong": {
+        "A": "The passage says GPS users could name fewer streets, which contradicts stronger memories.",
+        "C": "GPS users arrived faster, not map users.",
+        "D": "Map users clearly learned the area — they could describe it and point out landmarks without the map."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A neighbourhood bakery now takes all orders online and bakes each morning. As its popularity grew, the owner noticed that orders placed after Wednesday had to be pushed to the following week, so she began requiring customers to order by Wednesday evening."
+    },
+    "stem": "Which statement is best supported by the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "Demand for the bakery's products has grown enough to require earlier ordering deadlines.",
+      "The bakery cannot fill late orders because its ovens are unreliable.",
+      "Most customers prefer to place their orders earlier in the week.",
+      "The bakery plans to hire additional bakers to meet demand."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The deadline moved earlier because growing popularity pushed late-week orders into the next week, indicating demand exceeded what could be accommodated. Only A draws that inference.",
+      "wrong": {
+        "B": "Nothing in the passage mentions broken or unreliable ovens; orders were 'pushed', not cancelled for equipment reasons.",
+        "C": "The passage says the owner required earlier deadlines; it does not report customer preference.",
+        "D": "Hiring plans are never mentioned."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Critics once dismissed director Alma Reyes's films as self-indulgent because of their slow pacing. In recent years, however, scholars have noted that her long takes mirror the unhurried tempo of the rural communities she depicts, and audiences who expected plot-driven cinema often report feeling 'slowed down' in ways they describe as restorative."
+    },
+    "stem": "The passage most strongly suggests that the critics who initially dismissed Reyes's films did so because they _______",
+    "answer_type": "mc",
+    "choices": [
+      "failed to recognise the technical skill of her camera work.",
+      "refused to watch any film without a conventional plot.",
+      "judged her pacing by the standards of faster-moving cinema.",
+      "understood her films' rural influences earlier than current scholars did."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage contrasts the critics' 'self-indulgent' label with scholars' finding that the pacing mirrors rural life and affects audiences in a 'restorative' way. This implies the critics applied the wrong pacing standard — that of faster cinema — to her deliberate style.",
+      "wrong": {
+        "A": "The passage is about pacing and audience response, not about camera technique going unrecognised.",
+        "B": "'Refused to watch' is far stronger than the evidence supports; the critics watched and judged, they did not boycott.",
+        "D": "The passage says scholars noted the rural influence 'in recent years', implying earlier critics did not, not that critics understood it sooner."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After a community pool began offering free swim lessons to children under eight, the share of local children who passed a basic water-safety test rose by 60 percent within one year."
+    },
+    "stem": "Which conclusion can reasonably be drawn from the passage?",
+    "answer_type": "mc",
+    "choices": [
+      "The pool's new lessons will soon make the facility profitable.",
+      "Every child in the community now passes the water-safety test.",
+      "Offering free lessons caused pool attendance to decline.",
+      "The lessons contributed to an improvement in children's water-safety skills."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The 60 percent rise in test passes followed the introduction of free lessons, so it is reasonable to infer the lessons helped children develop water-safety skills.",
+      "wrong": {
+        "A": "The passage says nothing about the pool's finances.",
+        "B": "A 60 percent increase in pass rates does not mean every child passes.",
+        "C": "The passage reports no attendance change, and the positive outcome makes a decline unlikely to be the intended inference."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the verdict was finally read, a _______ silence fell over the courtroom. Every spectator held still, and even the lawyers paused mid-sentence."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "faint",
+      "fleeting",
+      "palpable",
+      "restless"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Palpable' means so intense it can almost be felt. The description of everyone holding still supports a silence that is thick and heavy, which 'palpable' captures precisely.",
+      "wrong": {
+        "A": "'Faint' suggests a barely noticeable silence, contradicting the scene where everyone holds still.",
+        "B": "'Fleeting' means brief; the passage describes a sustained, charged moment, not a momentary one.",
+        "D": "'Restless' implies agitation or movement, which conflicts with 'held still'."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The intern's expense report was so _______ that it listed every purchase to the cent, including a three-dollar parking fee and a fifteen-cent folder tab."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "meticulous",
+      "cursory",
+      "hasty",
+      "perfunctory"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The report's extreme thoroughness — recording even trivial items — shows it was done with great care and attention to detail, which is exactly what 'meticulous' means.",
+      "wrong": {
+        "B": "'Cursory' means done quickly with little attention, the opposite of listing every item to the cent.",
+        "C": "'Hasty' implies rushed work, contradicted by the exhaustive detail.",
+        "D": "'Perfunctory' means done through obligation with minimal effort, again the opposite of the described care."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The witness's account was so _______ that the jury could not tell whether she had seen the argument herself or heard about it from a neighbour afterwards."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "detailed",
+      "credible",
+      "consistent",
+      "vague"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "If listeners cannot tell what the witness actually perceived, her account lacks clear, specific information — it is 'vague'.",
+      "wrong": {
+        "A": "'Detailed' would make the source of her knowledge clearer, not harder to determine.",
+        "B": "Credibility is about trustworthiness; the issue described is lack of clarity, not believability.",
+        "C": "'Consistent' means free of contradictions; the problem is imprecision, not inconsistency."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The novel's pacing is _______: scenes of intense action alternate with long, quiet stretches that give readers time to absorb what has happened."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "relentless",
+      "episodic",
+      "uniform",
+      "breakneck"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage describes a structure built from distinct episodes — bursts of action separated by quiet intervals. 'Episodic' precisely names this stop-and-start, episode-by-episode pattern.",
+      "wrong": {
+        "A": "'Relentless' suggests unbroken intensity, but the pacing deliberately alternates fast and slow sections.",
+        "C": "'Uniform' means unvarying; the passage emphasises contrast between action and quiet.",
+        "D": "'Breakneck' implies continuous high speed throughout, which contradicts the long quiet stretches."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The essayist catalogues the absurdities of modern commuting with such restrained precision that readers laugh precisely because she refuses to editorialise. Her tone is best described as _______."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "deadpan",
+      "effusive",
+      "hectoring",
+      "sentimental"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Deadpan' describes humour delivered with a deliberately flat, unemotional tone — exactly what 'restrained precision' and 'refuses to editorialise' produce. The comedy comes from understatement rather than exaggeration.",
+      "wrong": {
+        "B": "'Effusive' means overflowing with emotion or enthusiasm, the opposite of the restrained tone described.",
+        "C": "'Hectoring' means aggressively preachy; the essayist observes rather than lectures.",
+        "D": "'Sentimental' implies tender, emotional nostalgia, which conflicts with the cool, cataloguing style."
+      }
+    }
+  }
+]

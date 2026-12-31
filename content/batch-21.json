@@ -1,0 +1,434 @@
+[
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Because the library extended its closing hours the reading rooms remained busy throughout the evening."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "Because the library extended its closing hours the reading rooms remained busy throughout the evening.",
+      "Because the library extended its closing hours, the reading rooms remained busy throughout the evening.",
+      "Because the library extended its closing hours; the reading rooms remained busy throughout the evening.",
+      "Because the library extended its closing hours. The reading rooms remained busy throughout the evening."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "\"Because the library extended its closing hours\" is a dependent clause that must be separated from the independent clause by a comma.",
+      "wrong": {
+        "A": "Without punctuation the boundary between the dependent clause and the main clause is lost.",
+        "C": "A semicolon cannot join a dependent clause to an independent clause; the part before it is not a complete sentence.",
+        "D": "\"Because the library extended its closing hours.\" is a fragment because the dependent clause lacks an independent clause to complete it."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The hikers who reached the summit before noon received certificates at the trailhead."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The hikers, who reached the summit before noon, received certificates at the trailhead.",
+      "The hikers; who reached the summit before noon; received certificates at the trailhead.",
+      "The hikers who reached the summit before noon received certificates at the trailhead.",
+      "The hikers who reached the summit before noon, received certificates at the trailhead."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "\"Who reached the summit before noon\" is a restrictive clause specifying which hikers received certificates, so it takes no commas.",
+      "wrong": {
+        "A": "The commas make the clause nonrestrictive, wrongly implying that every hiker received a certificate regardless of when they reached the summit.",
+        "B": "Semicolons cannot set off a clause inside a single sentence; they separate independent clauses.",
+        "D": "The comma before \"received\" incorrectly splits the subject \"hikers\" from its verb."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The final ingredient a pinch of sea salt gave the bread its distinctive crust."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The final ingredient a pinch of sea salt gave the bread its distinctive crust.",
+      "The final ingredient a pinch of sea salt; gave the bread its distinctive crust.",
+      "The final ingredient, a pinch of sea salt gave the bread its distinctive crust.",
+      "The final ingredient, a pinch of sea salt, gave the bread its distinctive crust."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "\"A pinch of sea salt\" is a nonrestrictive appositive renaming \"the final ingredient\", so it must be enclosed in a pair of commas.",
+      "wrong": {
+        "A": "Without commas the appositive blends into the subject and the sentence is hard to parse.",
+        "B": "A semicolon cannot appear in the middle of a clause; it would split the subject from its verb.",
+        "C": "A single comma before the appositive is not enough; the boundary after \"salt\" also needs a comma before the verb."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The rehearsal ended two hours early the director wanted time to review the recorded footage."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The rehearsal ended two hours early the director wanted time to review the recorded footage.",
+      "The rehearsal ended two hours early, the director wanted time to review the recorded footage.",
+      "The rehearsal ended two hours early: the director wanted time to review the recorded footage.",
+      "The rehearsal ended two hours early; the director wanted time to review the recorded footage."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Both clauses are independent, so a semicolon correctly marks the boundary between them.",
+      "wrong": {
+        "A": "With no punctuation the two independent clauses run together as a run-on sentence.",
+        "B": "A comma alone between two independent clauses is a comma splice; it needs a semicolon, a period, or a coordinating conjunction.",
+        "C": "A colon does not join two independent clauses when the second gives a reason rather than explaining or listing what the first states; a semicolon is appropriate."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the museum had extended its ticketing hours it had not added enough staff to keep up with the longer lines."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "Although the museum had extended its ticketing hours it had not added enough staff to keep up with the longer lines.",
+      "Although the museum had extended its ticketing hours; it had not added enough staff to keep up with the longer lines.",
+      "Although the museum had extended its ticketing hours, it had not added enough staff to keep up with the longer lines.",
+      "Although the museum had extended its ticketing hours it had not added enough staff, to keep up with the longer lines."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The opening \"Although\" clause is dependent and must be followed by a comma separating it from the independent main clause.",
+      "wrong": {
+        "A": "With no punctuation the dependent clause and main clause run together.",
+        "B": "A semicolon cannot join a dependent clause to an independent clause.",
+        "D": "Placing the comma before \"to keep up\" does not fix the missing boundary after the dependent clause and wrongly splits the infinitive phrase from its object."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which expression is equivalent to (x - 3)(x + 7)?",
+    "answer_type": "mc",
+    "choices": [
+      "x² + 4x - 21",
+      "x² - 4x - 21",
+      "x² + 4x + 21",
+      "x² - 10x - 21"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expanding with FOIL: x·x = x², x·7 = 7x, -3·x = -3x, and -3·7 = -21, so the middle terms combine to 4x, giving x² + 4x - 21.",
+      "wrong": {
+        "B": "The middle coefficient has the wrong sign; 7x - 3x = 4x, not -4x.",
+        "C": "The constant term is wrong: (-3)(7) = -21, not +21.",
+        "D": "The middle coefficient is wrong: adding -3 and 7 gives 4, not -10 (which would result from -3 - 7)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x ≠ -4 and x ≠ 4, which expression is equivalent to (3x + 12)/(x² - 16)?",
+    "answer_type": "mc",
+    "choices": [
+      "3/(x + 4)",
+      "3/(x - 4)",
+      "3(x + 4)/(x - 4)",
+      "3x + 12/(x - 4)"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Factor numerator and denominator: 3x + 12 = 3(x + 4) and x² - 16 = (x - 4)(x + 4). Canceling (x + 4) leaves 3/(x - 4).",
+      "wrong": {
+        "A": "The remaining denominator factor is (x - 4), not (x + 4), after canceling the common factor.",
+        "C": "This cancels only one factor incorrectly; (x + 4) appears in both numerator and denominator and must be removed entirely.",
+        "D": "This is not equivalent: the denominator applies only to \"x + 12\" in this form, changing the meaning of the expression."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which expression is equivalent to g(x) = x² - 6x + 11?",
+    "answer_type": "mc",
+    "choices": [
+      "(x - 3)² - 2",
+      "(x + 3)² + 2",
+      "(x - 3)² + 2",
+      "(x - 6)² + 11"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Complete the square: half of -6 is -3, so (x - 3)² = x² - 6x + 9. Since the original constant is 11, add 2 to balance: g(x) = (x - 3)² + 2.",
+      "wrong": {
+        "A": "This would give x² - 6x + 7, not x² - 6x + 11; 9 - 2 = 7.",
+        "B": "The sign of the middle term is wrong: (x + 3)² produces +6x, not -6x.",
+        "D": "(x - 6)² + 11 expands to x² - 12x + 47, which is not equivalent."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x ≠ -2 and x ≠ -3, which expression is equivalent to (x² - x - 6)/(x² + 5x + 6)?",
+    "answer_type": "mc",
+    "choices": [
+      "(x + 2)/(x + 3)",
+      "(x - 3)/(x + 2)",
+      "1/(x + 3)",
+      "(x - 3)/(x + 3)"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Factor both quadratics: x² - x - 6 = (x - 3)(x + 2) and x² + 5x + 6 = (x + 2)(x + 3). Canceling (x + 2) leaves (x - 3)/(x + 3).",
+      "wrong": {
+        "A": "This keeps the wrong factor in the numerator; (x + 2) was the canceled factor, while (x - 3) remains.",
+        "B": "The numerator and denominator factors are swapped; after canceling (x + 2) the numerator factor is (x - 3) and the denominator factor is (x + 3).",
+        "C": "This would result only if (x - 3) also canceled, but it does not appear in the denominator."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x ≠ 0, which expression is equivalent to (2x³ + 6x)/(4x)?",
+    "answer_type": "mc",
+    "choices": [
+      "(x² + 3)/2",
+      "x² + 3/2",
+      "(x² + 3)/4",
+      "2x² + 6"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Factor the numerator as 2x(x² + 3). Dividing by 4x gives 2x(x² + 3)/(4x) = (x² + 3)/2.",
+      "wrong": {
+        "B": "Only the x² term was divided by 2; the constant term must also be divided, giving (x² + 3)/2, not x² + 3/2.",
+        "C": "Dividing by 4 instead of 2x/4x = 1/2 loses a factor of 2.",
+        "D": "This multiplies rather than simplifies; dividing 2x³ by 4x yields x²/2, not 2x²."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the larger solution to the equation x² - 3x - 10 = 0?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "5",
+    "accepted_answers": ["5"],
+    "explanation": {
+      "solution": "Factor: (x - 5)(x + 2) = 0, so x = 5 or x = -2. The larger solution is 5. Check: 25 - 15 - 10 = 0."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "How many distinct real solutions does the system of equations y = x² - 2x and y = x + 4 have?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "2",
+    "accepted_answers": ["2"],
+    "explanation": {
+      "solution": "Set the expressions equal: x² - 2x = x + 4, so x² - 3x - 4 = 0, which factors as (x - 4)(x + 1) = 0. There are two solutions, x = 4 and x = -1."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the sum of the solutions to the equation 2x² + 7x - 15 = 0?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-7/2",
+    "accepted_answers": ["-7/2", "-3.5", "-3½"],
+    "explanation": {
+      "solution": "For ax² + bx + c = 0, the sum of the solutions is -b/a = -7/2. Check by factoring: (2x - 3)(x + 5) = 2x² + 7x - 15 gives x = 3/2 and x = -5, and 3/2 + (-5) = -7/2."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation √(x + 7) = x - 5?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "9",
+    "accepted_answers": ["9"],
+    "explanation": {
+      "solution": "Squaring both sides: x + 7 = (x - 5)² = x² - 10x + 25, so x² - 11x + 18 = 0, which factors as (x - 2)(x - 9) = 0, giving x = 2 or x = 9. Check each: x = 2 gives √9 = 3 but 2 - 5 = -3 (extraneous). x = 9 gives √16 = 4 and 9 - 5 = 4 (valid). The solution is x = 9."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The system of equations x² + y = 8 and y = 2 has two solutions for x. What is the sum of the two values of x?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "0",
+    "accepted_answers": ["0"],
+    "explanation": {
+      "solution": "Substitute y = 2: x² + 2 = 8, so x² = 6 and x = √6 or x = -√6. The sum is √6 + (-√6) = 0."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function g is defined by g(x) = 3x² + 2. What is the value of g(-2)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "14",
+    "accepted_answers": ["14"],
+    "explanation": {
+      "solution": "g(-2) = 3(-2)² + 2 = 3(4) + 2 = 14."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = 7 · 2^x. What is the value of f(3)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "56",
+    "accepted_answers": ["56"],
+    "explanation": {
+      "solution": "f(3) = 7 · 2³ = 7 · 8 = 56."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the maximum value of h(x) = -x² + 8x - 13?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "3",
+    "accepted_answers": ["3"],
+    "explanation": {
+      "solution": "The vertex occurs at x = -b/(2a) = -8/(2·-1) = 4. Substituting: h(4) = -16 + 32 - 13 = 3. Since a < 0, this is a maximum."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A theater group models its ticket revenue, in hundreds of dollars, by the function R(t) = -5t² + 40t + 100, where t is the number of weeks after the season begins."
+    },
+    "stem": "According to the model, in how many weeks after the season begins does the group reach its maximum weekly revenue?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "4",
+    "accepted_answers": ["4"],
+    "explanation": {
+      "solution": "The maximum of a parabola occurs at t = -b/(2a) = -40/(2·-5) = 4. At t = 4, R(4) = -5(16) + 40(4) + 100 = -80 + 160 + 100 = 180, confirming the peak revenue of 180 hundred dollars in week 4."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function p is defined by p(x) = (x - 4)² + 9. What is the minimum value of p(x)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "9",
+    "accepted_answers": ["9"],
+    "explanation": {
+      "solution": "In vertex form (x - 4)² + 9, the squared term (x - 4)² is always at least 0, so its smallest value of 0 occurs at x = 4, making the minimum value of p(x) equal to 9."
+    }
+  }
+]
