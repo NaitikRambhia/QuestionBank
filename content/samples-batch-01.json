@@ -47,7 +47,7 @@
   {
     "section": "rw",
     "domain": "Information and Ideas",
-    "skill": "Command of Evidence",
+    "skill": "Command of Evidence (Textual)",
     "difficulty": 3,
     "stimulus_type": "text",
     "stimulus": { "body": "A historian argues that the spread of cheap manufactured cloth in the nineteenth century weakened traditional weaving guilds less by undercutting their prices than by drawing weavers' apprentices into factory towns, where guild rules did not apply." },
