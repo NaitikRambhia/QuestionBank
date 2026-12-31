@@ -7,6 +7,7 @@ const LINKS = [
   { href: "/admin", label: "Students", exact: true },
   { href: "/admin/questions", label: "Questions", exact: false },
   { href: "/admin/tests", label: "Tests", exact: false },
+  { href: "/admin/preview", label: "Preview", exact: false },
 ];
 
 export default function AdminNav() {

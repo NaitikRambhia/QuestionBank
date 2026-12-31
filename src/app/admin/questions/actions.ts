@@ -176,7 +176,7 @@ export async function importQuestionsAction(_prev: QResult | null, fd: FormData)
     f.set("answer_type", String(q.answer_type));
     f.set("stem", String(q.stem));
     f.set("correct_answer", String(q.correct_answer));
-    f.set("status", "draft");
+    f.set("status", "approved");
     const res = await saveQuestion(f);
     if (res.ok) count++;
     else return { ok: false, error: `Item ${count + 1} failed: ${res.error}` };

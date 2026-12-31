@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useTransition } from "react";
 import { setTestStatusAction } from "./actions";
 
@@ -50,6 +51,7 @@ export default function TestRow({ test }: { test: Test }) {
           {test.status !== "draft" && (
             <button disabled={pending} onClick={() => act("draft")} className="rounded border border-zinc-300 px-2 py-1 text-xs text-zinc-600 hover:bg-zinc-50">→draft</button>
           )}
+          <Link href={`/admin/preview?test=${test.id}`} className="rounded border border-zinc-300 px-2 py-1 text-xs hover:bg-zinc-50">Preview</Link>
         </div>
       </td>
     </tr>

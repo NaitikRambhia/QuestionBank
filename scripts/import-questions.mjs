@@ -1,4 +1,4 @@
-// Imports questions from a JSON file into the questions table (all as 'draft').
+// Imports questions from a JSON file into the questions table (all as 'approved' unless the JSON sets status).
 // Usage: node --env-file=.env.local scripts/import-questions.mjs content/samples-batch-01.json
 import { readFile } from "node:fs/promises";
 import postgres from "postgres";
@@ -30,10 +30,10 @@ for (const [i, q] of list.entries()) {
        ${q.stimulus_type ?? "none"}, ${q.stimulus ? sql.json(q.stimulus) : null}, ${q.stem},
        ${q.answer_type}, ${q.choices ? sql.json(q.choices) : null}, ${q.correct_answer},
        ${q.accepted_answers ? sql.json(q.accepted_answers) : null},
-       ${sql.json(q.explanation)}, ${q.status ?? "draft"}, ${q.source ?? "bank"},
+       ${sql.json(q.explanation)}, ${q.status ?? "approved"}, ${q.source ?? "bank"},
        ${testRef ?? q.test_ref ?? null}, ${i + 1})
   `;
   inserted++;
 }
-console.log(`Imported ${inserted} questions as draft.`);
+console.log(`Imported ${inserted} questions as approved.`);
 await sql.end();

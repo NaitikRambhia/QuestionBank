@@ -169,7 +169,7 @@ export default function QuestionForm({
       </div>
 
       <div className="flex items-center gap-3">
-        <select name="status" defaultValue={initial?.status ?? "draft"} className={`${input} max-w-40`}>
+        <select name="status" defaultValue={initial?.status ?? "approved"} className={`${input} max-w-40`}>
           <option value="draft">Draft</option>
           <option value="approved">Approved</option>
           <option value="archived">Archived</option>

@@ -51,6 +51,7 @@ export default async function QuestionsPage({ searchParams }: { searchParams: Pr
           </p>
         </div>
         <div className="flex gap-2">
+          <Link href="/admin/preview" className="rounded-md border border-zinc-300 px-3 py-1.5 text-sm hover:bg-zinc-100">Preview</Link>
           <Link href="/admin/questions/import" className="rounded-md border border-zinc-300 px-3 py-1.5 text-sm hover:bg-zinc-100">Import JSON</Link>
           <Link href="/admin/questions/new" className="rounded-md bg-zinc-900 px-3 py-1.5 text-sm font-medium text-white">New question</Link>
         </div>
