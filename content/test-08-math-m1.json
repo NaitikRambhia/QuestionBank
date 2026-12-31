@@ -1,0 +1,461 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 8x − 5 = 3x + 20, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["3", "4", "6", "5"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Subtract 3x from both sides: 5x − 5 = 20. Add 5: 5x = 25. Divide by 5: x = 5. Check: 8(5) − 5 = 35 and 3(5) + 20 = 35.",
+      "wrong": {
+        "A": "Results from dividing 25 by about 8 or combining constants incorrectly; substituting 3 gives 19 vs 29.",
+        "B": "Comes from stopping at 5x = 20 after mishandling the constant term.",
+        "C": "Comes from adding the x terms instead of subtracting 3x from 8x, giving 11x − 5 = 20."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (4/5)x + 6 = 26, what is the value of x?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "25",
+    "accepted_answers": ["25"],
+    "source": "test",
+    "explanation": {
+      "solution": "Subtract 6 from both sides: (4/5)x = 20. Multiply both sides by 5/4: x = 20 · (5/4) = 25. Check: (4/5)(25) + 6 = 20 + 6 = 26."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which ordered pair (x, y) is a solution to the equation 5x − 2y = 11?",
+    "answer_type": "mc",
+    "choices": ["(2, 3)", "(3, 2)", "(5, 1)", "(1, 5)"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Substitute each pair into 5x − 2y. For (3, 2): 5(3) − 2(2) = 15 − 4 = 11, which matches.",
+      "wrong": {
+        "A": "For (2, 3): 5(2) − 2(3) = 10 − 6 = 4, not 11.",
+        "C": "For (5, 1): 5(5) − 2(1) = 25 − 2 = 23, not 11.",
+        "D": "For (1, 5): 5(1) − 2(5) = 5 − 10 = −5, not 11."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = −7x + 15. What is the value of f(3)?",
+    "answer_type": "mc",
+    "choices": ["36", "−21", "−6", "8"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "f(3) = −7(3) + 15 = −21 + 15 = −6.",
+      "wrong": {
+        "A": "This is f(−3) = 21 + 15, the value at the opposite input; the input is +3.",
+        "B": "This is −7(3) without adding the constant term 15.",
+        "D": "Comes from treating −7x as the constant −7 and ignoring x = 3, giving 15 − 7 = 8."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of a linear function passes through the points (2, 11) and (6, −1) in the xy-plane. What is the slope of this line?",
+    "answer_type": "mc",
+    "choices": ["3", "−1/3", "1/3", "−3"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Slope = (change in y)/(change in x) = (−1 − 11)/(6 − 2) = −12/4 = −3.",
+      "wrong": {
+        "A": "Drops the negative sign, a common error when the y-values decrease.",
+        "B": "Inverts the fraction, dividing the change in x by the change in y.",
+        "C": "Inverts the fraction and also drops the negative sign."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x + y = 14 and x − y = 6, what is the value of y in the solution to the system?",
+    "answer_type": "mc",
+    "choices": ["6", "4", "10", "8"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Adding the equations gives 2x = 20, so x = 10. Substituting into x + y = 14 gives y = 4. (Check: 10 − 4 = 6.)",
+      "wrong": {
+        "A": "This is the value of x − y, not y.",
+        "C": "This is the value of x, not y.",
+        "D": "Comes from an arithmetic slip when subtracting x from 14."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 2x + y = 13 and x + 2y = 11, what is the value of x + y in the solution to the system?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "8",
+    "accepted_answers": ["8"],
+    "source": "test",
+    "explanation": {
+      "solution": "Multiply the first equation by 2: 4x + 2y = 26. Subtract the second equation: 3x = 15, so x = 5. Then y = 13 − 2(5) = 3. Therefore x + y = 5 + 3 = 8. Check: 2(5) + 3 = 13 and 5 + 2(3) = 11."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following represents all solutions to the inequality 7 − 4x > 19?",
+    "answer_type": "mc",
+    "choices": ["x > −3", "x > 3", "x < −3", "x < 3"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Subtract 7 from both sides: −4x > 12. Divide both sides by −4 and reverse the inequality sign: x < −3.",
+      "wrong": {
+        "A": "Forgets to reverse the inequality sign when dividing by a negative number.",
+        "B": "Reverses the sign but also drops the negative from −3, losing the sign of the boundary.",
+        "D": "Does not reverse the inequality sign when dividing by −4."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to (x + 9)(x − 2) + 18?",
+    "answer_type": "mc",
+    "choices": ["x² + 7x", "x² − 7x", "x² + 11x", "x² + 7x − 36"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Expand: (x + 9)(x − 2) = x² + 7x − 18. Adding 18 gives x² + 7x − 18 + 18 = x² + 7x.",
+      "wrong": {
+        "B": "Uses the wrong sign on the middle term when expanding (x + 9)(x − 2).",
+        "C": "Adds 9 and 2 incorrectly to get 11 instead of 7 for the middle coefficient.",
+        "D": "Forgets to add the trailing +18, leaving the constant term −18 and miscomputing it as −36."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x ≠ −5, which of the following is equivalent to (x² − 25)/(x + 5)?",
+    "answer_type": "mc",
+    "choices": ["x + 5", "(x + 5)²", "25/(x + 5)", "x − 5"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Factor the numerator: x² − 25 = (x + 5)(x − 5). The expression becomes (x + 5)(x − 5)/(x + 5) = x − 5 for x ≠ −5.",
+      "wrong": {
+        "A": "This would result from factoring the numerator as (x + 5)(x + 5), which is wrong.",
+        "B": "Squaring instead of cancelling leaves an extra (x + 5) factor.",
+        "C": "Treats the numerator as only the constant term and ignores the x² term."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the larger solution to the equation x² − 8x + 12 = 0?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "6",
+    "accepted_answers": ["6"],
+    "source": "test",
+    "explanation": {
+      "solution": "Factor: x² − 8x + 12 = (x − 2)(x − 6) = 0, so x = 2 or x = 6. The larger solution is 6. Check: 36 − 48 + 12 = 0."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the greater solution to the equation x² + 7x + 12 = 0?",
+    "answer_type": "mc",
+    "choices": ["−3", "−4", "3", "4"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Factor: x² + 7x + 12 = (x + 3)(x + 4) = 0, so x = −3 or x = −4. Since −3 > −4, the greater solution is −3.",
+      "wrong": {
+        "B": "This is the smaller solution; −4 < −3.",
+        "C": "This is the absolute value of the smaller root; the sign was dropped when factoring.",
+        "D": "This drops the negative signs when factoring (x + 3)(x + 4) as (x − 3)(x − 4)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The equation x² − 9x + k = 0 has two solutions that differ by 5. What is the value of k?",
+    "answer_type": "mc",
+    "choices": ["10", "18", "14", "22"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Let the solutions be r and r + 5. By Vieta's formulas, their sum is 9, so r + (r + 5) = 9, giving 2r = 4 and r = 2. The solutions are 2 and 7, so k equals their product: 2 · 7 = 14. Check: x² − 9x + 14 = (x − 2)(x − 7).",
+      "wrong": {
+        "A": "Comes from using 2 and 5 as the solutions, giving a sum of 7 instead of 9.",
+        "B": "Comes from adding the solutions (2 + 7 = 9) then adding 9 instead of multiplying.",
+        "D": "Comes from a sign error when solving 2r = 4, producing solutions −2 and 3 or similar."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x² − 7x + 10. What is the value of f(1)?",
+    "answer_type": "mc",
+    "choices": ["−4", "10", "0", "4"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "f(1) = (1)² − 7(1) + 10 = 1 − 7 + 10 = 4.",
+      "wrong": {
+        "A": "This is the correct magnitude with the wrong sign; 1 − 7 + 10 is positive.",
+        "B": "This is the constant term of f, ignoring the x² and −7x terms at x = 1.",
+        "C": "This is f(2) = 4 − 14 + 10, the value at a root of f(x) = 0, not at x = 1."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function g is defined by g(x) = −2x² + 8x + 3. What is the maximum value of g?",
+    "answer_type": "mc",
+    "choices": ["3", "11", "−8", "19"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The maximum of a quadratic occurs at x = −b/(2a) = −8/(2 · −2) = 2. Then g(2) = −2(4) + 8(2) + 3 = −8 + 16 + 3 = 11.",
+      "wrong": {
+        "A": "This is the y-intercept g(0), not the maximum value.",
+        "C": "This is the minimum of the upward-opening parabola 2x² − 8x − 3; the sign on the x² term was ignored.",
+        "D": "Comes from evaluating at x = 4 or another wrong vertex x-value."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The functions f and g are defined by f(x) = 4ˣ and g(x) = 2ˣ · 8. For what value of x does f(x) = g(x)?",
+    "answer_type": "mc",
+    "choices": ["3", "1", "5", "6"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Rewrite with base 2: 4ˣ = (2²)ˣ = 2²ˣ, and 2ˣ · 8 = 2ˣ · 2³ = 2ˣ⁺³. Setting equal: 2ˣ = 2ˣ⁺³, so 2x = x + 3, giving x = 3. Check: f(3) = 64 and g(3) = 8 · 8 = 64.",
+      "wrong": {
+        "B": "Comes from equating 4ˣ with 2ˣ and ignoring the factor of 8.",
+        "C": "Comes from solving 2x = x + 8 or misplacing the exponent of 8.",
+        "D": "Comes from treating 8 as 2⁶ or doubling the exponent incorrectly."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the range of the data set 14, 7, 21, 9, 17?",
+    "answer_type": "mc",
+    "choices": ["17", "21", "14", "28"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The range is the difference between the largest and smallest values: 21 − 7 = 14.",
+      "wrong": {
+        "A": "This is the second-largest value minus the smallest plus confusion; 17 is a data value, not a difference.",
+        "B": "This is the largest value itself, not the range.",
+        "D": "This is the sum of the largest and smallest values (21 + 7), which is not how range is computed."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A jacket priced at $80 is on sale for 25% off. What is the sale price of the jacket?",
+    "answer_type": "mc",
+    "choices": ["$55", "$65", "$75", "$60"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "A 25% discount means the customer pays 75% of the original price: 0.75 × 80 = 60. Alternatively, 25% of 80 is 20, and 80 − 20 = 60.",
+      "wrong": {
+        "A": "Comes from subtracting 25% twice or computing a 31.25% effective discount incorrectly.",
+        "B": "Comes from computing 80 × 0.8125 or another incorrect remainder percentage.",
+        "C": "This is only $5 off, roughly a 6% discount, not 25%."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A bag contains 8 marbles: 5 white and 3 black. Two marbles are drawn at random without replacement. What is the probability that both marbles are white?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "5/14",
+    "accepted_answers": ["5/14", "10/28"],
+    "source": "test",
+    "explanation": {
+      "solution": "P(first white) = 5/8, and given the first is white, P(second white) = 4/7. Multiply: (5/8)(4/7) = 20/56 = 5/14. Check: there are C(8,2) = 28 pairs and C(5,2) = 10 white pairs, and 10/28 = 5/14."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A square pyramid has a base with side length 10 centimeters and a height of 9 centimeters. What is the volume of the pyramid, in cubic centimeters?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "300",
+    "accepted_answers": ["300"],
+    "source": "test",
+    "explanation": {
+      "solution": "The base area is 10² = 100. The volume of a pyramid is (1/3) × base area × height = (1/3)(100)(9) = 300 cubic centimeters. Check: (1/3)(900) = 300."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right triangle has legs of length 9 and 40. What is the length of the hypotenuse?",
+    "answer_type": "mc",
+    "choices": ["49", "41", "45", "31"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "By the Pythagorean theorem, hypotenuse² = 9² + 40² = 81 + 1600 = 1681 = 41², so the hypotenuse is 41.",
+      "wrong": {
+        "A": "Comes from adding the legs (9 + 40) instead of using the Pythagorean theorem.",
+        "C": "Comes from an arithmetic error in computing 9² + 40² or in taking the square root.",
+        "D": "Comes from subtracting the legs (40 − 9) instead of applying the Pythagorean theorem."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle has radius 12. A chord of the circle subtends a central angle of 60°. What is the length of the chord?",
+    "answer_type": "mc",
+    "choices": ["12", "6√3", "12√3", "24"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The chord and the two radii to its endpoints form an isosceles triangle with two sides of 12 and included angle 60°. Since the base angles of an isosceles triangle are equal and the vertex angle is 60°, all angles are 60°, making it equilateral. The chord length equals the radius: 12. (Equivalently, chord = 2r·sin(θ/2) = 24·sin 30° = 24 · 1/2 = 12.)",
+      "wrong": {
+        "B": "This is 12·cos 30° or the height of the equilateral triangle, not the chord itself.",
+        "C": "This is 12√3, the height of the triangle formed by the chord and the center, doubled incorrectly.",
+        "D": "This is the diameter 2r, which would correspond to a central angle of 180°, not 60°."
+      }
+    }
+  }
+]
