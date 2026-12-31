@@ -1,0 +1,432 @@
+[
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the mean of the data set 12, 18, 25, 31, 34?",
+    "answer_type": "mc",
+    "choices": ["23.2", "25", "24", "30"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add the five values and divide by 5: (12 + 18 + 25 + 31 + 34) / 5 = 120 / 5 = 24.",
+      "wrong": {
+        "A": "23.2 results from dividing 116 by 5, an arithmetic error in the sum; the correct sum is 120.",
+        "B": "25 is the median (the middle value when sorted), not the mean.",
+        "D": "30 is not supported by any reasonable calculation on this data set."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the median of the data set 22, 55, 36, 48, 31, 40?",
+    "answer_type": "mc",
+    "choices": ["36", "39", "40", "38"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Sort the six values: 22, 31, 36, 40, 48, 55. With an even number of values, the median is the average of the two middle values: (36 + 40) / 2 = 38.",
+      "wrong": {
+        "A": "36 is the smaller of the two middle values; for an even-sized data set the median must average both middle values.",
+        "B": "39 is the mean rounded to the nearest integer: the sum is 232 and 232/6 = 38.67, which is not the median.",
+        "C": "40 is the larger of the two middle values; the median is their average, 38."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows the number of visitors to a community pool on each day last week.",
+      "columns": ["Day", "Number of visitors"],
+      "rows": [
+        ["Monday", "12"],
+        ["Tuesday", "9"],
+        ["Wednesday", "24"],
+        ["Thursday", "17"],
+        ["Friday", "27"],
+        ["Saturday", "11"],
+        ["Sunday", "20"]
+      ]
+    },
+    "stem": "What is the median number of daily visitors last week?",
+    "answer_type": "mc",
+    "choices": ["12", "16", "17", "20"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "List the seven values in order: 9, 11, 12, 17, 20, 24, 27. With seven values the median is the fourth value, 17.",
+      "wrong": {
+        "A": "12 is one of the lower values; it is neither the middle value nor close to it.",
+        "B": "16 is not a value in the data set and does not correspond to any standard measure of center here.",
+        "D": "20 is the fifth value in the ordered list; for seven values the median is the fourth."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "One class of 10 students has a mean quiz score of 70, and a second class of 15 students has a mean quiz score of 90. What is the mean quiz score of all 25 students?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "82",
+    "accepted_answers": ["82"],
+    "explanation": {
+      "solution": "The total points are (10)(70) + (15)(90) = 700 + 1350 = 2050. Dividing by 25 students gives 2050 / 25 = 82."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A data set consists of five positive integers with a mean of 15 and a median of 12. What is the greatest possible value of the largest integer in the data set?",
+    "answer_type": "mc",
+    "choices": ["45", "51", "55", "49"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The five integers sum to 5(15) = 75, and the middle value is 12, so the two smallest values are each at most 12 and the fourth value is at least 12. To maximize the largest value e, minimize the other four: the smallest possible values are 1, 1, 12, and 12, giving e = 75 - 1 - 1 - 12 - 12 = 49. This is achieved by 1, 1, 12, 12, 49, whose mean is 15 and median is 12.",
+      "wrong": {
+        "A": "45 is less than the maximum; the set 1, 1, 12, 12, 49 satisfies both conditions, so a larger value is possible.",
+        "B": "51 is impossible: the other four values would have to sum to 12, but they must include the median 12 plus two positive values and a fourth value of at least 12, forcing a sum of at least 26.",
+        "C": "55 is impossible for the same reason; the minimum possible sum of the four smaller values is 1 + 1 + 12 + 12 = 26, so the largest can be at most 75 - 26 = 49."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A bookstore sold 840 books in March and 1,050 books in April. By what percent did sales increase from March to April?",
+    "answer_type": "mc",
+    "choices": ["20%", "25%", "30%", "60%"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The increase is 1050 - 840 = 210 books. Percent increase is relative to the original (March) value: 210 / 840 = 0.25 = 25%.",
+      "wrong": {
+        "A": "20% comes from dividing the increase by the new (April) value, 210 / 1050; percent change must use the original value as the base.",
+        "C": "30% overstates the change; 210 / 840 = 25%, not 30%.",
+        "D": "60% confuses the percent increase with a raw count comparison and has no basis in the data."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A store buys a lamp for $40 and marks it up by 50%. Later, the lamp is sold at a 20% discount off the marked price. What is the selling price of the lamp?",
+    "answer_type": "mc",
+    "choices": ["$44", "$48", "$52", "$60"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The marked price is 40 + 0.50(40) = $60. A 20% discount gives 60 - 0.20(60) = 60 - 12 = $48.",
+      "wrong": {
+        "A": "$44 comes from applying the 20% discount to the original $40 cost instead of the marked price.",
+        "C": "$52 results from an arithmetic slip, such as taking 13% off $60 instead of 20%.",
+        "D": "$60 is the marked price before the discount is applied."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a survey of 1,200 adults, 30% said they were undecided about a proposed ballot measure. Of the adults who did express a preference, 55% supported Measure A and the rest supported Measure B. What percent of all 1,200 adults supported Measure B?",
+    "answer_type": "mc",
+    "choices": ["13.5%", "24.5%", "31.5%", "45%"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The fraction expressing a preference is 1 - 0.30 = 0.70. Of that group, Measure B has 1 - 0.55 = 0.45. So the percent of all adults supporting B is 0.70 x 0.45 = 0.315 = 31.5%.",
+      "wrong": {
+        "A": "13.5% applies the 45% to the undecided group (0.30 x 0.45) instead of to those who expressed a preference.",
+        "B": "24.5% is the share supporting Measure A (0.70 x 0.55), not Measure B.",
+        "D": "45% is the percent of decided voters supporting B, but the question asks for the percent of all adults, so the 70% decided factor must be included."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A new smartphone loses 20% of its value each year. After two full years, the phone is worth $640. What was its original price?",
+    "answer_type": "mc",
+    "choices": ["$800", "$920", "$1,000", "$1,250"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Each year the value is multiplied by 0.80. After two years the value is 0.80 x 0.80 = 0.64 of the original. So 0.64P = 640, giving P = 640 / 0.64 = $1,000.",
+      "wrong": {
+        "A": "$800 divides by only one year of depreciation (640 / 0.80); two years of 20% loss compound to a factor of 0.64.",
+        "B": "$920 comes from incorrectly adding 20% twice to $640 rather than reversing the compounded 36% total loss.",
+        "D": "$1,250 divides by 0.512, which would be three years of depreciation, not two."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A town's population increased by 8% from 2023 to 2024, then decreased by 8% from 2024 to 2025. Compared with its 2023 population, the 2025 population is",
+    "answer_type": "mc",
+    "choices": ["decreased by 8%", "unchanged", "decreased by 0.64%", "increased by 0.64%"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let the 2023 population be P. The 2024 population is 1.08P, and the 2025 population is 1.08 x 0.92 P = 0.9936P. Since 0.9936 = 1 - 0.0064, the population decreased by 0.64%. The changes do not cancel because the 8% decrease is applied to the larger 2024 population.",
+      "wrong": {
+        "A": "8% decrease would only be correct if the same base applied to both changes; the 8% loss acts on a population that was first inflated by 8%.",
+        "B": "Equal percent increases and decreases do not cancel: 1.08 x 0.92 = 0.9936, not 1.",
+        "D": "The net factor 0.9936 is less than 1, so the population decreased rather than increased."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A box contains 18 white buttons and 12 black buttons. If one button is drawn at random, what is the probability that the button is black?",
+    "answer_type": "mc",
+    "choices": ["2/5", "3/5", "1/2", "2/3"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "There are 12 black buttons out of 18 + 12 = 30 total buttons, so the probability is 12/30 = 2/5.",
+      "wrong": {
+        "B": "3/5 is the probability of drawing a white button (18/30), not a black one.",
+        "C": "1/2 would require equal numbers of black and white buttons; here there are more white buttons.",
+        "D": "2/3 compares black buttons to white buttons (12/18) instead of to the total of 30."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A jar contains 7 yellow marbles and 3 purple marbles. Two marbles are drawn at random with replacement. What is the probability that both marbles drawn are yellow?",
+    "answer_type": "mc",
+    "choices": ["7/15", "21/50", "9/25", "49/100"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Because the first marble is replaced, each draw is independent with P(yellow) = 7/10. The probability both are yellow is (7/10)(7/10) = 49/100.",
+      "wrong": {
+        "A": "7/15 comes from drawing without replacement, (7/10)(6/9); the problem states the marble is replaced.",
+        "B": "21/50 is the probability of drawing one yellow and then one purple (7/10)(3/5), not two yellows.",
+        "C": "9/25 does not correspond to a valid calculation for this scenario."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows the number of students in each class period who chose each lunch item.",
+      "columns": ["Period", "Pizza", "Salad", "Wrap"],
+      "rows": [
+        ["1", "40", "20", "15"],
+        ["2", "35", "15", "20"],
+        ["3", "25", "25", "15"]
+      ]
+    },
+    "stem": "If a student who chose a wrap is selected at random, what is the probability that the student is in Period 2?",
+    "answer_type": "mc",
+    "choices": ["2/7", "5/21", "1/3", "2/5"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "This is a conditional probability: restrict to students who chose a wrap. Wrap totals are 15 + 20 + 15 = 50, of which 20 are in Period 2. The probability is 20/50 = 2/5.",
+      "wrong": {
+        "A": "2/7 divides Period 2 wrap students by all Period 2 students (20/70); the condition requires dividing by wrap choosers only.",
+        "B": "5/21 divides all wrap choosers by all students (50/210), which is an unconditional probability, not a conditional one.",
+        "C": "1/3 is not supported by the counts; the correct fraction is 20/50."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A basketball player makes each free throw with probability 0.7, and the outcomes of two free throws are independent. What is the probability that the player misses at least one of the two free throws?",
+    "answer_type": "mc",
+    "choices": ["0.09", "0.49", "0.51", "0.91"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The probability of making both throws is 0.7 x 0.7 = 0.49. Missing at least one is the complement: 1 - 0.49 = 0.51.",
+      "wrong": {
+        "A": "0.09 is the probability of missing both throws (0.3 x 0.3), not at least one.",
+        "B": "0.49 is the probability of making both throws; the question asks about missing at least one.",
+        "D": "0.91 is the probability of making at least one throw (1 - 0.09), which is the opposite event."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A box contains 4 red blocks and 6 blue blocks. Three blocks are drawn at random without replacement. What is the probability that all three blocks drawn are red?",
+    "answer_type": "mc",
+    "choices": ["1/30", "8/125", "1/15", "3/40"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The probability is (4/10)(3/9)(2/8) = 24/720 = 1/30. Equivalently, there are C(4,3) = 4 ways to choose 3 red blocks out of C(10,3) = 120 ways to choose any 3 blocks, giving 4/120 = 1/30.",
+      "wrong": {
+        "B": "8/125 assumes the draws are independent with replacement, (4/10)^3; without replacement the probabilities decrease each draw.",
+        "C": "1/15 doubles the correct value, a factor-of-two arithmetic error.",
+        "D": "3/40 = 9/120 uses an incorrect count of favorable outcomes; only 4 of the 120 three-block subsets are all red."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A car travels at 60 miles per hour. Using the conversion 1 mile = 1.6 kilometers, what is the car's speed in kilometers per hour?",
+    "answer_type": "mc",
+    "choices": ["37.5", "60", "96", "100"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Multiply by the conversion factor: 60 miles/hour x 1.6 km/mile = 96 km/h.",
+      "wrong": {
+        "A": "37.5 comes from dividing by 1.6 instead of multiplying; converting miles to kilometers requires multiplication.",
+        "B": "60 leaves the value in miles per hour without applying the unit conversion.",
+        "D": "100 uses a rough 1 mile = 5/3 km approximation instead of the given 1.6 factor."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Ana can paint a fence in 8 hours, and Ben can paint the same fence in 12 hours. If they work together at their usual rates, how many hours will it take them to paint the fence?",
+    "answer_type": "mc",
+    "choices": ["4.8", "6", "10", "20/3"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Ana paints 1/8 of the fence per hour and Ben paints 1/12 per hour. Together they paint 1/8 + 1/12 = 3/24 + 2/24 = 5/24 per hour, so the time needed is 1 / (5/24) = 24/5 = 4.8 hours.",
+      "wrong": {
+        "B": "6 hours results from incorrectly averaging the two times, (8 + 12)/2 divided by something; averaging times does not give the combined rate.",
+        "C": "10 hours is close to (8 + 12)/2 = 10, the average of the individual times, which is not how combined work rates combine.",
+        "D": "20/3 hours comes from an arithmetic error in adding the fractions, such as using 1/8 + 1/12 = 3/20."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A 500-gram bag of rice costs $3.75. What is the cost per 100 grams of rice?",
+    "answer_type": "mc",
+    "choices": ["$1.33", "$0.75", "$3.75", "$7.50"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "There are five 100-gram portions in 500 grams, so the cost per 100 grams is 3.75 / 5 = $0.75.",
+      "wrong": {
+        "A": "$1.33 inverts the unit rate, computing grams per dollar rather than dollars per 100 grams.",
+        "C": "$3.75 is the price of the whole 500-gram bag, not of 100 grams.",
+        "D": "$7.50 doubles the correct unit price, a factor-of-two error."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A crew uses 6 tons of gravel for every 100 square feet of driveway. At this rate, how many tons of gravel are needed for a 350-square-foot driveway?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "21",
+    "accepted_answers": ["21"],
+    "explanation": {
+      "solution": "Set up the proportion 6/100 = x/350. Then x = 6 x 350 / 100 = 21 tons. Check: 350/100 = 3.5, and 3.5 x 6 = 21."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A jar contains red and blue beads in the ratio 2:7. After 6 red beads and 8 blue beads are removed, the ratio of red to blue beads is 1:4. How many blue beads were in the jar originally?",
+    "answer_type": "mc",
+    "choices": ["104", "112", "96", "28"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let the original counts be 2k red and 7k blue. After removal, (2k - 6)/(7k - 8) = 1/4, so 4(2k - 6) = 7k - 8, giving 8k - 24 = 7k - 8 and k = 16. The original number of blue beads is 7k = 112.",
+      "wrong": {
+        "A": "104 is the number of blue beads remaining after removal (112 - 8), not the original count.",
+        "C": "96 does not satisfy the conditions; it would require a different, inconsistent value of k.",
+        "D": "28 results from solving for the wrong quantity or mishandling the ratio, such as computing 7k with k = 4 instead of k = 16."
+      }
+    }
+  }
+]
