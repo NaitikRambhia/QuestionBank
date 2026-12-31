@@ -1,0 +1,543 @@
+[
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A sphere has a diameter of 12 centimeters. What is the volume of the sphere, in terms of π?",
+    "answer_type": "mc",
+    "choices": ["144π", "288π", "36π", "576π"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The radius is half the diameter, so r = 6 cm. The volume of a sphere is V = (4/3)πr³ = (4/3)π(6³) = (4/3)π(216) = 288π cubic centimeters.",
+      "wrong": {
+        "A": "144π comes from using r = 6 but computing (2/3)πr³ or otherwise halving the correct coefficient; the sphere formula requires 4/3.",
+        "C": "36π uses the area formula πr² = 36π instead of the volume formula.",
+        "D": "576π results from using the diameter 12 as the radius: (4/3)π(12³) = 2304π is too large, but 576π corresponds to r³ = 432, an incorrect substitution."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right prism has a trapezoidal base. The trapezoid has parallel sides of length 6 inches and 10 inches, and a height of 4 inches. The prism has a length (height) of 12 inches. What is the volume of the prism, in cubic inches?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "384",
+    "accepted_answers": ["384"],
+    "explanation": {
+      "solution": "The area of the trapezoidal base is the average of the parallel sides times the height: (6 + 10)/2 × 4 = 8 × 4 = 32 square inches. The volume of a prism is the base area times the prism length: 32 × 12 = 384 cubic inches."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right circular cone has a volume of 96π cubic centimeters and a base radius of 4 centimeters. What is the height of the cone, in centimeters?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "18",
+    "accepted_answers": ["18"],
+    "explanation": {
+      "solution": "Use V = (1/3)πr²h: 96π = (1/3)π(4²)h = (16/3)πh. Dividing both sides by π and multiplying by 3/16 gives h = 96 × 3/16 = 18 centimeters."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Two right circular cones are similar. The larger cone has a base radius of 9 inches, and the smaller cone has a volume that is 8π cubic inches. If the larger cone's volume is 243π cubic inches, what is the radius of the smaller cone, in inches?",
+    "answer_type": "mc",
+    "choices": ["3", "6", "2", "4"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "For similar solids, the ratio of volumes equals the cube of the ratio of corresponding linear measurements. The volume ratio is 8π/243π = 8/243 = (2/9)³, so the linear scale factor is 2/9. The smaller radius is 9 × (2/9) = 2 inches.",
+      "wrong": {
+        "A": "3 comes from using the square root of the volume ratio (√(8/243) ≈ 0.18 does not give 1/3); a common error is taking a square root instead of a cube root or mis-cubing.",
+        "B": "6 treats the volume ratio as a linear ratio (243/8 ≈ 30, not helpful) or halves the radius without justification; the scale factor applies to radius, not area.",
+        "D": "4 results from using a scale factor of 4/9, which would give a volume ratio of (4/9)³ = 64/729, not 8/243."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A cylindrical water tank has a base radius of 3 feet and a height of 10 feet. The tank is filled to exactly half of its total volume with water. What is the depth of the water in the tank, in feet?",
+    "answer_type": "mc",
+    "choices": ["5", "2.5", "7.5", "10"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The full volume is π(3²)(10) = 90π cubic feet, so the water occupies 45π cubic feet. Since the tank has a uniform cross-section, the water depth is half the tank height: 10/2 = 5 feet. Equivalently, π(9)d = 45π gives d = 5.",
+      "wrong": {
+        "B": "2.5 results from halving the height twice or confusing half of the volume with a quarter of the depth.",
+        "C": "7.5 comes from subtracting 2.5 from the height or other arithmetic slips; half the volume means half the depth in a cylinder.",
+        "D": "10 is the full tank height; the tank is only half full."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After the city converted a two-block stretch of downtown street into a pedestrian plaza, the number of vacant storefronts along the corridor fell from 14 to 6 in eighteen months. The mayor's office credits the plaza with reviving the retail district, noting that foot traffic rose sharply after the conversion."
+    },
+    "stem": "Which finding, if true, would most directly support the mayor's argument that the plaza caused the decline in vacancies?",
+    "answer_type": "mc",
+    "choices": [
+      "Foot traffic along the corridor was higher on weekends than on weekdays.",
+      "Rents for commercial space throughout the city declined during the same eighteen months.",
+      "The plaza hosts a farmers market every Saturday morning.",
+      "Storefronts on comparable commercial corridors that were not converted saw vacancies rise over the same period."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To support the claim that the plaza caused the vacancy decline, the strongest evidence is a comparison showing that similar areas without the intervention did not experience the same improvement, ruling out a citywide trend.",
+      "wrong": {
+        "A": "Weekend foot traffic is consistent with the plaza's popularity but says nothing about whether the plaza caused vacancies to fall.",
+        "B": "A citywide rent decline could itself explain fewer vacancies, which would weaken rather than support the mayor's causal claim.",
+        "C": "The farmers market may draw visitors but does not link the plaza to the change in vacancies."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A software company claims that its new spell-check feature caused a drop in the number of typos in users' documents. The company points out that average typos per document fell by 40% in the six months after the feature launched."
+    },
+    "stem": "Which finding, if true, would most directly support the company's claim that the feature caused the drop in typos?",
+    "answer_type": "mc",
+    "choices": [
+      "Users rated the new feature as easy to use in a satisfaction survey.",
+      "Documents edited with the feature enabled contained 40% fewer typos than documents edited by the same users without it.",
+      "The company hired additional editors to proofread documents during the same period.",
+      "The feature was promoted in an advertising campaign seen by many users."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A within-user comparison directly links the feature to fewer typos by holding the writer constant, supporting the causal claim.",
+      "wrong": {
+        "A": "Ease-of-use ratings measure user satisfaction, not typo reduction.",
+        "C": "Human editors could have caused the drop, which actually offers an alternative explanation rather than support for the feature's effect.",
+        "D": "Advertising exposure is unrelated to whether the feature reduced typos."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A school researcher claims that students who eat breakfast at school score higher on standardized tests than students who do not. A critic responds that students who eat school breakfast may differ from other students in ways that affect scores; for example, they might sleep more on weeknights than students who skip breakfast."
+    },
+    "stem": "Which finding, if true, would most directly support the researcher's claim against the critic's concern?",
+    "answer_type": "mc",
+    "choices": [
+      "Students who ate breakfast scored higher on average than students who did not.",
+      "The school cafeteria serves a nutritionally balanced breakfast every morning.",
+      "Students who skip breakfast often also skip lunch.",
+      "Among students who reported similar amounts of sleep, those who ate breakfast still scored higher, on average, than those who did not."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The critic's concern is a confounder: sleep could explain the score difference. Evidence that controls for sleep by comparing students with similar sleep amounts directly answers that concern and supports the researcher's claim.",
+      "wrong": {
+        "A": "This restates the original correlation and does not address the sleep confounder at all.",
+        "B": "Meal quality says nothing about whether breakfast itself or another factor drives the score difference.",
+        "C": "Skipping both meals is another difference between groups; it does not rule out sleep or other confounders."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "An economist claims that a town's new farmers market has raised vendors' incomes. She notes that vendors who sell at the market report higher earnings this season than they did last season."
+    },
+    "stem": "Which finding, if true, would most directly support the economist's claim?",
+    "answer_type": "mc",
+    "choices": [
+      "The market attracts hundreds of visitors each weekend.",
+      "Vendors enjoy interacting with customers at the market.",
+      "The market opened on the first Saturday of the season as scheduled.",
+      "Vendors' earnings rose faster than the earnings of similar sellers who did not participate in the market."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Comparing market vendors with similar non-participating sellers rules out the possibility that all sellers' incomes rose for unrelated reasons, directly supporting the claim that the market raised incomes.",
+      "wrong": {
+        "A": "High attendance might explain higher sales but does not show vendors' incomes rose more than they otherwise would have.",
+        "B": "Vendor enjoyment is irrelevant to income.",
+        "C": "Opening on schedule says nothing about earnings."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A principal claims that her school's new policy limiting homework to twenty minutes per night caused the rise in its graduation rate. She notes that the rate rose from 81% to 88% in the two years after the policy took effect."
+    },
+    "stem": "Which finding, if true, would most weaken the principal's claim that the homework policy caused the rise in the graduation rate?",
+    "answer_type": "mc",
+    "choices": [
+      "Teachers at the school attended a workshop on the new policy before it began.",
+      "The homework limit applied to all grade levels at the school.",
+      "Graduation rates at demographically similar schools that did not adopt the policy rose by a similar amount.",
+      "Some students at the school continued to spend more than twenty minutes on homework."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "If similar schools without the policy saw comparable gains, the rise is better explained by a broader trend than by the homework limit, weakening the causal claim.",
+      "wrong": {
+        "A": "Teacher training is consistent with the policy being implemented but does not test whether it caused the gain.",
+        "B": "The policy's scope does not address whether other factors drove the improvement.",
+        "D": "Some students exceeding the limit is expected under any policy and does not undermine the claimed effect."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A coffee roaster recorded the roast time and resulting acidity score for six batches of beans.",
+      "columns": ["Roast time (minutes)", "Acidity score (1–10)"],
+      "rows": [
+        ["8", "9.6"],
+        ["10", "8.7"],
+        ["12", "7.8"],
+        ["14", "7.1"],
+        ["16", "6.3"],
+        ["18", "5.4"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "There is no consistent relationship between roast time and acidity score.",
+      "Roasting beans for 20 minutes would produce an acidity score of 4.0.",
+      "The acidity score causes the roast time to increase.",
+      "Longer roast times are associated with lower acidity scores."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "As roast time increases from 8 to 18 minutes, the acidity score decreases steadily from 9.6 to 5.4, so the data support an association between longer roasting and lower acidity.",
+      "wrong": {
+        "A": "The scores change consistently in one direction at every step, which is a clear relationship, not no relationship.",
+        "B": "20 minutes is outside the observed range; the table gives no basis for predicting values beyond 18 minutes.",
+        "C": "This reverses the variables and claims causation in the wrong direction; the table cannot establish cause at all."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A gym advertises that its premium plan helps more members lose at least 10 pounds than its basic plan. The table shows enrollment and weight-loss results for each plan.",
+      "columns": ["Plan", "Members enrolled", "Members who lost at least 10 lb", "Average weight lost (lb)"],
+      "rows": [
+        ["Basic", "200", "50", "6"],
+        ["Premium", "80", "30", "9"]
+      ]
+    },
+    "stem": "Which statement best evaluates the gym's claim using the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "The claim is supported: 30 premium members lost at least 10 pounds.",
+      "The claim is supported: the premium plan has the higher average weight loss.",
+      "The claim is not supported: more basic-plan members lost at least 10 pounds than premium-plan members did.",
+      "The claim is not supported: more than half of premium members lost at least 10 pounds."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The claim is about the number of members losing at least 10 pounds. Basic plan: 50 members; premium plan: 30 members. Since 50 > 30, fewer premium members achieved that result, so the claim is not supported.",
+      "wrong": {
+        "A": "30 is the count for premium, but the claim is comparative; 30 is less than the basic plan's 50, not more.",
+        "B": "The higher average (9 lb vs 6 lb) is true but measures a different outcome than the claim, which concerns the count of members losing at least 10 lb.",
+        "D": "30 out of 80 premium members is 37.5%, not more than half."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A cafe recorded average daily high temperatures and iced tea sales for five days.",
+      "columns": ["Average daily high (°F)", "Iced tea sales (cups)"],
+      "rows": [
+        ["55", "420"],
+        ["65", "680"],
+        ["75", "1050"],
+        ["85", "1480"],
+        ["95", "1900"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Iced tea sales tend to increase as the average daily high increases.",
+      "At an average daily high of 105°F, sales would reach 2,300 cups.",
+      "Iced tea sales are unrelated to the average daily high.",
+      "Sales were highest on the coolest day recorded."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Each step up in temperature corresponds to higher sales, from 420 cups at 55°F to 1,900 cups at 95°F, supporting the stated association within the observed range.",
+      "wrong": {
+        "B": "105°F is beyond the observed range; extrapolating a specific value assumes the linear trend continues, which the table cannot confirm.",
+        "C": "Sales clearly rise with temperature, so 'unrelated' contradicts the data.",
+        "D": "The coolest day (55°F) had the lowest sales, not the highest."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A city planner compared average commute times and the share of commuters who drive alone in five neighboring cities.",
+      "columns": ["City", "Average commute (minutes)", "Share of commuters who drive alone (%)"],
+      "rows": [
+        ["Aldervale", "22", "36"],
+        ["Briarwood", "31", "44"],
+        ["Cedar Falls", "40", "51"],
+        ["Dunmore", "49", "57"],
+        ["Elmsworth", "58", "63"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Cities with longer average commutes tend to have higher percentages of commuters who drive alone.",
+      "Reducing commute times would reduce the percentage of commuters who drive alone.",
+      "At a 70-minute average commute, the share driving alone would be 70%.",
+      "Commute time and driving alone are unrelated in these cities."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "As average commute rises from 22 to 58 minutes, the drive-alone share rises from 36% to 63%, supporting the stated association within the observed data.",
+      "wrong": {
+        "B": "The table shows correlation only; it cannot show that changing commute times would change driving behavior.",
+        "C": "70 minutes is outside the observed range and the trend is not necessarily linear; the table cannot predict that value.",
+        "D": "The values clearly move together, so 'unrelated' is contradicted."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A school district compared three reading programs. The table shows the number of students in each program and the average reading gain, in months, per student.",
+      "columns": ["Program", "Students", "Average reading gain (months)"],
+      "rows": [
+        ["A", "120", "5.2"],
+        ["B", "80", "4.6"],
+        ["C", "150", "4.9"]
+      ]
+    },
+    "stem": "A district official claims that Program A produced the largest total reading gain of the three programs. Which statement best evaluates this claim using the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "The claim is supported: Program A has the highest average gain per student.",
+      "The claim is supported: Program A had the most students.",
+      "The claim is not supported: Program C produced the largest total gain, since 150 × 4.9 exceeds 120 × 5.2.",
+      "The claim is not supported: Program B produced the largest total gain."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Total gain = students × average gain. Program A: 120 × 5.2 = 624 student-months. Program C: 150 × 4.9 = 735 student-months, which is larger. So Program C, not A, produced the largest total gain, though A has the highest per-student average.",
+      "wrong": {
+        "A": "The highest average (5.2) is true but the claim concerns total gain, which depends on both enrollment and average.",
+        "B": "Program C has more students (150), not A, and enrollment alone does not determine total gain.",
+        "D": "Program B's total is 80 × 4.6 = 368 student-months, the smallest of the three."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A research team analyzed the electronic health records of 5,000 adults to compare bone density in people who reported taking calcium supplements with those who did not. No participants were assigned to take or avoid supplements by the researchers. This study is best described as",
+    "answer_type": "mc",
+    "choices": [
+      "a randomized experiment",
+      "an observational study",
+      "a clinical trial",
+      "a survey"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Because researchers did not assign participants to any condition and only observed existing supplement use, the study is observational.",
+      "wrong": {
+        "A": "A randomized experiment requires researchers to randomly assign participants to treatment conditions, which did not happen.",
+        "C": "A clinical trial involves controlled administration of a treatment; here supplement use was self-selected.",
+        "D": "A survey collects responses to questions; this study analyzed existing health records instead."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A study found that adults who exercise at least four times per week report lower rates of depression than adults who rarely exercise. A researcher concludes that exercise prevents depression. Which choice best identifies a reason this conclusion may be flawed?",
+    "answer_type": "mc",
+    "choices": [
+      "The study did not include enough participants to be reliable.",
+      "Depression may make people less likely to exercise, so the relationship could run in the opposite direction.",
+      "Exercise has no effect on mood under any circumstances.",
+      "The researchers should have asked participants about their exercise habits more often."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The study is observational, so the direction of cause is unclear: depression symptoms could reduce exercise rather than exercise preventing depression. This reverse-causation possibility undermines the causal conclusion.",
+      "wrong": {
+        "A": "No sample size is given, so claiming the study was too small is unsupported.",
+        "C": "This overstates the issue; the problem is the study design, not whether exercise affects mood in principle.",
+        "D": "More frequent questioning would not resolve the causal ambiguity."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "To test whether a meditation app reduces anxiety, a clinic invited all of its patients with anxiety to try the app. Only the patients who chose to download it were compared, after eight weeks, with patients who declined. Which choice best identifies the most serious flaw in this study?",
+    "answer_type": "mc",
+    "choices": [
+      "The study lasted only eight weeks, which is too short to measure anxiety.",
+      "Patients who chose the app may differ from those who declined in ways that affect anxiety, so the comparison is confounded.",
+      "The patients knew whether they were using the app, which invalidated all of the results.",
+      "The clinic should have surveyed patients before inviting them to try the app."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Because participation was voluntary rather than randomly assigned, the two groups may differ systematically (motivation, severity of anxiety, etc.), so any difference in outcomes cannot be attributed to the app.",
+      "wrong": {
+        "A": "Eight weeks may be short but is not inherently disqualifying; the design flaw is self-selection, not duration.",
+        "C": "Lack of blinding could bias results, but it does not invalidate them entirely, and it is less fundamental than the nonrandom group assignment.",
+        "D": "A pre-survey would not fix the fact that the groups were not randomly formed."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A market research firm wants to estimate what proportion of residents of a large city support a proposed transit tax. It selects a random sample of landline telephone numbers and calls them on weekday afternoons. Which choice best explains a possible source of bias in the results?",
+    "answer_type": "mc",
+    "choices": [
+      "The sample is too small to produce a reliable estimate.",
+      "The survey questions were worded in a confusing way.",
+      "Households without landlines and people unavailable to answer on weekday afternoons are excluded from the sample frame.",
+      "Random sampling always introduces bias into survey results."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sampling frame (landline numbers called on weekday afternoons) systematically excludes younger, mobile-only households and people who work during those hours, so the sample may not represent all city residents even though selection within the frame is random.",
+      "wrong": {
+        "A": "No sample size is stated, so this cannot be identified as the bias.",
+        "B": "Question wording is not mentioned and is not the identifiable flaw.",
+        "D": "Random sampling reduces bias; it does not always introduce it."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a randomized trial of a new allergy medication, participants were told which group they had been assigned to — active drug or placebo — and all participants completed daily symptom diaries. Researchers found that the active-drug group reported fewer symptoms. A critic argues that the reported improvement may overstate the drug's true effect because",
+    "answer_type": "mc",
+    "choices": [
+      "random assignment was not used to form the groups.",
+      "the placebo group was too small to serve as a comparison.",
+      "participants knew their group assignment, so expectations could have influenced their self-reported symptoms.",
+      "symptom diaries are less accurate than measurements taken by doctors."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Because participants knew whether they received the drug or placebo (the trial was not blinded), placebo effects and reporting bias could inflate the apparent benefit, so the self-reported improvement may overstate the true pharmacological effect.",
+      "wrong": {
+        "A": "The stem states participants were randomly assigned, so this contradicts the given information.",
+        "B": "No group sizes are given, so this cannot be the identified problem.",
+        "D": "Diary accuracy is a general measurement concern, but the specific flaw here is that knowledge of assignment can bias self-reports."
+      }
+    }
+  }
+]
