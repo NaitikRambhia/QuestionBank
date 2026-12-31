@@ -1,0 +1,549 @@
+[
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 5x − 7 = 28, what is the value of x?",
+  "answer_type": "mc",
+  "choices": [
+   "5",
+   "7",
+   "9",
+   "11"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Add 7 to both sides: 5x = 35. Divide both sides by 5: x = 7. Check: 5(7) − 7 = 35 − 7 = 28.",
+   "wrong": {
+    "A": "Comes from dividing 28 by 5 and then subtracting incorrectly, or from solving 5x = 25.",
+    "C": "Comes from adding 7 to 28 to get 35 and then forgetting to divide by 5, or from a sign error collecting terms.",
+    "D": "Comes from dividing both sides by 5 before isolating the constant term, such as (5x − 7)/5 = 28/5 mishandled."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 7x − 2(3x − 5) = 28, what is the value of x?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "18",
+  "accepted_answers": [
+   "18"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "Distribute the −2: 7x − 6x + 10 = 28. Combine like terms: x + 10 = 28, so x = 18. Check: 7(18) − 2(3(18) − 5) = 126 − 2(49) = 126 − 98 = 28."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which ordered pair (x, y) is a solution to the equation 3x + 2y = 17?",
+  "answer_type": "mc",
+  "choices": [
+   "(3, 4)",
+   "(4, 3)",
+   "(5, 2)",
+   "(1, 8)"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Substitute each pair into 3x + 2y: (3, 4) gives 9 + 8 = 17, which works. (4, 3) gives 18, (5, 2) gives 19, and (1, 8) gives 19.",
+   "wrong": {
+    "B": "3(4) + 2(3) = 12 + 6 = 18, not 17.",
+    "C": "3(5) + 2(2) = 15 + 4 = 19, not 17.",
+    "D": "3(1) + 2(8) = 3 + 16 = 19, not 17."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = −6x + 14. What is the value of f(−2)?",
+  "answer_type": "mc",
+  "choices": [
+   "2",
+   "26",
+   "38",
+   "−26"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "f(−2) = −6(−2) + 14 = 12 + 14 = 26.",
+   "wrong": {
+    "A": "Comes from evaluating −6(2) + 14 = 2, dropping the negative sign on the input.",
+    "C": "Comes from computing 6(−2) + 14 = 2 and then adding incorrectly, or from −6(−2) + 26 type errors.",
+    "D": "Comes from computing −6(−2) − 14 or mishandling both signs, giving a negative result."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function C(x) = 7x + 25 models the total cost, in dollars, of producing x posters at a print shop. For what value of x is the total cost $102?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "11",
+  "accepted_answers": [
+   "11"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "Set 7x + 25 = 102. Subtract 25: 7x = 77. Divide by 7: x = 11. Check: C(11) = 7(11) + 25 = 77 + 25 = 102."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If x + y = 26 and x − y = 8, what is the value of y in the solution to the system?",
+  "answer_type": "mc",
+  "choices": [
+   "17",
+   "8",
+   "9",
+   "26"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Add the equations: 2x = 34, so x = 17. Substitute into x + y = 26: 17 + y = 26, so y = 9. Check: 17 + 9 = 26 and 17 − 9 = 8.",
+   "wrong": {
+    "A": "17 is the value of x, not y; the question asks for y.",
+    "B": "8 is the value of x − y, not y.",
+    "D": "26 is the sum x + y, not y."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A pizzeria sells small pizzas for $9 each and large pizzas for $14 each. One evening it sold 36 pizzas for a total of $444. How many large pizzas did it sell?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "24",
+  "accepted_answers": [
+   "24"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "Let s = small pizzas and l = large pizzas. Then s + l = 36 and 9s + 14l = 444. Substituting s = 36 − l gives 9(36 − l) + 14l = 444, so 324 + 5l = 444, so 5l = 120 and l = 24. Check: 12 small and 24 large cost 9(12) + 14(24) = 108 + 336 = 444."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear inequalities in 1 or 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which ordered pair (x, y) satisfies both x − y > 1 and x + y < 9?",
+  "answer_type": "mc",
+  "choices": [
+   "(1, 5)",
+   "(6, 3)",
+   "(4, 2)",
+   "(5, 6)"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Test each pair in both inequalities. For (4, 2): 4 − 2 = 2 > 1 and 4 + 2 = 6 < 9, so it works.",
+   "wrong": {
+    "A": "1 − 5 = −4, which is not greater than 1.",
+    "B": "6 + 3 = 9, which is not less than 9 (it fails the strict inequality).",
+    "D": "5 − 6 = −1, which is not greater than 1; also 5 + 6 = 11 is not less than 9."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following is equivalent to (x + 7)(x − 4)?",
+  "answer_type": "mc",
+  "choices": [
+   "x² − 3x − 28",
+   "x² + 3x − 28",
+   "x² + 3x + 28",
+   "x² + 11x − 28"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "FOIL: (x + 7)(x − 4) = x² − 4x + 7x − 28 = x² + 3x − 28.",
+   "wrong": {
+    "A": "Comes from combining −4x + 7x as −3x, a sign error on the middle term.",
+    "C": "Comes from computing (−4)(7) as +28 instead of −28, a constant-term sign error.",
+    "D": "Comes from adding 7 and 4 to get the middle coefficient 11 instead of subtracting: −4 + 7 = 3, not 11."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "For all values of x, the expression (x + 5)² − x² is equivalent to 10x + c, where c is a constant. What is the value of c?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "25",
+  "accepted_answers": [
+   "25"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "Expand (x + 5)² = x² + 10x + 25. Subtract x²: (x² + 10x + 25) − x² = 10x + 25. So c = 25. Check: at x = 1, (6)² − 1 = 35 and 10(1) + 25 = 35."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following is a solution to the equation x² + 4x − 21 = 0?",
+  "answer_type": "mc",
+  "choices": [
+   "−2",
+   "7",
+   "3",
+   "−3"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Factor: x² + 4x − 21 = (x + 7)(x − 3), so the solutions are x = −7 and x = 3. Of the choices, only 3 works: 9 + 12 − 21 = 0.",
+   "wrong": {
+    "A": "(−2)² + 4(−2) − 21 = 4 − 8 − 21 = −25, not 0.",
+    "B": "7² + 4(7) − 21 = 49 + 28 − 21 = 56, not 0; this is a sign error on the root −7.",
+    "D": "(−3)² + 4(−3) − 21 = 9 − 12 − 21 = −24, not 0."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the larger solution to the equation x² − 7x + 12 = 0?",
+  "answer_type": "mc",
+  "choices": [
+   "4",
+   "3",
+   "−3",
+   "−4"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Factor: x² − 7x + 12 = (x − 3)(x − 4), so the solutions are x = 3 and x = 4. The larger is 4.",
+   "wrong": {
+    "B": "3 is a solution but it is the smaller one.",
+    "C": "−3 does not satisfy the equation: 9 + 21 + 12 ≠ 0; it comes from a sign error in factoring.",
+    "D": "−4 does not satisfy the equation: 16 + 28 + 12 ≠ 0; it comes from a sign error in factoring."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If x² + y² = 41 and x + y = 9, where x and y are real numbers, what is the value of xy?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "20",
+  "accepted_answers": [
+   "20"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "Square the sum: (x + y)² = x² + 2xy + y² = 81. Since x² + y² = 41, we have 41 + 2xy = 81, so 2xy = 40 and xy = 20. Check: the pair (4, 5) satisfies both conditions and 4 · 5 = 20."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If f(x) = 3x² − 5, what is the value of f(−4)?",
+  "answer_type": "mc",
+  "choices": [
+   "37",
+   "43",
+   "−53",
+   "35"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "f(−4) = 3(−4)² − 5 = 3(16) − 5 = 48 − 5 = 43.",
+   "wrong": {
+    "A": "Comes from computing 3(16) − 11 or a subtraction error such as 48 − 5 = 37.",
+    "C": "Comes from computing (−4)² as −16, giving 3(−16) − 5 = −53.",
+    "D": "Comes from an arithmetic slip such as 3(16) = 40, giving 40 − 5 = 35."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x² + 6x − 13. What is the minimum value of f(x)?",
+  "answer_type": "mc",
+  "choices": [
+   "−13",
+   "−3",
+   "−22",
+   "9"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The vertex is at x = −b/(2a) = −6/2 = −3. The minimum value is f(−3) = (−3)² + 6(−3) − 13 = 9 − 18 − 13 = −22.",
+   "wrong": {
+    "A": "−13 is the constant term, not the minimum value.",
+    "B": "−3 is the x-coordinate of the vertex, not the minimum value of f.",
+    "D": "9 is the value of x² at the vertex, ignoring the linear and constant terms."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x² − 8x + k, where k is a constant. If the minimum value of f(x) is 7, what is the value of k?",
+  "answer_type": "mc",
+  "choices": [
+   "7",
+   "16",
+   "−23",
+   "23"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The vertex is at x = −(−8)/(2·1) = 4. The minimum value is f(4) = 16 − 32 + k = k − 16. Set k − 16 = 7, so k = 23.",
+   "wrong": {
+    "A": "7 is the minimum value of f, not the value of k.",
+    "B": "16 comes from using only the x² term at the vertex, 4² = 16, and ignoring the rest.",
+    "C": "−23 comes from a sign error, solving k − 16 = 7 as k = 7 − 16 or similar."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "One-variable data: Distributions and measures of center and spread",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the mean of the data set 11, 14, 18, 22, and 35?",
+  "answer_type": "mc",
+  "choices": [
+   "20",
+   "18",
+   "22",
+   "24"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The sum is 11 + 14 + 18 + 22 + 35 = 100. The mean is 100 / 5 = 20.",
+   "wrong": {
+    "B": "18 is the median (the middle value when sorted), not the mean.",
+    "C": "22 is one of the data values; it is not the mean.",
+    "D": "24 comes from an arithmetic slip in the sum or an incorrect division."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Percentages",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The number of bikes checked out from a library's bike-share program increased from 420 last month to 546 this month. By what percent did the number of checkouts increase?",
+  "answer_type": "mc",
+  "choices": [
+   "23%",
+   "30%",
+   "26%",
+   "34%"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The increase is 546 − 420 = 126. The percent increase is 126 / 420 × 100% = 30%.",
+   "wrong": {
+    "A": "23% comes from dividing the increase by the new value, 126 / 546 ≈ 23%, instead of the original value.",
+    "C": "26% comes from an arithmetic error in computing 126 / 420.",
+    "D": "34% comes from an arithmetic error in computing 126 / 420 or misplacing the decimal."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Probability and conditional probability",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A jar contains 5 marbles: 2 red and 3 blue. Two marbles are drawn at random without replacement. What is the probability that both marbles are red?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "1/10",
+  "accepted_answers": [
+   "1/10",
+   "0.1"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "The probability the first marble is red is 2/5. Given that, 1 red marble remains among 4, so the probability the second is red is 1/4. The combined probability is (2/5)(1/4) = 2/20 = 1/10 = 0.1."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "In triangle ABC, the measure of angle A is twice the measure of angle B, and the measure of angle C is 20° more than the measure of angle B. What is the measure of angle A, in degrees?",
+  "answer_type": "mc",
+  "choices": [
+   "40°",
+   "60°",
+   "80°",
+   "100°"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Let angle B = b. Then angle A = 2b and angle C = b + 20. The angles sum to 180: b + 2b + (b + 20) = 180, so 4b = 160 and b = 40. Angle A = 2(40) = 80°.",
+   "wrong": {
+    "A": "40° is the measure of angle B, not angle A.",
+    "B": "60° is the measure of angle C (40 + 20), not angle A.",
+    "D": "100° comes from a sign or arithmetic error when solving 4b = 160 or when doubling b."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A right triangle has legs of length 12 and 35. What is the length of the hypotenuse?",
+  "answer_type": "mc",
+  "choices": [
+   "47",
+   "35",
+   "33",
+   "37"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "By the Pythagorean theorem, the hypotenuse is √(12² + 35²) = √(144 + 1225) = √1369 = 37.",
+   "wrong": {
+    "A": "47 is 12 + 35, adding the legs instead of applying the Pythagorean theorem.",
+    "B": "35 is just the longer leg, not the hypotenuse.",
+    "C": "33 comes from an arithmetic error in computing 12² + 35² or the square root."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Circles",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the radius of the circle in the xy-plane that passes through the points (0, 0), (6, 0), and (0, 8)?",
+  "answer_type": "mc",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The center must be equidistant from all three points. The perpendicular bisector of (0, 0) and (6, 0) is x = 3, and the perpendicular bisector of (0, 0) and (0, 8) is y = 4, so the center is (3, 4). The radius is the distance from (3, 4) to (0, 0): √(3² + 4²) = √25 = 5.",
+   "wrong": {
+    "A": "4 is just the y-coordinate of the center, not the radius.",
+    "C": "6 comes from using only part of the distance calculation or an incorrect center.",
+    "D": "8 is the y-coordinate of one of the given points, not the radius."
+   }
+  }
+ }
+]
