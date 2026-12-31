@@ -1,0 +1,790 @@
+[
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Vertical farms stack crops in indoor towers and promise fresh produce year-round, a short distance from city consumers. Supporters point to dramatic efficiency gains: a single tower can yield several times the lettuce of a field per square meter while using a fraction of the water. Skeptics counter that the artificial lighting and climate control that make this possible consume enormous amounts of electricity—sometimes more per kilogram of produce than conventional greenhouse farming. The debate, researchers say, is less about whether vertical farming works than about where its energy comes from: on a grid powered by renewables, the towers' land and water savings look impressive; on a coal-heavy grid, they look costly."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Vertical farms cannot produce as much food per square meter as conventional fields.",
+   "Vertical farming conserves land and water, but its sustainability depends on the energy source powering its lights and climate systems.",
+   "Coal-dependent grids make vertical farming economically impossible in most regions.",
+   "Conventional greenhouse farming uses less water than vertical farms."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage weighs vertical farming's land and water advantages against its electricity demands and concludes that the verdict depends on the energy source. B captures that conditional judgment. A is contradicted by the 'several times the lettuce per square meter' claim, C overstates 'costly' into 'impossible,' and D reverses the water comparison.",
+   "wrong": {
+    "A": "The text says a tower yields several times the lettuce of a field per square meter, the opposite of this claim.",
+    "C": "The text says vertical farming 'looks costly' on coal-heavy grids, not that it is impossible; the debate is framed as conditional.",
+    "D": "The passage states vertical farms use 'a fraction of the water' of field farming; no claim that greenhouses use less appears."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "By 1941, only fifteen whooping cranes remained in the wild, and by the 1970s the species' future looked bleak: captive breeding had failed repeatedly, and the single migrating flock's survival depended on luck. The turnaround began with an unlikely tool—ultralight aircraft. Researchers found that crane chicks imprint on the first moving object they see, so pilots flying ultralights led young birds south each autumn, teaching them a migratory route their own parents had forgotten. The flock now numbers several hundred, and the method has been adapted for other species. The whooping crane's recovery, conservationists say, was less a triumph of captive breeding than of an audacious bit of behavioral engineering."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The whooping crane's recovery depended on captive breeding programs that finally succeeded in the 1970s.",
+   "Ultralight aircraft allowed biologists to teach crane chicks a migration route, rescuing a species once down to fifteen birds.",
+   "Whooping cranes proved unable to learn migration from ultralight pilots and required a different conservation strategy.",
+   "The whooping crane's recovery proves that every endangered bird species can be saved with aircraft."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage's arc is a rescue story: near-extinction, failed captive breeding, then an ultralight-led migration program that rebuilt the flock to several hundred. B states that mechanism and outcome. A is contradicted by 'captive breeding had failed repeatedly,' C is contradicted by the flock's recovery, and D overgeneralizes from one species to 'every' endangered bird.",
+   "wrong": {
+    "A": "Captive breeding is described as having failed repeatedly; the recovery came from the ultralight program, not breeding success.",
+    "C": "The chicks did learn the route—pilots 'led young birds south each autumn,' and the flock now numbers several hundred.",
+    "D": "The text says the method 'has been adapted for other species' but never claims it works for every endangered bird."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In the 1990s, the Loess Plateau in northern China had lost much of its topsoil to centuries of farming and overgrazing, leaving steep gullies that choked local rivers with sediment. Beginning in the late 1990s, the government paid farmers to convert cropland to grassland and forest and to adopt terracing and controlled grazing. Within two decades, vegetation cover roughly doubled, river sediment loads dropped sharply, and some resettled farmers reported more stable incomes through government payments and new fruit orchards. Ecologists caution that the gains came with trade-offs—groundwater levels fell as deep-rooted trees consumed more water—but the plateau is widely cited as one of the largest successful ecological restorations ever attempted."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The Loess Plateau restoration eliminated all flooding and sediment problems in the region's rivers.",
+   "Government payments alone, not changes in land use, restored the plateau's vegetation.",
+   "Terracing and controlled grazing proved more effective than reforestation in halting erosion.",
+   "A government-led program that paid farmers to revegetate and change farming practices restored the plateau's vegetation and reduced sediment, though with ecological trade-offs."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage describes a paid land-use conversion program, its measurable gains (doubled vegetation, lower sediment), and its caveats (falling groundwater). D captures all three. A overstates 'dropped sharply' into 'eliminated all,' B wrongly credits payments alone rather than the land-use changes they funded, and C invents a comparison the text never makes.",
+   "wrong": {
+    "A": "Sediment loads 'dropped sharply,' not eliminated; 'all' flooding and sediment problems is an unsupported extreme.",
+    "B": "The payments enabled the conversion to grassland and forest; the text credits the combined program, not payments alone.",
+    "C": "Terracing and grazing are listed alongside reforestation as program components; no effectiveness ranking appears."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Conservation biologist Dr. Ingrid Halvorsen argues that protected areas managed by the communities who live in them protect biodiversity more effectively than reserves run by central governments. She notes that local managers know the terrain, depend on the forest for their livelihoods, and can enforce rules through social pressure rather than armed patrols. State-run reserves, by contrast, often suffer from underfunding and rangers who lack local knowledge."
+  },
+  "stem": "Which finding, if true, would most directly support Dr. Halvorsen's argument?",
+  "answer_type": "mc",
+  "choices": [
+   "In a study of 400 protected areas, community-managed reserves had lower deforestation rates over a decade than state-run reserves of similar size and location.",
+   "Rangers in state-run reserves earn higher salaries than community forest wardens.",
+   "Community-managed reserves tend to be smaller than state-run reserves.",
+   "Local communities in several countries have petitioned their governments to create new state-run reserves."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Halvorsen's claim is comparative: community-managed reserves outperform state-run ones. A supplies exactly that comparison—lower deforestation in similar-sized, similar-location reserves—isolating management type as the variable. B addresses pay, not effectiveness; C is irrelevant to performance; D describes communities wanting state reserves, which would undercut rather than support her claim.",
+   "wrong": {
+    "B": "Salary differences say nothing about which management model protects biodiversity better.",
+    "C": "Reserve size is irrelevant to Halvorsen's argument about management effectiveness.",
+    "D": "Communities petitioning for state-run reserves contradicts the premise that local management is preferable."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "difficulty": 3,
+  "stimulus_type": "table",
+  "stimulus": {
+   "body": "A school claims that students in its peer-mentorship program improved their math scores more than students who did not participate.",
+   "columns": ["Student group", "Average math score before program", "Average math score after program"],
+   "rows": [
+    ["Mentored students", "74", "85"],
+    ["Non-mentored students", "66", "79"]
+   ]
+  },
+  "stem": "Which conclusion is best supported by the data in the table?",
+  "answer_type": "mc",
+  "choices": [
+   "The data support the claim because mentored students finished with the highest average score.",
+   "The data show the mentorship program had no effect, since mentored students' scores changed little.",
+   "The data do not support the claim: non-mentored students gained more points, and mentored students' higher final scores reflect their higher starting scores.",
+   "The data suggest the program benefits students most when they begin with the lowest scores."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The claim is about improvement, not final scores. Mentored students rose 11 points (74 to 85) while non-mentored students rose 13 (66 to 79); the mentored group's higher final average comes from starting 8 points ahead. The data therefore do not support the claim. A confuses final scores with gains, B overstates ('changed little'—11 points is substantial), and D invents a pattern the two rows cannot show.",
+   "wrong": {
+    "A": "A higher final score reflects a higher starting score; the claim concerns improvement, and gains were actually smaller for mentored students.",
+    "B": "Eleven points is a large gain, so 'changed little' is false; the correct conclusion is that the gain was not larger than the comparison group's.",
+    "D": "Only two groups are shown; no subgroup analysis by starting score supports this."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 2021, the university library moved its print collection to off-site storage, citing declining use. Print checkouts fell 45 percent the following year. But total circulation—including electronic books, databases, and interlibrary loans—rose 12 percent, driven by a tripling of ebook borrowing. Librarians note that many students had already begun shifting to digital formats before the move."
+  },
+  "stem": "Which choice is most logically supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Students preferred print books to ebooks before the collection was moved off-site.",
+   "The move to off-site storage caused students to abandon the library's electronic resources.",
+   "The decline in print circulation indicates an overall decline in students' use of library materials.",
+   "Much of the library's circulation had shifted to electronic formats before the print move, so the drop in print checkouts does not mean library use declined."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The puzzle is that print checkouts collapsed while total circulation grew; the librarians' observation explains it—students had already shifted to digital before the move. D resolves the apparent contradiction. A is contradicted by the pre-existing digital shift, B reverses the data (electronic borrowing tripled), and C ignores the 12 percent rise in total circulation.",
+   "wrong": {
+    "A": "Students were already shifting to digital before the move, so print was not clearly preferred.",
+    "B": "Electronic borrowing tripled; the move did not reduce use of digital resources.",
+    "C": "Total circulation rose 12 percent, so library use did not decline overall."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "When the community theater introduced 'pay what you can' tickets for its winter productions, attendance rose 40 percent. Total ticket revenue fell only 3 percent, and surveys showed that nearly half of the new attendees had never attended the theater before. The director says the policy has also diversified the audience: weekday performances now draw retirees and students who previously found the ticket prices prohibitive."
+  },
+  "stem": "Which choice is most logically supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The pay-what-you-can policy expanded the theater's audience without significantly reducing its ticket revenue.",
+   "Most of the theater's new attendees pay the full suggested ticket price.",
+   "The theater's total revenue declined sharply after the pricing change.",
+   "Retirees and students now make up the majority of the theater's audience."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Attendance rose 40 percent while revenue fell only 3 percent, and half the new attendees were first-timers—so the policy broadened the audience cheaply. A captures that. B is unsupported (new attendees are described as price-sensitive), C overstates a 3 percent dip as 'sharply,' and D inflates 'draw retirees and students' into a majority claim.",
+   "wrong": {
+    "B": "The text says new attendees 'previously found the ticket prices prohibitive,' implying they pay less, not full price.",
+    "C": "Revenue fell only 3 percent—real but small, not 'sharply.'",
+    "D": "The text says weekday shows draw retirees and students; it never claims they are the majority of the audience."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The desert garden was ______: a few sculptural agaves and gravel paths, with not a blade of grass in sight."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "lush",
+   "austere",
+   "ornate",
+   "verdant"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "A few plants, gravel paths, and no grass describe a spare, unadorned design. 'Austere' means severely plain or without luxury, fitting exactly. 'Lush' and 'verdant' imply abundant greenery—the opposite of the scene—and 'ornate' implies decorative richness.",
+   "wrong": {
+    "A": "'Lush' means luxuriantly green and abundant, contradicted by 'not a blade of grass.'",
+    "C": "'Ornate' means elaborately decorated; gravel paths and a handful of agaves are the opposite.",
+    "D": "'Verdant' means green with vegetation, directly contradicted by the bare gravel design."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The summit produced a ______ communiqué: it celebrated 'renewed cooperation' while leaving every disputed border question unresolved."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "unanimous",
+   "comprehensive",
+   "hollow",
+   "unprecedented"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "A communiqué that celebrates cooperation yet resolves nothing has form without substance. 'Hollow' means lacking real content or sincerity, matching the empty gesture described. 'Comprehensive' fails because nothing was resolved, 'unanimous' describes agreement rather than emptiness, and 'unprecedented' is irrelevant to the lack of substance.",
+   "wrong": {
+    "A": "'Unanimous' means agreed by all; the issue is the statement's emptiness, not whether everyone signed it.",
+    "B": "'Comprehensive' means covering everything; the communiqué left every disputed question unresolved.",
+    "D": "'Unprecedented' means never done before; the passage comments on substance, not novelty."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The historian's treatment of the general was ______: she celebrated his strategic vision in one chapter and documented the atrocities he ordered in the next."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "adulatory",
+   "scathing",
+   "equivocal",
+   "even-handed"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The historian praises the general's vision and documents his atrocities—she gives both sides their due. 'Even-handed' means fair and impartial, fitting the balanced treatment. 'Adulatory' and 'scathing' are each one-sided, and 'equivocal' means deliberately ambiguous, which is not what praising in one chapter and documenting in the next describes.",
+   "wrong": {
+    "A": "'Adulatory' means excessively admiring; documenting atrocities is the opposite of adulation.",
+    "B": "'Scathing' means harshly critical; celebrating his strategic vision contradicts a purely scathing treatment.",
+    "C": "'Equivocal' means open to more than one interpretation; the historian's dual approach is clear-eyed balance, not ambiguity."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The town of Wrenford spent $1.2 million restoring its 1911 bandstand, which had stood shuttered for thirty years. Workers repaired the tin dome, replaced rotted cedar benches, and reinstated the original calliope mechanism. The project was not nostalgia for its own sake: town planners hoped the bandstand would anchor a revived summer concert series and draw visitors to the struggling downtown. The first season drew record crowds, and three new restaurants opened within a block. Whether the bandstand 'saved' downtown is debatable, but it has clearly become the town's commons—a shared stage for the music the town once took for granted."
+  },
+  "stem": "Which choice best describes the main purpose of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "To argue that small towns should prioritize historic preservation over new construction.",
+   "To trace the bandstand's history from its 1911 construction to its restoration.",
+   "To describe how restoring a long-neglected bandstand helped revitalize a struggling downtown.",
+   "To explain why Wrenford's concert series failed to attract visitors."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage moves from the costly restoration, through its planning rationale, to record crowds and new businesses—concluding the bandstand became the town's commons. C captures that purpose. A overgeneralizes from one project, B reduces the text to chronology it does not provide, and D contradicts the record crowds.",
+   "wrong": {
+    "A": "The passage describes one town's project and its results; it never argues small towns should prioritize preservation generally.",
+    "B": "The 1911 date appears once; the passage is about the restoration's effects, not a history of the structure.",
+    "D": "The first season 'drew record crowds'—the opposite of failing to attract visitors."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The popular image of medieval Europeans fearing they might sail off the edge of the world has little basis in historical fact. Educated people in the Middle Ages knew the Earth was spherical; the question was its size. Cartographers like the makers of the Hereford Mappa Mundi depicted the known world as a small circle surrounded by ocean not because they thought the planet was flat but because they saw their maps as theological diagrams—illustrations of creation and salvation—rather than navigational tools. Actual sailors relied on portolan charts, practical documents that bore little resemblance to the ornate world maps displayed in churches. The 'flat Earth' myth, historians note, says more about nineteenth-century anxieties than about medieval belief."
+  },
+  "stem": "Which choice best describes the main purpose of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "To describe the Hereford Mappa Mundi's artistic techniques and religious symbolism.",
+   "To correct the misconception that medieval Europeans believed the Earth was flat.",
+   "To explain how portolan charts improved medieval navigation.",
+   "To argue that medieval cartographers were more skilled than modern ones."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage opens by calling the flat-Earth image baseless, then explains what medieval maps actually represented (theological diagrams, not navigational tools), and closes by locating the myth in later centuries. Its purpose is to debunk the misconception. A and C each cover only one supporting detail, and D is an unsupported comparison.",
+   "wrong": {
+    "A": "The Mappa Mundi is one example used to disprove the flat-Earth myth; its techniques are not the passage's subject.",
+    "C": "Portolan charts appear only to contrast practical navigation with symbolic world maps; the passage does not explain their development.",
+    "D": "No comparison of medieval and modern cartographic skill is made."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 1932, Australia's defense minister authorized soldiers armed with Lewis machine guns to cull a population of emus devastating wheat farms in Western Australia. The operation, later dubbed the 'Great Emu War,' was a disaster. The birds proved elusive—running at nearly 50 kilometers per hour and scattering in small groups that made the guns nearly useless. After a month, the military withdrew having killed perhaps 1,000 birds, a fraction of the flock. The emus returned the following year, and farmers ultimately solved the problem themselves by building barrier fences that channeled the birds away from crops. The episode remains a favorite cautionary tale about military solutions to ecological problems."
+  },
+  "stem": "Which choice best describes the main purpose of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "To recount a failed military campaign against emus and explain why fencing ultimately succeeded where guns did not.",
+   "To argue that emus are more dangerous to farmers than historians have acknowledged.",
+   "To describe how Lewis machine guns were used in early twentieth-century Australia.",
+   "To trace the evolution of Australia's wheat-farming techniques."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage narrates the 1932 cull, its failure, and the fences that finally worked—closing on its status as a cautionary tale about military solutions to ecological problems. A captures both the narrative and its lesson. B reverses the point (the emus won), C narrows the text to a weapons detail, and D claims a history the passage never provides.",
+   "wrong": {
+    "B": "The passage portrays the emus as victors of the 'war'; it does not argue they are more dangerous than acknowledged.",
+    "C": "The Lewis guns are one detail of a failed campaign; the passage is not a history of the weapon.",
+    "D": "Fencing is mentioned only as the final solution; the passage does not trace the evolution of farming techniques."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nUniversities should reinstate standardized test requirements for undergraduate admission. High school grades have become meaningless as a basis for comparison: they reflect different curricula, grading philosophies, and teacher leniency across thousands of schools. A common test, however imperfect, at least puts applicants on the same scale.\n\nText 2\nThe case against standardized tests is not that they are imperfect but that they measure the wrong thing. Scores correlate strongly with family income and access to test preparation, not with the qualities that predict success in college—persistence, creativity, and intellectual curiosity. Holistic review of essays, recommendations, and coursework identifies those qualities far better than a three-hour exam."
+  },
+  "stem": "How would the author of Text 2 most likely respond to the argument in Text 1?",
+  "answer_type": "mc",
+  "choices": [
+   "By agreeing that grading standards vary but arguing that standardized tests supply the consistency admissions requires.",
+   "By arguing that standardized tests measure the same skills as grades, only more precisely.",
+   "By claiming that standardized tests are necessary precisely because they are harder than most high school courses.",
+   "By pointing out that test scores track family income and access to preparation more than the qualities that predict college success."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 1's premise is that grades are too variable to compare, so a common test is needed. Text 2 accepts the comparison problem but argues tests are a bad common scale because they track income and prep access rather than the qualities that predict success. D restates that rebuttal. A concedes Text 1's conclusion, which Text 2 rejects; B invents a claim Text 2 never makes; C defends tests on grounds Text 2 does not use.",
+   "wrong": {
+    "A": "This is Text 1's position, not Text 2's; Text 2 argues tests fail as a common measure.",
+    "B": "Text 2 says tests measure the wrong thing entirely, not that they measure the same skills more precisely.",
+    "C": "Text 2 never argues tests are valuable because they are difficult."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nHigh schools should steer more students into vocational training programs rather than defaulting everyone toward a four-year college degree. Not every student benefits from a bachelor's degree, and many graduates end up underemployed or saddled with debt. Trade careers—electricians, welders, medical technicians—offer stable wages and strong demand, and students can always pursue a degree later.\n\nText 2\nThe push to expand vocational tracks mistakes a symptom for a cause. Students are steered away from college because of rising tuition and uncertain job prospects, not because trades are inherently better. The answer is to make higher education more affordable and flexible, not to build separate, narrower pathways that often carry stigma and limit future options."
+  },
+  "stem": "Which choice best describes how the author of Text 2 would respond to Text 1's argument?",
+  "answer_type": "mc",
+  "choices": [
+   "By agreeing that underemployment after college is a problem but arguing its root cause is the cost and inflexibility of higher education, which vocational programs do not fix.",
+   "By arguing that vocational programs produce graduates who are also underemployed and in debt.",
+   "By denying that any students end up underemployed after earning bachelor's degrees.",
+   "By claiming that trade careers offer lower wages than college graduates receive."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 1 blames the college default for underemployment and debt; Text 2 agrees there is a problem but relocates the cause to tuition costs and rigid degree structures, arguing vocational tracks are a symptom-level fix. A captures that partial agreement with a different diagnosis. B, C, and D all assert positions Text 2 never takes—it neither disparages trades' employment outcomes nor denies underemployment exists.",
+   "wrong": {
+    "B": "Text 2 calls trades 'inherently' fine as careers; it never claims their graduates are underemployed.",
+    "C": "Text 2 does not deny underemployment; it explains why students end up there.",
+    "D": "Text 2 never compares trade wages to college wages; its objection is structural, not economic."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a flyer, a student has taken the following notes:\n- The Larkspur Kite Festival returns for its twelfth year on May 17.\n- It is held at Cedar Park from 10 a.m. to 4 p.m.\n- Admission is free; kite kits are available for $5 at the gate.\n- Dozens of kites fill the sky, and workshops teach kite building.\n- Food trucks offer local snacks, but parking is limited so organizers encourage biking."
+  },
+  "stem": "The student wants to inform readers about what to expect at the festival. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The Larkspur Kite Festival's organizers encourage visitors to bike because parking near Cedar Park is limited.",
+   "The Larkspur Kite Festival, free to attend on May 17 at Cedar Park, features kite-flying displays, building workshops, and food trucks.",
+   "The Larkspur Kite Festival is the largest kite festival in the region, drawing thousands of visitors each year.",
+   "Visitors can buy kite kits for $5 at the gate, though building workshops cost extra."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "To inform readers what to expect, the sentence should combine the key logistics (date, location, free admission) with the main attractions (kites, workshops, food). B does exactly that using only the notes. A gives only the parking tip, C invents 'largest in the region' and 'thousands,' and D adds an unsupported claim that workshops cost extra.",
+   "wrong": {
+    "A": "Accurate but covers only the parking detail, not what the festival offers.",
+    "C": "'Largest in the region' and 'thousands of visitors' appear nowhere in the notes.",
+    "D": "The notes list workshops as an attraction but never state they cost extra."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a proposal, a student has taken the following notes:\n- The Kettleford Seed Library opened in April and lends packets of heirloom vegetable seeds to member households.\n- Members return seeds from their harvests, so the collection adapts to local growing conditions.\n- About 200 households belong, and the library hosts a seed swap each spring.\n- Organizers want $12,000 to add a small greenhouse where rare varieties can be grown out without being lost."
+  },
+  "stem": "The student wants to persuade the city to fund the expansion. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The Kettleford Seed Library, which lends heirloom seeds to about 200 households, is seeking $12,000 to build a greenhouse that would protect rare varieties.",
+   "The Kettleford Seed Library opened in April and hosts a seed swap each spring for its members.",
+   "Heirloom vegetable seeds are more expensive than hybrid seeds sold at garden centers.",
+   "The city should close the Kettleford Seed Library because its seeds are poorly suited to local conditions."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "To persuade the city, the sentence should show the program's reach (200 households) and make the specific ask ($12,000 for a greenhouse protecting rare varieties). A does both. B gives background without the need or the request, C invents a price comparison absent from the notes, and D contradicts the notes, which say the collection adapts to local conditions.",
+   "wrong": {
+    "B": "True to the notes but omits both the demonstrated impact and the funding request.",
+    "C": "No price comparison appears in the notes; this is invented information.",
+    "D": "The notes say returned seeds make the collection adapt to local conditions—the opposite of poorly suited."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a grant proposal, a student has taken the following notes:\n- The Harbor Museum's new contemporary wing opens in October.\n- Its first exhibition features twelve sculptors, all from the region.\n- Admission will be free on the first Saturday of each month.\n- The museum seeks $40,000 in donations to fund a school tour program for the exhibition."
+  },
+  "stem": "The student wants to persuade donors to support the school tour program. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The Harbor Museum's October exhibition will feature twelve sculptors, all from the region.",
+   "The museum's new contemporary wing opens in October with free admission on the first Saturday of each month.",
+   "Donors have already committed $40,000 to fund a school tour program for the exhibition.",
+   "Donors can help bring local students to the museum's October exhibition of twelve regional sculptors by funding its $40,000 school tour program."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "D connects the exhibition's appeal (twelve regional sculptors) to the specific ask ($40,000 for the school tour program), which is what persuades donors. A and B describe the exhibition without mentioning tours or donations, and C misstates the notes—the museum 'seeks' $40,000; donors have not already committed it.",
+   "wrong": {
+    "A": "Describes the exhibition but never mentions the tour program or the funding need.",
+    "B": "Gives logistics and free admission but omits the school tour program entirely.",
+    "C": "The notes say the museum 'seeks' donations; claiming donors already committed the money contradicts them."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The forecast called for heavy rain all weekend. ______, the festival drew its largest crowd in five years."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "Instead",
+   "For example",
+   "In addition",
+   "As a result"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The forecast predicted rain, yet the opposite outcome occurred—a record crowd. 'Instead' signals that contrary-to-expectation result. 'For example' would make the crowd an example of rain, 'In addition' would add a second prediction, and 'As a result' would wrongly make the crowd a consequence of rain.",
+   "wrong": {
+    "B": "The crowd is not an example of rain; it is the unexpected outcome despite it.",
+    "C": "The second sentence does not add to the forecast; it reports what actually happened instead.",
+    "D": "Rain did not cause the record crowd; the contrast between prediction and outcome is the point."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The community theater replaced its aging stage lights with LEDs last season. ______, its electricity bills fell by nearly a third."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "In contrast",
+   "For example",
+   "As a result",
+   "Meanwhile"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The second sentence reports a consequence of the first: new LED lights produced lower electricity bills. A cause-and-effect transition is required, and 'As a result' supplies it. 'In contrast' signals opposition, 'For example' would make the bills an example of the lights, and 'Meanwhile' signals mere simultaneity rather than causation.",
+   "wrong": {
+    "A": "The bill reduction is a consequence of the upgrade, not a contrast to it.",
+    "B": "The electricity bills are an outcome, not an illustration, of the lighting change.",
+    "D": "'Meanwhile' suggests the two events merely coincided; the text presents the bills as caused by the new lights."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Although the play ran for three hours the audience stayed until the final bow."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "Although the play ran for three hours the audience, stayed until the final bow.",
+   "Although, the play ran for three hours, the audience stayed until the final bow.",
+   "Although the play ran for three hours, the audience stayed until the final bow.",
+   "Although the play ran for three hours; the audience stayed until the final bow."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Although the play ran for three hours' is a dependent clause and must be separated from the independent clause 'the audience stayed until the final bow' by a comma. C adds exactly that comma.",
+   "wrong": {
+    "A": "The comma is misplaced inside the main clause, right before 'stayed,' leaving the dependent clause fused to 'the audience.'",
+    "B": "A comma cannot follow 'Although' at the start of a dependent clause, and the required boundary comma before 'the audience' is missing.",
+    "D": "A semicolon cannot join a dependent clause to an independent clause."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The software update fixed the crash but it introduced a new login bug."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The software update fixed the crash but it introduced a new login bug.",
+   "The software update fixed the crash; but it introduced a new login bug.",
+   "The software update fixed the crash, but it introduced a new login bug.",
+   "The software update fixed the crash but, it introduced a new login bug."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The sentence joins two independent clauses with the coordinating conjunction 'but,' which requires a comma before it. C supplies that comma. A fuses the clauses with no punctuation, B pairs a semicolon with 'but' (a semicolon cannot precede a coordinating conjunction), and D puts the comma after 'but' instead of before it.",
+   "wrong": {
+    "A": "Two independent clauses joined by 'but' still need a comma before the conjunction.",
+    "B": "A semicolon cannot be used together with a coordinating conjunction like 'but.'",
+    "D": "The comma belongs before 'but,' not after it; 'but, it introduced' breaks the clause boundary."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The new art museum a joint project of three universities opens to the public next spring."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The new art museum, a joint project of three universities, opens to the public next spring.",
+   "The new art museum, a joint project of three universities opens to the public next spring.",
+   "The new art museum a joint project of three universities, opens to the public next spring.",
+   "The new art museum a joint project of three universities opens to the public next spring."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'A joint project of three universities' is an appositive—extra information that renames or describes 'the new art museum.' Appositives must be enclosed by commas on both sides, so both commas are required. Only A places the opening comma after 'museum' and the closing comma after 'universities.'",
+   "wrong": {
+    "B": "Only the opening comma is present; the appositive runs into 'opens' without its closing comma.",
+    "C": "Only the closing comma is present; the appositive begins with no opening comma after 'museum.'",
+    "D": "No commas leaves the appositive unmarked and makes its boundary with 'opens' ambiguous."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The employees, who work the night shift, receive a higher differential."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The employees, who work the night shift, receive a higher differential.",
+   "The employees who work the night shift receive a higher differential.",
+   "The employees, who work the night shift receive a higher differential.",
+   "The employees who work the night shift, receive a higher differential."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The sentence's intended meaning is that only night-shift workers get the differential, which requires 'who work the night shift' to be a restrictive clause identifying which employees—restrictive clauses take no commas. The commas in the original make the clause nonrestrictive, implying all employees receive the differential. B removes both commas, restoring the restrictive reading. C and D each leave the clause boundaries inconsistent.",
+   "wrong": {
+    "A": "Keeping both commas makes the clause nonrestrictive, changing the meaning to suggest every employee receives the differential.",
+    "C": "The opening comma without a closing one leaves the clause boundary incomplete.",
+    "D": "A single comma after 'shift' wrongly splits the restrictive clause from the main verb 'receive.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The broth tasted ______ even though it contained no salt."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "deliciously",
+   "delicacy",
+   "delicious",
+   "deliciousness"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Tasted' is a linking verb here—it describes the broth's quality rather than an action—so it takes an adjective, 'delicious.' 'Deliciously' is an adverb and would modify an action verb, 'delicacy' and 'deliciousness' are nouns and cannot serve as complements.",
+   "wrong": {
+    "A": "'Deliciously' is an adverb; linking verbs like 'tasted' require an adjective complement.",
+    "B": "'Delicacy' is a noun meaning a fine quality or rare food; it cannot describe how the broth tasted.",
+    "D": "'Deliciousness' is a noun and cannot function as the complement of the linking verb 'tasted.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "By the time the inspections concluded, the contractor ______ the safety violations."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "corrected",
+   "had corrected",
+   "has corrected",
+   "would correct"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'By the time the inspections concluded' sets a past reference point, and the corrections were completed before it—requiring the past perfect 'had corrected.' Simple past 'corrected' would suggest the fixing happened at or after the inspections ended, present perfect 'has corrected' clashes with the past frame, and 'would correct' is a conditional form that does not fit.",
+   "wrong": {
+    "A": "Simple past does not mark the corrections as completed before the inspections concluded; past perfect is needed for the earlier-of-two-past-events relationship.",
+    "C": "Present perfect 'has corrected' anchors to the present, which conflicts with the past-tense frame 'concluded.'",
+    "D": "'Would correct' expresses a conditional or future-in-the-past and cannot state a completed fact here."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Hardly ______ the auction begin when the top bidder withdrew."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "has",
+   "did",
+   "was",
+   "had"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Hardly' meaning 'only just' requires inversion with the past perfect: 'Hardly had the auction begin when...'—the bidding had scarcely started before the withdrawal. 'Has' would need a present context, 'did' produces ungrammatical 'hardly did...begin when,' and 'was' yields 'hardly was...begin,' which is not a valid construction.",
+   "wrong": {
+    "A": "'Has' is present perfect and would clash with the past event described by 'withdrew.'",
+    "B": "'Hardly did...begin when' is ungrammatical; the idiom requires past perfect 'had' with inversion.",
+    "C": "'Hardly was...begin' is not a valid English construction; 'hardly' demands the auxiliary 'had' here."
+   }
+  },
+  "source": "test"
+ }
+]
