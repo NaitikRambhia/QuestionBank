@@ -1,0 +1,460 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation 8x − 21 = 43?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "8",
+    "accepted_answers": ["8"],
+    "explanation": {
+      "solution": "Add 21 to both sides: 8x = 64. Divide both sides by 8: x = 8. Check: 8(8) − 21 = 64 − 21 = 43."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 9 − 4x = 3x + 30, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["3", "-3", "21", "-21"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 3x from both sides: 9 − 7x = 30. Subtract 9 from both sides: −7x = 21. Divide by −7: x = −3.",
+      "wrong": {
+        "A": "This results from dropping the negative sign when dividing 21 by −7.",
+        "C": "This is the value of −7x, not x; the equation was not divided by −7.",
+        "D": "This results from moving the 9 incorrectly, giving 7x = −21 without tracking signs."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the x-intercept of the line given by the equation 4x + 6y = 24?",
+    "answer_type": "mc",
+    "choices": ["4", "-6", "6", "8"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "At the x-intercept, y = 0. Substituting: 4x = 24, so x = 6. The x-intercept is the point (6, 0).",
+      "wrong": {
+        "A": "4 is the y-intercept, found by setting x = 0: 6y = 24 gives y = 4.",
+        "B": "The intercept is positive; setting y = 0 in 4x + 6y = 24 gives x = 6, not −6.",
+        "D": "8 would come from dividing 24 by 3 or misreading the coefficient of x."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = 7x + 3. What is the value of f(−4)?",
+    "answer_type": "mc",
+    "choices": ["-25", "25", "-28", "-19"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute −4 for x: f(−4) = 7(−4) + 3 = −28 + 3 = −25.",
+      "wrong": {
+        "B": "25 has the wrong sign; 7(−4) is negative, so the result must be negative.",
+        "C": "−28 is 7(−4) without adding the constant 3.",
+        "D": "−19 results from an arithmetic error such as computing −28 + 9 instead of −28 + 3."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows selected values of the linear function f.",
+      "columns": ["x", "f(x)"],
+      "rows": [["0", "1"], ["2", "7"], ["4", "13"]]
+    },
+    "stem": "What is the value of f(6)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "19",
+    "accepted_answers": ["19"],
+    "explanation": {
+      "solution": "As x increases by 2, f(x) increases by 6, so the slope is 6/2 = 3. The function is f(x) = 3x + 1 (check: f(0) = 1, f(2) = 7). Therefore f(6) = 3(6) + 1 = 19."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x, y) is the solution to the system of equations 8x + y = 27 and 2x − y = 3, what is the value of x + y?",
+    "answer_type": "mc",
+    "choices": ["3", "5", "6", "9"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add the two equations: 10x = 30, so x = 3. Substitute into 8x + y = 27: 24 + y = 27, so y = 3. Then x + y = 3 + 3 = 6.",
+      "wrong": {
+        "A": "3 is the value of x (and of y), not of x + y.",
+        "B": "5 does not match either coordinate or their sum; it may come from an arithmetic slip in elimination.",
+        "D": "9 results from an incorrect combination of the equations, such as adding incorrectly."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A farmer has 30 animals, consisting only of chickens and cows. The animals have 86 legs in total. How many cows does the farmer have?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "13",
+    "accepted_answers": ["13"],
+    "explanation": {
+      "solution": "Let c be the number of chickens and w the number of cows. Then c + w = 30 and 2c + 4w = 86, so c + 2w = 43. Subtracting c + w = 30 gives w = 13. Check: 13 cows and 17 chickens give 13 + 17 = 30 animals and 52 + 34 = 86 legs."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the greatest integer value of x that satisfies the inequality 5x + 3 < 2x + 18?",
+    "answer_type": "mc",
+    "choices": ["4", "5", "3", "6"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 2x from both sides: 3x + 3 < 18, so 3x < 15 and x < 5. The greatest integer strictly less than 5 is 4.",
+      "wrong": {
+        "B": "5 does not satisfy the strict inequality x < 5; it makes 5x + 3 = 2x + 18.",
+        "C": "3 satisfies the inequality but is not the greatest such integer.",
+        "D": "6 does not satisfy the inequality; substituting gives 33 < 30, which is false."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to (x − 7)(x + 11)?",
+    "answer_type": "mc",
+    "choices": ["x² + 4x − 77", "x² − 18x − 77", "x² + 4x + 77", "x² − 4x − 77"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expanding: (x − 7)(x + 11) = x² + 11x − 7x − 77 = x² + 4x − 77.",
+      "wrong": {
+        "B": "−18x comes from subtracting 11x and 7x instead of combining +11x − 7x.",
+        "C": "The constant term is −77 because (−7)(11) = −77, not +77.",
+        "D": "Both the linear coefficient sign and the reasoning are off; the correct middle term is +4x."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to (x + 5)(x − 3) − x(x − 2)?",
+    "answer_type": "mc",
+    "choices": ["4x + 15", "-4x - 15", "4x - 15", "4x² - 15"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expand each product: (x + 5)(x − 3) = x² + 2x − 15 and x(x − 2) = x² − 2x. Subtracting: (x² + 2x − 15) − (x² − 2x) = 4x − 15.",
+      "wrong": {
+        "A": "The sign of the constant is wrong; the constant is −15, not +15.",
+        "B": "The linear terms combine as +2x − (−2x) = +4x, not −4x.",
+        "D": "The x² terms cancel completely, so the result is linear, not quadratic."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is a solution to the equation x² − 4x − 21 = 0?",
+    "answer_type": "mc",
+    "choices": ["-7", "3", "5", "7"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Factor: x² − 4x − 21 = (x − 7)(x + 3) = 0, so x = 7 or x = −3. Of the choices, only 7 is a solution. Check: 49 − 28 − 21 = 0.",
+      "wrong": {
+        "A": "−7 is not a root; substituting gives 49 + 28 − 21 = 56 ≠ 0.",
+        "B": "3 is not a root; substituting gives 9 − 12 − 21 = −24 ≠ 0.",
+        "C": "5 is not a root; substituting gives 25 − 20 − 21 = −16 ≠ 0."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x = 5 is a solution to the equation x² − 3x + c = 0, what is the value of c?",
+    "answer_type": "mc",
+    "choices": ["-10", "10", "-8", "8"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute x = 5: 25 − 15 + c = 0, so 10 + c = 0 and c = −10.",
+      "wrong": {
+        "B": "10 has the wrong sign; the equation requires 10 + c = 0, so c = −10.",
+        "C": "−8 would result from an arithmetic slip such as computing 25 − 15 as 17.",
+        "D": "8 does not satisfy the equation; 25 − 15 + 8 = 18 ≠ 0."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The system of equations y = x² − 4x + 5 and y = k has exactly one solution. What is the value of k?",
+    "answer_type": "mc",
+    "choices": ["-1", "2", "5", "1"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Set the expressions equal: x² − 4x + 5 = k, or x² − 4x + (5 − k) = 0. This quadratic has exactly one real solution when its discriminant is zero: (−4)² − 4(1)(5 − k) = 0, so 16 − 20 + 4k = 0 and k = 1. Equivalently, k must equal the minimum value of the parabola, which occurs at x = 2 and equals 4 − 8 + 5 = 1.",
+      "wrong": {
+        "A": "k = −1 lies below the parabola's minimum, so the line y = −1 never intersects the parabola.",
+        "B": "k = 2 is above the vertex value 1, so the system has two solutions, not one.",
+        "C": "k = 5 is the y-intercept of the parabola, not the vertex value; y = 5 intersects the parabola twice."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x² − 3x + 1. What is the value of f(4) − f(1)?",
+    "answer_type": "mc",
+    "choices": ["5", "6", "-6", "4"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "f(4) = 16 − 12 + 1 = 5 and f(1) = 1 − 3 + 1 = −1. Therefore f(4) − f(1) = 5 − (−1) = 6.",
+      "wrong": {
+        "A": "5 is the value of f(4) alone; f(1) was not subtracted.",
+        "C": "−6 is f(1) − f(4), the reversed subtraction.",
+        "D": "4 results from an arithmetic error, such as computing f(1) as 1 instead of −1."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = 2x² − 12x + 5. What is the minimum value of f(x)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-13",
+    "accepted_answers": ["-13"],
+    "explanation": {
+      "solution": "The parabola opens upward, so the minimum occurs at the vertex x = −b/(2a) = 12/4 = 3. Then f(3) = 2(9) − 12(3) + 5 = 18 − 36 + 5 = −13. Check: completing the square gives f(x) = 2(x − 3)² − 13."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x² + bx + 9, where b is a constant. If f(−3) = f(5), what is the value of b?",
+    "answer_type": "mc",
+    "choices": ["2", "-2", "4", "-4"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "For a quadratic, equal function values occur at points symmetric about the vertex. The inputs −3 and 5 have midpoint 1, so the axis of symmetry is x = 1. For f(x) = x² + bx + 9, the axis is x = −b/2. Setting −b/2 = 1 gives b = −2. Check: f(−3) = 9 + 6 + 9 = 24 and f(5) = 25 − 10 + 9 = 24.",
+      "wrong": {
+        "A": "b = 2 puts the axis at x = −1, which is the midpoint of −3 and −1, not of −3 and 5.",
+        "C": "b = 4 puts the axis at x = −2 and gives f(−3) = 6 and f(5) = 54, which are not equal.",
+        "D": "b = −4 puts the axis at x = 2; f(−3) = 30 and f(5) = 14, which are not equal."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A data set contains 6 numbers and has a mean of 15. If the largest number in the set is increased by 6, by how much does the mean increase?",
+    "answer_type": "mc",
+    "choices": ["6", "15", "36", "1"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Increasing one number by 6 increases the sum of all 6 numbers by 6. The mean increases by 6/6 = 1.",
+      "wrong": {
+        "A": "6 is the amount added to the sum, not the change in the mean; the sum is shared among 6 numbers.",
+        "B": "15 is the original mean, not the change.",
+        "C": "36 confuses the total increase in the sum with the per-number change, or multiplies incorrectly."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A museum raised its adult admission price from $20 to $24. By what percent did the price increase?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "20",
+    "accepted_answers": ["20", "20%"],
+    "explanation": {
+      "solution": "The increase is $24 − $20 = $4. The percent increase is 4/20 × 100% = 20%. Check: 20% of $20 is $4, and $20 + $4 = $24."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A standard deck of 52 cards contains 13 hearts and 4 kings, with one card, the ace of hearts, belonging to both groups. If one card is drawn at random, what is the probability that it is a heart or a king?",
+    "answer_type": "mc",
+    "choices": ["1/4", "17/52", "1/2", "4/13"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "By inclusion-exclusion, the number of favorable cards is 13 + 4 − 1 = 16, since the ace of hearts is counted in both groups. The probability is 16/52 = 4/13.",
+      "wrong": {
+        "A": "1/4 counts only the 13 hearts and ignores the 3 non-heart kings.",
+        "B": "17/52 adds 13 + 4 without subtracting the ace of hearts, which is double-counted.",
+        "C": "1/2 would require 26 favorable cards; only 16 cards are hearts or kings."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, the measure of angle A is 54° and the measure of angle B is 66°. What is the measure, in degrees, of the exterior angle at vertex C?",
+    "answer_type": "mc",
+    "choices": ["114", "126", "60", "120"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The interior angle at C is 180° − 54° − 66° = 60°. The exterior angle at C is supplementary to the interior angle, so it measures 180° − 60° = 120°. Equivalently, an exterior angle equals the sum of the two remote interior angles: 54° + 66° = 120°.",
+      "wrong": {
+        "A": "114° is close to but not equal to the correct value; it may come from an arithmetic slip in the angle sum.",
+        "B": "126° results from adding the angles incorrectly, such as 54 + 72.",
+        "C": "60° is the measure of the interior angle at C, not the exterior angle."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right triangle has a hypotenuse of length 17 and one leg of length 8. What is the sine of the angle opposite the leg of length 8?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "8/17",
+    "accepted_answers": ["8/17"],
+    "explanation": {
+      "solution": "The legs are 8 and 15 (since 8² + 15² = 64 + 225 = 289 = 17²). For the angle θ opposite the leg of length 8, sin θ = opposite/hypotenuse = 8/17. Check: 8/17 ≈ 0.47, consistent with a smaller acute angle."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Points A, B, and C lie on a circle, dividing it into three arcs. The measures of arcs AB, BC, and CA are 3x°, 5x°, and 4x°, respectively. What is the measure, in degrees, of an inscribed angle at vertex A that intercepts arc BC?",
+    "answer_type": "mc",
+    "choices": ["75", "60", "150", "30"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The three arcs make a full circle: 3x + 5x + 4x = 12x = 360, so x = 30. Arc BC measures 5(30) = 150°. An inscribed angle equals half its intercepted arc, so the angle at A is 150°/2 = 75°.",
+      "wrong": {
+        "B": "60° would result from using the wrong arc, such as arc CA (120°) halved incorrectly, or from an arithmetic error.",
+        "C": "150° is the measure of arc BC itself; the inscribed angle is half the arc.",
+        "D": "30° is the value of x, not the angle measure."
+      }
+    },
+    "source": "test"
+  }
+]

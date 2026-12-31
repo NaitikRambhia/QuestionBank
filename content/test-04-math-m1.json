@@ -1,0 +1,461 @@
+[
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 8x + 11 = 5x + 29, what is the value of x?",
+  "answer_type": "mc",
+  "choices": ["6", "4", "5", "7"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Subtract 5x from both sides: 3x + 11 = 29. Subtract 11: 3x = 18. Divide by 3: x = 6. Check: 8(6) + 11 = 59 and 5(6) + 29 = 59.",
+   "wrong": {
+    "B": "This comes from dividing 18 by a wrong coefficient or from an arithmetic slip after isolating 3x = 18.",
+    "C": "This results from moving terms without changing signs correctly, e.g. treating 8x - 5x as 5x - 8x.",
+    "D": "This comes from dividing 21 by 3 after adding 11 instead of subtracting it."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If (2/3)x - 8 = 10, what is the value of x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "27",
+  "accepted_answers": ["27"],
+  "explanation": {
+   "solution": "Add 8 to both sides: (2/3)x = 18. Multiply both sides by 3/2: x = 18 · (3/2) = 27. Check: (2/3)(27) - 8 = 18 - 8 = 10."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which ordered pair (x, y) is a solution to the equation 3x + 4y = 22?",
+  "answer_type": "mc",
+  "choices": ["(1, 6)", "(4, 2)", "(5, 1)", "(2, 4)"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Substitute each pair into 3x + 4y. For (2, 4): 3(2) + 4(4) = 6 + 16 = 22, so (2, 4) works. The others give 3(1) + 4(6) = 27, 3(4) + 4(2) = 20, and 3(5) + 4(1) = 19.",
+   "wrong": {
+    "A": "3(1) + 4(6) = 3 + 24 = 27, not 22.",
+    "B": "3(4) + 4(2) = 12 + 8 = 20, not 22.",
+    "C": "3(5) + 4(1) = 15 + 4 = 19, not 22."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = -7x + 13. What is the value of f(2)?",
+  "answer_type": "mc",
+  "choices": ["-27", "-1", "1", "27"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "f(2) = -7(2) + 13 = -14 + 13 = -1.",
+   "wrong": {
+    "A": "This results from computing -7(2) - 13 instead of -7(2) + 13.",
+    "C": "This drops the negative sign on -14, computing 14 - 13 or -14 + 15.",
+    "D": "This comes from ignoring the negative coefficient and computing 7(2) + 13 = 27."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The graph of a linear function in the xy-plane passes through the points (2, 8) and (6, 0). What is the x-coordinate of the x-intercept of the graph?",
+  "answer_type": "mc",
+  "choices": ["2", "8", "6", "12"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The slope is (0 - 8)/(6 - 2) = -2. Using point (6, 0): y = -2x + b gives 0 = -12 + b, so b = 12 and y = -2x + 12. The x-intercept occurs when y = 0: 0 = -2x + 12, so x = 6.",
+   "wrong": {
+    "A": "This is the x-coordinate of the given point (2, 8), not the x-intercept.",
+    "B": "This is the y-coordinate of the point (2, 8), confused with the x-intercept.",
+    "D": "This is the y-intercept of the line y = -2x + 12, not the x-intercept."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If x + y = 19 and x - y = 7, what is the value of x in the solution to the system?",
+  "answer_type": "mc",
+  "choices": ["9", "11", "7", "13"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Add the two equations: 2x = 26, so x = 13. (Then y = 6.) Check: 13 + 6 = 19 and 13 - 6 = 7.",
+   "wrong": {
+    "A": "This is the value of y, not x; it comes from solving for y after finding x = 13.",
+    "B": "This results from adding the equations incorrectly, e.g. computing 2x = 22.",
+    "C": "This is the right-hand side of the second equation, confused with the value of x."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 5x - 2y = 19 and x + y = 8, what is the value of x in the solution to the system?",
+  "answer_type": "mc",
+  "choices": ["3", "5", "4", "6"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "From the second equation, y = 8 - x. Substitute into the first: 5x - 2(8 - x) = 19, so 5x - 16 + 2x = 19, 7x = 35, and x = 5. (Then y = 3.) Check: 5(5) - 2(3) = 25 - 6 = 19 and 5 + 3 = 8.",
+   "wrong": {
+    "A": "This is the value of y, not x; it comes from solving for y after finding x = 5.",
+    "C": "This results from a sign error when distributing -2(8 - x), e.g. writing -16 - 2x instead of -16 + 2x.",
+    "D": "This comes from dividing 35 by 7 incorrectly or adding the equations without isolating a variable first."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear inequalities in 1 or 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following represents all solutions to the inequality 3x + 4 > 10?",
+  "answer_type": "mc",
+  "choices": ["x < 2", "x > 2", "x >= 2", "x <= 2"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Subtract 4: 3x > 6. Divide by 3 (positive, so the inequality direction is unchanged): x > 2.",
+   "wrong": {
+    "A": "This reverses the inequality direction, which only happens when dividing by a negative number; here we divide by 3.",
+    "C": "This includes x = 2, but substituting x = 2 gives 10, which is not greater than 10.",
+    "D": "This both reverses the direction and uses the wrong boundary value."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following is equivalent to x(x + 8) - (x + 4)^2?",
+  "answer_type": "mc",
+  "choices": ["8x - 16", "-16", "16", "x^2 - 16"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Expand each term: x(x + 8) = x^2 + 8x and (x + 4)^2 = x^2 + 8x + 16. Subtracting: x^2 + 8x - x^2 - 8x - 16 = -16.",
+   "wrong": {
+    "A": "This comes from expanding (x + 4)^2 as x^2 + 16, forgetting the middle term 8x.",
+    "C": "This has the wrong sign on the constant term; the -16 comes from -(x^2 + 8x + 16).",
+    "D": "This results from failing to subtract the full square and only partially cancelling terms."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The expression (x^2 + bx + 12)/(x + 3) is equivalent to x + 4 for all x not equal to -3, where b is a constant. What is the value of b?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "7",
+  "accepted_answers": ["7"],
+  "explanation": {
+   "solution": "If (x^2 + bx + 12)/(x + 3) = x + 4, then x^2 + bx + 12 = (x + 3)(x + 4) = x^2 + 7x + 12. Matching coefficients gives b = 7. Check: (x + 3)(x + 4) = x^2 + 7x + 12."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the larger solution to the equation x^2 + 3x - 28 = 0?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "4",
+  "accepted_answers": ["4"],
+  "explanation": {
+   "solution": "Factor: x^2 + 3x - 28 = (x + 7)(x - 4) = 0, so x = -7 or x = 4. The larger solution is 4. Check: 16 + 12 - 28 = 0."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "How many distinct real solutions does the equation x^2 - 6x + 10 = 0 have?",
+  "answer_type": "mc",
+  "choices": ["1", "2", "0", "4"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The discriminant is (-6)^2 - 4(1)(10) = 36 - 40 = -4. Since the discriminant is negative, the equation has 0 distinct real solutions.",
+   "wrong": {
+    "A": "A quadratic with a negative discriminant has no real solutions, not one.",
+    "B": "Two real solutions would require a positive discriminant; here it is -4.",
+    "D": "A quadratic equation has at most 2 solutions in total, real or complex."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the solution to the equation sqrt(3x + 1) = x - 1?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "5",
+  "accepted_answers": ["5"],
+  "explanation": {
+   "solution": "Square both sides: 3x + 1 = (x - 1)^2 = x^2 - 2x + 1, so x^2 - 5x = 0, or x(x - 5) = 0. This gives x = 0 or x = 5. Check x = 0: sqrt(1) = 1 but x - 1 = -1, so it is extraneous. Check x = 5: sqrt(16) = 4 and 5 - 1 = 4. The solution is x = 5."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x^3 - 2x^2. What is the value of f(-2)?",
+  "answer_type": "mc",
+  "choices": ["-16", "-8", "8", "16"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "f(-2) = (-2)^3 - 2(-2)^2 = -8 - 2(4) = -8 - 8 = -16.",
+   "wrong": {
+    "B": "This results from computing (-2)^3 - 2(-2) = -8 + 4 or mishandling the squared term's sign.",
+    "C": "This drops the negative on the cubic term, computing 8 - 8 = 0 and then erring, or similar sign mistakes.",
+    "D": "This comes from treating (-2)^2 as -4, giving -8 - 2(-4) = 0 or a related miscalculation."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The graph of the function f in the xy-plane, where f(x) = x^2 + bx + c and b and c are constants, passes through the points (1, 8) and (3, 14). What is the value of b?",
+  "answer_type": "mc",
+  "choices": ["7", "-1", "1", "8"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Substituting the points: 1 + b + c = 8, so b + c = 7; and 9 + 3b + c = 14, so 3b + c = 5. Subtracting the first equation from the second: 2b = -2, so b = -1. (Then c = 8.) Check: f(x) = x^2 - x + 8 gives f(1) = 8 and f(3) = 9 - 3 + 8 = 14.",
+   "wrong": {
+    "A": "This is the value of b + c, not b; it comes from the first equation 1 + b + c = 8.",
+    "C": "This drops the negative sign when solving 2b = -2.",
+    "D": "This is the value of c, found from b + c = 7 once b is known."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The graph of the function f in the xy-plane is defined by f(x) = x^2 + 6x + 5. What is the x-coordinate of the vertex of the graph?",
+  "answer_type": "mc",
+  "choices": ["-4", "3", "-3", "4"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "For f(x) = x^2 + 6x + 5, the x-coordinate of the vertex is -b/(2a) = -6/(2·1) = -3.",
+   "wrong": {
+    "A": "This comes from computing -b/a instead of -b/(2a), or from a sign error.",
+    "B": "This drops the negative sign, giving b/(2a) = 3.",
+    "D": "This results from using the wrong coefficient for b or omitting the factor of 2."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "One-variable data: Distributions and measures of center and spread",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the mean of the data set 30, 14, 26, 18, 22?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "22",
+  "accepted_answers": ["22"],
+  "explanation": {
+   "solution": "The sum is 30 + 14 + 26 + 18 + 22 = 110. There are 5 values, so the mean is 110/5 = 22."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Percentages",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The price of an item is increased by 40%. Later, the increased price is decreased by 25%. The final price is what percent of the original price?",
+  "answer_type": "mc",
+  "choices": ["95%", "100%", "110%", "105%"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "After the 40% increase, the price is 1.40 times the original. After the 25% decrease, it is 1.40 · 0.75 = 1.05 times the original, which is 105%.",
+   "wrong": {
+    "A": "This results from subtracting the percentages directly or other linear errors; the correct combined factor is 1.40 · 0.75 = 1.05.",
+    "B": "This assumes the increase and decrease cancel, but 40% of the original is larger than 25% of the increased price.",
+    "C": "This results from computing 1.40 · 0.75 incorrectly or adding the net effects."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Probability and conditional probability",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A box contains 6 silver coins and 9 gold coins. One coin is selected at random. What is the probability that the coin is silver?",
+  "answer_type": "mc",
+  "choices": ["2/5", "3/5", "5/9", "1/2"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "There are 6 + 9 = 15 coins total, so P(silver) = 6/15 = 2/5.",
+   "wrong": {
+    "B": "This is the probability of drawing a gold coin: 9/15 = 3/5.",
+    "C": "This compares silver coins to gold coins incorrectly; the denominator should be all 15 coins.",
+    "D": "This assumes equal numbers of each type of coin."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A sphere has a radius of 5 centimeters. What is the surface area of the sphere, in terms of π?",
+  "answer_type": "mc",
+  "choices": ["25π", "50π", "100π", "200π"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The surface area of a sphere is 4πr^2 = 4π(5)^2 = 4π(25) = 100π square centimeters.",
+   "wrong": {
+    "A": "This is πr^2, the area of a great circle, not the full surface area.",
+    "B": "This comes from using 2πr^2 or otherwise halving the correct surface area formula.",
+    "D": "This results from using the diameter (10) incorrectly, e.g. 4π(10)^2/2, or doubling the correct answer."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The measures of angles P and Q are supplementary. If angle P measures 121 degrees, what is the measure of angle Q, in degrees?",
+  "answer_type": "mc",
+  "choices": ["59", "61", "62", "121"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Supplementary angles sum to 180 degrees, so angle Q = 180 - 121 = 59 degrees.",
+   "wrong": {
+    "B": "This comes from an arithmetic slip when subtracting from 180.",
+    "C": "This results from subtracting from 183 or another incorrect total; supplementary angles sum to exactly 180.",
+    "D": "This treats the angles as congruent or vertical rather than supplementary."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A surveyor stands 48 feet from the base of a vertical flagpole. The angle of elevation from the surveyor's position to the top of the flagpole is theta, where sin(theta) = 3/5. How many feet tall is the flagpole?",
+  "answer_type": "mc",
+  "choices": ["24", "30", "36", "48"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The right triangle has the flagpole height h as the side opposite theta, the 48-foot distance as the side adjacent to theta, and the line of sight as the hypotenuse. Since sin(theta) = 3/5, the triangle is a 3-4-5 right triangle, so tan(theta) = 3/4. Then h/48 = 3/4, giving h = 36 feet.",
+   "wrong": {
+    "A": "This uses only the sine ratio incorrectly, e.g. h = 48 · (1/2), treating sin as if it related the height directly to the adjacent side.",
+    "B": "This comes from using a 5-12-13-style ratio or computing 48 · (5/8) instead of the correct 3-4-5 proportions.",
+    "D": "This confuses the adjacent side (48) with the opposite side (height)."
+   }
+  },
+  "source": "test"
+ }
+]

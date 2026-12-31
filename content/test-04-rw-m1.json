@@ -1,0 +1,796 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "During the First World War, military surgeons on both sides of the front treated thousands of wounded soldiers with dressings made not of cotton but of sphagnum moss. The moss's hollow cells absorb roughly twenty times their weight in fluid, keeping wounds dry and discouraging infection. Before synthetic dressings became common after the war, sphagnum bandages saved countless lives. Today the plant is grown commercially for horticulture, though a few hospitals still keep dried moss on hand for emergencies."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Cotton dressings proved inadequate during the First World War, forcing surgeons to search for any available alternative.",
+      "Sphagnum moss, valued for its absorbency, served as an effective wound dressing during World War I and remains in limited use today.",
+      "Sphagnum moss was the single most important medical advance of the First World War.",
+      "The commercial cultivation of sphagnum moss began in hospitals during the First World War."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage centers on sphagnum moss: its absorbency made it a valuable wound dressing in World War I, and it is still grown and occasionally used today. Choice B captures both the wartime role and the limited modern use.",
+      "wrong": {
+        "A": "The passage never claims cotton was inadequate; it credits the moss's absorbency, not a failure of cotton.",
+        "C": "The unsupported superlative 'single most important medical advance' goes far beyond what the text claims.",
+        "D": "The passage says the moss is grown commercially for horticulture, not that cultivation began in hospitals."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "During both World Wars, shipyards in the United States, Britain, and Canada launched vessels whose hulls were poured from concrete rather than steel. Steel was reserved for weapons and armor, and the Allies commissioned dozens of these 'stone ships'—mostly barges and tankers built from a mixture of cement, sand, and aggregate. The ships were slow and unlovely, and many were scrapped within a few decades. Yet they carried millions of tons of cargo at a moment when every ton of steel counted, freeing metal hulls for naval and military use."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Concrete ships were faster and cheaper than steel vessels but proved too fragile for wartime service.",
+      "The Allies abandoned steel shipbuilding entirely once concrete vessels proved seaworthy.",
+      "Concrete ships filled a wartime shortage, carrying cargo that steel vessels could not spare.",
+      "Most concrete ships built during the World Wars remain in service today."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explains that concrete ships were built because steel was reserved for weapons and armor, and they carried millions of tons of cargo that metal hulls could not spare. Choice C captures this central point.",
+      "wrong": {
+        "A": "The text says the ships were 'slow,' not faster, and they carried cargo successfully rather than proving too fragile.",
+        "B": "Steel was still used for weapons and armor; the text never claims shipbuilding with steel was abandoned.",
+        "D": "The passage states that many of the ships were scrapped within a few decades."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For much of the twentieth century, historians credited the electric streetcar with creating the American suburb, arguing that only cheap rail could carry commuters beyond walking distance of downtown. More recent work complicates that tidy story. Streetcar suburbs were typically laid out by developers who first graded streets, installed sidewalks, and divided lots; the tracks and cars arrived afterward, and many of these districts thrived before service even began. The revision suggests that real estate speculation, not transit technology, may have done more to determine where Americans chose to live."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Streetcars transformed downtown districts into residential suburbs during the early twentieth century.",
+      "Streetcar companies deliberately built suburbs in order to increase ridership and profits.",
+      "American suburbs declined once streetcar service was replaced by buses.",
+      "Recent scholarship suggests that developers' street layouts, more than streetcar service itself, drove the growth of early suburbs."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage contrasts the older view (streetcars created suburbs) with recent work showing that developers laid out the streets and lots before the tracks arrived, suggesting speculation mattered more than the technology. Choice D states this revised main idea.",
+      "wrong": {
+        "A": "This restates the older view that the passage says recent work complicates; it is not the text's main idea.",
+        "B": "The passage attributes suburb-building to developers' speculation, not to streetcar companies seeking ridership.",
+        "C": "The decline of suburbs after buses replaced streetcars is never discussed."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Cognitive scientist Dr. Nadia Ferreira argues that students learn more when they struggle with challenging problems before receiving help. In her view, answers delivered too quickly rob learners of the effortful processing that makes new knowledge stick, so teachers should let students wrestle with a problem before offering hints or solutions."
+    },
+    "stem": "Which finding, if true, would most strongly support Ferreira's claim that productive struggle improves learning?",
+    "answer_type": "mc",
+    "choices": [
+      "Students who worked on problems before receiving help retained the material better a month later than students who received answers immediately.",
+      "Students given hints solved practice problems faster than students who worked unaided.",
+      "Teachers reported that students enjoyed worksheets more when answers were provided at the end.",
+      "Students who struggled with problems reported higher levels of stress during class."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Ferreira claims struggle before help produces deeper, longer-lasting learning. Evidence that students who struggled first retained material better after a month directly supports that claim.",
+      "wrong": {
+        "B": "Solving faster with hints says nothing about long-term learning, which is the claim at issue.",
+        "C": "Enjoying worksheets is unrelated to whether struggle improves retention.",
+        "D": "Higher stress might accompany struggle but does not show that learning improved; if anything it complicates the claim."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A farm tested four watering schedules on identical tomato plants over one growing season.",
+      "columns": [
+        "Schedule",
+        "Days between waterings",
+        "Average yield (kg per plant)"
+      ],
+      "rows": [
+        ["A", "4", "6.8"],
+        ["B", "3", "8.1"],
+        ["C", "2", "9.4"],
+        ["D", "1", "10.7"]
+      ]
+    },
+    "stem": "Which statement is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Schedule A produced the highest average yield.",
+      "Schedule B produced the lowest average yield.",
+      "Schedule C produced a higher average yield than Schedule B.",
+      "Schedules A and D produced nearly identical yields."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Comparing the yield column: Schedule A = 6.8, B = 8.1, C = 9.4, D = 10.7 kg per plant. Schedule C (9.4) is higher than Schedule B (8.1), so choice C is supported. The other statements contradict the data.",
+      "wrong": {
+        "A": "Schedule A produced the lowest yield (6.8), not the highest.",
+        "B": "Schedule A, not B, produced the lowest yield.",
+        "D": "Schedule A yielded 6.8 kg and Schedule D yielded 10.7 kg, which are not nearly identical."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A dry cleaner replaced its paper punch-card loyalty program with a digital version that requires only five visits, down from eight, to earn a free garment cleaning. Within a month, the number of free cleanings claimed doubled, and the average number of garments each customer dropped off per visit rose as well."
+    },
+    "stem": "Which conclusion is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Reducing the number of visits needed for a reward increased both reward claims and customer spending.",
+      "Customers preferred the old punch-card program to the new digital one.",
+      "The dry cleaner raised its prices after introducing the digital program.",
+      "Most customers stopped visiting the shop after earning their free cleaning."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The program change lowered the threshold from eight purchases to five, and both free-item claims and average weekly spending rose. Choice A draws exactly that supported conclusion.",
+      "wrong": {
+        "B": "The text gives no evidence of customer preference for the old program; claims doubled under the new one.",
+        "C": "Nothing in the passage mentions prices changing.",
+        "D": "Rising weekly spending indicates continued, larger purchases, not abandonment after rewards."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2021, a high school added a 7 a.m. study hall and credited the program the following spring with raising its four-year graduation rate. District records, however, show that graduation rates had begun climbing two years before the study hall opened, and during that earlier period the district had expanded its counseling staff and launched a credit-recovery program."
+    },
+    "stem": "Which choice best describes what the information suggests about the study hall's effect on the graduation rate?",
+    "answer_type": "mc",
+    "choices": [
+      "The study hall was the sole cause of the increase in the graduation rate.",
+      "The study hall caused the graduation rate to decline.",
+      "The credit-recovery program caused the graduation rate to fall.",
+      "Because graduation rates were already rising for other reasons, the study hall's contribution cannot be isolated from this information alone."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The graduation rate began rising two years before the study hall opened, during a period when counseling and credit recovery were expanded. With multiple simultaneous changes, the passage does not isolate the study hall's effect, which is what D states.",
+      "wrong": {
+        "A": "'Sole cause' overclaims; the text shows the rate was already rising before the program began.",
+        "B": "The rate rose, not declined, after the study hall opened.",
+        "C": "The credit-recovery program coincided with rising rates, not falling ones."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The old typewriter still worked in ______ condition: every key struck cleanly, the ribbon was unfrayed, and a sheet of paper lay typed but unsent as though its owner had stepped away for a moment."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "pristine",
+      "derelict",
+      "dilapidated",
+      "neglected"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The details after the colon—keys that strike cleanly, an unfrayed ribbon, a typed page left mid-task—show the typewriter is in perfect, untouched condition. 'Pristine' means exactly that.",
+      "wrong": {
+        "B": "'Derelict' means abandoned and ruined, which contradicts the clean-striking keys and unfrayed ribbon.",
+        "C": "'Dilapidated' means fallen into disrepair, the opposite of the described condition.",
+        "D": "'Neglected' implies disuse and decay, but the typed, unsent page suggests recent use."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Asked to explain the sudden budget shortfall, the treasurer gave a ______ answer: 'It is complicated,' she said, 'and we will have details next quarter.'"
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "thorough",
+      "exhaustive",
+      "cursory",
+      "meticulous"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The treasurer's reply—'It is complicated' plus a promise of details later—shows she gave a hasty, superficial answer without substance. 'Cursory' means exactly that.",
+      "wrong": {
+        "A": "'Thorough' means complete and detailed, but the answer contained no actual details.",
+        "B": "'Exhaustive' means covering everything, which the brief, content-free reply does not do.",
+        "D": "'Meticulous' means showing great attention to detail, the opposite of deferring all details."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The poem's final line is deliberately ______: it refuses to say whether the speaker's departure is a rescue or a defeat, and readers have argued about its meaning for decades."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "unequivocal",
+      "prosaic",
+      "definitive",
+      "enigmatic"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The line deliberately withholds whether the departure is a rescue or a defeat, and readers have debated it for decades—behavior consistent with a line that is mysterious or puzzling. 'Enigmatic' means exactly that.",
+      "wrong": {
+        "A": "'Unequivocal' means leaving no doubt, which is the opposite of a line whose meaning readers debate.",
+        "B": "'Prosaic' means dull or ordinary, but the text emphasizes the line's deliberate mystery, not dullness.",
+        "C": "'Definitive' means settling a question conclusively, which the line explicitly refuses to do."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For decades, the town's lamplighters kept two records: one noting which lamps were lit, repaired, and extinguished each night, and another filled with personal impressions of the streets they walked. For a century the second record was dismissed as sentimental clutter. Recent historians, however, have found it indispensable, using its unguarded entries to reconstruct nightly life in the city before electric light."
+    },
+    "stem": "Which choice best states the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To describe the equipment used by lamplighters on their nightly rounds",
+      "To explain why lamplighters' personal records have become valuable to historians",
+      "To argue that official city maintenance records are unreliable",
+      "To compare the writing styles of different lamplighters"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage moves from describing the two logs to noting that the personal log was dismissed but is now prized by historians. Its purpose is to explain why these personal logs matter to historical research.",
+      "wrong": {
+        "A": "Equipment is mentioned only in passing as one category in the official log; describing it is not the purpose.",
+        "C": "The text says official records ignore daily life, not that weather records are unreliable.",
+        "D": "No comparison between keepers' styles is offered."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Turning a sheet of paper into a finished map takes a sequence of deliberate steps. First the cartographer plots the coastline, then adds rivers and roads, then labels elevations, and finally checks every distance against survey data."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It presents the steps of a process in the order they occur.",
+      "It identifies a problem and proposes a solution.",
+      "It compares two different methods of mapmaking.",
+      "It argues that maps have become less accurate over time."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text uses 'First... then... then... finally' to walk through mapmaking in sequence. That is a chronological, step-by-step structure.",
+      "wrong": {
+        "B": "No problem is identified and no solution proposed; the passage simply lists steps.",
+        "C": "Only one method—this cartographer's process—is described.",
+        "D": "The text makes no claim about maps becoming less accurate."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For most of human history, salt was worth its weight in gold. Roman legionaries were paid in salt, an origin some scholars connect to the word 'salary,' and salt routes crisscrossed continents long before railways did."
+    },
+    "stem": "Which choice best describes the function of the second sentence in the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It provides historical examples that support the claim that salt was extremely valuable.",
+      "It explains the chemical process by which salt is produced.",
+      "It argues that salt routes were more efficient than railways.",
+      "It traces the modern use of the word 'salary' in business."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence claims salt was worth its weight in gold. The second sentence supports that claim with two examples: soldiers paid in salt and salt routes predating railways. Choice A describes this supporting role.",
+      "wrong": {
+        "B": "No chemical process of salt production is described.",
+        "C": "The sentence says salt routes came before railways, not that they were more efficient.",
+        "D": "The etymology of 'salary' is mentioned only as an example of salt's value, not traced to modern business usage."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: The city should relax zoning rules to permit accessory dwelling units—small secondary homes built on existing residential lots. Planner Dana Wexler argues that 'granny flats' add housing supply without new infrastructure, let older residents age in place, and help homeowners offset their mortgages.\n\nText 2: Housing economist Paul Reyes agrees that accessory dwelling units could add housing, but he notes that in cities that legalized them, fewer than one in five eligible homeowners actually built one. Financing remains the binding constraint: construction loans for these units carry higher rates, and many homeowners cannot access them. Permitting reform, he concludes, is necessary but not sufficient; without financing programs, the policy will deliver far fewer homes than its advocates promise."
+    },
+    "stem": "How would the author of Text 2 most likely respond to the proposal in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "He would endorse the proposal without reservation.",
+      "He would argue that zoning reform alone will produce far fewer units than Wexler expects.",
+      "He would claim that accessory dwelling units reduce nearby property values.",
+      "He would dispute that accessory dwelling units can ever be financed."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 agrees ADUs could help but presents evidence that few homeowners build them because financing is the real barrier, calling permitting reform 'necessary but not sufficient.' That directly challenges the assumption that zoning reform alone delivers the promised homes.",
+      "wrong": {
+        "A": "Reyes explicitly says the policy will 'deliver far fewer homes than its advocates promise,' so unqualified endorsement is wrong.",
+        "C": "Property values are never mentioned in either text.",
+        "D": "Reyes does not dispute that units can be financed; he says financing is scarce and expensive, which is different."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: Economist Lena Marsh argues that the surge in remote work after 2020 is the principal cause of rising office vacancy rates in downtown districts. Employers, she notes, have discovered that many jobs can be done from home, and the shift shows little sign of reversing.\n\nText 2: Urban planner David Osei counters that the vacancy trend predates remote work. Office vacancy rates in the district rose steadily every year from 2015 to 2019, a period when remote work remained rare. The 2020 spike, he argues, accelerated an existing decline driven by overbuilding and changing retail patterns rather than creating it."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that remote work is the principal cause of rising office vacancies?",
+    "answer_type": "mc",
+    "choices": [
+      "He would agree that remote work accelerated the rise but deny that it was the original cause.",
+      "He would argue that remote work actually reduced office vacancy rates.",
+      "He would claim that office vacancy rates have fallen since 2020.",
+      "He would concede that remote work is the principal cause of the vacancies."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 explicitly says the 2020 spike 'accelerated an existing decline'—vacancies were already rising from 2015 to 2019. So Osei would accept remote work as an accelerant while rejecting it as the original cause.",
+      "wrong": {
+        "B": "Text 2 never claims remote work reduced vacancies; it says it accelerated a rise.",
+        "C": "The text describes rising vacancies, not a post-2020 decline.",
+        "D": "Conceding remote work as the principal cause is exactly what Text 2 denies."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- The Millbrook School District planted 600 trees on school grounds and along two streets in spring 2023.\n- Volunteer crews watered and mulched the saplings through the first year.\n- District foresters estimate the maturing trees will remove about 4 tons of air pollution annually.\n- The program will expand to the district's three middle schools in 2025."
+    },
+    "stem": "The student wants to emphasize the program's scale and planned expansion. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "In spring 2023, the Millbrook School District planted 600 trees, and volunteers watered and mulched them through their first year.",
+      "The district's new trees will eventually remove about 4 tons of air pollution annually, according to foresters' estimates.",
+      "Having planted 600 trees in 2023, the Millbrook School District plans to expand the program to its three middle schools in 2025.",
+      "Volunteers in the Millbrook School District mulched 600 trees during the program's first year."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is scale plus expansion. Choice C combines the 600-tree planting (scale) with the planned expansion to three middle schools. The other choices omit one or both elements or emphasize the wrong details.",
+      "wrong": {
+        "A": "Mentions the planting scale and volunteers but says nothing about the planned expansion.",
+        "B": "Emphasizes the environmental benefit, not scale or expansion.",
+        "D": "Focuses only on mulching work and omits both expansion and the pollution benefit."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- The Eastvale Youth Orchestra lends violins and cellos to students who cannot afford instruments.\n- About 60 instruments are in the lending pool.\n- Students pay a $40 annual fee, which is waived for families receiving free lunch.\n- The orchestra served 140 students in 2024, up from 95 in 2022."
+    },
+    "stem": "The student wants to emphasize the program's growth and its accessibility to low-income students. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "The Eastvale Youth Orchestra opened a lending program that lets students borrow violins and cellos for a $40 annual fee.",
+      "The Eastvale Youth Orchestra served 140 students in 2024, up from 95 in 2022, and it waives the lending fee for families receiving free lunch.",
+      "Students who cannot afford instruments can borrow violins and cellos from the orchestra's lending pool of about 60 instruments.",
+      "The Eastvale Youth Orchestra charges students $40 per year to borrow instruments, though the fee is waived for some families."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Growth is shown by the rise from 95 to 140 students, and accessibility by the fee waiver for families receiving free lunch. Only choice B includes both elements accurately.",
+      "wrong": {
+        "A": "Mentions the lending program and fee but gives no evidence of growth or the waiver.",
+        "C": "Describes accessibility through borrowing but omits the growth figures and the fee waiver.",
+        "D": "Covers the fee and waiver but says nothing about the program's growth."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- In 2022, volunteers began planting beach grass on three miles of eroding coastline.\n- Crews installed about 12,000 plants during the first season.\n- Erosion rates on treated sections fell 35 percent within two years.\n- A state grant will fund expansion to two additional beaches."
+    },
+    "stem": "The student wants to emphasize the program's measurable success and planned growth. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "In 2022, volunteers planted beach grass on three miles of eroding coastline and installed about 12,000 plants during the first season.",
+      "Planting beach grass reduced erosion on the treated sections of coastline.",
+      "A state grant will fund the expansion of a beach grass planting program to two additional beaches.",
+      "Erosion rates on treated sections fell 35 percent within two years, and a state grant will fund expansion to two additional beaches."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Measurable success is the 35 percent drop in erosion; planned growth is the grant-funded expansion to two more beaches. Choice D combines both elements with accurate figures from the notes.",
+      "wrong": {
+        "A": "Gives scale details (miles, plants) but neither the measured erosion result nor the expansion plan.",
+        "B": "Mentions the erosion benefit vaguely, with no figure and no expansion.",
+        "C": "Covers only the planned expansion and omits the measurable success entirely."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new community pool installed solar panels last spring, cutting its electricity bill by a third. ______, it added a waterslide and extended weekend hours."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Nevertheless,",
+      "In addition,",
+      "For example,",
+      "As a result,"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence adds another improvement (a waterslide and longer hours) alongside the first improvement (solar panels). An additive transition is needed: 'In addition.'",
+      "wrong": {
+        "A": "'Nevertheless' signals contrast, but adding a waterslide is not a contrast to cutting the electricity bill.",
+        "C": "'For example' would require the second sentence to illustrate the first, but extending hours is not an example of solar panels.",
+        "D": "'As a result' implies the waterslide was caused by the solar panels, which makes no sense."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The ferry's new diesel-electric engines cut fuel costs by 18 percent in their first year. ______, maintenance crews reported that the hybrid systems required more frequent servicing than the old engines."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Consequently,",
+      "For instance,",
+      "However,",
+      "Likewise,"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence reports a benefit (lower fuel costs) and the second reports a drawback (more frequent servicing). A contrast transition—'However'—is required.",
+      "wrong": {
+        "A": "'Consequently' implies the servicing needs were caused by the fuel savings; the two facts are unrelated except as a contrast.",
+        "B": "'For instance' would need the servicing to be an example of the fuel savings, which it is not.",
+        "D": "'Likewise' signals similarity, but needing more service is the opposite of a benefit."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The committee meets every Tuesday the public may attend."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The committee meets every Tuesday, the public may attend.",
+      "The committee meets every Tuesday the public may attend.",
+      "The committee meets every Tuesday: the public may attend.",
+      "The committee meets every Tuesday; the public may attend."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence contains two independent clauses ('The committee meets every Tuesday' and 'the public may attend') with no punctuation between them. A semicolon correctly joins two related independent clauses.",
+      "wrong": {
+        "A": "A comma alone cannot join two independent clauses; this is a comma splice.",
+        "B": "This is the original run-on with no punctuation between the clauses.",
+        "C": "A colon introduces an explanation or list; 'the public may attend' is a separate fact, not an elaboration of the meeting day."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The trail's newest guide a retired botanist knows every plant along the ridge."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The trail's newest guide, a retired botanist, knows every plant along the ridge.",
+      "The trail's newest guide a retired botanist knows every plant along the ridge.",
+      "The trail's newest guide; a retired botanist; knows every plant along the ridge.",
+      "The trail's newest guide: a retired botanist knows every plant along the ridge."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'A retired botanist' is an appositive renaming 'guide' and must be set off by a pair of commas.",
+      "wrong": {
+        "B": "This is the original sentence with the appositive unpunctuated, leaving the sentence ungrammatical.",
+        "C": "Semicolons cannot set off an appositive inside a clause; they separate independent clauses.",
+        "D": "A colon cannot introduce an appositive in the middle of a clause."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The forecast predicted clear skies however the storm arrived two days early."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The forecast predicted clear skies, however, the storm arrived two days early.",
+      "The forecast predicted clear skies however the storm arrived two days early.",
+      "The forecast predicted clear skies; however, the storm arrived two days early.",
+      "The forecast predicted clear skies: however, the storm arrived two days early."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Two independent clauses are joined by the conjunctive adverb 'however,' which requires a semicolon before it and a comma after it: 'skies; however, the storm.'",
+      "wrong": {
+        "A": "Commas alone cannot join two independent clauses; this is a comma splice.",
+        "B": "This is the original run-on with no punctuation around 'however.'",
+        "D": "A colon cannot be used before a conjunctive adverb joining two independent clauses."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After the final curtain call the audience gave the cast a standing ovation."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "After the final curtain call, the audience gave the cast a standing ovation.",
+      "After the final curtain call the audience gave the cast a standing ovation.",
+      "After the final curtain call; the audience gave the cast a standing ovation.",
+      "After the final curtain call: the audience gave the cast a standing ovation."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The opening prepositional phrase 'After the final curtain call' must be separated from the main clause by a comma.",
+      "wrong": {
+        "B": "This is the original sentence with the introductory phrase unpunctuated.",
+        "C": "A semicolon cannot follow an introductory phrase; semicolons join independent clauses.",
+        "D": "A colon cannot be used after an introductory phrase to introduce the main clause."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Each of the volunteers ______ given a rain jacket before the trail work began."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "is",
+      "are",
+      "was",
+      "were"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'Each,' which is singular, and the past context ('before the trail work began') calls for the singular past tense 'was.'",
+      "wrong": {
+        "A": "'Is' is singular but present tense; the sentence describes a past event.",
+        "B": "'Are' is plural, but 'Each' is singular.",
+        "D": "'Were' is plural and past tense; it does not agree with the singular subject 'Each.'"
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new trail requires hikers to carry water, to wear sturdy boots, and ______ a trail map."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "bring",
+      "bringing",
+      "to bring",
+      "brought"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence uses parallel infinitives: 'to carry,' 'to wear,' and 'to bring.' The third item must match.",
+      "wrong": {
+        "A": "'Bring' breaks the parallel series of 'to + verb' infinitives.",
+        "B": "'Bringing' creates a gerund, not the infinitive used in the first two items.",
+        "D": "'Brought' is a past-tense verb form that does not fit the infinitive pattern."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The club's bylaws require that every member of the board ______ a conflict-of-interest form at the start of each term."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "files",
+      "file",
+      "filed",
+      "filing"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "After 'require that,' the subjunctive mood uses the base form of the verb: 'require that every member file.'",
+      "wrong": {
+        "A": "'Files' is the indicative third-person singular; mandative 'require that' demands the subjunctive 'file.'",
+        "C": "'Filed' is past tense and cannot follow 'require that' in the subjunctive.",
+        "D": "'Filing' is a gerund/participle and cannot serve as the finite verb in this clause."
+      }
+    },
+    "source": "test"
+  }
+]

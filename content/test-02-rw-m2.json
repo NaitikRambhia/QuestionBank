@@ -1,0 +1,793 @@
+[
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 1995, the U.S. Fish and Wildlife Service released 31 gray wolves into Yellowstone National Park, ending a 70-year absence caused by decades of hunting and trapping. Within ten years, biologists observed striking changes: elk herds thinned and shifted their grazing patterns, allowing willow and aspen stands along rivers to recover; beavers returned to build dams; and even the park's physical geography shifted as streams stabilized. Researchers caution that disentangling the wolves' effects from climate variability is difficult, but the reintroduction is widely cited as a landmark demonstration of how a single predator species can reorganize an entire ecosystem."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Wolves were reintroduced to Yellowstone to control elk populations that had overgrazed the park's riverbanks.",
+   "The 1995 wolf reintroduction transformed Yellowstone's ecosystem in ways extending far beyond predator-prey relationships.",
+   "Elk populations in Yellowstone have declined steadily since the reintroduction of wolves in 1995.",
+   "Park officials remain divided over whether wolves should be allowed to remain in Yellowstone."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage's central claim is that reintroducing wolves triggered cascading ecological changes—vegetation recovery, beaver return, stabilized streams—showing one predator can reorganize an ecosystem. Choice B captures that breadth. A is only one detail (elk as a mechanism), C states only one observation, and D contradicts the text, which says the reintroduction is 'widely cited' as a landmark success.",
+   "wrong": {
+    "A": "Too narrow: elk grazing is one mechanism in the cascade, not the main idea.",
+    "C": "A supporting detail, not the central claim, and 'steadily' overstates the mixed evidence the passage acknowledges.",
+    "D": "Unsupported; the passage describes broad scientific acceptance, not a divided park administration."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In April 1956, trucking magnate Malcom McLean loaded 58 standardized trailers onto the converted tanker Ideal X and sailed from Newark to Houston, an experiment that helped birth the modern shipping container. Before the box, loading a single ship could take weeks of manual labor, and goods might be handled five times between factory and store shelf. McLean's real insight was not the container itself but its uniformity: because every box fit every crane, ship, railcar, and truck, ports could be redesigned around the box rather than around the cargo. By 1970, container traffic had transformed ports from dense waterfront neighborhoods into automated hubs, slashing shipping costs and enabling today's globalized supply chains."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "McLean's Ideal X voyage proved that large tankers could carry more cargo than traditional freighters.",
+   "The manual labor once required to load ships was eventually replaced by automated cranes and standardized equipment.",
+   "Standardizing the shipping container—more than the box itself—revolutionized how goods move around the world.",
+   "Container shipping emptied port neighborhoods by moving docks away from city centers."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage stresses that McLean's key insight was uniformity: a single standard box compatible with all equipment, which then transformed ports and global trade. C captures both the cause (standardization) and the sweeping effect. A misstates the voyage's significance, B describes only one consequence, and D picks up a late detail while missing the central argument about standardization.",
+   "wrong": {
+    "A": "The Ideal X is background; the passage never claims tankers outcarried freighters as the main point.",
+    "B": "True as a consequence but too narrow—it omits the standardization insight that drives the whole passage.",
+    "D": "A single detail near the end; port relocation is a symptom, not the main idea."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For much of the twentieth century, anatomy textbooks described the human appendix as a 'vestigial organ'—a shriveled remnant of a structure that helped our ancestors digest leaves. That view has been revised. Research now suggests the appendix serves as a safe house for beneficial gut bacteria: when illness or antibiotics deplete the intestinal flora, bacteria stored in the appendix's protected biofilm can repopulate the gut. Its position, tucked off the cecum where waste flow is minimal, makes it an unusually stable reservoir. Evolutionary biologists note that many herbivores possess similar structures, and while the appendix is not universal among humans, its persistence hints that natural selection may value it more than its useless reputation implies."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Once dismissed as vestigial, the appendix now appears to play a protective role for beneficial gut bacteria.",
+   "The appendix gradually shrank over evolutionary time as human diets shifted away from leaves.",
+   "Antibiotics are more destructive to gut bacteria than scientists previously understood.",
+   "Herbivores rely on the appendix to digest cellulose, a function humans no longer need."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage's arc is a reversal: the appendix was long called vestigial, but current research indicates it shelters beneficial bacteria and may have been preserved by selection. A states that revision directly. B repeats the outdated view the passage moves away from, C inflates a supporting detail, and D describes herbivore anatomy, not the text's main claim.",
+   "wrong": {
+    "B": "This is the superseded textbook view; the passage argues the opposite conclusion.",
+    "C": "Antibiotics appear only as one trigger for flora depletion, not as the main idea.",
+    "D": "A supporting analogy about herbivores; it does not capture the human appendix's revised function."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Marine ecologist Dr. Ines Duarte argues that restoring oyster reefs offers coastal towns the most cost-effective defense against storm surges. Unlike concrete seawalls, which depreciate and must eventually be replaced, oyster reefs grow stronger as the colony expands; they also filter pollutants, create nursery habitat for fish, and can be assembled by volunteers at low cost. Duarte points to the reef restored near Wexford Bay, where wave heights during the 2019 storm were measurably lower than at an unprotected inlet two miles away."
+  },
+  "stem": "Which finding, if true, would most directly support Dr. Duarte's argument?",
+  "answer_type": "mc",
+  "choices": [
+   "A 2022 study found that seawalls typically require major repairs every 25 to 30 years.",
+   "Residents living near restored oyster reefs report higher property values than those near hardened shorelines.",
+   "Oyster reefs in Wexford Bay host 40 percent more juvenile fish than nearby mudflats.",
+   "During a 2024 hurricane, a shoreline fronted by a three-year-old oyster reef experienced wave heights 30 percent lower than a comparable unprotected shoreline."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Duarte's core claim is that reefs defend coastlines against storm surges. D directly demonstrates reduced wave heights at a reef-fronted shore during a hurricane—the exact mechanism she argues for. A supports only the contrast with seawalls' costs, B addresses property values, and C supports a secondary benefit (habitat) rather than storm defense.",
+   "wrong": {
+    "A": "Supports the comparison with seawalls only indirectly; it says nothing about reefs' protective performance.",
+    "B": "Property values are unrelated to storm-surge protection.",
+    "C": "Confirms the habitat benefit, one supporting detail, but not the central storm-defense claim."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "difficulty": 3,
+  "stimulus_type": "table",
+  "stimulus": {
+   "body": "A track coach claims that the athletes on her team who sleep 9 or more hours per night have the lowest injury rates.",
+   "columns": ["Average nightly sleep", "Average injuries per athlete per season"],
+   "rows": [
+    ["Less than 6 hours", "3.1"],
+    ["6 to under 7 hours", "2.2"],
+    ["7 to under 8 hours", "1.5"],
+    ["8 to under 9 hours", "1.0"],
+    ["9 or more hours", "1.6"]
+   ]
+  },
+  "stem": "Which conclusion is best supported by the data in the table?",
+  "answer_type": "mc",
+  "choices": [
+   "The data do not support the claim: injury rates were lowest among athletes sleeping 8 to under 9 hours, while the 9-or-more group averaged 1.6 injuries.",
+   "The data support the claim, since athletes sleeping 9 or more hours had fewer injuries than those sleeping less than 6 hours.",
+   "The data suggest a direct linear relationship: each additional hour of sleep reduces injury rates.",
+   "The data show that sleep duration has no discernible relationship to injury rates."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The table shows injury rates falling from 3.1 (under 6 hours) to a minimum of 1.0 (8 to under 9 hours), then rising to 1.6 for the 9+ group. The coach's claim that 9+ sleepers have the lowest rates is contradicted: the minimum is the 8-to-9 group. The relationship is not linear (it curves back up), and sleep clearly matters since rates vary from 3.1 to 1.0.",
+   "wrong": {
+    "B": "A true comparison, but 'fewer than the under-6 group' is not 'the lowest'; the claim is specifically about the minimum.",
+    "C": "The trend reverses at the top end, so the relationship is not linear.",
+    "D": "Injury rates vary by a factor of three across sleep groups, so there is a clear relationship."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Since 2015, wildlife biologists have tracked Andean condors with GPS tags. The birds routinely soar above 20,000 feet, where thin air makes flapping prohibitively expensive in energy terms. Instead, they travel hundreds of miles by riding rising columns of warm air, rarely beating their wings for more than a few seconds at a time. One researcher notes that a condor may glide for hours without a single wingbeat, climbing higher each time it catches a thermal."
+  },
+  "stem": "Which choice is most logically supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Condors can travel long distances without flapping because high altitude reduces air resistance against their wings.",
+   "Andean condors have evolved shorter wings than other vultures to reduce the energy cost of flapping.",
+   "The condors' long-distance travel depends on exploiting updrafts and thermals rather than sustained flapping flight.",
+   "Condor populations are declining because climate change is reducing the number of thermal updrafts."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage repeatedly links the birds' travel to 'rising columns of warm air' and thermals, noting they glide for hours without flapping. C restates that inference: movement is powered by exploiting updrafts. A misreads the physics (thin air makes flapping costly, not easier), B invents wing morphology not mentioned, and D extrapolates to population decline, which the text never addresses.",
+   "wrong": {
+    "A": "Reverses the mechanism: thin air makes flapping more expensive, so the birds avoid it by soaring.",
+    "B": "No comparison of wing length to other vultures appears in the text.",
+    "D": "Population decline and climate change are never mentioned; this is unsupported speculation."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Between 2008 and 2022, researchers recorded humpback whale songs off the Oregon coast. The songs, once stable for years at a time, began changing every few months; by 2019, phrases common in 2010 had disappeared entirely, replaced by structures resembling songs recorded near Australia's east coast. The researchers cannot determine whether the Oregon whales learned the new song from migrants, or whether both populations independently converged on the same structure."
+  },
+  "stem": "Which choice is best supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The change in song proves that Oregon humpbacks are now singing Australian songs.",
+   "Noise pollution from shipping lanes is causing the whales to alter their songs.",
+   "The whales' song change shows that humpback songs have no stable structure at all.",
+   "The evidence is consistent with whales learning songs across populations, though independent convergence cannot be ruled out."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text presents two explanations it explicitly cannot distinguish: transmission via migrants, or independent convergence. D mirrors that cautious conclusion. A overclaims ('resembling' is not 'singing Australian songs' and 'proves' exceeds the evidence), B invents a cause absent from the text, and C contradicts the observation that songs were once stable for years.",
+   "wrong": {
+    "A": "'Resembling' songs recorded elsewhere is not proof of Australian origin, and 'proves' is far stronger than the text supports.",
+    "B": "Shipping noise is never mentioned; this is an unsupported causal claim.",
+    "C": "The passage says songs were 'once stable for years,' directly contradicting 'no stable structure at all.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The new zoning ordinance was deliberately ______: it applied only to buildings taller than ten stories, leaving smaller structures and existing neighborhoods untouched."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "expansive",
+   "narrow",
+   "ambiguous",
+   "retroactive"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The clause after the colon explains that the ordinance applies only to buildings over ten stories and spares everything else—an explicitly limited scope. 'Narrow' matches that. 'Expansive' is the opposite, 'ambiguous' is contradicted by the precise description, and 'retroactive' is never addressed.",
+   "wrong": {
+    "A": "The ordinance applies to a small subset of buildings, the opposite of expansive.",
+    "C": "The text spells out exactly what the ordinance covers, so it is not ambiguous.",
+    "D": "Nothing suggests the rule applies to past buildings or acts."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For three weeks, negotiations between the transit union and the city remained ______: neither side would budge on the overtime clause, and no further meetings were scheduled."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "cordial",
+   "brisk",
+   "stalled",
+   "routine"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Neither side budging and meetings ceasing describe negotiations that have ground to a halt. 'Stalled' captures that exactly. 'Cordial' and 'brisk' describe productive tone and pace, contradicted by the deadlock, and 'routine' ignores the impasse.",
+   "wrong": {
+    "A": "'Cordial' implies friendly progress, but the parties are deadlocked.",
+    "B": "'Brisk' means fast-moving; three weeks of no meetings is the opposite.",
+    "D": "The situation is exceptional—a stalemate—not routine."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The general's memoir is notable less for its battle accounts than for its ______ tone: even when describing catastrophic defeats, he rarely sounds bitter or assigns blame, instead noting tactical errors with the calm of a chess player reviewing a lost game."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "bellicose",
+   "querulous",
+   "mawkish",
+   "phlegmatic"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The key evidence is 'rarely sounds bitter' and 'the calm of a chess player'—an unemotional, unexcitable manner even amid catastrophe. 'Phlegmatic' means calm and unemotional, fitting precisely. 'Bellicose' means warlike, 'querulous' means habitually complaining, and 'mawkish' means sentimentally weak—all contradicted by the described restraint.",
+   "wrong": {
+    "A": "'Bellicose' means aggressive or warlike; the memoir's tone is notably calm.",
+    "B": "'Querulous' means inclined to complain; the general notably does not dwell on grievance.",
+    "C": "'Mawkish' means overly sentimental; the tone described is analytical, not emotional."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 2019, the city of Marrowfield converted its 1920s water tower—decommissioned in 1998 and slated for demolition—into a climbing wall and observation deck. The $1.2 million project, funded largely by a state heritage grant, preserved the tower's riveted steel shell while adding a glass-enclosed platform at its crown. Attendance exceeded projections in the first year, and the city now lists two more disused tanks as candidates for similar adaptive reuse."
+  },
+  "stem": "Which choice best describes the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It presents a controversy over the tower and explains how the city resolved it.",
+   "It describes a successful reuse project and notes its influence on future plans.",
+   "It compares two water towers that were converted for different purposes.",
+   "It argues that demolishing old infrastructure is usually a mistake."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text moves from the tower's conversion (sentence 1), to the project's funding and design (sentence 2), to its success and the follow-on plans for two more tanks (sentence 3). B captures that arc: a project, its reception, and its effect on future decisions. There is no controversy (A), no second tower (C), and no general argument about demolition (D).",
+   "wrong": {
+    "A": "No dispute is described; the tower was already slated for demolition and the conversion proceeded smoothly.",
+    "C": "Only one tower is discussed; the other tanks are mentioned only as future candidates.",
+    "D": "The text reports one project's success; it does not make a general claim about demolition."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Public bathhouses were once fixtures of American cities, offering working-class residents hot water, steam, and social space at a time when few homes had plumbing. By the mid-twentieth century, however, indoor bathrooms had become standard and the grand bathhouses fell into disuse or demolition. Yet a handful of historic bathhouses have recently drawn new crowds, marketed not for hygiene but for experience—thermal pools, steam rooms, and architecture tours. Their revival suggests that public bathing is returning less as a utility than as a leisure destination."
+  },
+  "stem": "Which choice best describes the main purpose of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "To argue that public bathing is more hygienic than modern showering.",
+   "To describe the architectural techniques used in historic bathhouse construction.",
+   "To explain why a public institution declined and is now partially reviving.",
+   "To predict that bathhouses will soon replace gyms in American cities."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage traces bathhouses from ubiquity, through decline as indoor plumbing spread, to a modern revival as leisure venues. C states that full arc. A is never argued, B ignores the historical framing, and D invents a prediction about gyms that the text does not make.",
+   "wrong": {
+    "A": "The text never compares hygiene; it explicitly says today's baths sell 'experience,' not cleanliness.",
+    "B": "Architecture is mentioned only in passing; construction techniques are not the purpose.",
+    "D": "No prediction about replacing gyms appears; the revival is described as modest."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "When the city of Vellmar appointed the world's first 'night mayor' in 2015, critics dismissed the role as a publicity stunt—what could one person do about noise, crowds, and late-night violence? Yet within three years the results were hard to ignore: noise complaints downtown fell by 40 percent, late-night venues reported higher revenue, and police overtime costs declined. The night mayor's days, it turns out, are less about enforcement than mediation—brokering agreements between club owners, residents, and police that set closing times, sound limits, and pick-up zones. The experiment has since been copied by a dozen cities, though its champions caution that the role succeeds only where the mayor can actually say no."
+  },
+  "stem": "Which choice best describes the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It opens with a skeptical view of a novel civic role, then presents evidence that complicated that view.",
+   "It traces the history of nightlife regulation in Vellmar from the 1950s to the present.",
+   "It compares the night mayor's powers in Vellmar with those in other cities.",
+   "It argues that entertainment venues should be relocated outside city centers."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Sentence 1 voices the critics' skepticism, sentences 2–3 supply data and explanation that undercut it, and sentence 4 notes the role's spread with a caveat. A describes exactly that skeptical-then-revised structure. B invents a historical timeline, C is wrong because other cities are mentioned only as copies, not compared in power, and D argues a position the text never takes.",
+   "wrong": {
+    "B": "The text covers only the 2015 appointment onward, not regulation history since the 1950s.",
+    "C": "Other cities 'copied' the experiment, but no comparison of formal powers is made.",
+    "D": "Relocating venues is never proposed; the solution described is mediation and agreed limits."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nA city planner argues that the city should convert underused surface parking lots near transit stations into small parks. She notes that the lots generate little revenue, worsen the urban heat-island effect, and occupy land that could provide green space within walking distance of thousands of residents.\n\nText 2\nA merchants' association responds that surface parking is what makes nearby businesses viable. Its president argues that without free parking, customers who drive—especially older shoppers and people with mobility limitations—will simply shop elsewhere, and the proposed parks will empty the district's storefronts."
+  },
+  "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal described in Text 1?",
+  "answer_type": "mc",
+  "choices": [
+   "By noting that parks can be built on rooftops or other structures instead of on parking lots.",
+   "By agreeing that the lots are underused but urging the city to charge for parking rather than remove it.",
+   "By arguing that heat-island effects are exaggerated and do not justify losing parking spaces.",
+   "By warning that removing the lots' parking would drive customers to other districts and hurt local businesses."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 2's entire argument is that removing free parking will send customers elsewhere and empty storefronts. D restates that objection as a response to the conversion proposal. A proposes a compromise neither text mentions, B invents a pricing alternative Text 2 never raises, and C attacks the heat-island claim, which Text 2 never addresses—its concern is customers, not temperature.",
+   "wrong": {
+    "A": "Neither text discusses rooftop or structured parking as an alternative.",
+    "B": "Text 2 never suggests pricing parking; it defends free parking outright.",
+    "C": "Text 2 does not contest the heat-island argument at all; its objection is economic."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nPublic health researcher Dr. Ana Ruiz argues that front-of-package warning labels on ultra-processed foods would give consumers the information they need to make healthier choices. She points to countries that adopted such labels and saw sales of sugary drinks and snack foods decline within two years.\n\nText 2\nFood-industry scientist Dr. Paul Ferreira counters that 'ultra-processed' is too vague a category to guide policy. Under the NOVA classification, he notes, foods as different as whole-grain bread, yogurt, and sugary breakfast cereal share the same category, so a warning label would mislead consumers as often as it informed them."
+  },
+  "stem": "Which choice best describes a point on which the authors of the two texts differ?",
+  "answer_type": "mc",
+  "choices": [
+   "Whether the consumption of ultra-processed foods has risen in recent decades.",
+   "Whether consumers need more information about the foods they buy.",
+   "Whether 'ultra-processed' is a meaningful enough category for warning labels to help consumers.",
+   "Whether warning labels have reduced sales of sugary drinks abroad."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Ruiz treats 'ultra-processed' as a usable category that labels can target; Ferreira attacks precisely the coherence of that category, arguing it lumps bread and cereal together. C captures that disagreement. A is never disputed—both accept the category exists—B misses that both want consumers informed (they disagree on the label's accuracy), and D is a fact Text 2 never challenges.",
+   "wrong": {
+    "A": "Neither text disputes consumption trends; the disagreement is about labeling, not trends.",
+    "B": "Both authors want consumers better informed; they differ on whether this label would inform or mislead.",
+    "D": "Text 2 does not contest the foreign sales data; it questions the category, not the results."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a speech, a student has taken the following notes:\n- Westfield High School's robotics team was founded in 2016.\n- The 14-member team won the regional championship in 2023 and finished runner-up in 2024.\n- Its autonomous rover completed a 20-obstacle course in 4 minutes and 12 seconds.\n- The team currently meets twice a week in a borrowed classroom.\n- The coach is requesting $25,000 to outfit a dedicated workshop."
+  },
+  "stem": "The student wants to convince the school board to approve the funding request. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "Founded in 2016, the Westfield High robotics team meets twice a week and includes 14 students who compete in regional tournaments.",
+   "The Westfield High robotics team, which won the 2023 regional championship and finished runner-up in 2024, has requested $25,000 to build a dedicated workshop.",
+   "The team's autonomous rover completed a 20-obstacle course in under five minutes, according to judges at the 2024 competition.",
+   "Westfield High should fund the robotics team because robotics programs are growing in popularity nationwide."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "To persuade the board to fund the workshop, the sentence should pair evidence of the team's success (regional titles) with the specific request ($25,000 workshop). B does both accurately. A gives logistics but no achievement or funding link, C highlights one achievement without connecting it to the request, and D introduces an unsupported claim about national popularity.",
+   "wrong": {
+    "A": "Accurate but omits both the championships and the funding request, so it does not advance the persuasion goal.",
+    "C": "True to the notes but stops short of the request; judges' commentary is not in the notes either.",
+    "D": "'Growing in popularity nationwide' appears nowhere in the notes."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a proposal, a student has taken the following notes:\n- The Riverside Middle astronomy club is run entirely by eighth graders.\n- It hosts a free public telescope night on the first Friday of each month.\n- Average attendance is 90 visitors per event, many from neighboring towns.\n- The club partners with the city planetarium for two star parties each semester.\n- It requests $3,000 to replace its aging telescope."
+  },
+  "stem": "The student wants to persuade the principal to approve the telescope purchase. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The student-run Riverside Middle astronomy club draws an average of 90 visitors to its monthly public telescope nights and has requested $3,000 to replace its aging telescope.",
+   "The astronomy club's new telescope would allow members to see farther into space than ever before.",
+   "Since its founding, the club has hosted more than 1,000 visitors at its monthly events.",
+   "The club requests $3,000, an amount equal to less than one percent of the school's annual budget."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "A pairs demonstrated community value (90 visitors monthly, many from other towns) with the specific request—exactly what persuades a principal. B invents a capability claim not in the notes, C's 'more than 1,000' total is unsupported (the notes give only a per-event average and no founding date), and D's budget percentage is not in the notes.",
+   "wrong": {
+    "B": "The notes never claim the new telescope would extend viewing range; this is unsupported.",
+    "C": "No founding date or cumulative attendance figure is given, so the total cannot be verified.",
+    "D": "The notes contain no information about the school's budget."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a report, a student has taken the following notes:\n- The city council is weighing an ordinance requiring restaurants larger than 5,000 square feet to separate food scraps for composting.\n- A six-month pilot with 12 restaurants cut their landfill waste by 30 percent.\n- The city's waste hauler warns that contaminated loads can double disposal fees.\n- Neighborhood environmental groups strongly support the ordinance.\n- The restaurant association estimates compliance costs at $1,200 per location for bins and training.\n- City staff project $400,000 in first-year implementation costs."
+  },
+  "stem": "The student wants to report the proposal's benefits and obstacles accurately. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The proposed ordinance would eliminate restaurant waste entirely, since compostable scraps account for all of a restaurant's trash.",
+   "Twelve pilot restaurants cut landfill waste by 30 percent, though the restaurant association projects $1,200 per location in compliance costs and the city estimates $400,000 in implementation.",
+   "Environmental groups oppose the ordinance because it imposes costs on small businesses.",
+   "The ordinance would affect every restaurant in the city and is expected to cost $400,000 per location."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "B reports the benefit (30 percent landfill reduction in the pilot) alongside both obstacles (per-location compliance costs and the $400,000 implementation estimate) with figures exactly matching the notes. A overstates the effect, C reverses the environmental groups' position (they support it), and D misstates the scope (only restaurants over 5,000 square feet) and mangles the cost figure.",
+   "wrong": {
+    "A": "Composting food scraps does not eliminate all restaurant waste, and 'entirely' appears nowhere in the notes.",
+    "C": "The notes say environmental groups 'strongly support' the ordinance—the opposite of opposing it.",
+    "D": "The ordinance covers only restaurants larger than 5,000 square feet, and $400,000 is a total, not per location."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The city of Corvallis expected that upgrading its sewage treatment plant would take two full winters of disruptive street work. ______, crews completed the entire project in a single season by adding a second shift and rerouting traffic overnight."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "For example",
+   "Similarly",
+   "Nevertheless",
+   "Specifically"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The first sentence sets an expectation (two winters); the second reports an outcome that contradicts it (one season). A contrast transition is required, and 'Nevertheless' supplies it. 'For example' and 'Specifically' introduce illustrations or detail, and 'Similarly' signals comparison—none fit a reversal of expectation.",
+   "wrong": {
+    "A": "The second sentence is not an example of the first; it contradicts the prediction.",
+    "B": "Nothing is being compared to a similar case.",
+    "D": "'Specifically' would introduce detail supporting the expectation, not a result that defies it."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "When the last grocery store in Port Ellery closed last spring, residents faced a 40-minute drive for fresh food. ______, a group of former customers converted an old hardware store into a member-owned market that now serves 300 households."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "In response",
+   "On the other hand",
+   "For instance",
+   "In contrast"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The market's creation is a direct reaction to the grocery store's closure—the problem in sentence 1 prompts the solution in sentence 2. 'In response' marks that cause-and-reaction link. 'On the other hand' and 'In contrast' signal opposition, and 'For instance' would make the market an example of the closure, which it is not.",
+   "wrong": {
+    "B": "The two sentences are not opposing viewpoints; the second reacts to the first.",
+    "C": "The market is not an illustration of the store closing—it is a response to it.",
+    "D": "There is no contrast being drawn; the market exists because of the closure."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Although the rain had stopped the festival resumed at noon sharp."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "Although the rain had stopped the festival resumed at noon sharp.",
+   "Although the rain had stopped, the festival resumed at noon sharp.",
+   "Although the rain had stopped; the festival resumed at noon sharp.",
+   "Although, the rain had stopped the festival resumed at noon sharp."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Although the rain had stopped' is a dependent clause and must be separated from the main clause 'the festival resumed at noon sharp' by a comma. B adds exactly that comma.",
+   "wrong": {
+    "A": "Leaves the dependent clause fused to the main clause with no punctuation.",
+    "C": "A semicolon cannot join a dependent clause to an independent clause.",
+    "D": "The comma is misplaced inside the dependent clause, right after 'Although.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The renovated kiln at the arts center can reach temperatures of 2,300 degrees it can also fire glazes that require precise cooling schedules."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The renovated kiln at the arts center can reach temperatures of 2,300 degrees it can also fire glazes that require precise cooling schedules.",
+   "The renovated kiln at the arts center can reach temperatures of 2,300 degrees; it can also fire glazes that require precise cooling schedules.",
+   "The renovated kiln at the arts center can reach temperatures of 2,300 degrees, it can also fire glazes that require precise cooling schedules.",
+   "The renovated kiln at the arts center can reach temperatures of 2,300 degrees: it can also fire glazes that require precise cooling schedules."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The sentence contains two independent clauses ('can reach temperatures...' and 'it can also fire...') joined with no punctuation—a run-on. A semicolon correctly separates two related independent clauses, as in B.",
+   "wrong": {
+    "A": "Two independent clauses cannot be joined with no punctuation.",
+    "C": "A comma alone cannot join two independent clauses; this is a comma splice.",
+    "D": "A colon introduces a list or explanation, not a second independent clause making a parallel claim."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The bridge which opened in 1911 is the oldest in the county."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The bridge, which opened in 1911, is the oldest in the county.",
+   "The bridge which opened in 1911, is the oldest in the county.",
+   "The bridge, which opened in 1911 is the oldest in the county.",
+   "The bridge which opened in 1911 is the oldest in the county."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Which opened in 1911' is a nonrestrictive clause—extra information, since the sentence does not imply there are other bridges to distinguish it from. Nonrestrictive clauses must be set off by commas on both sides, as in A.",
+   "wrong": {
+    "B": "Only the closing comma is present; the clause still lacks its opening comma.",
+    "C": "Only the opening comma is present; the clause runs into the main clause without a closing comma.",
+    "D": "No commas at all treats the clause as restrictive, which changes the meaning and does not fit the sentence's intent."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The company's history falls into three eras: 1950 to 1975, a period of steady growth, 1976 to 1999, marked by two bankruptcies, and 2000 to the present, defined by online sales."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The company's history falls into three eras: 1950 to 1975, a period of steady growth, 1976 to 1999, marked by two bankruptcies, and 2000 to the present, defined by online sales.",
+   "The company's history falls into three eras. 1950 to 1975, a period of steady growth. 1976 to 1999, marked by two bankruptcies. And 2000 to the present, defined by online sales.",
+   "The company's history falls into three eras: 1950 to 1975, a period of steady growth; 1976 to 1999, marked by two bankruptcies, and 2000 to the present, defined by online sales.",
+   "The company's history falls into three eras: 1950 to 1975, a period of steady growth; 1976 to 1999, marked by two bankruptcies; and 2000 to the present, defined by online sales."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The sentence is a series of three eras, each containing internal commas ('a period of steady growth,' 'marked by two bankruptcies,' 'defined by online sales'). When series items themselves contain commas, the items must be separated by semicolons; commas alone leave the boundaries unreadable. D supplies both semicolons correctly.",
+   "wrong": {
+    "A": "Commas alone cannot separate series items that already contain internal commas; the list becomes ambiguous.",
+    "B": "Periods turn the era descriptions into sentence fragments ('1950 to 1975, a period of steady growth' is not a complete sentence).",
+    "C": "Only one semicolon is used; the second boundary between 'bankruptcies' and 'and 2000' still relies on a comma, leaving the third item fused to the second."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The museum announced last week that its summer exhibit ______ extended through October."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "has been",
+   "would be",
+   "is",
+   "will be"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The reporting verb 'announced' is past tense, so the future-in-the-past 'will be extended' must backshift to 'would be extended' in the reported clause. 'Would be' is the only choice consistent with the sequence of tenses.",
+   "wrong": {
+    "A": "'Has been' is present perfect and does not express the future extension relative to the announcement.",
+    "C": "'Is' is present tense; the extension is a future event reported in the past.",
+    "D": "'Will be' fails to backshift after the past-tense reporting verb 'announced'; in reported speech it must become 'would be.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The summer program requires students to attend morning workshops, to complete afternoon projects, and ______ a portfolio of their work by Friday."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "submitting",
+   "they submit",
+   "submission of",
+   "to submit"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The sentence lists three parallel requirements introduced by 'to': 'to attend,' 'to complete,' and 'to submit.' Only D maintains that parallel infinitive structure.",
+   "wrong": {
+    "A": "'Submitting' breaks the parallel 'to + verb' pattern and leaves the requirement grammatically incomplete.",
+    "B": "'They submit' introduces a new subject and finite verb, destroying the parallel structure of the list.",
+    "C": "'Submission of' shifts to a noun phrase, breaking the parallel with 'to attend' and 'to complete.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The canal, ______ in the 1820s to link two river systems, still carries pleasure boats each summer."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "dug",
+   "digging",
+   "having dug",
+   "digs"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The clause '______ in the 1820s to link two river systems' is a reduced relative clause describing the canal. Because the canal received the action, the clause needs a past participle: 'dug' (the canal was dug). 'Dug' also matches the 1820s past-time frame.",
+   "wrong": {
+    "B": "'Digging' is an active participle; it would mean the canal did the digging, which reverses the meaning.",
+    "C": "'Having dug' is also active and perfective; the canal cannot have dug itself.",
+    "D": "'Digs' is a present-tense finite verb and cannot serve inside the reduced relative clause; it also conflicts with the 1820s date."
+   }
+  },
+  "source": "test"
+ }
+]

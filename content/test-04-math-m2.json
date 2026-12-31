@@ -1,0 +1,466 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x + 5)/4 = 7, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["18", "23", "28", "33"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Multiply both sides by 4: x + 5 = 28. Subtract 5 from both sides: x = 23. Check: (23 + 5)/4 = 28/4 = 7.",
+      "wrong": {
+        "A": "Comes from subtracting 10 instead of 5 after reaching x + 5 = 28, giving x = 18.",
+        "C": "28 is the value of x + 5, not x; this forgets to subtract the 5.",
+        "D": "Comes from adding 5 to 28 instead of subtracting it, giving x = 33."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 2(3x - 4) + 5 = 7x - 1, what is the value of x?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "-2",
+    "accepted_answers": ["-2", "-2.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "Distribute on the left: 6x - 8 + 5 = 7x - 1, which simplifies to 6x - 3 = 7x - 1. Subtract 6x from both sides: -3 = x - 1. Add 1 to both sides: x = -2. Check: 2(3(-2) - 4) + 5 = 2(-10) + 5 = -15, and 7(-2) - 1 = -15."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The equation 4(x - y) = 20 - 2y can be rewritten as which of the following?",
+    "answer_type": "mc",
+    "choices": ["y = 2x - 10", "y = 2x + 10", "y = (2/3)x - 10", "y = -2x + 10"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Distribute the 4: 4x - 4y = 20 - 2y. Add 4y to both sides: 4x = 20 + 2y. Subtract 20: 4x - 20 = 2y. Divide by 2: y = 2x - 10.",
+      "wrong": {
+        "B": "Comes from a sign error when isolating y, treating the -10 term as +10.",
+        "C": "Comes from incorrectly moving terms, such as leaving a factor that produces a coefficient of 2/3 on x.",
+        "D": "Comes from moving 4x to the other side with the wrong sign and mishandling the coefficient of y."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A water tank holds 500 liters when full. Water drains from the tank at a constant rate of 30 liters per minute, so the volume V, in liters, t minutes after draining begins is modeled by V(t) = 500 - 30t. What is the volume of water in the tank 8 minutes after draining begins?",
+    "answer_type": "mc",
+    "choices": ["240", "260", "280", "500"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Evaluate V(8) = 500 - 30(8) = 500 - 240 = 260 liters.",
+      "wrong": {
+        "A": "240 is the amount of water that has drained, not the amount remaining in the tank.",
+        "C": "Comes from an arithmetic error such as computing 500 - 30(8) as 500 - 220.",
+        "D": "500 is the initial volume before any water has drained, ignoring the 8 minutes of draining."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is linear and satisfies f(2x) = 2f(x) for all values of x. If f(1) = 4, what is the value of f(3)?",
+    "answer_type": "mc",
+    "choices": ["8", "10", "12", "16"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Write f(x) = mx + b. Then f(2x) = 2mx + b and 2f(x) = 2mx + 2b. Setting these equal gives 2mx + b = 2mx + 2b for all x, so b = 0 and f(x) = mx. Since f(1) = m = 4, f(x) = 4x and f(3) = 12.",
+      "wrong": {
+        "A": "Comes from assuming f(2x) = 2f(x) means the slope is 4/2 = 2 or otherwise halving the rate, then computing f(3) incorrectly.",
+        "B": "Comes from treating f as f(x) = 4x + 2 or adding a spurious intercept, giving 4(3) - 2 = 10.",
+        "D": "Comes from doubling f(1) to get 8 and then adding f(1) again incorrectly, or computing f(4) instead of f(3)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A fruit stand sells bags of oranges for $4 each and bags of apples for $7 each. A customer buys a total of 9 bags for $45. How many bags of apples did the customer buy?",
+    "answer_type": "mc",
+    "choices": ["4", "5", "3", "6"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Let o be the number of orange bags and a the number of apple bags. Then o + a = 9 and 4o + 7a = 45. From the first equation, o = 9 - a. Substituting: 4(9 - a) + 7a = 45, so 36 + 3a = 45 and 3a = 9, giving a = 3. Check: 6 orange bags cost $24 and 3 apple bags cost $21, totaling $45 for 9 bags.",
+      "wrong": {
+        "A": "Comes from an arithmetic slip when solving 36 + 3a = 45, such as computing a = 4.",
+        "B": "Comes from solving the system incorrectly, for example reporting the number of bags that are not apples or making an error in substitution.",
+        "D": "6 is the number of orange bags, found by swapping the roles of the two prices in the system."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 3x + 2y = 16 and x - y = 2, what is the value of x + 2y?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "8",
+    "accepted_answers": ["8", "8.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "From x - y = 2, x = y + 2. Substitute into 3x + 2y = 16: 3(y + 2) + 2y = 16, so 5y + 6 = 16 and 5y = 10, giving y = 2 and x = 4. Then x + 2y = 4 + 4 = 8. Check: 3(4) + 2(2) = 16 and 4 - 2 = 2."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If -3(2x + 1) < 4x - 15, which of the following represents all solutions for x?",
+    "answer_type": "mc",
+    "choices": ["x < 6/5", "x > -6/5", "x > 6/5", "x < -6/5"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Distribute on the left: -6x - 3 < 4x - 15. Add 6x to both sides: -3 < 10x - 15. Add 15: 12 < 10x. Divide by 10 (positive, so the inequality direction is unchanged): x > 6/5.",
+      "wrong": {
+        "A": "Reverses the inequality direction even though only addition and division by a positive number were used.",
+        "B": "Combines a sign error (getting -12 instead of 12) with an unreversed inequality.",
+        "D": "Combines both errors: a sign error producing -6/5 and a reversed inequality direction."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to (4x + 1)(x - 3)?",
+    "answer_type": "mc",
+    "choices": ["4x^2 + 11x - 3", "4x^2 - 7x - 3", "4x^2 - 11x + 3", "4x^2 - 11x - 3"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Apply FOIL: (4x)(x) + (4x)(-3) + (1)(x) + (1)(-3) = 4x^2 - 12x + x - 3 = 4x^2 - 11x - 3.",
+      "wrong": {
+        "A": "Comes from a sign error on the x term, writing +11x instead of -11x.",
+        "B": "Comes from an incorrect middle term, such as computing -12x + x as -7x instead of -11x.",
+        "C": "Comes from a sign error on the constant term, writing +3 instead of -3."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x not equal to 4 or -4, which of the following is equivalent to [(x^2 - x - 12)/(x^2 - 16)] * [(x + 4)/(x - 4)]?",
+    "answer_type": "mc",
+    "choices": ["(x + 3)/(x - 4)", "(x - 3)/(x + 4)", "(x + 3)/(x + 4)", "(x - 4)/(x + 3)"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Factor each part: x^2 - x - 12 = (x - 4)(x + 3) and x^2 - 16 = (x - 4)(x + 4). The first fraction becomes (x - 4)(x + 3)/[(x - 4)(x + 4)] = (x + 3)/(x + 4). Multiplying by (x + 4)/(x - 4) gives (x + 3)/(x - 4).",
+      "wrong": {
+        "B": "Comes from a sign error when factoring x^2 - x - 12, such as writing (x - 4)(x - 3) instead of (x - 4)(x + 3).",
+        "C": "Comes from canceling the (x - 4) factors but keeping the wrong remaining factors, or failing to flip the second fraction's denominator.",
+        "D": "Comes from inverting the result, reporting the reciprocal of the simplified expression."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The equation (x - 3)(x + 5) = 9 has two solutions. What is the larger solution?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "4",
+    "accepted_answers": ["4", "4.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "Expand the left side: x^2 + 2x - 15 = 9. Subtract 9 from both sides: x^2 + 2x - 24 = 0. Factor: (x + 6)(x - 4) = 0, so x = -6 or x = 4. The larger solution is 4. Check: (4 - 3)(4 + 5) = 1(9) = 9."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graphs of y = x^2 - 4x + 7 and y = 3x - 5 intersect at points whose x-coordinates satisfy x^2 - 4x + 7 = 3x - 5. What is the larger of these x-coordinates?",
+    "answer_type": "mc",
+    "choices": ["3", "7", "12", "4"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Set the expressions equal: x^2 - 4x + 7 = 3x - 5. Bring all terms to one side: x^2 - 7x + 12 = 0. Factor: (x - 3)(x - 4) = 0, so the x-coordinates are 3 and 4. The larger is 4. Check: at x = 4, y = 3(4) - 5 = 7 and y = 16 - 16 + 7 = 7.",
+      "wrong": {
+        "A": "3 is the smaller x-coordinate of the two intersection points.",
+        "B": "7 is the y-coordinate of the intersection point with the larger x-value, not an x-coordinate.",
+        "C": "12 is the product of the two x-coordinates (3 x 4), not either coordinate itself."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following ordered pairs (x, y) is a solution to the system of equations x^2 - y = 5 and y = x + 1?",
+    "answer_type": "mc",
+    "choices": ["(4, 3)", "(2, 3)", "(1, 2)", "(3, 4)"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Substitute y = x + 1 into the first equation: x^2 - (x + 1) = 5, so x^2 - x - 6 = 0. Factor: (x - 3)(x + 2) = 0, giving x = 3 or x = -2. The corresponding y-values are 4 and -1. Testing (3, 4): 3^2 - 4 = 5 and 4 = 3 + 1, so (3, 4) is a solution.",
+      "wrong": {
+        "A": "(4, 3) fails both equations: 16 - 3 = 13 is not 5, and 3 is not 4 + 1.",
+        "B": "(2, 3) satisfies y = x + 1 but 2^2 - 3 = 1 is not 5.",
+        "C": "(1, 2) satisfies y = x + 1 but 1^2 - 2 = -1 is not 5."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function P is defined by P(t) = 800(0.9)^t, which models the value, in dollars, of a used laptop t years after it was purchased. What is the value of the laptop 2 years after it was purchased?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "648",
+    "accepted_answers": ["648", "648.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "P(2) = 800(0.9)^2 = 800(0.81) = 648. The laptop is worth $648 after 2 years. Check: 0.9^2 = 0.81 and 800 x 0.81 = 648."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x^2 - 8x + 20. The graph of y = f(x) is shifted 2 units to the left and 1 unit down to produce the graph of y = g(x). What is the minimum value of g(x)?",
+    "answer_type": "mc",
+    "choices": ["4", "5", "6", "3"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The minimum of f occurs at the vertex: x = -(-8)/(2(1)) = 4, and f(4) = 16 - 32 + 20 = 4. A horizontal shift does not change the minimum value of the function, and shifting down 1 unit reduces the minimum by 1, so the minimum value of g is 4 - 1 = 3.",
+      "wrong": {
+        "A": "4 is the minimum value of f(x) before the downward shift is applied.",
+        "B": "Comes from adding the downward shift instead of subtracting it, or from an arithmetic error in finding the vertex value.",
+        "C": "Comes from misidentifying the vertex or evaluating the function at the wrong input."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = ax^2 + bx + c, where a, b, and c are constants. The graph of y = f(x) has vertex (2, -3) and passes through the point (0, 1). What is the value of a + b + c?",
+    "answer_type": "mc",
+    "choices": ["-2", "2", "-6", "6"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Write f in vertex form: f(x) = a(x - 2)^2 - 3. Since f(0) = 1: a(4) - 3 = 1, so 4a = 4 and a = 1. Thus f(x) = (x - 2)^2 - 3 = x^2 - 4x + 1, giving a = 1, b = -4, c = 1. Then a + b + c = 1 - 4 + 1 = -2. (Equivalently, a + b + c = f(1) = (1 - 2)^2 - 3 = -2.)",
+      "wrong": {
+        "B": "Comes from a sign error on b, using b = 4 instead of b = -4, giving 1 + 4 + 1 = 6 or omitting b to get a + c = 2.",
+        "C": "Comes from incorrectly solving 4a - 3 = 1 as a = -1, producing a + b + c = -1 + 4 - 1 = 2 or a related sign slip.",
+        "D": "Comes from treating a + b + c as f(0) or adding the absolute values of the coefficients without signs."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A printing press produces 1,350 flyers in 4.5 hours. At this rate, how many flyers can the press produce in 7 hours?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "2100",
+    "accepted_answers": ["2100", "2100.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "The rate is 1,350 / 4.5 = 300 flyers per hour. In 7 hours the press produces 300 x 7 = 2,100 flyers. Check: 300 x 4.5 = 1,350, which matches the given rate."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Two independent polls were conducted about a mayoral candidate. Poll A surveyed a random sample of 100 voters and found that 58% support the candidate, with a margin of error of ±10 percentage points. Poll B surveyed a random sample of 400 voters and found that 52% support the candidate, with a margin of error of ±5 percentage points. Which conclusion is best supported by these results?",
+    "answer_type": "mc",
+    "choices": [
+      "The candidate's true level of support is exactly 55%.",
+      "The first poll is invalid because its sample size was too small.",
+      "The candidate's support fell by 6 percentage points between the two polls.",
+      "The plausible ranges for the candidate's support overlap substantially, so the difference between the polls may be due to sampling variability."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Poll A's plausible range is roughly 48% to 68% and Poll B's is roughly 47% to 57%. Because these intervals overlap heavily, the apparent 6-point gap between the point estimates is consistent with random sampling variation, and neither poll's point estimate should be treated as the candidate's true level of support.",
+      "wrong": {
+        "A": "No poll can establish an exact value; the point estimates are 58% and 52%, and averaging them is not a valid procedure here.",
+        "B": "A random sample of 100 is still a valid sample; small size affects precision (a wider margin of error) but does not make the poll invalid.",
+        "C": "The polls are independent and not necessarily of the same population at the same time in a way that measures change; the gap is within the margins of error and cannot be interpreted as a real decline."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a 6-week trial of a new sleep aid, 120 volunteers were randomly assigned to take either the pill or a placebo each night. Participants in the pill group also received a weekly 15-minute coaching call, while participants in the placebo group did not. After 6 weeks, the pill group reported significantly better sleep than the placebo group, and researchers concluded that the sleep aid caused the improvement. Which statement best identifies a weakness in this conclusion?",
+    "answer_type": "mc",
+    "choices": [
+      "The sample of 120 volunteers is too small to detect any effect of a sleep aid.",
+      "Random assignment guarantees that the observed difference was caused by the pill rather than by anything else.",
+      "The coaching calls given only to the pill group are a confounding factor, so the improvement cannot be attributed to the pill alone.",
+      "Participants' self-reported sleep quality is too unreliable to support any conclusion about the pill."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Random assignment balances characteristics between groups, but here the pill group received an additional treatment (weekly coaching calls) that the placebo group did not. Because two things differed between the groups, the difference in sleep outcomes cannot be cleanly attributed to the pill; the coaching calls are a confounding variable.",
+      "wrong": {
+        "A": "A sample of 120 can detect meaningful effects; the problem is the confounded design, not the sample size.",
+        "B": "Random assignment only balances pre-existing differences; it cannot separate the effect of the pill from the effect of the extra coaching calls.",
+        "D": "Self-report is a limitation of many sleep studies, but it is not the central flaw; even perfectly measured outcomes would be uninterpretable because of the confound."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A storage container is shaped like a rectangular prism with length 12 feet, width 6 feet, and height 5 feet. What is the volume of the container, in cubic feet?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "360",
+    "accepted_answers": ["360", "360.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "The volume of a rectangular prism is length x width x height: 12 x 6 x 5 = 360 cubic feet. Check: 12 x 6 = 72 and 72 x 5 = 360."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, the measure of angle A is twice the measure of angle B, and the measure of angle C is 40 degrees more than the measure of angle B. What is the measure, in degrees, of angle A?",
+    "answer_type": "mc",
+    "choices": ["35", "70", "75", "110"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Let angle B measure x degrees. Then angle A measures 2x degrees and angle C measures (x + 40) degrees. The angles of a triangle sum to 180 degrees: x + 2x + (x + 40) = 180, so 4x + 40 = 180 and 4x = 140, giving x = 35. Angle A measures 2(35) = 70 degrees. Check: 70 + 35 + 75 = 180.",
+      "wrong": {
+        "A": "35 is the measure of angle B, not angle A.",
+        "C": "75 is the measure of angle C, which equals x + 40 = 75, not angle A.",
+        "D": "Comes from adding the angles incorrectly, such as solving for a single angle that does not satisfy the stated relationships."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Points A and B lie on a circle with center O and radius 10. The length of chord AB is 12. What is the distance, in units, from the center O to the chord AB?",
+    "answer_type": "mc",
+    "choices": ["6", "8", "10", "14"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The perpendicular from the center of a circle to a chord bisects the chord, so the perpendicular distance d splits chord AB into two segments of length 6. This forms a right triangle with hypotenuse OA = 10 (a radius) and one leg 6. Then d^2 + 6^2 = 10^2, so d^2 = 100 - 36 = 64 and d = 8.",
+      "wrong": {
+        "A": "6 is half the length of the chord, which is a leg of the right triangle, not the distance from the center to the chord.",
+        "C": "10 is the radius of the circle, the hypotenuse of the right triangle, not the distance from the center to the chord.",
+        "D": "Comes from an arithmetic error, such as computing 10 + 6 - 2 or otherwise misusing the Pythagorean relationship."
+      }
+    }
+  }
+]
