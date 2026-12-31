@@ -1,0 +1,456 @@
+[
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 9x − 7 = 5x + 21, what is the value of x?",
+  "answer_type": "mc",
+  "choices": ["4", "7", "14", "28"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Subtract 5x from both sides: 4x − 7 = 21. Add 7: 4x = 28. Divide by 4: x = 7. Check: 9(7) − 7 = 56 and 5(7) + 21 = 56.",
+   "wrong": {
+    "A": "This comes from dividing 28 by 7 instead of by the coefficient 4.",
+    "C": "This comes from adding the constants incorrectly, writing 4x = 56.",
+    "D": "This is the value of 4x, before dividing by 4."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If (5x − 2)/3 = x + 2, what is the value of x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "4",
+  "accepted_answers": ["4"],
+  "explanation": {
+   "solution": "Multiply both sides by 3: 5x − 2 = 3x + 6. Subtract 3x: 2x − 2 = 6. Add 2: 2x = 8, so x = 4. Check: (5(4) − 2)/3 = 18/3 = 6 and 4 + 2 = 6."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the slope of the line that passes through the points (−3, 8) and (5, −4)?",
+  "answer_type": "mc",
+  "choices": ["−2/3", "2/3", "−3/2", "3/2"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Slope = (y₂ − y₁)/(x₂ − x₁) = (−4 − 8)/(5 − (−3)) = −12/8 = −3/2.",
+   "wrong": {
+    "A": "This comes from inverting the slope formula, computing rise/run as (5 − (−3))/(−4 − 8) = 8/(−12) reduced incorrectly to −2/3.",
+    "B": "This comes from dropping the negative sign on the change in y.",
+    "D": "This is the absolute value of the slope; the line falls from left to right, so the slope must be negative."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = −6x + 14. What is the value of f(−3)?",
+  "answer_type": "mc",
+  "choices": ["−4", "14", "32", "36"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "f(−3) = −6(−3) + 14 = 18 + 14 = 32.",
+   "wrong": {
+    "A": "This comes from computing −6(−3) as −18 instead of 18.",
+    "B": "This is just the constant term of the function, ignoring the −6x term entirely.",
+    "D": "This comes from computing −6(−3) = 18 but then adding 18 again instead of 14, or from using f(3) = −4 and misreading the sign."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The graph of a linear function in the xy-plane passes through the points (1, −2) and (4, 7). What is the y-intercept of the graph?",
+  "answer_type": "mc",
+  "choices": ["−5", "3", "5", "7"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The slope is (7 − (−2))/(4 − 1) = 9/3 = 3. Using point (1, −2): −2 = 3(1) + b, so b = −5. The equation is y = 3x − 5, whose y-intercept is −5.",
+   "wrong": {
+    "B": "This is the slope of the line, not the y-intercept.",
+    "C": "This comes from a sign error: writing −2 = 3 + b and solving b = −5 but reporting 5, or computing 2 − 3 = −5 and dropping the negative.",
+    "D": "This is the y-coordinate of the second given point, which is not the y-intercept."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A hardware store sells small bags of nails for $3 each and large bags of nails for $8 each. In one week the store sold 40 bags of nails for a total of $205. How many large bags of nails did the store sell?",
+  "answer_type": "mc",
+  "choices": ["15", "17", "20", "23"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Let l be the number of large bags and s the number of small bags. Then l + s = 40 and 8l + 3s = 205. Substituting s = 40 − l gives 8l + 3(40 − l) = 205, so 5l + 120 = 205 and 5l = 85, so l = 17. Check: 17 large bags cost $136 and 23 small bags cost $69, totaling $205.",
+   "wrong": {
+    "A": "This comes from solving 5l = 75, an arithmetic error after substituting s = 40 − l.",
+    "C": "This comes from setting up the equations as l + s = 40 and 8l + 3s = 200 or from dividing $205 by an incorrect total.",
+    "D": "This is the number of small bags sold, not large bags."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If x + y = 20 and x − 2y = 5, what is the value of x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "15",
+  "accepted_answers": ["15"],
+  "explanation": {
+   "solution": "Subtract the second equation from the first: (x + y) − (x − 2y) = 20 − 5, so 3y = 15 and y = 5. Substitute into x + y = 20: x = 15. Check: 15 + 5 = 20 and 15 − 2(5) = 5."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear inequalities in 1 or 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following represents all solutions to the inequality 3(2x − 5) < 5(x + 1) + 4?",
+  "answer_type": "mc",
+  "choices": ["x < 24", "x > 24", "x < −24", "x > 10"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Distribute: 6x − 15 < 5x + 5 + 4, which simplifies to 6x − 15 < 5x + 9. Subtract 5x: x − 15 < 9. Add 15: x < 24.",
+   "wrong": {
+    "B": "This comes from reversing the inequality when subtracting 15x terms, treating < as if it becomes >.",
+    "C": "This comes from a sign error when moving the −15 to the other side, computing −15 − 9 instead of 9 + 15.",
+    "D": "This comes from combining the constants incorrectly, such as treating 5 + 4 as −9."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following is equivalent to (4x − 1)(x + 6) − 6?",
+  "answer_type": "mc",
+  "choices": ["4x² + 17x − 12", "4x² + 23x − 6", "4x² + 23x − 12", "4x² + 25x − 12"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Expand: (4x − 1)(x + 6) = 4x² + 24x − x − 6 = 4x² + 23x − 6. Subtracting 6 gives 4x² + 23x − 12.",
+   "wrong": {
+    "A": "This comes from computing the x terms as 24x − 7x or mishandling the −1·6 product.",
+    "B": "This forgets to subtract the final 6 after expanding the product.",
+    "D": "This comes from computing 24x + x instead of 24x − x when expanding (4x)(6) + (−1)(x)."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "For x ≠ 0 and x ≠ 4, which of the following is equivalent to [(x² − 16)/(x² − 8x + 16)] · [(x − 4)/x]?",
+  "answer_type": "mc",
+  "choices": ["(x + 4)/x", "(x − 4)/(x + 4)", "x/(x + 4)", "(x + 4)/(x − 4)"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Factor: x² − 16 = (x − 4)(x + 4) and x² − 8x + 16 = (x − 4)². The expression becomes [(x − 4)(x + 4)/(x − 4)²] · [(x − 4)/x] = (x + 4)/(x − 4) · (x − 4)/x = (x + 4)/x, valid for x ≠ 0 and x ≠ 4.",
+   "wrong": {
+    "B": "This comes from cancelling the wrong factors, leaving (x − 4)/(x + 4) instead of cancelling (x − 4) fully.",
+    "C": "This inverts the simplified fraction.",
+    "D": "This stops after simplifying only the first fraction and forgets to multiply by (x − 4)/x."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the larger solution to the equation x² − 7x + 10 = 0?",
+  "answer_type": "mc",
+  "choices": ["2", "−5", "7", "5"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Factor: x² − 7x + 10 = (x − 2)(x − 5) = 0, so the solutions are x = 2 and x = 5. The larger is 5.",
+   "wrong": {
+    "A": "This is the smaller of the two solutions.",
+    "B": "This comes from a sign error when factoring, writing (x + 5) instead of (x − 5).",
+    "C": "This is the coefficient of x with its sign changed, not a solution."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the solution to the equation √(2x − 3) = x − 3?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "6",
+  "accepted_answers": ["6"],
+  "explanation": {
+   "solution": "Square both sides: 2x − 3 = (x − 3)² = x² − 6x + 9. Rearranging gives x² − 8x + 12 = 0, which factors as (x − 2)(x − 6) = 0, so x = 2 or x = 6. Check each: for x = 2, √(1) = 1 but x − 3 = −1, so x = 2 is extraneous. For x = 6, √(9) = 3 and x − 3 = 3, so x = 6 is the only solution."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The graphs of y = x² − 6 and y = −x + 4 intersect at two points in the xy-plane. What is the sum of the x-coordinates of the two points of intersection?",
+  "answer_type": "mc",
+  "choices": ["−10", "−1", "1", "6"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Set the equations equal: x² − 6 = −x + 4, so x² + x − 10 = 0. The x-coordinates of the intersections are the solutions of this quadratic, and by Vieta's formulas their sum is −1 (the negative of the coefficient of x divided by the leading coefficient).",
+   "wrong": {
+    "A": "This is the product of the solutions (c/a = −10), not their sum.",
+    "C": "This comes from a sign error, reporting +1 instead of −1 for the sum of roots.",
+    "D": "This is the constant term of x² − 6 with its sign changed, not related to the sum of roots."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x² − 4x + 9. What is the value of f(2)?",
+  "answer_type": "mc",
+  "choices": ["5", "6", "9", "13"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "f(2) = (2)² − 4(2) + 9 = 4 − 8 + 9 = 5.",
+   "wrong": {
+    "B": "This comes from computing 4 − 8 + 9 as 6, an arithmetic error.",
+    "C": "This is the constant term 9, ignoring the x² and −4x terms.",
+    "D": "This comes from computing 4(2) as +8 instead of −8, giving 4 + 8 + ... or from evaluating at the wrong input."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = 2x² + 8x + 5. What is the minimum value of f(x)?",
+  "answer_type": "mc",
+  "choices": ["−3", "3", "5", "−13"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The vertex occurs at x = −b/(2a) = −8/(2·2) = −2. The minimum value is f(−2) = 2(4) + 8(−2) + 5 = 8 − 16 + 5 = −3.",
+   "wrong": {
+    "B": "This is the absolute value of the correct minimum; the sign was dropped.",
+    "C": "This is f(0), the y-intercept, not the minimum value at the vertex.",
+    "D": "This comes from evaluating at x = 2 instead of x = −2: 2(4) + 8(2) + 5 = 29 is not it either; rather it results from a sign error in the vertex formula giving x = 2 and then further errors."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x² − 8x + k, where k is a constant. If the minimum value of f(x) is −7, what is the value of k?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "9",
+  "accepted_answers": ["9"],
+  "explanation": {
+   "solution": "The vertex is at x = −(−8)/(2·1) = 4. The minimum value is f(4) = 16 − 32 + k = k − 16. Setting k − 16 = −7 gives k = 9. Check: f(x) = x² − 8x + 9 = (x − 4)² − 7, whose minimum is indeed −7."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "One-variable data: Distributions and measures of center and spread",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the median of the data set 3, 5, 9, 12, 14, 18, 22, 26?",
+  "answer_type": "mc",
+  "choices": ["12", "13", "14", "16"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The data set is already in order and has 8 values. The median is the mean of the two middle values, the 4th and 5th: (12 + 14)/2 = 13.",
+   "wrong": {
+    "A": "This is the 4th value only; with an even number of values the median is the average of the two middle values.",
+    "C": "This is the 5th value only, for the same reason.",
+    "D": "This is the mean of all eight values, not the median."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Percentages",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The monthly rent for a storage unit increases from $35 to $42. By what percent does the rent increase?",
+  "answer_type": "mc",
+  "choices": ["15%", "17%", "20%", "25%"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The increase is $42 − $35 = $7. Percent increase = increase/original × 100 = 7/35 × 100 = 20%.",
+   "wrong": {
+    "A": "This comes from dividing the increase by the new price: 7/42 ≈ 16.7%, rounded incorrectly.",
+    "B": "This comes from dividing 6 by 35 or another arithmetic slip; 7/35 = 0.2 exactly.",
+    "D": "This treats the increase as $8.75 or uses 35/42 incorrectly; 25% of $35 would be $8.75, not $7."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Probability and conditional probability",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A bag contains 20 balls numbered 1 through 20. One ball is drawn at random. What is the probability that the number on the ball is a multiple of 4?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "1/4",
+  "accepted_answers": ["1/4", "0.25", ".25", "5/20"],
+  "explanation": {
+   "solution": "The multiples of 4 between 1 and 20 are 4, 8, 12, 16, and 20 — five balls. The probability is 5/20 = 1/4. Check: 5 favorable out of 20 total simplifies to 1/4."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A right circular cone has a base radius of 9 centimeters and a height of 12 centimeters. What is the volume of the cone, in terms of π?",
+  "answer_type": "mc",
+  "choices": ["972π", "324π", "108π", "36π"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The volume of a cone is V = (1/3)πr²h = (1/3)π(9²)(12) = (1/3)π(81)(12) = (1/3)(972)π = 324π.",
+   "wrong": {
+    "A": "This forgets the factor of 1/3 and computes πr²h = π(81)(12) = 972π.",
+    "C": "This comes from using r = 9 but h = 4, or from an arithmetic error in (1/3)(81)(12).",
+    "D": "This comes from computing (1/3)π(9)(12) using r instead of r²."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "In triangle ABC, the measure of angle A is x°, the measure of angle B is (x + 20)°, and the measure of angle C is 2x°. What is the value of x?",
+  "answer_type": "mc",
+  "choices": ["32", "36", "40", "44"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The angles of a triangle sum to 180°, so x + (x + 20) + 2x = 180. This gives 4x + 20 = 180, so 4x = 160 and x = 40. The angles are 40°, 60°, and 80°, which sum to 180°.",
+   "wrong": {
+    "A": "This comes from solving 4x + 20 = 168 or an arithmetic slip; 32 would give angles summing to 172°.",
+    "B": "This comes from solving 4x + 24 = 180 or misreading the (x + 20) term.",
+    "D": "This comes from solving 4x + 4 = 180 or adding the 20 twice incorrectly."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Circles",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A chord of a circle has length 30 units, and the perpendicular distance from the center of the circle to the chord is 8 units. What is the radius of the circle, in units?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "17",
+  "accepted_answers": ["17"],
+  "explanation": {
+   "solution": "The perpendicular from the center to a chord bisects the chord, so each half of the chord has length 15. The radius, half the chord, and the distance from the center form a right triangle: r² = 15² + 8² = 225 + 64 = 289, so r = 17."
+  },
+  "source": "test"
+ }
+]
