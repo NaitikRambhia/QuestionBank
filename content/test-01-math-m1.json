@@ -1,0 +1,572 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 5(x \u2212 2) = 3x + 8, what is the value of x?",
+    "answer_type": "mc",
+    "choices": [
+      "\u22121",
+      "5",
+      "9",
+      "13"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Distribute the 5: 5x \u2212 10 = 3x + 8. Subtract 3x from both sides and add 10 to both sides: 2x = 18, so x = 9. Check: 5(9 \u2212 2) = 5(7) = 35 and 3(9) + 8 = 27 + 8 = 35.",
+      "wrong": {
+        "A": "Comes from a sign error when collecting terms, giving 2x = \u22122.",
+        "B": "Comes from failing to distribute the 5 to the \u22122, solving 5x \u2212 2 = 3x + 8.",
+        "D": "Comes from incorrectly combining the x terms or constants, such as 5x \u2212 3x = 8 + 10 + 8."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (3/4)x + 6 = 15, what is the value of x?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "12",
+    "accepted_answers": [
+      "12"
+    ],
+    "source": "test",
+    "explanation": {
+      "solution": "Subtract 6 from both sides: (3/4)x = 9. Multiply both sides by 4/3: x = 9 \u00b7 (4/3) = 12. Check: (3/4)(12) + 6 = 9 + 6 = 15."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the slope of the line that passes through the points (0, \u22122) and (3, 4)?",
+    "answer_type": "mc",
+    "choices": [
+      "2",
+      "\u22121/2",
+      "1/2",
+      "6"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Slope = (change in y)/(change in x) = (4 \u2212 (\u22122))/(3 \u2212 0) = 6/3 = 2.",
+      "wrong": {
+        "B": "This is the reciprocal of the correct slope with the wrong sign, from dividing x-change by y-change.",
+        "C": "This is 1/2, the reciprocal of the correct slope, from dividing the x-change by the y-change.",
+        "D": "This is only the change in y (the rise), not divided by the change in x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = 3x \u2212 7. What is the value of f(4)?",
+    "answer_type": "mc",
+    "choices": [
+      "19",
+      "5",
+      "\u22125",
+      "12"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Substitute 4 for x: f(4) = 3(4) \u2212 7 = 12 \u2212 7 = 5.",
+      "wrong": {
+        "A": "This comes from adding instead of subtracting: 12 + 7 = 19.",
+        "C": "This comes from a sign error, computing 7 \u2212 12 or 3(\u22124) + 7 incorrectly.",
+        "D": "This is only the value of 3(4); the \u22127 was not applied."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A catering company charges a flat delivery fee plus a fixed charge per person. An order for 20 people costs $460 total, and an order for 35 people costs $730 total. What is the charge per person, in dollars?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "18",
+    "accepted_answers": [
+      "18"
+    ],
+    "source": "test",
+    "explanation": {
+      "solution": "Let p be the per-person charge. The extra 15 people cost $730 \u2212 $460 = $270, so p = 270/15 = $18. Check: the flat fee is 460 \u2212 20(18) = 100, and 100 + 35(18) = 100 + 630 = 730."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x + y = 15 and x \u2212 y = 5, what is the value of x?",
+    "answer_type": "mc",
+    "choices": [
+      "5",
+      "15",
+      "20",
+      "10"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Add the two equations: 2x = 20, so x = 10. Then y = 15 \u2212 10 = 5, which also satisfies x \u2212 y = 10 \u2212 5 = 5.",
+      "wrong": {
+        "A": "This is the value of y, not x.",
+        "B": "This is the value of x + y, which was given in the first equation.",
+        "C": "This comes from adding 15 and 5 without dividing by 2."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A jar contains only nickels and dimes. There are 40 coins in the jar, and the total value of the coins is $3.10. How many dimes are in the jar?",
+    "answer_type": "mc",
+    "choices": [
+      "18",
+      "26",
+      "22",
+      "30"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Let n = nickels and d = dimes. Then n + d = 40 and 5n + 10d = 310 (in cents). From the first equation n = 40 \u2212 d. Substituting: 5(40 \u2212 d) + 10d = 310 \u2192 200 + 5d = 310 \u2192 5d = 110 \u2192 d = 22.",
+      "wrong": {
+        "A": "This is the number of nickels, not dimes.",
+        "B": "This results from an arithmetic slip when solving 200 + 5d = 310.",
+        "D": "This comes from dividing the total value by 10 or otherwise ignoring the coin count."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution set of the inequality 6 \u2212 3x > 15?",
+    "answer_type": "mc",
+    "choices": [
+      "x > \u22123",
+      "x > 3",
+      "x < 3",
+      "x < \u22123"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Subtract 6: \u22123x > 9. Divide by \u22123 and reverse the inequality: x < \u22123.",
+      "wrong": {
+        "A": "This keeps the inequality pointing the wrong way after dividing by a negative number.",
+        "B": "This has both the wrong direction and the wrong sign for the boundary value.",
+        "C": "This flips the inequality correctly but loses the negative sign on the boundary."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to (x + 6)(x \u2212 6) + 36?",
+    "answer_type": "mc",
+    "choices": [
+      "x\u00b2 \u2212 36",
+      "x\u00b2 + 36",
+      "x\u00b2",
+      "x\u00b2 + 12x"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "(x + 6)(x \u2212 6) = x\u00b2 \u2212 36 (difference of squares). Adding 36 gives x\u00b2 \u2212 36 + 36 = x\u00b2.",
+      "wrong": {
+        "A": "This is just (x + 6)(x \u2212 6) without adding the final 36.",
+        "B": "This adds 36 twice, once inside the product and once after.",
+        "D": "This treats (x + 6)(x \u2212 6) as if it produced a +12x term, which it does not."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x \u2260 3, which of the following is equivalent to (x\u00b2 \u2212 9)/(x \u2212 3)?",
+    "answer_type": "mc",
+    "choices": [
+      "x \u2212 3",
+      "x\u00b2 + 3",
+      "(x \u2212 3)\u00b2",
+      "x + 3"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Factor the numerator: x\u00b2 \u2212 9 = (x + 3)(x \u2212 3). Then (x\u00b2 \u2212 9)/(x \u2212 3) = (x + 3)(x \u2212 3)/(x \u2212 3) = x + 3 for x \u2260 3.",
+      "wrong": {
+        "A": "This cancels only one factor incorrectly, leaving x \u2212 3 instead of x + 3.",
+        "B": "This results from failing to factor the numerator as a difference of squares.",
+        "C": "This incorrectly factors x\u00b2 \u2212 9 as (x \u2212 3)\u00b2."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x \u2212 4)\u00b2 = 25, what is the smaller value of x?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "-1",
+    "accepted_answers": [
+      "-1"
+    ],
+    "source": "test",
+    "explanation": {
+      "solution": "Take the square root of both sides: x \u2212 4 = 5 or x \u2212 4 = \u22125. So x = 9 or x = \u22121. The smaller value is \u22121. Check: (\u22121 \u2212 4)\u00b2 = (\u22125)\u00b2 = 25."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graphs of y = x\u00b2 \u2212 2x \u2212 3 and y = x + 1 intersect at points whose x-coordinates satisfy x\u00b2 \u2212 2x \u2212 3 = x + 1. What is the sum of the x-coordinates of the points of intersection?",
+    "answer_type": "mc",
+    "choices": [
+      "\u22123",
+      "\u22124",
+      "3",
+      "4"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Set the equations equal: x\u00b2 \u2212 2x \u2212 3 = x + 1, so x\u00b2 \u2212 3x \u2212 4 = 0. Factoring gives (x \u2212 4)(x + 1) = 0, so x = 4 or x = \u22121. The sum is 4 + (\u22121) = 3. (Equivalently, by Vieta's formulas the sum of the roots is \u2212(\u22123) = 3.)",
+      "wrong": {
+        "A": "This is the negative of the correct sum, from misapplying the sign in Vieta's formula.",
+        "B": "This is the product of the roots, not their sum.",
+        "D": "This is only the larger of the two x-coordinates."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation \u221a(x + 6) = x?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "3",
+    "accepted_answers": [
+      "3"
+    ],
+    "source": "test",
+    "explanation": {
+      "solution": "Square both sides: x + 6 = x\u00b2, so x\u00b2 \u2212 x \u2212 6 = 0, which factors as (x \u2212 3)(x + 2) = 0, giving x = 3 or x = \u22122. Since a square root cannot equal a negative number, x = \u22122 is extraneous. Check x = 3: \u221a(3 + 6) = \u221a9 = 3. The solution is x = 3."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x\u00b2 \u2212 10x + 21. What is the x-coordinate of the vertex of the graph of y = f(x)?",
+    "answer_type": "mc",
+    "choices": [
+      "5",
+      "\u22125",
+      "10",
+      "21"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "For f(x) = x\u00b2 + bx + c, the vertex occurs at x = \u2212b/2. Here b = \u221210, so the vertex is at x = \u2212(\u221210)/2 = 5. (The function factors as (x \u2212 3)(x \u2212 7), and the vertex lies midway between the roots 3 and 7, at x = 5.)",
+      "wrong": {
+        "B": "This keeps the negative sign from b = \u221210 instead of applying the formula \u2212b/2.",
+        "C": "This is the absolute value of b, forgetting to divide by 2.",
+        "D": "This is the constant term c, which is unrelated to the vertex location."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = 2x\u00b2 \u2212 5. What is the value of f(3)?",
+    "answer_type": "mc",
+    "choices": [
+      "7",
+      "13",
+      "18",
+      "23"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "f(3) = 2(3)\u00b2 \u2212 5 = 2(9) \u2212 5 = 18 \u2212 5 = 13.",
+      "wrong": {
+        "A": "This comes from computing 2(3) \u2212 5 = 1 incorrectly or subtracting before squaring.",
+        "C": "This is only the value of 2(3)\u00b2; the \u22125 was not applied.",
+        "D": "This adds 5 instead of subtracting it: 18 + 5 = 23."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = (x \u2212 2)(x \u2212 6). What is the minimum value of f(x)?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "-4",
+    "accepted_answers": [
+      "-4"
+    ],
+    "source": "test",
+    "explanation": {
+      "solution": "Expanding gives f(x) = x\u00b2 \u2212 8x + 12, an upward-opening parabola. The vertex is at x = 8/2 = 4, midway between the roots 2 and 6. The minimum value is f(4) = (4 \u2212 2)(4 \u2212 6) = (2)(\u22122) = \u22124."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the median of the data set 8, 11, 13, 17, 21?",
+    "answer_type": "mc",
+    "choices": [
+      "13",
+      "11",
+      "14",
+      "17"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The data set is already in order and has 5 values, so the median is the middle (3rd) value: 13.",
+      "wrong": {
+        "B": "This is the second value in the ordered list, not the middle one.",
+        "C": "This is the mean of the data set, (8 + 11 + 13 + 17 + 21)/5 = 70/5 = 14, not the median.",
+        "D": "This is the fourth value in the ordered list, not the middle one."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A pair of shoes originally priced at $120 is on sale for 30% off. What is the sale price of the shoes?",
+    "answer_type": "mc",
+    "choices": [
+      "30",
+      "84",
+      "90",
+      "108"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "A 30% discount means the customer pays 70% of the original price: 0.70 \u00d7 120 = $84.",
+      "wrong": {
+        "A": "This is the amount of the discount (30% of 120 = 36 is close; 30 is just the percent applied incorrectly as dollars).",
+        "C": "This treats the discount as 25% off: 0.75 \u00d7 120 = 90.",
+        "D": "This increases the price by 30%\u2212ish error: it is 120 \u2212 12, applying only a 10% discount."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows the number of commuters surveyed by how they traveled to work and whether they arrived before 8:00 A.M.",
+      "columns": [
+        "Commute",
+        "Arrived before 8:00",
+        "Arrived at or after 8:00"
+      ],
+      "rows": [
+        [
+          "Bus",
+          "60",
+          "40"
+        ],
+        [
+          "Bike",
+          "25",
+          "15"
+        ],
+        [
+          "Walk",
+          "15",
+          "5"
+        ]
+      ]
+    },
+    "stem": "If a commuter who arrived before 8:00 A.M. is selected at random, what is the probability that the commuter biked to work?",
+    "answer_type": "mc",
+    "choices": [
+      "5/32",
+      "1/4",
+      "5/8",
+      "1/2"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Condition on arriving before 8:00 A.M. The commuters who arrived before 8:00 total 60 + 25 + 15 = 100, of whom 25 biked. The probability is 25/100 = 1/4.",
+      "wrong": {
+        "A": "This is the unconditional probability that a randomly selected commuter both biked and arrived before 8:00 (25/160).",
+        "C": "This reverses the condition: it is the probability that a biker arrived before 8:00 (25/40).",
+        "D": "This comes from using only part of the table or an incorrect total for the conditioned group."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right circular cylinder has a base radius of 5 centimeters and a height of 6 centimeters. What is the volume of the cylinder, in terms of \u03c0?",
+    "answer_type": "mc",
+    "choices": [
+      "60\u03c0",
+      "30\u03c0",
+      "300\u03c0",
+      "150\u03c0"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Volume of a cylinder = \u03c0r\u00b2h = \u03c0(5\u00b2)(6) = \u03c0(25)(6) = 150\u03c0 cubic centimeters.",
+      "wrong": {
+        "A": "This is the lateral surface area, 2\u03c0rh = 2\u03c0(5)(6) = 60\u03c0, not the volume.",
+        "B": "This comes from an arithmetic error such as using r = 5 but halving the result incorrectly.",
+        "C": "This doubles the correct volume, from using diameter 10 as the radius: \u03c0(10\u00b2)(6) is not it either; more precisely it results from squaring incorrectly, e.g. \u03c0(5)(6)(10)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The measures of the angles of a triangle are in the ratio 3 : 5 : 7. What is the measure, in degrees, of the largest angle?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "84",
+    "accepted_answers": [
+      "84"
+    ],
+    "source": "test",
+    "explanation": {
+      "solution": "The ratio parts total 3 + 5 + 7 = 15. Each part is worth 180/15 = 12 degrees. The largest angle is 7 parts: 7 \u00d7 12 = 84 degrees. Check: the angles are 36\u00b0, 60\u00b0, and 84\u00b0, which sum to 180\u00b0."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a right triangle, \u03b8 is an acute angle and tan \u03b8 = 8/15. What is the value of sin \u03b8?",
+    "answer_type": "mc",
+    "choices": [
+      "8/17",
+      "15/17",
+      "8/15",
+      "17/8"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "tan \u03b8 = opposite/adjacent = 8/15, so build a right triangle with legs 8 and 15. The hypotenuse is \u221a(8\u00b2 + 15\u00b2) = \u221a(64 + 225) = \u221a289 = 17. Then sin \u03b8 = opposite/hypotenuse = 8/17.",
+      "wrong": {
+        "B": "This is cos \u03b8 (adjacent/hypotenuse = 15/17), not sin \u03b8.",
+        "C": "This is just tan \u03b8 restated; it is not a valid value of sine, which must be \u2264 1 relative to the hypotenuse.",
+        "D": "This is the reciprocal of sin \u03b8 (hypotenuse/opposite)."
+      }
+    }
+  }
+]
