@@ -1,0 +1,562 @@
+[
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For decades, the city's Riverside district was dominated by a vacant grain terminal whose crumbling silos became symbols of decline. In 2019, neighborhood groups proposed converting the site into a public park. City officials initially dismissed the idea, citing budget concerns. Residents countered with survey data showing that nearly a third of area households lacked nearby green space. After two years of fundraising and planning, the terminal reopened in 2022 as a forty-acre park with walking trails, a community garden, and a small event pavilion."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It recounts, in chronological order, the steps a neighborhood association took to organize a community garden.",
+      "It contrasts the views of city officials with those of neighborhood groups about how to use a vacant building.",
+      "It presents a district's decline, a proposal to reverse it, initial objections, and the proposal's eventual success.",
+      "It evaluates the environmental benefits of replacing an industrial site with a park."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text moves through four stages: Riverside's decline (vacant terminal), the 2019 park proposal, officials' budget objections answered by resident survey data, and the park's 2022 opening. That arc is decline → proposal → objection → success, which matches choice C.",
+      "wrong": {
+        "A": "The community garden is only one feature of the finished park; the text is not primarily about organizing a garden.",
+        "B": "The text does contrast officials and residents briefly, but it also covers the decline, the proposal, and the successful outcome, so this description is incomplete.",
+        "D": "The text never evaluates environmental benefits; it is about a civic planning outcome."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Marine biologist Dr. Lena Osei has spent fifteen years studying how barnacles colonize tidal rocks. Her early experiments suggested that larval barnacles preferentially settled on surfaces textured with fine grooves. Last year, however, Osei's team refined its lab methods and discovered that the grooves mattered less than temperature: larvae avoided warm surfaces regardless of texture. The earlier result, Osei now acknowledges, had likely been an artifact of uneven heating in the original tanks."
+    },
+    "stem": "What is the function of the final sentence in the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It suggests that Dr. Osei's team plans to abandon its current research direction.",
+      "It criticizes earlier researchers for publishing results they had not verified.",
+      "It introduces a new hypothesis about temperature that contradicts the findings just described.",
+      "It explains how the earlier result was likely produced by a flaw in the experimental setup, thereby reconciling the two findings."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text presents an early finding (grooves attract larvae), then a revised finding (temperature matters more), and ends by attributing the earlier result to uneven heating in the original tanks. The final sentence resolves the apparent contradiction by identifying a methodological flaw, which is choice D.",
+      "wrong": {
+        "A": "Nothing in the text indicates the team will abandon its research; the new temperature finding extends the work.",
+        "B": "Osei attributes the error to her own team's setup, not to other researchers, and she does not criticize anyone.",
+        "C": "The final sentence does not introduce a hypothesis; it explains the past result. The temperature finding was already stated in the previous sentence and does not contradict it."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2021, the Calderwood Museum replaced the fragile original oil painting 'Harbor Fog' with a high-resolution reproduction, moving the original into climate-controlled storage. Critics argued that visitors deserved to see the real thing. The museum countered that the reproduction, made with the cooperation of the artist's estate, was indistinguishable to most viewers and that preserving the original served the public interest better than displaying it once and risking its destruction."
+    },
+    "stem": "Which choice best describes the text's main purpose?",
+    "answer_type": "mc",
+    "choices": [
+      "To describe a controversy over museum display practices and present the museum's defense of its decision.",
+      "To explain why some museums keep fragile artworks in storage rather than on display.",
+      "To argue that reproductions should replace originals in all public collections.",
+      "To trace the history of reproduction techniques used by art museums."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text describes a specific decision (swapping an original for a reproduction), the criticism it drew, and the museum's two-part rebuttal. That is a controversy plus a defense, matching choice A.",
+      "wrong": {
+        "B": "The text explains only this one museum's reasoning; it does not discuss the broader practice of storing fragile artworks.",
+        "C": "The museum's argument is specific to this fragile painting; the text never claims reproductions should replace originals generally.",
+        "D": "The text gives no history of reproduction techniques; reproduction appears only as part of the museum's defense."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1974, historian Priya Raghavan published a biography of reformer Amos Kell, portraying him as a reluctant instrument of the state. For decades, that reading went unchallenged. Then, in 2019, Raghavan's students unearthed Kell's private correspondence, revealing that he had quietly lobbied state officials for years before accepting any appointment. Raghavan spent the next three years revising her biography, and the 2022 edition describes Kell not as a passive figure but as an energetic, if cautious, operator. In a new preface, Raghavan writes that the correction does not diminish Kell's achievements; it makes their provenance more interesting."
+    },
+    "stem": "How does the final sentence function in the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It concedes that the central claim of the revised edition may itself be mistaken.",
+      "It apologizes to readers for the errors contained in the first edition of the biography.",
+      "It reframes the revision as a refinement that deepens, rather than undermines, the biographical portrait.",
+      "It signals that Raghavan intends to publish yet another edition of the biography."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "After describing how new evidence overturned the 1974 portrait, the final sentence has Raghavan argue the correction does not 'diminish' Kell's achievements but makes their 'provenance more interesting.' That reframes the revision as enriching the portrait, which is choice C.",
+      "wrong": {
+        "A": "Raghavan affirms the revised account; she makes no concession that it might be wrong.",
+        "B": "She calls the change a 'correction' in a neutral, scholarly tone; there is no apology.",
+        "D": "Nothing suggests further editions; the preface concerns this revision."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "To document erosion on the cliffs of Bracken Point, geologist Tomás Reyes set up a network of metal stakes at fixed intervals along the shoreline. Every six months, his team measures each stake's distance from the cliff edge and photographs the surrounding rock. The measurements are painstaking — a single survey takes three full days — but they provide a precise record of how quickly the cliffs are retreating and which sections are most vulnerable to collapse during storms."
+    },
+    "stem": "The text primarily describes",
+    "answer_type": "mc",
+    "choices": [
+      "the history of erosion studies conducted at Bracken Point.",
+      "the dangers posed by cliff collapse during coastal storms.",
+      "a proposal to protect Bracken Point from further erosion.",
+      "a method of monitoring coastal erosion and the purpose it serves."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explains Reyes's stake-and-survey method for tracking erosion and states its purpose: a precise record of retreat rates and vulnerable sections. Choice D captures both the method and its purpose.",
+      "wrong": {
+        "A": "The text gives no history of past studies; it describes one ongoing monitoring effort.",
+        "B": "Storm vulnerability is mentioned only as one use of the data, not as the text's subject.",
+        "C": "The text describes monitoring, not any proposal to prevent erosion."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nWhen the city's transit authority launched the Crosstown Express bus line in March, ridership exceeded projections within its first month. The line connects three neighborhoods that previously required two transfers to reach downtown, and its dedicated lanes have cut average commute times by nearly twenty minutes. Commuters who once drove into the city center now leave their cars at home. For many residents, the Crosstown Express has become the most visible sign of the city's investment in public transit.\n\nText 2\nThe Crosstown Express is a welcome addition to the city's transit network, and its ridership numbers are encouraging. Yet the line's operating costs run well above initial estimates, and the dedicated lanes have reduced street parking along two busy corridors. Riders should enjoy the service while it lasts, but taxpayers will eventually need to decide whether its benefits justify its price."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely characterize the Crosstown Express's success?",
+    "answer_type": "mc",
+    "choices": [
+      "As a service with clear benefits that may nonetheless prove too costly to sustain.",
+      "As an unqualified triumph, matching the view expressed in Text 1.",
+      "As a failure caused by poor planning by the transit authority.",
+      "As irrelevant to the city's broader transit system."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 calls the line 'a welcome addition' with 'encouraging' ridership but warns that costs exceed estimates and questions whether benefits 'justify its price.' That is choice A: real benefits coupled with sustainability concerns.",
+      "wrong": {
+        "B": "Text 2 explicitly qualifies its praise with cost concerns, so it is not an unqualified triumph.",
+        "C": "Text 2 never calls the service a failure; it acknowledges ridership success.",
+        "D": "Both texts treat the line as a significant part of the transit network."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nSchools in the district should delay start times for high school students. Research consistently links later start times to improved attendance, better grades, and fewer car accidents among teen drivers. Opponents worry about scheduling conflicts with after-school activities and parents' work hours, but these inconveniences pale beside the documented benefits to student health and performance.\n\nText 2\nLater school start times sound appealing, but the costs are too high for our district. Shifting high school schedules would force elementary schools to start earlier, when young children are least alert, and would disrupt bus routes and after-school programs that families depend on. The research on sleep is compelling, but districts that have adopted later starts have struggled to make the logistics work without sacrificing other priorities."
+    },
+    "stem": "Which choice best describes the relationship between the two texts?",
+    "answer_type": "mc",
+    "choices": [
+      "Both texts agree that later start times harm younger students.",
+      "Text 1 emphasizes the benefits of later start times, while Text 2 emphasizes the logistical and scheduling costs of adopting them.",
+      "Both texts argue that later start times would reduce car accidents among teen drivers.",
+      "Text 1 opposes later start times, while Text 2 supports them."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 foregrounds documented benefits (attendance, grades, safety) and treats scheduling worries as minor. Text 2 concedes the sleep research is 'compelling' but argues the logistics — earlier elementary starts, bus routes, after-school programs — are too costly. The texts weight the same evidence differently: benefits versus costs.",
+      "wrong": {
+        "A": "Text 2 raises concerns about elementary students starting earlier, but Text 1 never discusses younger students at all.",
+        "C": "Only Text 1 mentions reduced car accidents; Text 2 does not claim this benefit.",
+        "D": "The positions are reversed: Text 1 supports later starts and Text 2 opposes them."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nWhen the Hargreaves Museum rehung its nineteenth-century portrait gallery last spring, curators grouped the paintings not by date but by the artists' shared concern with domestic interiors. Visitors accustomed to chronological walks found the new arrangement disorienting at first, but exit surveys showed that most left feeling they had understood the period's anxieties more deeply. The museum's director called the rehanging 'a gamble that paid off.'\n\nText 2\nDigital archives now allow scholars to study artworks in ways physical museums cannot. High-resolution scans let researchers examine brushwork invisible to the naked eye, and metadata lets them trace an artwork's provenance across centuries in minutes. Physical displays remain valuable for experiencing scale and presence, but for many research questions, a well-built digital collection is simply more powerful."
+    },
+    "stem": "The authors of Text 1 and Text 2 would most likely agree with which statement?",
+    "answer_type": "mc",
+    "choices": [
+      "Digital collections make physical museum displays unnecessary for most purposes.",
+      "Chronological arrangements of artworks are always less informative than thematic ones.",
+      "Museums should prioritize research access over visitor experience.",
+      "Different modes of presenting art — physical and digital — serve different purposes for different audiences."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 shows a physical arrangement serving visitors' understanding; Text 2 argues digital collections excel for research questions while conceding physical displays are 'valuable for experiencing scale and presence.' Both authors treat the modes as complementary rather than competing, matching D.",
+      "wrong": {
+        "A": "Text 2 calls physical displays valuable for scale and presence, so neither author would call them unnecessary.",
+        "B": "Text 1 reports visitors preferred the thematic hang, but neither author generalizes that chronological hangs are 'always' inferior.",
+        "C": "Text 1 concerns visitor experience positively and Text 2 acknowledges physical displays' value; neither subordinates visitors to researchers."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nCritics of the city's proposed congestion charge argue that it would burden low-income commuters who have no alternative to driving. Supporters counter that exemptions for low-income residents and improved bus service funded by the charge would offset the burden, and that the environmental benefits — cleaner air, less noise — would accrue precisely to the neighborhoods that currently suffer most from traffic. For supporters, the charge is not a tax on the poor but a mechanism for making the city's transportation system more equitable.\n\nText 2\nWhether or not the congestion charge is adopted, the deeper problem is that the city's bus network is inadequate. Low-income residents cannot simply choose transit when buses run infrequently and routes bypass the neighborhoods that need them most. A charge that funds better service might eventually help, but until those improvements materialize, the policy risks punishing the very people it claims to protect."
+    },
+    "stem": "Which choice best describes how the author of Text 2 would respond to the final claim of Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "They would agree that the charge will inevitably make the transportation system more equitable.",
+      "They would deny that low-income residents would be affected by the charge at all.",
+      "They would accept that the charge could advance equity but caution that it may harm low-income residents before bus improvements are in place.",
+      "They would argue that the charge's environmental benefits outweigh any equity concerns."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2's author concedes a charge 'that funds better service might eventually help' (so equity is possible) but warns it 'risks punishing the very people it claims to protect' until improvements materialize. That is a qualified acceptance with a timing caution — choice C.",
+      "wrong": {
+        "A": "Text 2 calls the outcome only a possibility ('might eventually help'), not inevitable.",
+        "B": "Text 2's central concern is precisely that low-income residents would be harmed, so it cannot deny they would be affected.",
+        "D": "Text 2 does not weigh environmental benefits against equity; it focuses on whether low-income riders can use transit at all."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe city council's new ordinance requires restaurants to separate food waste into compostable bins. Supporters say the measure will divert tons of organic material from landfills each year and align the city with its climate goals. Restaurant owners, meanwhile, worry about the cost of new bins and the training required for staff, and some small establishments argue the mandate falls hardest on businesses with thin margins.\n\nText 2\nComposting mandates have succeeded elsewhere only when paired with financial support for businesses. Cities that simply imposed bin requirements saw high rates of noncompliance and resentment, while those that offered subsidies and technical assistance achieved durable change. The real question for our council is not whether composting is worthwhile — it is — but whether it will fund the transition or merely order restaurants to absorb the cost."
+    },
+    "stem": "Based on the texts, which statement would both authors most likely endorse?",
+    "answer_type": "mc",
+    "choices": [
+      "The ordinance should be repealed because it unfairly burdens small businesses.",
+      "All restaurants should be exempt from the ordinance's requirements.",
+      "The ordinance's environmental goals are worthwhile, but its success will depend on support for affected restaurants.",
+      "The council should abandon the ordinance in favor of voluntary programs."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1's supporters endorse the environmental goals while acknowledging owners' cost concerns; Text 2 says mandates succeed 'only when paired with financial support.' Both would agree the goals are worthwhile but hinge on support for restaurants — choice C.",
+      "wrong": {
+        "A": "Neither author calls for repeal; Text 1 reports the ordinance as adopted and debates its merits, and Text 2 wants better design, not elimination.",
+        "B": "No author proposes exemptions; Text 2 argues for subsidies and technical assistance instead.",
+        "D": "Text 2's evidence concerns mandates with and without support; voluntary programs are never endorsed."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a speech, a student has taken the following notes:\n- The town of Millbrook replaced its streetlights with LEDs in 2020.\n- The switch cut the town's electricity bill for street lighting by 62 percent.\n- Maintenance calls for streetlight outages dropped by half.\n- Some residents complain that the new lights are harsher at night.\n\nThe student wants to emphasize the financial benefit of the switch for a speech."
+    },
+    "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The town's 2020 switch to LED streetlights cut its street-lighting electricity bill by 62 percent, freeing funds for other priorities.",
+      "Some residents have complained that Millbrook's new LED streetlights shine too brightly at night.",
+      "The town replaced its streetlights with LEDs in 2020, and the new lights cost more than the old fixtures did.",
+      "Maintenance calls for streetlight outages dropped by half after Millbrook installed LEDs in 2020."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is to emphasize the financial benefit. Choice A leads with the 62 percent cut in the street-lighting electricity bill — the only note directly about money saved — and adds a reasonable implication ('freeing funds') consistent with the notes.",
+      "wrong": {
+        "B": "This reports a drawback and contains no financial benefit.",
+        "C": "The notes never mention the purchase cost of fixtures, and the claim about cost is not in the notes; it also omits any benefit.",
+        "D": "Reduced maintenance calls are an operational benefit, not the financial benefit the student wants to emphasize."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- Dr. Amara Okafor studies coral reef recovery in the Gulf.\n- Her team found that reefs near protected no-take zones recovered twice as fast as unprotected reefs.\n- The zones ban fishing but allow snorkeling and diving.\n- Funding for enforcement of the zones has been cut twice since 2019.\n\nThe student wants to explain why preserving enforcement funding is urgent."
+    },
+    "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Dr. Okafor's research shows that coral reefs near no-take zones recovered twice as fast as unprotected reefs.",
+      "Snorkeling and diving remain permitted inside the no-take zones, though commercial fishing is banned.",
+      "Because no-take zones doubled reef recovery rates, the repeated cuts to enforcement funding threaten to undo those gains.",
+      "Funding for enforcement of the no-take zones has been cut twice since 2019."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires linking the zones' success (twice-as-fast recovery) to the threat (cut enforcement funding). Only choice C synthesizes both notes into a causal urgency argument.",
+      "wrong": {
+        "A": "This states the recovery finding but never connects it to enforcement funding or urgency.",
+        "B": "This describes permitted activities; it is irrelevant to why enforcement funding matters.",
+        "D": "This states the funding cuts alone, without explaining why they are urgent."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- The school library replaced its print magazine subscriptions with a digital database in 2021.\n- Digital access costs $4,000 per year versus $11,000 for print.\n- Usage of periodicals rose 40 percent in the first year.\n- Some students miss the ability to browse physical magazines.\n\nThe student wants to emphasize that the switch saved money without sacrificing usage."
+    },
+    "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Some students have said they miss browsing physical magazines at the library.",
+      "The library's digital periodical database costs $4,000 per year, much less than the print subscriptions it replaced.",
+      "Periodical usage at the library rose 40 percent in the first year after the 2021 switch to digital access.",
+      "By replacing $11,000 in print subscriptions with a $4,000 digital database, the library cut costs while periodical usage rose 40 percent."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal has two parts: saved money AND maintained/grew usage. Only choice D combines both figures — $11,000 print versus $4,000 digital, and the 40 percent usage increase.",
+      "wrong": {
+        "A": "This mentions only a drawback and neither cost savings nor usage.",
+        "B": "This covers only the cost half of the goal; it says nothing about usage.",
+        "C": "This covers only the usage half; it omits the savings entirely."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an essay, a student has taken the following notes:\n- A 2022 county study found that 30 percent of households lack reliable internet access.\n- The county's new Digital Access Act expands free public Wi-Fi to libraries and community centers.\n- The Act also subsidizes low-cost home internet plans for qualifying households.\n- The study did not examine whether households can afford the devices needed to use the new services.\n\nThe student wants to describe what the Act accomplishes while noting a limitation identified by researchers."
+    },
+    "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "A county study found that 30 percent of households lack reliable internet access, a problem the Digital Access Act was designed to address.",
+      "Although the Digital Access Act expands free public Wi-Fi and subsidizes home internet plans, researchers caution that it does not address whether households can afford the devices needed to use them.",
+      "The Digital Access Act expands free public Wi-Fi to libraries and community centers and subsidizes low-cost home internet plans for qualifying households.",
+      "Researchers found that the Digital Access Act fails to solve the problem of unreliable internet access in the county."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires two moves: state what the Act does (Wi-Fi expansion, subsidized plans) and flag the study's limitation (device affordability unexamined). Choice B does both with an accurate 'although' concession.",
+      "wrong": {
+        "A": "This gives background and intent but never mentions the Act's actual provisions or the limitation.",
+        "C": "This lists the Act's provisions but omits the limitation the goal requires.",
+        "D": "This distorts the notes: the study examined internet access, not the Act's effectiveness, and found no such failure."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- Fernwood Roasters switched its delivery vans to electric models in 2023.\n- The vans cost 18 percent more upfront but use 40 percent less energy per mile.\n- The company expects to recoup the higher cost within four years through fuel savings.\n\nThe student wants to explain why the higher upfront cost of the vans is worthwhile."
+    },
+    "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Fernwood Roasters switched its delivery vans to electric models in 2023.",
+      "The company's electric vans use 40 percent less energy per mile than its previous fleet.",
+      "Although the new vans cost 18 percent more upfront, their lower energy use should let Fernwood recover the extra expense within four years.",
+      "The company's electric vans cost 18 percent more upfront than its previous models."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is to justify the higher upfront cost. Choice C concedes the 18 percent premium, cites the 40 percent energy saving, and connects them to the four-year payback — the complete argument the notes support.",
+      "wrong": {
+        "A": "This states only that the switch happened; it does not address cost or justify it.",
+        "B": "This gives the efficiency figure but never mentions the upfront cost or the payback, so it does not explain why the cost is worthwhile.",
+        "D": "This states the higher cost without arguing that it is worthwhile — the opposite emphasis."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The museum's new exhibit draws record crowds on weekends. ______, its operating budget has not kept pace with attendance."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Similarly,",
+      "However,",
+      "Therefore,",
+      "Meanwhile,"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence reports strong attendance; the second reports a budget that has not kept pace — a contrasting or unexpected situation. 'However' signals that contrast, so B is correct.",
+      "wrong": {
+        "A": "'Similarly' requires the second clause to reinforce the first, but a lagging budget contrasts with record crowds.",
+        "C": "'Therefore' would make the budget shortfall a consequence of crowds, which is illogical.",
+        "D": "'Meanwhile' suggests mere simultaneity and misses the concessive relationship between success and strain."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new recycling facility can process twice as much material as the old one. ______, it requires half as many staff to operate."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Nevertheless,",
+      "As a result,",
+      "In other words,",
+      "In addition,"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence adds a second advantage (lower staffing) alongside the first (higher capacity). 'In addition' correctly marks this additive relationship, so D is correct.",
+      "wrong": {
+        "A": "'Nevertheless' signals contrast, but both sentences describe benefits, not opposing ideas.",
+        "B": "'As a result' would claim the staffing reduction was caused by the capacity increase; the text gives no causal link, only another advantage.",
+        "C": "'In other words' requires the second sentence to restate the first, but higher capacity and lower staffing are distinct facts."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "______ the expedition had mapped only a third of the cave system, the team decided to turn back before supplies ran low."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Because",
+      "Although",
+      "Since",
+      "Unless"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Mapping only a third of the system is an incomplete achievement that one might expect to motivate continuing, yet the team turned back. 'Although' introduces this concessive clause correctly: despite incomplete progress, they left.",
+      "wrong": {
+        "A": "'Because' would make incomplete mapping the reason for turning back, which contradicts the expectation that unfinished work calls for more time.",
+        "C": "'Since' is also causal here, producing the same illogical reading as 'Because.'",
+        "D": "'Unless' would make the sentence conditional on the mapping being incomplete, which does not match the intended logic."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new subsidy program is designed to help small farms survive volatile growing seasons. ______, several economists caution that the aid may simply delay the exit of farms that cannot adapt to changing conditions."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "In addition,",
+      "Accordingly,",
+      "Still,",
+      "Specifically,"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence qualifies the first: the program's stated purpose (helping farms survive) is followed by a caution that it may only postpone failure. 'Still' is a concessive adverb that marks this qualification — the economists' warning tempers the program's intent without fully rejecting it. C is correct.",
+      "wrong": {
+        "A": "'In addition' would treat the economists' caution as a separate supporting point, but it actually qualifies or pushes back on the program's purpose.",
+        "B": "'Accordingly' signals that the caution follows logically from the purpose; the warning is a qualification, not a consequence.",
+        "D": "'Specifically' would introduce a narrower detail of the same idea, but the economists' caution is a contrasting viewpoint, not a specification."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The library extended its hours after surveys showed that many patrons could not visit during the workday. ______, weekday evening attendance doubled within six months."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "As a result,",
+      "Nevertheless,",
+      "In other words,",
+      "Meanwhile,"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence reports an outcome — attendance doubling — that follows from the decision to extend hours. 'As a result' correctly marks this cause-and-effect relationship, so A is correct.",
+      "wrong": {
+        "B": "'Nevertheless' signals contrast, but the attendance rise supports rather than opposes the extension decision.",
+        "C": "'In other words' would require the second sentence to restate the first; a doubled attendance figure is new information, not a restatement.",
+        "D": "'Meanwhile' indicates simultaneity rather than causation, missing the clear link between the policy change and the outcome."
+      }
+    }
+  }
+]

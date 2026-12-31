@@ -1,0 +1,563 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Lichen is not a single organism but a partnership: a fungus shelters algae or cyanobacteria that produce food through photosynthesis. Because both partners can survive in places where neither could alone, lichens often appear first on bare rock or after a wildfire. Some species grow barely a millimetre each year, yet the oldest lichen colonies are thought to be thousands of years old."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Lichens grow extremely slowly and can live for thousands of years.",
+      "Lichens are composite organisms whose partnership lets them colonise harsh environments.",
+      "Photosynthesis is what makes lichens different from most other fungi.",
+      "After a wildfire, lichens are usually the last organisms to return."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text's central point is that lichen is a fungus-algae partnership whose combined abilities let it grow where its partners cannot; speed and age are supporting details. B captures that. A and D are single details, and C misstates the relationship.",
+      "wrong": {
+        "A": "This is a supporting detail about age, not the main idea about the partnership.",
+        "C": "The algae partner performs photosynthesis, but the text does not contrast this with other fungi as the main point.",
+        "D": "The text says lichens often appear first after disturbances, the opposite of last."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the composer Aram Khachaturian wrote his Sabre Dance for a ballet, critics dismissed it as circus music. Yet the piece has outlasted nearly every other work from that production, appearing in films, advertisements, and ice shows. Musicologists suggest the dance's appeal lies in its unusual rhythmic drive: the melody is almost static, while the percussion supplies constant forward motion. What began as stage accompaniment now functions as a standalone symbol of festive energy."
+    },
+    "stem": "According to the text, why might the Sabre Dance have outlasted the ballet for which it was written?",
+    "answer_type": "mc",
+    "choices": [
+      "Critics eventually came to praise the composer for his rhythmic innovation.",
+      "Its melody is more complex than that of any other dance in the ballet.",
+      "It was the only number in the production written specifically for advertising.",
+      "Its separation of melody from rhythmic momentum makes it adaptable to many contexts."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text attributes the dance's endurance to its unusual structure: a nearly static melody over constantly moving percussion. Because the melody is simple and the energy comes from rhythm, the piece works outside the stage. D restates this; A, B and C invent or contradict details.",
+      "wrong": {
+        "A": "The text mentions initial critical dismissal but never describes a later change of opinion.",
+        "B": "The melody is described as almost static, the opposite of complex.",
+        "C": "The dance appeared in advertising after the fact; it was not written for it."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For decades, keepers at the San Diego Zoo recorded births and deaths of their elephants in a single ledger, noting each animal's weight, diet, and social companions. Researchers recently digitised the ledgers and found a pattern invisible on paper: females that formed stable friendships early in life lived on average six years longer than socially isolated peers. The finding surprised the keepers, who had always assumed diet explained most of the lifespan differences."
+    },
+    "stem": "Which choice best describes the central idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Early social bonds appear linked to longer elephant lifespans, challenging a common assumption among keepers.",
+      "Digitising zoo records is more reliable than keeping paper ledgers.",
+      "Elephant diets vary more than zoo staff had expected.",
+      "Female elephants are more social than male elephants."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage's point is the discovery that early friendship correlates with longer life and that this contradicted keepers' dietary explanation. A captures both halves. The other options misidentify supporting details or add claims not in the text.",
+      "wrong": {
+        "B": "The text discusses digitisation only as the method that revealed the pattern, not its reliability in general.",
+        "C": "Diet is mentioned only as the assumption the finding challenged; no claim is made about diet variation.",
+        "D": "The text compares female elephants with early friendships to isolated peers; it says nothing about males."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Historians long treated the 1848 gold discovery as the moment California's modern economy began. But archaeologists working near Sutter's Mill have uncovered Chinese merchant ledgers dating to the same years, recording loans, shipping contracts, and wages paid in gold dust. These documents suggest that California's commercial infrastructure was being built by immigrant networks even before American statehood, and that gold accelerated a system that already existed rather than creating one from nothing."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Chinese merchants controlled most of California's gold economy before statehood.",
+      "The gold discovery in 1848 was less economically significant than historians believed.",
+      "Archaeological evidence complicates the traditional view that the gold rush created California's economy.",
+      "Statehood, not the gold rush, was the pivotal event in California's history."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage argues that newly found merchant ledgers show immigrant commercial networks predated and shaped California's economy, so gold accelerated rather than created it. C states this revision of the traditional view. A and D overstate or misdirect the claim; B contradicts the text, which says gold still mattered.",
+      "wrong": {
+        "A": "The ledgers show Chinese merchants were active, but the text never claims they controlled the economy.",
+        "B": "Gold is said to have accelerated an existing system, not to have been insignificant.",
+        "D": "Statehood is not presented as the pivotal event; the revision concerns who built the pre-statehood economy."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The Greenland shark can live for four centuries, making it the longest-lived vertebrate known to science. Its extreme longevity comes with a slow metabolism and cold Arctic waters. Because it grows only a centimetre or two per year, researchers estimate that the largest females may have been swimming before the American Revolution."
+    },
+    "stem": "What is the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The Greenland shark is the largest shark in the Arctic Ocean.",
+      "The Greenland shark's slow growth and cold habitat contribute to its remarkable lifespan.",
+      "Greenland sharks reproduce more slowly than any other vertebrate.",
+      "Most Greenland sharks are over two hundred years old."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage centres on the shark's extreme longevity and explains it through slow metabolism, cold water and slow growth. B captures this; the other options introduce unsupported or contradictory claims.",
+      "wrong": {
+        "A": "Size is never discussed; the text concerns lifespan.",
+        "C": "Reproduction is not mentioned at all.",
+        "D": "The text says the largest females may predate the American Revolution, which does not mean most sharks are that old."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The hikers had been walking for six hours when they finally _______ the ridge overlooking the valley, and the sight of the river below made the climb worthwhile."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "had reached",
+      "have reached",
+      "were reaching",
+      "reached"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The past perfect progressive 'had been walking' describes an ongoing action, and the event that ends it — reaching the ridge — takes the simple past 'reached'.",
+      "wrong": {
+        "A": "'Had reached' is past perfect, which would place reaching before the walking began; the walk leads up to the arrival.",
+        "B": "'Have reached' is present perfect, which does not fit the past-tense narrative.",
+        "C": "'Were reaching' suggests an incomplete ongoing action, conflicting with 'finally' and the completed arrival."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The storm, which meteorologists had tracked for two days as it moved up the coast, knocked out power to the northern district _______ repair crews worked through the night to restore service before dawn."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "district;",
+      "district,",
+      "district.",
+      "district and,"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text joins two independent clauses ('The storm knocked out power...' and 'repair crews worked...'). A semicolon correctly links them without a conjunction.",
+      "wrong": {
+        "B": "A comma alone between two independent clauses is a comma splice.",
+        "C": "A period would require capitalising 'Repair', which the following text does not do.",
+        "D": "'And,' misplaces the conjunction; it should read 'district, and repair crews' with no comma before 'and' joining a compound predicate... in any case the offered form is ungrammatical."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Between the two proposed sites for the new community garden on the east side of town, the one near the creek offers _______ sunlight and noticeably richer soil."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "most",
+      "much",
+      "more",
+      "many"
+    ],
+    "correct_answer": "C",
+    "correct_answer_note": null,
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence compares exactly two sites, so the comparative form 'more' is required before the adjective 'sunlight'... More precisely, 'more sunlight' uses 'more' with the uncountable noun. 'Most' is superlative for three or more, and 'much'/'many' do not form the required comparison.",
+      "wrong": {
+        "A": "'Most' is the superlative, used for three or more items, not two.",
+        "B": "'Much' does not express the needed comparative.",
+        "D": "'Many' modifies countable nouns and does not fit 'sunlight'."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The collection of rare coins, along with several first-edition books and a handful of letters written by the explorer herself, _______ valued at well over a million dollars."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "are",
+      "is",
+      "were being",
+      "have been"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'the collection' (singular); 'along with several first-edition books...' is an intervening phrase that does not change the subject's number. The singular verb 'is' is required.",
+      "wrong": {
+        "A": "'Are' agrees with the plural objects in the intervening phrase rather than the singular subject 'collection'.",
+        "C": "'Were being' is plural and adds an unnecessary progressive form.",
+        "D": "'Have been' is plural and does not agree with 'collection'."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Neither the mayor nor the city council members _______ available for comment to reporters before the press conference that had been scheduled outside city hall."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "was",
+      "is being",
+      "has been",
+      "were"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "With 'neither/nor', the verb agrees with the nearer subject. Here the nearer subject is 'the city council members' (plural), so 'were' is correct. 'Was', 'is being', and 'has been' are all singular.",
+      "wrong": {
+        "A": "'Was' agrees with the farther singular subject 'mayor', but proximity rule requires agreement with 'members'.",
+        "B": "'Is being' is singular and also introduces an unnecessary progressive form.",
+        "C": "'Has been' is singular and changes the meaning."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the city of Marlowe replaced its streetlights with LED bulbs in 2019, officials predicted the switch would cut the municipal electricity bill by fifteen percent. Two years later, the bill had fallen by only six percent. Utility analysts noted that the new lights' brightness had encouraged shops to keep their signs illuminated later into the evening, offsetting much of the savings."
+    },
+    "stem": "Which choice most logically completes the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The energy savings from the LED lights were partly offset by increased nighttime lighting demand.",
+      "The LED project was therefore a complete failure.",
+      "The city should have chosen dimmer bulbs to save more money.",
+      "Shop owners opposed the LED upgrade from the beginning."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text explains the gap between predicted and actual savings by noting shops kept signs on longer, increasing demand. A restates this inference directly. B overstates, C proposes an unsupported fix, and D invents opposition not mentioned.",
+      "wrong": {
+        "B": "The bill still fell by six percent, so 'complete failure' is too strong.",
+        "C": "Nothing in the text suggests dimmer bulbs were considered; brightness was actually increased usage.",
+        "D": "Shop behaviour is described, but no opposition is mentioned."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Before dawn on the morning of the storm, the harbour master radioed every vessel to double-check their mooring lines. By nine o'clock, all but one fishing boat had reported secure. The missing boat, the Petrel, was found hours later three kilometres up the inlet, its anchor dragged across the shallows. Investigators later determined that its crew had used an undersized anchor rated for calm waters only."
+    },
+    "stem": "Based on the text, what most likely explains why the Petrel was the only boat found adrift?",
+    "answer_type": "mc",
+    "choices": [
+      "Its crew ignored the harbour master's radio warning.",
+      "It was the only boat moored in the shallow inlet.",
+      "Its anchor was inadequate for the storm's conditions.",
+      "Its mooring lines were damaged in an earlier accident."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text states the anchor was undersized and rated only for calm water; the dragged anchor explains how the boat ended up adrift. C is the direct inference. The crew's response to the warning is unknown, and no earlier damage is mentioned.",
+      "wrong": {
+        "A": "The text does not say whether the Petrel's crew responded to the radio call; the problem was equipment, not communication.",
+        "B": "It was found three kilometres up the inlet, not moored there; nothing indicates it was alone in shallow water.",
+        "D": "No earlier accident or line damage is mentioned."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A team of engineers expected their new cooling design for the data centre to reduce energy use by a fifth. In the first winter, consumption did fall sharply, which the engineers celebrated. But the following summer, demand for air conditioning overwhelmed the system's capacity, and the centre's operators had to rent temporary cooling units at premium rates. Annual energy costs ended up higher than before the redesign."
+    },
+    "stem": "Which choice best explains why the cooling redesign failed to deliver savings over the full year?",
+    "answer_type": "mc",
+    "choices": [
+      "The temporary rental units were more efficient than the new design.",
+      "The engineers underestimated the system's capacity during peak summer demand.",
+      "Winter demand for cooling is always lower than summer demand.",
+      "The data centre expanded its server capacity during the winter."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage shows winter savings were real but summer demand exceeded capacity, forcing costly rentals that erased the gains. The inference is that peak-load capacity was underestimated. A is unsupported, C is an irrelevant generalisation, and D invents an event.",
+      "wrong": {
+        "A": "Nothing compares the efficiency of rental units to the new design; they were rented because capacity was insufficient.",
+        "C": "This is a truism but does not explain the failure; the design was tested across seasons and lost capacity in summer.",
+        "D": "No server expansion is mentioned."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Visitors to the Halden Caves must now book timed entry slots through the park's website. Walk-in visitors are no longer admitted on weekends, though they may still enter on weekday mornings. Park officials say the change was made after the caves' fragile formations were damaged by overcrowding during the busy season."
+    },
+    "stem": "What can be inferred from the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The caves are closed to the public on weekends.",
+      "Weekday mornings are the busiest time at the caves.",
+      "The park website is the only way to visit the caves.",
+      "Timed entry was introduced to protect the caves from overcrowding."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text directly states the policy change followed damage from overcrowding. D is the stated inference. Walk-ins remain possible on weekday mornings, and website booking is required for slots but the caves are not entirely closed.",
+      "wrong": {
+        "A": "The caves are not closed; walk-ins are allowed on weekday mornings and slots can be booked any day.",
+        "B": "Weekday mornings are when walk-ins are still permitted, implying they are less crowded, not busiest.",
+        "C": "Walk-in entry still exists on weekday mornings, so the website is not the only way."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The Verrazzano Bridge's paint crews noticed something odd during routine inspections: sections painted in 2014 were already blistering, while sections repainted in 2019 with the same product looked flawless. Laboratory tests showed the older paint had been applied at half the recommended thickness. Crew foremen recalled that a cost-saving directive that year had cut material orders, and the contractor's records confirmed the directive."
+    },
+    "stem": "Which choice best explains the blistering observed on the bridge?",
+    "answer_type": "mc",
+    "choices": [
+      "A cost-saving measure led the 2014 crew to apply the paint too thinly.",
+      "The 2014 paint formula was defective and later discontinued.",
+      "The 2019 repainting used a more advanced coating technology.",
+      "The bridge's location exposes paint to unusually harsh weather."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text links the blistering to half-thickness application in 2014, caused by a cost-saving directive. A ties the cause and mechanism together. B is contradicted (the same product was used in 2019), C invents new technology, and D is unsupported since the 2019 paint is fine in the same location.",
+      "wrong": {
+        "B": "The same product was used in 2019 without problems, so the formula was not defective.",
+        "C": "The text says the 2019 crew used the same product; no new technology is mentioned.",
+        "D": "Weather affects all sections equally; the difference was application thickness in one year."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The novel's narrator is unreliable in the best sense: her accounts of events are coloured by memory and self-deception, yet readers come to trust her precisely because she admits what she cannot know. When she describes the night of the fire, her confusion about the timeline feels less like a flaw than an honest reflection of how trauma distorts recollection."
+    },
+    "stem": "As used in the text, 'coloured' most nearly means",
+    "answer_type": "mc",
+    "choices": [
+      "painted",
+      "brightened",
+      "influenced or distorted",
+      "embellished for entertainment"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Here 'coloured' is used figuratively to mean influenced or shaped, as in 'coloured by memory'. The context of unreliability and self-deception supports the figurative meaning, not literal painting or brightening.",
+      "wrong": {
+        "A": "The literal painting sense does not fit an abstract description of accounts.",
+        "B": "'Brightened' is another literal sense, irrelevant here.",
+        "D": "'Embellished' implies deliberate invention, but the text stresses honest confusion, not fabrication."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The committee's report was deliberately circumspect: it avoided naming individual departments while still making clear that funding shortfalls had delayed the project. Critics called the wording evasive, but supporters argued that diplomatic phrasing was necessary to keep the collaboration alive."
+    },
+    "stem": "As used in the text, 'circumspect' most nearly means",
+    "answer_type": "mc",
+    "choices": [
+      "mathematically precise",
+      "carefully worded to avoid offence",
+      "emotionally detached",
+      "legally binding"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Circumspect' means cautious and discreet in speech or writing. The report avoided naming departments yet conveyed the problem, and 'diplomatic phrasing' confirms the sense of careful wording.",
+      "wrong": {
+        "A": "The word has nothing to do with mathematics; the text is about wording, not calculation.",
+        "C": "The report conveyed a clear message about delays; it was not emotionally flat.",
+        "D": "The text says nothing about legal force; the issue is tone and wording."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Early reviews of the film called its pacing lugubrious, but the director insisted the slowness was intentional, inviting viewers to linger in grief rather than rush past it. Over time, the film's reputation shifted: what first seemed ponderous came to be seen as meditative, and the 'lugubrious' score was re-recorded by fans who found it oddly consoling."
+    },
+    "stem": "As used in the text, 'lugubrious' most nearly means",
+    "answer_type": "mc",
+    "choices": [
+      "joyful and uplifting",
+      "technically flawed",
+      "surprisingly modern",
+      "mournful and excessively slow or dull"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Lugubrious' combines mournfulness with dreariness or excessive slowness. The context of intentional slowness, grief and later 'ponderous' descriptions supports this sense.",
+      "wrong": {
+        "A": "The opposite of the intended meaning; the film deals with grief.",
+        "B": "The criticism is about pacing and tone, not technical quality.",
+        "C": "Nothing suggests the work was modern in style; the debate is about slowness."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the two sisters shared a talent for mathematics, their approaches were antithetical: where one built solutions through patient, step-by-step proofs, the other leapt to answers through intuition and pattern recognition, trusting flashes of insight that her sister found reckless."
+    },
+    "stem": "As used in the text, 'antithetical' most nearly means",
+    "answer_type": "mc",
+    "choices": [
+      "directly opposed",
+      "complementary",
+      "equally skilled",
+      "carefully coordinated"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Antithetical' means directly opposed or contrasted. The sisters' methods - patient proofs versus intuitive leaps - are presented as opposites despite a shared talent.",
+      "wrong": {
+        "B": "The text contrasts the approaches rather than showing them as complementary.",
+        "C": "Both share talent, but 'antithetical' describes the methods' opposition, not equal skill.",
+        "D": "The methods are uncoordinated opposites, not coordinated ones."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The archivist warned that the letters were too fragile to handle directly, so researchers were asked to be sparing with their requests. Only a handful of scholars per year would be granted access, and each visit would be limited to a single folder."
+    },
+    "stem": "As used in the text, 'sparing' most nearly means",
+    "answer_type": "mc",
+    "choices": [
+      "generous",
+      "rapid",
+      "careful and limited",
+      "enthusiastic"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Sparing' here means frugal or careful in use - requesting only what is needed to protect fragile material. The restrictions described (few scholars, single folder) confirm this sense.",
+      "wrong": {
+        "A": "'Sparing' is the opposite of generous in this context.",
+        "B": "Speed is not the concern; fragility is.",
+        "D": "Enthusiasm is irrelevant; the issue is conservation."
+      }
+    }
+  }
+]

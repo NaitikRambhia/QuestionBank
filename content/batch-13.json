@@ -1,0 +1,508 @@
+[
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Although the storm caused delays the festival continued as scheduled."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "Although the storm caused delays, the festival continued as scheduled.",
+   "Although the storm caused delays; the festival continued as scheduled.",
+   "Although the storm caused delays. The festival continued as scheduled.",
+   "Although the storm caused delays the festival continued as scheduled."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "An introductory dependent clause (\"Although the storm caused delays\") must be separated from the main clause by a comma.",
+   "wrong": {
+    "B": "A semicolon cannot join a dependent clause to a main clause; the first part is not an independent clause.",
+    "C": "\"Although the storm caused delays.\" is a sentence fragment because the dependent clause has no independent clause attached.",
+    "D": "With no punctuation the two clauses run together and the boundary between them is lost."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The committee approved three new programs a tutoring center, a youth orchestra, and a community garden."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The committee approved three new programs, a tutoring center, a youth orchestra, and a community garden.",
+   "The committee approved three new programs; a tutoring center, a youth orchestra, and a community garden.",
+   "The committee approved three new programs. A tutoring center, a youth orchestra, and a community garden.",
+   "The committee approved three new programs: a tutoring center, a youth orchestra, and a community garden."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The list after \"programs\" spells out what the three programs are, so a colon correctly introduces it.",
+   "wrong": {
+    "A": "A comma before this three-item list leaves the relationship between \"programs\" and the items unclear; a colon is needed to introduce the explanatory list.",
+    "B": "A semicolon cannot introduce a list; it joins two independent clauses.",
+    "C": "\"A tutoring center, a youth orchestra, and a community garden.\" is a fragment, not an independent clause."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The sculptures that were carved from local sandstone stand in the courtyard."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The sculptures, that were carved from local sandstone, stand in the courtyard.",
+   "The sculptures that were carved from local sandstone stand in the courtyard.",
+   "The sculptures; that were carved from local sandstone; stand in the courtyard.",
+   "The sculptures that were carved from local sandstone, stand in the courtyard."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "\"That were carved from local sandstone\" is a restrictive clause identifying which sculptures stand in the courtyard, so it takes no commas.",
+   "wrong": {
+    "A": "Commas would make the clause nonrestrictive, wrongly implying all the sculptures were carved from sandstone and that the detail is merely added information.",
+    "C": "Semicolons cannot set off a clause within a single sentence.",
+    "D": "The comma before \"stand\" incorrectly splits the subject from its verb."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The results were inconclusive however the team decided to repeat the experiment."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The results were inconclusive, however the team decided to repeat the experiment.",
+   "The results were inconclusive. However the team decided to repeat the experiment.",
+   "The results were inconclusive; however, the team decided to repeat the experiment.",
+   "The results were inconclusive however, the team decided to repeat the experiment."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Two independent clauses joined by the conjunctive adverb \"however\" require a semicolon before \"however\" and a comma after it.",
+   "wrong": {
+    "A": "A comma alone cannot join two independent clauses; this is a comma splice.",
+    "B": "After a period, \"However\" must itself be followed by a comma (\"However, the team...\"); without it the sentence is ungrammatical.",
+    "D": "The comma is misplaced: the boundary between the independent clauses needs a semicolon before \"however,\", not a comma after \"however\"."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The report which examined decades of census data was published in March."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The report, which examined decades of census data, was published in March.",
+   "The report which examined decades of census data was published in March.",
+   "The report; which examined decades of census data; was published in March.",
+   "The report which examined decades of census data, was published in March."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "A \"which\" clause is always nonrestrictive and must be set off by commas; here the commas mark the clause as added information rather than as identifying which report.",
+   "wrong": {
+    "B": "Without commas the sentence reads as if the clause were restrictive, but \"which\" clauses cannot be restrictive in Standard English, leaving the meaning ambiguous.",
+    "C": "Semicolons cannot set off a clause within a sentence.",
+    "D": "The single comma wrongly splits the subject (\"The report which...\") from its verb (\"was published\")."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which expression is equivalent to (x + 3)(x − 2)?",
+  "answer_type": "mc",
+  "choices": [
+   "x² + x − 6",
+   "x² − x − 6",
+   "x² + x + 6",
+   "x² + 5x − 6"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "FOIL: x·x = x²; x·(−2) + 3·x = −2x + 3x = x; 3·(−2) = −6. Result: x² + x − 6.",
+   "wrong": {
+    "B": "The middle term has the wrong sign: −2x + 3x = +x, not −x.",
+    "C": "The constant term is 3·(−2) = −6, not +6.",
+    "D": "5x would come from adding 2x and 3x, but the second factor contributes −2x, so the middle term is x."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which expression is equivalent to (4x³y²)/(2xy)?",
+  "answer_type": "mc",
+  "choices": [
+   "2x²y",
+   "2x²y³",
+   "8x²y",
+   "2x³y"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Divide coefficients: 4/2 = 2. Subtract exponents: x: 3 − 1 = 2; y: 2 − 1 = 1. Result: 2x²y.",
+   "wrong": {
+    "B": "y-exponents are subtracted (2 − 1 = 1), not added; the result is y, not y³.",
+    "C": "Coefficients are divided (4/2 = 2), not multiplied.",
+    "D": "The x-exponent is 3 − 1 = 2, not 3; the division reduces the power."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which expression is equivalent to (x + 5)² − (x − 3)²?",
+  "answer_type": "mc",
+  "choices": [
+   "16x − 16",
+   "8x + 16",
+   "16x + 8",
+   "16x + 16"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Expand each square: (x² + 10x + 25) − (x² − 6x + 9) = x² + 10x + 25 − x² + 6x − 9 = 16x + 16.",
+   "wrong": {
+    "A": "The constant term sign is wrong: 25 − 9 = +16, not −16.",
+    "B": "10x + 6x = 16x, not 8x; both linear terms survive.",
+    "C": "The constant is 25 − 9 = 16, not 8."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which expression is equivalent to (x² − 9)/(x − 3) for x ≠ 3?",
+  "answer_type": "mc",
+  "choices": [
+   "x − 3",
+   "x + 3",
+   "x² + 3",
+   "(x + 3)/(x − 3)"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Factor the numerator as a difference of squares: (x² − 9) = (x − 3)(x + 3). Dividing by (x − 3) leaves x + 3.",
+   "wrong": {
+    "A": "x − 3 is one factor of the numerator, but the other factor x + 3 remains after cancellation.",
+    "C": "x² + 3 does not come from factoring a difference of squares.",
+    "D": "This is the unreduced form rearranged; it is not equivalent to the simplified expression."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "For x ≠ ±2, which expression is equivalent to [(x² − 4x + 4)/(x² − 4)] · [(x + 2)/(x − 2)]?",
+  "answer_type": "mc",
+  "choices": [
+   "1",
+   "x − 2",
+   "x + 2",
+   "(x − 2)/(x + 2)"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Factor: numerator x² − 4x + 4 = (x − 2)² and denominator x² − 4 = (x − 2)(x + 2). The expression becomes [(x − 2)²/((x − 2)(x + 2))]·[(x + 2)/(x − 2)] = [(x − 2)/(x + 2)]·[(x + 2)/(x − 2)] = 1.",
+   "wrong": {
+    "B": "Cancelling only part of the expression leaves (x − 2)/(x + 2) times (x + 2)/(x − 2); the factors do not all cancel to x − 2.",
+    "C": "x + 2 is one surviving factor before full cancellation, but the second fraction supplies a matching (x + 2) in its numerator that cancels it.",
+    "D": "This is the intermediate simplified form before multiplying by the second fraction; multiplying gives 1."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What are the solutions to the equation x² − 4x = 0?",
+  "answer_type": "mc",
+  "choices": [
+   "−2 and 2",
+   "0 and −4",
+   "0 and 4",
+   "4 and 8"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Factor out x: x(x − 4) = 0, so x = 0 or x = 4.",
+   "wrong": {
+    "A": "−2 and 2 solve x² = 4, not x² − 4x = 0.",
+    "B": "0 is a solution, but −4 does not satisfy 0 − 4(−4) = 16 ≠ 0.",
+    "D": "4 is a solution, but 8 gives 64 − 32 = 32 ≠ 0."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which ordered pairs are solutions to the system of equations y = x² and y = 2x + 3?",
+  "answer_type": "mc",
+  "choices": [
+   "(−1, 1) and (3, 9)",
+   "(1, 5) and (3, 9)",
+   "(−1, −1) and (3, 9)",
+   "(−3, 9) and (1, 5)"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Set the expressions equal: x² = 2x + 3 → x² − 2x − 3 = 0 → (x − 3)(x + 1) = 0, so x = 3 or x = −1. Then y = 2(3) + 3 = 9 and y = 2(−1) + 3 = 1, giving (3, 9) and (−1, 1).",
+   "wrong": {
+    "B": "(1, 5) is not on y = x² since 1² = 1 ≠ 5.",
+    "C": "(−1, −1) is not on y = x² since (−1)² = 1 ≠ −1; the correct y-value is 1.",
+    "D": "(−3, 9) satisfies y = x² but fails the line: y = 2(−3) + 3 = −3, not 9."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If x² − 5x − 24 = 0, what is the positive value of x?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "8",
+  "accepted_answers": [
+   "8"
+  ],
+  "explanation": {
+   "solution": "Factor: x² − 5x − 24 = (x − 8)(x + 3) = 0, so x = 8 or x = −3. The positive value is 8. Check: 64 − 40 − 24 = 0."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which ordered pair is a solution to the system of equations x² + y² = 25 and x = y + 1?",
+  "answer_type": "mc",
+  "choices": [
+   "(3, 4)",
+   "(−4, −3)",
+   "(4, −3)",
+   "(−3, −4)"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Substitute x = y + 1 into the circle equation: (y + 1)² + y² = 25 → 2y² + 2y − 24 = 0 → y² + y − 12 = 0 → (y + 4)(y − 3) = 0, so y = 3 or y = −4. The corresponding x-values are 4 and −3, giving solutions (4, 3) and (−3, −4).",
+   "wrong": {
+    "A": "(3, 4) does not satisfy x = y + 1 since 3 ≠ 4 + 1.",
+    "B": "(−4, −3) does not satisfy x = y + 1 since −4 ≠ −3 + 1.",
+    "C": "(4, −3) does not satisfy x = y + 1 since 4 ≠ −3 + 1."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The equation x² − 6x + k = 0 has exactly one real solution. What is the value of k?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "9",
+  "accepted_answers": [
+   "9"
+  ],
+  "explanation": {
+   "solution": "Exactly one real solution means the discriminant is zero: b² − 4ac = (−6)² − 4(1)(k) = 36 − 4k = 0, so k = 9. Check: x² − 6x + 9 = (x − 3)², a perfect square with the single solution x = 3."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If f(x) = 3x² − 2x + 1, what is the value of f(2)?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "9",
+  "accepted_answers": [
+   "9"
+  ],
+  "explanation": {
+   "solution": "f(2) = 3(2²) − 2(2) + 1 = 12 − 4 + 1 = 9."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the vertex of the graph of f(x) = x² + 8x + 15 in the xy-plane?",
+  "answer_type": "mc",
+  "choices": [
+   "(4, −1)",
+   "(−4, −1)",
+   "(−8, 15)",
+   "(−4, 1)"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The x-coordinate of the vertex is −b/(2a) = −8/2 = −4. Then f(−4) = 16 − 32 + 15 = −1, so the vertex is (−4, −1).",
+   "wrong": {
+    "A": "The vertex x-coordinate is −b/(2a) = −4, not +4.",
+    "C": "(−8, 15) is not the vertex; the vertex formula gives x = −4, and f(−4) = −1.",
+    "D": "The x-coordinate is correct but f(−4) = 16 − 32 + 15 = −1, not 1."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the maximum value of g(x) = −x² + 6x − 2?",
+  "answer_type": "mc",
+  "choices": [
+   "−2",
+   "3",
+   "7",
+   "−7"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Because the coefficient of x² is negative, the parabola opens downward and its vertex gives the maximum. Vertex x = −6/(2·(−1)) = 3; g(3) = −9 + 18 − 2 = 7.",
+   "wrong": {
+    "A": "−2 is the y-intercept (g(0)), not the maximum.",
+    "B": "3 is the x-coordinate of the vertex, not the maximum value.",
+    "D": "The sign is wrong; evaluating at the vertex gives +7, and the maximum of a downward parabola is positive here."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A population of cells doubles every 3 hours. If there are 64 cells at time t = 0, which function P(t) gives the number of cells t hours later?",
+  "answer_type": "mc",
+  "choices": [
+   "P(t) = 64 · 2^(3t)",
+   "P(t) = 64 · (1/2)^(t/3)",
+   "P(t) = 64 · 2^(t/3)",
+   "P(t) = 64 · 3^(t/2)"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Doubling every 3 hours means the growth factor over t hours is 2 raised to the number of 3-hour periods, t/3. Starting at 64 gives P(t) = 64 · 2^(t/3). Check: at t = 3, P(3) = 64 · 2¹ = 128, a doubling.",
+   "wrong": {
+    "A": "2^(3t) doubles every 1 hour, not every 3 hours; at t = 3 it would give 64·2⁹ cells.",
+    "B": "(1/2)^(t/3) models decay, not growth.",
+    "D": "3^(t/2) neither starts with base 2 nor produces doubling every 3 hours."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x² for x ≤ 2 and f(x) = x + 4 for x > 2. What is the value of f(3) − f(1)?",
+  "answer_type": "mc",
+  "choices": [
+   "5",
+   "6",
+   "8",
+   "10"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Since 3 > 2, f(3) = 3 + 4 = 7. Since 1 ≤ 2, f(1) = 1² = 1. Therefore f(3) − f(1) = 7 − 1 = 6.",
+   "wrong": {
+    "A": "5 would result from computing f(3) − f(2) incorrectly or from using f(3) = 6; each branch must be checked against the domain condition.",
+    "C": "8 results from using f(3) = 7 and f(1) = −1, or from squaring the wrong input; f(1) = 1, not −1.",
+    "D": "10 results from treating f(3) as 3² + 4 = 13 or from misapplying both branches."
+   }
+  }
+ }
+]

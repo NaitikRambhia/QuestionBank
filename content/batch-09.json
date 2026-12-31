@@ -1,0 +1,405 @@
+[
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "On a map, 1.5 inches represents a distance of 18 miles. What distance, in miles, does a 4-inch segment on this map represent?",
+    "answer_type": "mc",
+    "choices": ["12", "24", "48", "54"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The scale gives 18 miles per 1.5 inches, so each inch represents 18 / 1.5 = 12 miles. A 4-inch segment therefore represents 4 x 12 = 48 miles. Equivalently, (4 / 1.5) x 18 = 48.",
+      "wrong": {
+        "A": "12 is the number of miles represented by 1 inch, not 4 inches.",
+        "B": "24 comes from multiplying 18 by 4/3 instead of finding the correct proportion; the map scale is 12 miles per inch, so 4 inches is 48 miles.",
+        "D": "54 results from multiplying 18 by 3, as if the segment were 3 times the 1.5-inch reference length; 4 inches is not 3 times 1.5 inches."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Machine A can fill 600 bottles in 40 minutes. Machine B can fill 450 bottles in 25 minutes. At these rates, which machine fills bottles faster?",
+    "answer_type": "mc",
+    "choices": ["Machine A", "Machine B", "They fill at the same rate", "It cannot be determined from the information given"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Compare unit rates. Machine A fills 600 / 40 = 15 bottles per minute. Machine B fills 450 / 25 = 18 bottles per minute. Since 18 > 15, Machine B fills bottles faster.",
+      "wrong": {
+        "A": "Machine A fills only 15 bottles per minute, fewer than Machine B's 18 per minute.",
+        "C": "The rates are not equal: 15 bottles per minute for A versus 18 for B.",
+        "D": "Both machines' output and time are given, so their rates can be computed and compared directly."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A crew of 6 workers can lay 90 meters of pipeline per hour. Assuming all workers work at the same rate, how many meters per hour could 10 workers lay?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "150",
+    "accepted_answers": ["150"],
+    "explanation": {
+      "solution": "Each worker lays 90 / 6 = 15 meters per hour. Ten workers would lay 10 x 15 = 150 meters per hour. Check: (10/6) x 90 = 150."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The ratio of cats to dogs at an animal shelter is 5 to 3. After 6 dogs are adopted, the ratio of cats to dogs is 5 to 2. How many cats are at the shelter?",
+    "answer_type": "mc",
+    "choices": ["18", "24", "30", "36"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let the common multiplier be k, so there are 5k cats and 3k dogs. After 6 dogs are adopted, the ratio is 5k / (3k - 6) = 5/2. Cross-multiplying: 10k = 15k - 30, so 5k = 30 and k = 6. The number of cats is 5k = 30.",
+      "wrong": {
+        "A": "18 is the original number of dogs (3k = 18), not the number of cats.",
+        "B": "24 would result from treating the cat count as 4k instead of 5k; the cat part of the ratio is 5.",
+        "D": "36 is 6k, which is not either animal count; the cats equal 5k = 30."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A car uses 9 liters of fuel to travel 100 kilometers. At this rate, how many liters of fuel will the car use to travel 400 kilometers?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "36",
+    "accepted_answers": ["36"],
+    "explanation": {
+      "solution": "The fuel use per kilometer is 9 / 100 = 0.09 liters. For 400 kilometers: 0.09 x 400 = 36 liters. Check: 400 km is 4 times 100 km, so fuel is 4 x 9 = 36 liters."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A jacket originally priced at $80 is on sale for 25% off. What is the sale price of the jacket?",
+    "answer_type": "mc",
+    "choices": ["$55", "$60", "$64", "$68"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A 25% discount means the customer pays 75% of the original price. The discount amount is 0.25 x 80 = 20, so the sale price is 80 - 20 = $60. Equivalently, 0.75 x 80 = 60.",
+      "wrong": {
+        "A": "$55 results from subtracting $25 rather than 25% of $80; the discount is $20.",
+        "C": "$64 corresponds to a 20% discount, not 25%.",
+        "D": "$68 corresponds to a 15% discount, not 25%."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A bookstore increases the price of a $40 book by 20%, then later applies a 20% discount to the new price. By what percent is the final price greater than or less than the original price?",
+    "answer_type": "mc",
+    "choices": ["4% less than the original price", "8% less than the original price", "The same as the original price", "4% more than the original price"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The increase gives a multiplier of 1.20 and the discount gives a multiplier of 0.80. The combined multiplier is 1.20 x 0.80 = 0.96, so the final price is 96% of the original, which is 4% less than the original. (Check: 40 x 1.2 = 48; 48 x 0.8 = 38.40; 38.40 / 40 = 0.96.)",
+      "wrong": {
+        "B": "8% less would result from adding the percentages (20% - 20% does not work that way, but 1.20 - 0.80 is a common error giving a different wrong factor); the correct combined factor is 0.96, a 4% decrease.",
+        "C": "Equal percentages do not cancel because they apply to different bases: 20% of 40 is 8, but 20% of 48 is 9.60, so the price ends lower.",
+        "D": "The final price is below the original because the discount is taken on the larger, increased price."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "When a number is increased by 15%, the result is 69. What is the number?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "60",
+    "accepted_answers": ["60"],
+    "explanation": {
+      "solution": "Let the number be n. Then 1.15n = 69, so n = 69 / 1.15 = 60. Check: 60 x 1.15 = 69."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Of the 800 students at a school, 45% are girls. Of the girls, 60% ride the bus to school. How many girls ride the bus to school?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "216",
+    "accepted_answers": ["216"],
+    "explanation": {
+      "solution": "The number of girls is 0.45 x 800 = 360. Of these, 60% ride the bus: 0.60 x 360 = 216. Check: 0.45 x 0.60 x 800 = 216."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A company's revenue was $120,000 last year and $150,000 this year. By what percent did the revenue increase?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "25",
+    "accepted_answers": ["25", "25%"],
+    "explanation": {
+      "solution": "The increase is 150,000 - 120,000 = 30,000. Percent increase is relative to the original amount: 30,000 / 120,000 x 100 = 25%. Check: 25% of 120,000 = 30,000, and 120,000 + 30,000 = 150,000."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the mean of the values 4, 6, 8, 10, and 12?",
+    "answer_type": "mc",
+    "choices": ["7", "8", "9", "10"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The mean is the sum divided by the count: (4 + 6 + 8 + 10 + 12) / 5 = 40 / 5 = 8.",
+      "wrong": {
+        "A": "7 would result from an arithmetic slip in the sum or dividing by 6 instead of 5.",
+        "C": "9 comes from averaging only part of the data or miscounting the number of values.",
+        "D": "10 is close to the largest values and does not equal 40 / 5 = 8."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The test scores of seven students have a mean of 82. After the lowest score is removed, the mean of the remaining six scores is 85. What was the lowest score?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "64",
+    "accepted_answers": ["64"],
+    "explanation": {
+      "solution": "The original total is 7 x 82 = 574. The total after removing the lowest score is 6 x 85 = 510. The removed score is 574 - 510 = 64. Check: removing a score below the original mean (64 < 82) raises the mean, consistent with the new mean of 85."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The values 12, 14, 15, 18, and 31 have a range of 19. If the value 31 is replaced by 20, what is the range of the new set of values?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "8",
+    "accepted_answers": ["8"],
+    "explanation": {
+      "solution": "The new set is 12, 14, 15, 18, 20. The range is the maximum minus the minimum: 20 - 12 = 8. The mean is unaffected by this question; only the spread changes."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Each of the five values in a data set is increased by 7. How do the mean and standard deviation of the new data set compare with those of the original data set?",
+    "answer_type": "mc",
+    "choices": [
+      "The mean increases by 7 and the standard deviation increases by 7",
+      "The mean increases by 7 and the standard deviation stays the same",
+      "The mean stays the same and the standard deviation stays the same",
+      "The mean increases by 7 and the standard deviation decreases"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Adding a constant to every value shifts the whole distribution by that amount. The mean increases by 7. The distances between values are unchanged, so the standard deviation stays the same.",
+      "wrong": {
+        "A": "The standard deviation measures spread, and adding 7 to every value does not change any of the gaps between values.",
+        "C": "The mean does change: every value is 7 larger, so the average is 7 larger.",
+        "D": "The standard deviation cannot decrease when every value is shifted by the same amount; the shape and spread are identical."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Five numbers have a mean of 20 and a median of 18. The largest of the five numbers is 40. What is the smallest possible value of the smallest number?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-16",
+    "accepted_answers": ["-16"],
+    "explanation": {
+      "solution": "The sum of all five numbers is 5 x 20 = 100. In order, the numbers are a, b, 18, d, 40 (the median is the third value, 18). So a + b + d = 100 - 18 - 40 = 42. To minimize a, maximize b + d. Since b <= 18 and d <= 40, the maximum of b + d is 58, giving a = 42 - 58 = -16. Check: the set -16, 18, 18, 40, 40 has mean 100/5 = 20, median 18, and largest value 40."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A researcher records the number of hours students studied and their scores on a practice test. Which statement best describes the likely relationship between hours studied and test scores?",
+    "answer_type": "mc",
+    "choices": [
+      "No relationship",
+      "A negative linear relationship",
+      "An exponential relationship",
+      "A positive linear relationship"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "More study time is generally associated with higher scores, so the relationship is positive. A linear model is the simplest reasonable description; nothing suggests exponential growth.",
+      "wrong": {
+        "A": "The variables are related: study time plausibly affects performance, so 'no relationship' is unlikely.",
+        "B": "A negative relationship would mean more hours studied goes with lower scores, which contradicts the expected pattern.",
+        "C": "There is no information suggesting scores grow exponentially with hours; a linear trend is the standard assumption."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A line of best fit for a scatterplot is y = 3x + 8, where x is the number of hours of practice and y is the predicted score. Which statement best interprets the slope of this line?",
+    "answer_type": "mc",
+    "choices": [
+      "For each additional hour of practice, the predicted score increases by 8 points",
+      "When there are 0 hours of practice, the predicted score is 3",
+      "For each additional hour of practice, the predicted score decreases by 3 points",
+      "For each additional hour of practice, the predicted score increases by 3 points"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "In y = mx + b, the slope m is the rate of change of y per unit of x. Here m = 3, so each additional hour of practice is associated with a predicted increase of 3 points.",
+      "wrong": {
+        "A": "8 is the y-intercept, not the slope; it is the predicted score when x = 0.",
+        "B": "3 is the slope, not the intercept; the predicted score at 0 hours is 8.",
+        "C": "The slope is positive, so the predicted score increases, not decreases, with more practice."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows points on a line of best fit relating x and y.",
+      "columns": ["x", "y"],
+      "rows": [["2", "15"], ["4", "21"], ["6", "27"], ["8", "33"]]
+    },
+    "stem": "Using this line of best fit, what is the predicted value of y when x = 10?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "39",
+    "accepted_answers": ["39"],
+    "explanation": {
+      "solution": "The slope is (21 - 15) / (4 - 2) = 6 / 2 = 3. Using the point (2, 15): y - 15 = 3(x - 2), so y = 3x + 9. At x = 10: y = 3(10) + 9 = 39. Check: each step of +2 in x adds +6 to y, and x = 10 is one more step beyond x = 8, so 33 + 6 = 39."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A scatterplot shows data for x-values between 1 and 10, and a line of best fit has been computed. A researcher uses the line to predict y when x = 25. Which statement best describes this prediction?",
+    "answer_type": "mc",
+    "choices": [
+      "It is reliable because the line extends the observed trend",
+      "It is an example of extrapolation and may be unreliable",
+      "It is exact because the model is linear",
+      "It cannot be computed because x = 25 is outside the data"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The data only cover x from 1 to 10, so x = 25 lies far outside the observed range. Predicting there is extrapolation: the linear trend may not hold beyond the data, so the prediction may be unreliable even though it can be computed.",
+      "wrong": {
+        "A": "Extending a trend beyond the data range does not make it reliable; the relationship may change outside the observed range.",
+        "C": "A linear model gives an estimate, not an exact value; and outside the data range the estimate is especially uncertain.",
+        "D": "The prediction can be computed by substituting x = 25 into the line's equation; the issue is reliability, not computability."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows the actual and predicted values of y for five data points.",
+      "columns": ["x", "Actual y", "Predicted y"],
+      "rows": [["1", "12", "10"], ["2", "18", "19"], ["3", "26", "23"], ["4", "30", "34"], ["5", "22", "20"]]
+    },
+    "stem": "For which value of x is the residual, defined as actual y minus predicted y, greatest?",
+    "answer_type": "mc",
+    "choices": ["1", "2", "3", "4"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Compute each residual: x = 1 gives 12 - 10 = 2; x = 2 gives 18 - 19 = -1; x = 3 gives 26 - 23 = 3; x = 4 gives 30 - 34 = -4; x = 5 gives 22 - 20 = 2. The greatest residual is 3, at x = 3.",
+      "wrong": {
+        "A": "At x = 1 the residual is 2, which is positive but smaller than the residual of 3 at x = 3.",
+        "B": "At x = 2 the residual is -1, a negative value, so it cannot be the greatest.",
+        "D": "At x = 4 the residual is -4, the smallest residual in the table, not the greatest."
+      }
+    }
+  }
+]

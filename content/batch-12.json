@@ -1,0 +1,562 @@
+[
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1885, English chemist William Perkin was attempting to synthesize quinine, a compound used to treat malaria, when his experiment instead produced a dark residue. Noticing that the residue could dye silk a vivid purple, Perkin patented the process, and within a decade 'Perkin's mauve' had become the first commercially successful synthetic dye — a development that launched the modern dye industry and hastened the decline of expensive natural colorants such as Tyrian purple."
+    },
+    "stem": "Which choice best states the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To describe how an accidental discovery produced a commercially successful product",
+      "To explain why natural dyes were more expensive to produce than synthetic dyes",
+      "To compare the chemical properties of quinine and mauve",
+      "To argue that Perkin's discovery was the most important chemical advance of the nineteenth century"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text traces a single arc: Perkin's failed quinine experiment produced a residue that became the first commercially successful synthetic dye. Its purpose is to describe how an accidental discovery led to a marketable product.",
+      "wrong": {
+        "B": "The text never explains why natural dyes cost more; it only notes they were expensive and declined.",
+        "C": "No chemical properties of quinine or mauve are compared; the text is about the discovery's commercial consequences.",
+        "D": "The text describes Perkin's impact but never ranks it as the century's most important advance."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In many cities, summer temperatures in urban centers can exceed those of surrounding suburbs by several degrees, a phenomenon known as the urban heat island effect. Researchers have traditionally attributed much of this warming to dark roofing and pavement, which absorb solar radiation during the day and release it slowly after sunset. A 2023 study in Phoenix, however, found that tree canopy had the largest measured effect on afternoon temperatures, and neighborhoods that received new plantings cooled by up to 4°F within two summers. The researchers caution that their findings may not apply equally to cities with different climates or building densities."
+    },
+    "stem": "Which choice best describes the function of the sentence beginning \"Researchers have traditionally attributed\" in the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It describes a method used by the Phoenix researchers in their 2023 study",
+      "It introduces the established explanation that the study's findings complicated",
+      "It states the conclusion that the Phoenix researchers ultimately reached",
+      "It notes a limitation on how broadly the study's findings can be applied"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence presents the conventional explanation (dark surfaces cause heat islands). The next sentence begins with 'however' and reports findings that elevate tree canopy's role, so the sentence sets up the contrast the study complicates.",
+      "wrong": {
+        "A": "The sentence describes prior theory, not the study's method.",
+        "C": "The study's conclusion comes later; this sentence predates the study in the text's logic.",
+        "D": "The limitation is mentioned in the final sentence, not this one."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Attendance at the city's symphony concerts has fallen by nearly a third over the past decade. Some observers blame the decline on rising ticket prices, arguing that the orchestra has priced out its audience. Others contend that the problem is programming, noting that concertgoers increasingly favor popular genres over classical works. Analysis of ticket sales data suggests that price sensitivity has remained roughly constant while the proportion of classical programming has dropped sharply — a pattern consistent with the programming explanation, though not conclusive, since other factors may also contribute."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It recounts the history of a cultural institution and argues for specific reforms",
+      "It compares two cities' approaches to the same problem and recommends the better one",
+      "It introduces competing explanations for a decline and indicates which is better supported by evidence",
+      "It describes a phenomenon, presents evidence against it, and offers a new interpretation"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text names a problem (falling attendance), offers two explanations (prices vs. programming), then cites sales data favoring the programming explanation while hedging appropriately. Option C captures all three moves.",
+      "wrong": {
+        "A": "The text never recounts history or proposes reforms.",
+        "B": "No two cities are compared.",
+        "D": "The final sentence partially supports one explanation; it does not offer a wholly new interpretation."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2011, floodwaters breached the levee protecting the east side of the river town of Millbrook, giving residents only minutes to evacuate. What residents did not know was that engineers upstream had been quietly replacing the town's aging levee system for nearly a decade — a project that ultimately spared the west side of town from the worst of the flooding. By 2020, Millbrook's flood-management plan had become a model that a dozen other river communities adopted."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It describes a natural disaster and its long-term effects on a community's economy",
+      "It outlines a technical innovation and traces its development through several stages",
+      "It contrasts two towns' responses to the same environmental threat",
+      "It recounts a crisis, reveals the precautionary work behind the response, and notes the outcome's influence"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Sentence 1 recounts the crisis (levee breach, evacuation). Sentence 2 reveals the little-known levee replacement that limited damage. Sentence 3 notes the plan became a regional model. D captures this three-part movement.",
+      "wrong": {
+        "A": "The text never discusses economic effects.",
+        "B": "The levee system is not presented as an innovation being developed in stages; it is background revealed retrospectively.",
+        "C": "Only one town is described."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Engineers have long puzzled over why some Roman harbors remain intact after two millennia underwater while modern marine concrete often crumbles within decades. Recent analyses indicate that Roman builders mixed lime with volcanic ash and seawater, triggering a mineral reaction that strengthens the material when exposed to salt — a process modern chemists are now trying to replicate for coastal infrastructure. The durability of Roman concrete, it turns out, depended not on resisting the sea but on responding to it."
+    },
+    "stem": "Which choice best describes the function of the final sentence in the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It qualifies the claim made in the preceding sentence",
+      "It introduces a hypothesis that the preceding sentences set out to test",
+      "It summarizes the evidence and reframes the central finding in a way that highlights the contrast with modern concrete",
+      "It concedes that the earlier claims about Roman concrete may be inaccurate"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The final sentence does not add new evidence; it recasts the finding — Roman concrete thrived by reacting to seawater — in a punchy contrast with modern concrete, which the opening framed as crumbling. It functions as a closing synthesis.",
+      "wrong": {
+        "A": "The sentence sharpens rather than qualifies the preceding claim.",
+        "B": "No hypothesis is introduced at the end; the explanation was already given.",
+        "D": "The sentence affirms the earlier explanation rather than conceding error."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: Sleep researcher Dr. Amara Osei argues that delaying high school start times to 8:30 a.m. or later would improve student outcomes. Citing studies linking later start times to higher attendance, better grades, and fewer morning traffic accidents, she contends that the change is one of the most cost-effective reforms a district can adopt.\n\nText 2: School district transportation director Ray Delacroix counters that shifting start times would force staggered bus routes, adding driver hours and fuel costs the district cannot absorb without cutting other services. He argues that the proposed benefits, while real in research settings, have not been demonstrated in districts with his district's route structure and budget."
+    },
+    "stem": "Which choice best describes a difference between the texts' arguments?",
+    "answer_type": "mc",
+    "choices": [
+      "Text 1 argues that the evidence for later start times is inconclusive, while Text 2 cites studies showing clear benefits",
+      "Text 1 presents research evidence that later start times improve outcomes, while Text 2 argues that implementation costs and logistical complications outweigh those benefits for this district",
+      "Both texts agree that later start times would benefit students but disagree about how quickly the change could be implemented",
+      "Text 1 focuses on students' academic performance, while Text 2 focuses on student health"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 marshals research showing benefits; Text 2 does not deny the benefits outright but argues costs and local logistical constraints make them unattractive here. B captures both positions accurately.",
+      "wrong": {
+        "A": "This reverses the texts: Text 1 cites evidence; Text 2 questions local applicability.",
+        "C": "Text 2 never concedes the change is desirable; it argues against it on cost and logistics.",
+        "D": "Neither text is primarily about health; Text 1 cites attendance, grades, and accidents, and Text 2 is about logistics."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: Marine biologist Dr. Soraya Lindqvist reports that microplastics — fragments smaller than 5 millimeters — are present in deep-sea sediment cores collected off three continents, including layers deposited decades ago. She argues that the findings warrant expanded monitoring programs and precautionary limits on plastic production, given the compounds' persistence and potential to enter food webs.\n\nText 2: Polymers industry spokesperson Dale Ferro acknowledges that microplastics are an emerging concern but notes that the concentrations detected in the studies are trace amounts relative to other marine pollutants such as agricultural runoff. He argues that regulators should wait for more data before imposing restrictions and points to industry-funded pilot programs testing filtration technologies at wastewater plants."
+    },
+    "stem": "Which choice best states a point on which the two texts differ?",
+    "answer_type": "mc",
+    "choices": [
+      "Text 1 treats the detected concentrations as warranting immediate precautionary action, while Text 2 regards them as too small to justify regulation yet",
+      "Text 1 attributes microplastic pollution mainly to discarded fishing gear, while Text 2 blames single-use packaging",
+      "Both texts agree that more research is needed but disagree about who should pay for it",
+      "Text 1 claims microplastics are harming marine food webs, while Text 2 claims they are chemically harmless"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 treats the findings as urgent grounds for precautionary limits; Text 2 contextualizes the concentrations as trace and urges waiting for more data. A captures this core disagreement about how to respond.",
+      "wrong": {
+        "B": "Neither text assigns blame to a specific source like fishing gear or packaging.",
+        "C": "Text 2 wants more research, but Text 1 wants action now; they do not share a 'more research' premise.",
+        "D": "Text 2 questions the scale of concern, not the chemicals' inherent harmlessness."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: Transportation economist Dr. Priya Raman argues that public investment is needed to expand the region's electric-vehicle charging network. Because drivers benefit from chargers regardless of who built them, private firms underinvest in coverage — a classic free-rider problem. She supports subsidies targeted specifically at underserved neighborhoods where market returns are weakest.\n\nText 2: Charging network executive Marcus Webb counters that the market is already expanding rapidly without subsidies, with private operators opening hundreds of sites yearly. He argues the government's role should be limited to fixing slow permitting processes and warns that subsidies risk creating stranded assets if battery technology shifts, leaving taxpayers with obsolete infrastructure."
+    },
+    "stem": "Which choice best describes the main difference between the texts' proposed solutions?",
+    "answer_type": "mc",
+    "choices": [
+      "Text 1 proposes that the government nationalize the charging network, while Text 2 proposes fully privatizing it",
+      "Both texts propose that the government build and operate all public charging stations itself",
+      "Text 1 supports targeted public subsidies for underserved areas, while Text 2 favors deregulation and leaving investment to the market",
+      "Text 1 supports banning privately operated chargers, while Text 2 supports mandating them in new developments"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1's remedy is targeted public subsidy to correct underinvestment; Text 2's remedy is faster permitting plus market-driven investment, with explicit warnings against subsidies. C states both accurately without exaggeration.",
+      "wrong": {
+        "A": "Neither text proposes nationalization or full privatization; Text 1 wants targeted subsidies within a mixed system.",
+        "B": "Only Text 2 leans toward private provision; Text 1 wants public money in underserved areas.",
+        "D": "Neither text proposes bans or mandates."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: Branch librarian Elena Vasquez argues that the proposed cuts to library hours would fall hardest on residents who rely on the library for free internet access, job-search resources, and a safe place to spend time. She notes that evening and weekend hours are used disproportionately by students and hourly workers who cannot visit during the day.\n\nText 2: City budget director Harold Kim acknowledges that libraries provide valuable services but maintains that every department must absorb reductions to close the budget gap. He suggests consolidating two low-circulation branches and reducing hours at others, saying the savings are needed to preserve core services like policing and road repair."
+    },
+    "stem": "Which choice best describes a way the texts' points of view differ?",
+    "answer_type": "mc",
+    "choices": [
+      "Text 1 argues that libraries should expand their services, while Text 2 argues that they should be eliminated entirely",
+      "Both texts agree that the least-used library branches should close immediately",
+      "Text 1 opposes all reductions in city spending, while Text 2 opposes closing any library branch",
+      "Text 1 emphasizes libraries' role in serving vulnerable residents, while Text 2 treats libraries as one service among many that must share the burden of budget cuts"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 stresses who is harmed by the cuts (students, hourly workers, those needing free resources). Text 2 concedes libraries are valuable but frames them as one budget line among many competing priorities. D captures that contrast.",
+      "wrong": {
+        "A": "Text 1 defends existing services; it does not demand expansion. Text 2 proposes reduced hours, not elimination.",
+        "B": "Text 1 opposes the consolidation; the texts do not agree on closures.",
+        "C": "Text 1 opposes library-specific cuts, not all city spending; Text 2 explicitly proposes closing or consolidating branches."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: City sustainability director Mara Okafor reports that in pilot districts, curbside composting diverted roughly 30 percent of residential waste from landfills, reduced methane emissions, and created dozens of green jobs. She argues the program should expand citywide, calling it a cornerstone of the city's climate plan.\n\nText 2: Residents' association president Theo Brandt points out that contamination rates in the pilot reached nearly 25 percent because households placed plastic and glass in compost bins, and that processing cost about $180 per ton versus $90 per ton for landfill disposal. He argues that a voluntary drop-off program would achieve much of the diversion at lower cost and without relying on behavior the city has not yet succeeded in changing."
+    },
+    "stem": "Which choice best describes an assumption underlying Text 1 that Text 2 challenges?",
+    "answer_type": "mc",
+    "choices": [
+      "That composting can reduce the amount of waste sent to landfills",
+      "That curbside pickup is cheaper than voluntary drop-off for residents",
+      "That the program's benefits justify its costs to the city",
+      "That residents broadly support expanding the program citywide"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 assumes the environmental and employment benefits outweigh the program's costs — it never mentions cost at all. Text 2 supplies cost figures ($180 vs. $90 per ton) and a cheaper alternative, directly challenging the cost-benefit assumption.",
+      "wrong": {
+        "A": "Text 2 never disputes that composting diverts waste; it questions cost and contamination, not diversion itself.",
+        "B": "Text 1 makes no cost claim about pickup versus drop-off, so there is no such assumption to challenge.",
+        "D": "Text 1 does not claim residents already support expansion; it argues the city should pursue it."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n- Riverside Middle School's community garden was founded in 2019\n- About 40 students participate in the garden each week\n- Each season the garden donates roughly 300 pounds of produce to the school cafeteria\n- The garden was built by volunteers with an $8,000 grant from a local nonprofit\n- The donations reduced the cafeteria's food costs by about $1,200 last year"
+    },
+    "stem": "The student wants to convince the school board that the garden program is worth continuing. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The garden was built entirely by volunteers and funded through an $8,000 grant from a local nonprofit.",
+      "The garden supplies the cafeteria with about 300 pounds of produce each season and saved the school roughly $1,200 in food costs last year.",
+      "Since 2019, roughly 40 students have participated in the garden program each week.",
+      "The garden program takes place at Riverside Middle School."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To persuade the board the program is 'worth continuing,' the student should cite concrete benefits: donated produce and measurable cost savings. Choice B does exactly that.",
+      "wrong": {
+        "A": "Funding source is interesting but does not demonstrate ongoing value to the school.",
+        "C": "Participation numbers alone do not show the program's benefit or justify continuing it.",
+        "D": "This restates the obvious and offers no persuasive evidence."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n- The public library is hosting \"Build and Play,\" an open house for families\n- Date: Saturday, February 15, from 10 a.m. to 2 p.m.\n- Admission is free; open to children ages 8–14\n- Activities include 3D printers, sewing machines, coding kits, and robotics demonstrations\n- Only 60 spots are available; registration is required\n- Snacks will be provided"
+    },
+    "stem": "The student is writing a newsletter article to encourage local families to attend the event. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The library's open house features demonstrations of its newest robotics equipment and coding kits for interested visitors.",
+      "On February 15, the library will be open from 10 a.m. to 2 p.m. for an event limited to 60 registered participants.",
+      "Registration is required for the free event because only 60 spots are available, and the activities are limited to children ages 8–14.",
+      "The library is hosting a free family event on Saturday, February 15, from 10 a.m. to 2 p.m. Children ages 8–14 can try 3D printers, sewing machines, and coding kits, but they must register in advance for one of the 60 spots."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An article meant to encourage attendance should combine appealing details (free, activities kids can try) with the practical essentials (date, time, age range, registration). Only D includes all of these.",
+      "wrong": {
+        "A": "Mentions only two activities and omits when the event is, who it is for, and that it is free.",
+        "B": "Gives logistics but none of the appealing details that would motivate families to attend.",
+        "C": "Emphasizes restrictions (registration required, limited ages) without the engaging activity details, weakening the persuasive goal."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n- The museum's exhibit \"Silver and Shadow\" features 120 daguerreotypes\n- The photographs date from the 1840s to the 1860s\n- Each daguerreotype is a unique image on a single metal plate; no two are identical\n- The exhibit includes rare portraits of ordinary workers, not just famous figures\n- The exhibit runs March through May; tickets are $12"
+    },
+    "stem": "The student wants to tell classmates why this exhibit is unusual. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The exhibit is unusual because every daguerreotype is a one-of-a-kind image on a single metal plate, and it includes rare portraits of ordinary workers rather than only famous people.",
+      "The exhibit features 120 daguerreotypes made between the 1840s and 1860s.",
+      "Tickets for the exhibit cost $12 and are available throughout March, April, and May.",
+      "The exhibit is called \"Silver and Shadow\" and is located at the museum."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To show why the exhibit is unusual, the best choice highlights what makes it distinctive: unique one-of-a-kind plates and portraits of ordinary workers. Choice A does this directly.",
+      "wrong": {
+        "B": "These are basic facts about the exhibit, not reasons it is unusual.",
+        "C": "Ticket price and dates are logistics, unrelated to the exhibit's uniqueness.",
+        "D": "The title and location say nothing about what makes the exhibit unusual."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n- The city's bike-share program currently operates 14 stations downtown with 900 bicycles\n- Ridership has grown 25 percent over the past two years\n- The south side, home to about 40,000 residents, has only 2 stations\n- Each new station costs roughly $50,000 to install\n- Cities with robust bike-share systems report measurable reductions in short car trips"
+    },
+    "stem": "The student wants to persuade the city council to expand the bike-share program to the south side. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The bike-share program began with 14 stations downtown and now includes 900 bicycles.",
+      "Ridership on the bike-share program has grown by 25 percent over the past two years.",
+      "The south side has about 40,000 residents but only 2 bike-share stations, and adding stations there would cost about $50,000 each while helping reduce short car trips.",
+      "Cities with robust bike-share systems report measurable reductions in short car trips."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A persuasive proposal should connect the problem (severe under-service on the south side) to the benefit (fewer car trips) while acknowledging cost. Choice C does all of this; the others state isolated facts.",
+      "wrong": {
+        "A": "Describes existing infrastructure without arguing for expansion.",
+        "B": "Growth statistics show popularity but do not address the south side's need.",
+        "D": "A general claim about other cities lacks the local specifics needed to persuade this council."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n- \"Second Chapter\" is a volunteer tutoring program for adults learning to read\n- The program serves about 120 learners each year\n- In the most recent year, 70 percent of learners improved at least one reading level within twelve months\n- 45 percent of learners earned a high-school equivalency credential\n- Average attendance is 85 percent\n- All tutors are unpaid volunteers; the program is partly funded by the public library"
+    },
+    "stem": "The student is writing a grant proposal and wants to emphasize the program's measurable outcomes. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The program's success depends on the dedication of its unpaid volunteers, whose average attendance rate is 85 percent.",
+      "Within twelve months, 70 percent of learners improved at least one reading level, and 45 percent earned a high-school equivalency credential.",
+      "Second Chapter is a volunteer tutoring program serving about 120 adult learners each year.",
+      "The program is partly funded by the public library and relies entirely on unpaid volunteers."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Grant proposals succeed by citing measurable results. Choice B reports two concrete outcome statistics — reading-level gains and credentials earned — which directly serve the 'measurable outcomes' goal.",
+      "wrong": {
+        "A": "Attendance is a process measure, not an outcome; it says little about what learners achieve.",
+        "C": "This describes the program's size and mission, not its results.",
+        "D": "Funding and staffing are inputs, not outcomes."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The renovated community pool now offers lap lanes, a children's splash area, and a heated therapy pool. ___, the facility added a café and expanded its locker rooms."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "In addition",
+      "However",
+      "For example",
+      "As a result"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence adds new amenities (café, locker rooms) to the list of improvements; the relationship is additive, so 'In addition' is correct.",
+      "wrong": {
+        "B": "'However' signals contrast, but no contrast exists between pool features and café/lockers.",
+        "C": "The café and locker rooms are not an example of lap lanes or therapy pools; they are additional features.",
+        "D": "The new amenities are not caused by the pool features; they are parallel additions."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Many residents expected the city's new recycling program to reduce landfill waste quickly. ___, the diversion rate rose only slightly during the program's first year."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Consequently",
+      "Nevertheless",
+      "For example",
+      "Similarly"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence reports an outcome that runs against the expectation set up in the first — a contrast, so 'Nevertheless' is correct.",
+      "wrong": {
+        "A": "'Consequently' implies the slight rise followed from the expectations, which is illogical; the outcome contradicts them.",
+        "C": "The second sentence is not an example of the expectation; it is evidence against it.",
+        "D": "Nothing is being compared as similar; the sentences are in tension."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The vaccine candidate performed strongly in animal trials across three species. ___, its first human trials produced mixed results, with some participants showing robust immune responses and others showing little measurable benefit."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Therefore",
+      "For instance",
+      "In other words",
+      "However"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence contrasts with the first: strong animal results versus mixed human results. 'However' signals this turn.",
+      "wrong": {
+        "A": "'Therefore' would mean human results followed logically from animal success; the mixed results cut against that expectation.",
+        "B": "The human trial is not an example of animal trial performance.",
+        "C": "The second sentence does not restate the first; it reports a different, contrasting outcome."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The region experienced its driest summer in forty years, and reservoir levels fell to record lows. ___, the water utility imposed mandatory restrictions on lawn watering."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Nevertheless",
+      "In contrast",
+      "Meanwhile",
+      "As a result"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The drought and low reservoirs caused the utility to act; the second sentence states the consequence of the conditions in the first, so 'As a result' is correct.",
+      "wrong": {
+        "A": "'Nevertheless' signals concession or contrast, but the restrictions align with — do not oppose — the drought.",
+        "B": "'In contrast' requires opposing ideas; both sentences point in the same direction.",
+        "C": "'Meanwhile' suggests simultaneous unrelated events, but the restrictions were a response to the drought."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The mayor called the budget deal \"a fair compromise.\" ___, it gave each side part of what it wanted while requiring both to concede something."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "In other words",
+      "Nevertheless",
+      "For instance",
+      "By contrast"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence paraphrases what 'a fair compromise' means — each side gains something and gives something up. That restatement calls for 'In other words.'",
+      "wrong": {
+        "B": "'Nevertheless' signals opposition; the second sentence supports and clarifies the mayor's characterization.",
+        "C": "The second sentence is not a specific example of a compromise; it defines what the compromise entailed.",
+        "D": "'By contrast' requires conflicting content; the sentences agree."
+      }
+    }
+  }
+]

@@ -1,0 +1,474 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation 4x - 7 = 3x + 9?",
+    "answer_type": "mc",
+    "choices": [
+      "2",
+      "-16",
+      "16",
+      "34"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 3x from both sides: x - 7 = 9. Add 7 to both sides: x = 16. Check: 4(16) - 7 = 64 - 7 = 57, and 3(16) + 9 = 48 + 9 = 57.",
+      "wrong": {
+        "A": "This comes from computing 9 - 7 = 2, forgetting that the +7 must be added to the right side after moving 3x over.",
+        "B": "Comes from a sign error when moving terms — e.g. treating -7 as +7 on the right side or subtracting instead of adding.",
+        "D": "This comes from adding the constants incorrectly, such as 9 + 7 + 18 or similar arithmetic slip rather than isolating x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What value of x satisfies the equation (5x - 4)/3 = 2x - 6?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "14",
+    "accepted_answers": [
+      "14"
+    ],
+    "explanation": {
+      "solution": "Multiply both sides by 3: 5x - 4 = 6x - 18. Subtract 5x from both sides: -4 = x - 18. Add 18 to both sides: x = 14. Check: (5(14) - 4)/3 = 66/3 = 22, and 2(14) - 6 = 22."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 7 - 2(x + 3) = 3x - 10, what is the value of x?",
+    "answer_type": "mc",
+    "choices": [
+      "9/5",
+      "-11/5",
+      "11/5",
+      "3"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Distribute the -2: 7 - 2x - 6 = 3x - 10, which simplifies to 1 - 2x = 3x - 10. Add 2x to both sides: 1 = 5x - 10. Add 10 to both sides: 11 = 5x, so x = 11/5. Check: 7 - 2(11/5 + 3) = 7 - 2(26/5) = 7 - 52/5 = -17/5, and 3(11/5) - 10 = 33/5 - 50/5 = -17/5.",
+      "wrong": {
+        "A": "This comes from a distribution or sign error, such as writing 7 - 2x + 6 = 3x - 10 and getting a different numerator over 5.",
+        "B": "This is the correct magnitude with the wrong sign, typically from moving 5x the wrong direction or mishandling 1 = 5x - 10.",
+        "D": "This comes from treating the equation as if the constants were integers and rounding or from dropping the fraction entirely."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For what value of x does 3(2x - 5) + 4 = 5(x + 1)?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "16",
+    "accepted_answers": [
+      "16"
+    ],
+    "explanation": {
+      "solution": "Expand both sides: 6x - 15 + 4 = 5x + 5, so 6x - 11 = 5x + 5. Subtract 5x from both sides: x - 11 = 5. Add 11 to both sides: x = 16. Check: 3(2(16) - 5) + 4 = 3(27) + 4 = 85, and 5(16 + 1) = 85."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation (x + 4)/3 = (2x - 1)/4?",
+    "answer_type": "mc",
+    "choices": [
+      "3.2",
+      "4.75",
+      "9.5",
+      "19"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Cross-multiply to clear denominators: 4(x + 4) = 3(2x - 1). Expand: 4x + 16 = 6x - 3. Subtract 4x from both sides: 16 = 2x - 3. Add 3 to both sides: 19 = 2x, so x = 9.5. Check: (9.5 + 4)/3 = 13.5/3 = 4.5, and (2(9.5) - 1)/4 = 18/4 = 4.5.",
+      "wrong": {
+        "A": "This comes from cross-multiplying incorrectly as 3(x + 4) = 4(2x - 1), which gives 3x + 12 = 8x - 4, so 16 = 5x and x = 3.2.",
+        "B": "This comes from dividing the correct numerator 19 by 4 instead of 2, or another denominator mishandling.",
+        "D": "This comes from stopping at 2x = 19 and forgetting to divide by 2 to isolate x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which point lies on the graph of y = -2x + 9?",
+    "answer_type": "mc",
+    "choices": [
+      "(1, -7)",
+      "(2, -5)",
+      "(3, 3)",
+      "(4, 17)"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute x = 3 into the equation: y = -2(3) + 9 = -6 + 9 = 3. So (3, 3) lies on the line. Check the others quickly: at x = 1, y = 7, not -7; at x = 2, y = 5, not -5; at x = 4, y = 1, not 17.",
+      "wrong": {
+        "A": "This treats the slope as positive or doubles the x-term incorrectly: -2(1) + 9 = 7, not -7.",
+        "B": "This also results from a sign error: -2(2) + 9 = 5, not -5.",
+        "D": "This treats the slope as +2: 2(4) + 9 = 17, but the slope is -2."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If f(x) = -3x + 8, what is the value of f(4)?",
+    "answer_type": "mc",
+    "choices": [
+      "-20",
+      "-4",
+      "4",
+      "20"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute x = 4: f(4) = -3(4) + 8 = -12 + 8 = -4.",
+      "wrong": {
+        "A": "This comes from computing -3(4 + 8) = -36 style grouping errors or adding before applying the negative sign incorrectly, e.g. -(12 + 8) = -20.",
+        "C": "This comes from dropping the negative sign entirely: 3(4) - 8 = 4 or similar sign mishandling.",
+        "D": "This comes from evaluating 3(4) + 8 = 20 and losing the negative signs on both terms."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A print shop charges a flat setup fee of $40 plus $2.50 for each poster it prints. The total cost, in dollars, for printing t posters is modeled by C(t) = 2.5t + 40. What does the number 2.5 represent in this context?",
+    "answer_type": "mc",
+    "choices": [
+      "The setup fee charged by the print shop",
+      "The cost, in dollars, of printing one poster",
+      "The total cost, in dollars, of printing 2.5 posters",
+      "The number of posters printed after 40 minutes"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "In C(t) = 2.5t + 40, the coefficient 2.5 multiplies the number of posters t, so it is the rate: the cost in dollars per poster. The constant 40 is the fixed setup fee.",
+      "wrong": {
+        "A": "The setup fee is the constant term 40, not the coefficient 2.5.",
+        "C": "This misreads the coefficient as an input value; 2.5 is a rate per poster, not a number of posters.",
+        "D": "Units are confused here: 2.5 is dollars per poster, not a time or a count of posters."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A linear function passes through the points (1, 4) and (5, 16). What is the slope of the line?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "3",
+    "accepted_answers": [
+      "3"
+    ],
+    "explanation": {
+      "solution": "Slope = (change in y)/(change in x) = (16 - 4)/(5 - 1) = 12/4 = 3. Check: going from x = 1 to x = 5 is a run of 4, and y rises from 4 to 16, a rise of 12, giving 12/4 = 3."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is linear, with f(x) = ax + b. If f(1) = 5 and f(-1) = -3, what is the value of a?",
+    "answer_type": "mc",
+    "choices": [
+      "1",
+      "8",
+      "-4",
+      "4"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Set up two equations: a + b = 5 and -a + b = -3. Subtract the second equation from the first: (a + b) - (-a + b) = 5 - (-3), so 2a = 8 and a = 4. (Then b = 1, but only a is asked.)",
+      "wrong": {
+        "A": "This is the value of b, the y-intercept, not the slope a: a + b = 5 and -a + b = -3 give b = 1.",
+        "B": "This comes from computing 2a = 8 and stopping before dividing by 2.",
+        "C": "This is a sign error: moving terms as a = (-3 - 5)/2 or similar instead of (5 - (-3))/2 = 4."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution (x, y) to the system y = 2x + 1 and y = -x + 7?",
+    "answer_type": "mc",
+    "choices": [
+      "(5, 2)",
+      "(3, 7)",
+      "(7, 2)",
+      "(2, 5)"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Set the expressions equal: 2x + 1 = -x + 7. Add x to both sides: 3x + 1 = 7. Subtract 1: 3x = 6, so x = 2. Then y = 2(2) + 1 = 5 (and -2 + 7 = 5 confirms it). The solution is (2, 5).",
+      "wrong": {
+        "A": "This swaps the coordinates: it reports (y, x) rather than (x, y).",
+        "B": "This satisfies the first equation at x = 3 (y = 7) but not the second, which gives y = 4 there.",
+        "C": "This reverses the values of x and y incorrectly and satisfies neither equation."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The sum of two numbers is 28, and their difference is 6. What is the larger of the two numbers?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "17",
+    "accepted_answers": [
+      "17"
+    ],
+    "explanation": {
+      "solution": "Let the numbers be x and y with x > y. Then x + y = 28 and x - y = 6. Adding the equations: 2x = 34, so x = 17 (and y = 11). Check: 17 + 11 = 28 and 17 - 11 = 6."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "How many solutions does the system of equations 3x + 2y = 12 and 3x + 2y = 20 have?",
+    "answer_type": "mc",
+    "choices": [
+      "Exactly one",
+      "Exactly two",
+      "Infinitely many",
+      "No solutions"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Both equations have the identical left side, 3x + 2y, but different right sides (12 and 20). No pair (x, y) can make 3x + 2y equal both 12 and 20 simultaneously, so the lines are parallel and distinct and the system has no solution.",
+      "wrong": {
+        "A": "A unique solution would require the equations to be non-parallel, i.e. different coefficients of x or y.",
+        "B": "Two linear equations can never have exactly two solutions; they have 0, 1, or infinitely many.",
+        "C": "Infinitely many solutions requires the equations to be equivalent (same line), which would need the same right side too."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A community center sells adult memberships for $12 and student memberships for $7. In one month it sold 40 memberships and collected $345. How many adult memberships were sold?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "13",
+    "accepted_answers": [
+      "13"
+    ],
+    "explanation": {
+      "solution": "Let a = adult memberships and s = student memberships. Then a + s = 40 and 12a + 7s = 345. Substitute s = 40 - a: 12a + 7(40 - a) = 345, so 12a + 280 - 7a = 345, giving 5a = 65 and a = 13. Check: 13 adults and 27 students gives 13(12) + 27(7) = 156 + 189 = 345, and 13 + 27 = 40."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which ordered pair (x, y) is the solution to the system 2x - y = 3 and x + 2y = 14?",
+    "answer_type": "mc",
+    "choices": [
+      "(4, 5)",
+      "(5, 4)",
+      "(3, 6)",
+      "(6, 3)"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Multiply the first equation by 2: 4x - 2y = 6. Add it to the second equation: (4x - 2y) + (x + 2y) = 6 + 14, so 5x = 20 and x = 4. Substitute into 2x - y = 3: 8 - y = 3, so y = 5. Check: 4 + 2(5) = 14. The solution is (4, 5).",
+      "wrong": {
+        "B": "This swaps x and y; it satisfies neither equation (2(5) - 4 = 6, not 3).",
+        "C": "This fails the second equation: 3 + 2(6) = 15, not 14.",
+        "D": "This fails the first equation: 2(6) - 3 = 9, not 3."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 5 - 2x ≥ -9, what is the greatest possible integer value of x?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "7",
+    "accepted_answers": [
+      "7"
+    ],
+    "explanation": {
+      "solution": "Subtract 5 from both sides: -2x ≥ -14. Divide by -2 and reverse the inequality: x ≤ 7. The greatest integer satisfying x ≤ 7 is 7. Check: 5 - 2(7) = -9, which satisfies ≥ -9."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which ordered pair (x, y) satisfies both x + y > 6 and x - y < 2?",
+    "answer_type": "mc",
+    "choices": [
+      "(4, 3)",
+      "(5, 2)",
+      "(1, 5)",
+      "(3, 2)"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Test (4, 3): 4 + 3 = 7 > 6 and 4 - 3 = 1 < 2, so it satisfies both. The others fail: (5, 2) gives 5 - 2 = 3 which is not < 2; (1, 5) gives 1 + 5 = 6 which is not > 6; (3, 2) gives 3 + 2 = 5 which is not > 6.",
+      "wrong": {
+        "B": "(5, 2) satisfies the first inequality (7 > 6) but fails the second: 5 - 2 = 3 is not less than 2.",
+        "C": "(1, 5) fails the first inequality because 1 + 5 = 6 is not strictly greater than 6.",
+        "D": "(3, 2) fails the first inequality because 3 + 2 = 5 is not greater than 6."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following represents all solutions to -4x + 7 ≤ 19?",
+    "answer_type": "mc",
+    "choices": [
+      "x ≤ -3",
+      "x ≥ 3",
+      "x ≤ 3",
+      "x ≥ -3"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 7 from both sides: -4x ≤ 12. Divide by -4 and reverse the inequality sign: x ≥ -3.",
+      "wrong": {
+        "A": "This keeps the inequality pointing the wrong way and also flips the sign incorrectly; dividing by a negative number must reverse ≤ to ≥.",
+        "B": "This drops the negative sign on -3, giving x ≥ 3 instead of x ≥ -3.",
+        "C": "This fails to reverse the inequality when dividing by -4; the result should be x ≥ -3, not x ≤ -3 or x ≤ 3."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Nadia can spend at most $60 at a craft fair. She buys a $18 supply kit and then t items that cost $6 each. Which inequality represents the possible values of t?",
+    "answer_type": "mc",
+    "choices": [
+      "18 + 6t ≥ 60",
+      "6t + 18 < 60",
+      "18t + 6 ≤ 60",
+      "18 + 6t ≤ 60"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The total cost is the $18 kit plus $6 per item: 18 + 6t. Since Nadia can spend at most $60, the cost must be less than or equal to 60: 18 + 6t ≤ 60.",
+      "wrong": {
+        "A": "This uses ≥, which would mean spending at least $60, the opposite of a spending limit.",
+        "B": "This uses strict < instead of ≤, and 'at most' includes exactly $60, so ≤ is required.",
+        "C": "This multiplies the wrong quantity: it charges $18 per item and $6 total rather than $18 once plus $6 per item."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If -2 < 3x - 1 < 8, which of the following could be the value of x?",
+    "answer_type": "mc",
+    "choices": [
+      "-1",
+      "0",
+      "3",
+      "4"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add 1 to all three parts: -1 < 3x < 9. Divide by 3: -1/3 < x < 3. Of the choices, only 0 lies strictly between -1/3 and 3. Check: 3(0) - 1 = -1, and -2 < -1 < 8.",
+      "wrong": {
+        "A": "x = -1 gives 3(-1) - 1 = -4, and -4 is not greater than -2, so it fails the left inequality.",
+        "C": "x = 3 gives 3(3) - 1 = 8, and the inequality requires the middle expression to be strictly less than 8, so it fails.",
+        "D": "x = 4 gives 3(4) - 1 = 11, which is greater than 8, so it fails the right inequality."
+      }
+    }
+  }
+]

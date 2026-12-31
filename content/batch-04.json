@@ -1,0 +1,545 @@
+[
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a random survey, 62% of 300 households in a city reported that they recycle. The margin of error for this estimate is ±6 percentage points. Which interval is the most plausible range for the true percentage of all households in the city that recycle?",
+    "answer_type": "mc",
+    "choices": [
+      "Exactly 62%",
+      "Between 62% and 68%",
+      "Between 50% and 74%",
+      "Between 56% and 68%"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The margin of error of ±6 percentage points means the true population percentage is plausibly within 6 points of the sample estimate on either side: 62% − 6% = 56% and 62% + 6% = 68%. So the plausible interval is 56% to 68%.",
+      "wrong": {
+        "A": "62% is the sample estimate, not the population value; sampling variability means the true value is unlikely to be exactly 62%.",
+        "B": "This applies the margin of error in only one direction; the estimate could be above or below the sample percentage.",
+        "C": "This uses an error of ±12 points, effectively doubling the stated margin of error."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A polling organization wants to reduce the margin of error in its estimate of voter support for a candidate. Which change would most likely achieve this?",
+    "answer_type": "mc",
+    "choices": [
+      "Asking respondents more detailed questions about the candidate",
+      "Increasing the size of the population being surveyed",
+      "Increasing the sample size from 200 respondents to 800 respondents",
+      "Selecting respondents randomly rather than asking for volunteers"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The margin of error shrinks as the sample size grows, because a larger sample gives a more precise estimate of the population. Increasing n from 200 to 800 (a fourfold increase) reduces the margin of error by roughly half.",
+      "wrong": {
+        "A": "More detailed questions do not reduce sampling variability; the margin of error depends on sample size and variability, not question wording.",
+        "B": "The population size has essentially no effect on the margin of error once the population is large; what matters is the sample size.",
+        "D": "Random selection improves representativeness (reduces bias) but does not by itself shrink the margin of error the way increasing the sample size does."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of 900 registered voters produced an estimate with a margin of error of ±4%. A researcher wants a new random sample from the same population with a margin of error of no more than ±3%. Approximately how many voters must the new sample include?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "1600",
+    "accepted_answers": ["1600"],
+    "explanation": {
+      "solution": "The margin of error is inversely proportional to the square root of the sample size, so (MOE₁/MOE₂)² = n₂/n₁. We need n₂ = 900 · (4/3)² = 900 · 16/9 = 1600. Check: at n = 1600, the margin of error is 4% · √(900/1600) = 4% · 0.75 = 3%."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A poll of randomly selected residents of a town found that 55% approve of a proposed ordinance, with a margin of error of ±5 percentage points. Which statement is best supported by this result?",
+    "answer_type": "mc",
+    "choices": [
+      "There is a 5% chance that a randomly selected resident does not approve of the ordinance.",
+      "Exactly 55% of all town residents approve of the ordinance.",
+      "The sample of residents must not have been representative of the town.",
+      "The true percentage of all town residents who approve is likely between 50% and 60%."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A margin of error of ±5 percentage points on a 55% estimate means the plausible range for the true population percentage is 55% ± 5%, or 50% to 60%.",
+      "wrong": {
+        "A": "The margin of error is not a probability about individual residents; it describes uncertainty in the population estimate.",
+        "B": "55% is the sample estimate; the margin of error exists precisely because the true value probably differs from it.",
+        "C": "Nothing in the result indicates the sample was unrepresentative; the margin of error already accounts for random sampling variability."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of 200 residents of Town A found that 40% support a new tax, with a margin of error of ±7 percentage points. A random sample of 200 residents of Town B found that 48% support the tax, also with a margin of error of ±7 percentage points. Which conclusion is best supported?",
+    "answer_type": "mc",
+    "choices": [
+      "Town B definitely has a higher proportion of supporters than Town A.",
+      "Town A definitely has a higher proportion of supporters than Town B.",
+      "The data are consistent with either town having the higher proportion of supporters.",
+      "Both towns have exactly the same proportion of supporters."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Town A's plausible interval is 40% ± 7%, or 33%–47%. Town B's is 48% ± 7%, or 41%–55%. These intervals overlap substantially (41%–47%), so the data cannot distinguish which town truly has more support; either population value is consistent with the samples.",
+      "wrong": {
+        "A": "The difference between the sample estimates (8 points) is smaller than the combined uncertainty; the overlapping intervals mean B's higher sample percentage is not conclusive.",
+        "B": "Nothing in the data suggests Town A has more support; its sample estimate is lower.",
+        "D": "The samples do not establish equality either; the intervals only show the difference cannot be detected with these sample sizes."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following describes an experiment rather than an observational study?",
+    "answer_type": "mc",
+    "choices": [
+      "Researchers randomly assigned volunteer students to either a new tutoring program or the standard program, then compared their test scores.",
+      "Researchers surveyed customers who had purchased a product to ask how satisfied they were.",
+      "Researchers compared the grades of students who chose to enroll in an honors program with those of students who did not.",
+      "Researchers recorded monthly ice cream sales and the number of reported swimming accidents over one summer."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An experiment requires researchers to manipulate a variable and randomly assign participants to treatment and control groups. Only the first option describes random assignment to conditions; the others merely observe or survey without intervention.",
+      "wrong": {
+        "B": "A survey collects self-reported data but does not assign treatments; it is observational.",
+        "C": "Students chose their own group, so this is an observational comparison with self-selection, not an experiment.",
+        "D": "Recording two variables over time without any intervention is purely observational."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A study found that adults who drink coffee every day have lower rates of heart disease than adults who do not drink coffee. A researcher concludes that drinking coffee protects against heart disease. Which evaluation of this conclusion is best supported?",
+    "answer_type": "mc",
+    "choices": [
+      "The conclusion is justified because the study included a large number of participants.",
+      "The conclusion overstates the evidence because coffee drinkers may differ from non-drinkers in diet, exercise, income, or other health habits that affect heart disease risk.",
+      "The conclusion is justified because the study compared two groups of adults.",
+      "The conclusion should be rejected because observational studies can never produce useful results."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "This is an observational comparison, not a randomized experiment. Coffee drinkers may differ systematically from non-drinkers in many confounding variables (diet, exercise, smoking, income), so the association cannot be attributed to coffee alone. The conclusion overstates what the data can show.",
+      "wrong": {
+        "A": "Large sample size reduces random error but does nothing about confounding; size alone cannot establish causation.",
+        "C": "Comparing two groups is not sufficient; without random assignment, group differences may reflect other factors.",
+        "D": "Observational studies can be informative; the issue is specifically that they cannot by themselves establish causation here."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "To test whether a new study app improves grades, researchers recruited 100 volunteers through an online sign-up and randomly assigned them to use the app or not. After one semester, app users earned higher average grades. A critic argues the results may not apply to all students. Which statement best supports the critic's concern?",
+    "answer_type": "mc",
+    "choices": [
+      "The researchers did not use random assignment to form the two groups.",
+      "The volunteers may differ systematically from the general student population, for example by being more motivated to improve their grades.",
+      "One hundred participants is too few to detect any difference in grades.",
+      "The study did not include a group of students who used neither the app nor any other study tool."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Random assignment ensures the two groups are comparable to each other, but it cannot fix a biased sample. Because participants volunteered online, they may be more motivated or tech-savvy than typical students, so the results may not generalize — exactly the critic's concern.",
+      "wrong": {
+        "A": "The study did use random assignment; that is what makes the internal comparison valid even though generalizability is limited.",
+        "C": "A sample of 100 is adequate for detecting a reasonable effect; the critic's issue is representativeness, not size.",
+        "D": "The control group (students not using the app) already serves this purpose; adding another comparison would not address generalizability."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a 12-week experiment, 150 adults with similar eating habits were randomly assigned to Diet A or Diet B. Participants in the Diet A group also attended a weekly cooking class; Diet B participants did not. At the end, the Diet A group lost significantly more weight. A nutritionist concludes that Diet A causes greater weight loss than Diet B. Which statement best evaluates this conclusion?",
+    "answer_type": "mc",
+    "choices": [
+      "The conclusion is well supported because random assignment guarantees that the only difference between the groups was the diet.",
+      "The conclusion is weakened because the Diet A group received an additional intervention — the cooking class — that could itself account for the greater weight loss.",
+      "The conclusion cannot be evaluated because the study did not measure participants' calorie intake.",
+      "The conclusion is supported because the Diet B group served as a valid control group."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Random assignment balances pre-existing differences, but it cannot separate the effects of two treatments given to the same group. Diet A participants received both the diet and the cooking class, so the extra weight loss could be caused by either or by their combination. The study is confounded, and the conclusion that Diet A alone causes the difference is not justified.",
+      "wrong": {
+        "A": "Random assignment does not make the treatments identical across groups; here the groups differed in two ways (diet and class), so the comparison is confounded.",
+        "C": "Calorie intake was not measured, but that is not the key flaw; the key flaw is the extra intervention given only to Diet A.",
+        "D": "Diet B is a control only for the diet comparison; because Diet A got an extra treatment, Diet B cannot isolate the diet's effect."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A company emails a satisfaction survey to customers who recently purchased its product. Only 8% of recipients respond, and 95% of the respondents give the product a top rating. The company advertises that \"95% of customers give our product a top rating.\" What is the best criticism of this claim?",
+    "answer_type": "mc",
+    "choices": [
+      "Respondents were not randomly selected from all customers, so those who chose to respond may be unusually satisfied and may not represent all customers.",
+      "A satisfaction survey should have included a control group of non-customers for comparison.",
+      "The company should have offered respondents a discount for completing the survey.",
+      "The claim is invalid because percentages cannot be computed from survey data."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "With only 8% responding, the respondents are self-selected: people with strong feelings (often positive) are more likely to reply. The 95% figure describes respondents, not all customers, so generalizing it to every customer is a self-selection (nonresponse) bias.",
+      "wrong": {
+        "B": "Satisfaction surveys do not require control groups; the flaw is who chose to respond, not the absence of a comparison.",
+        "C": "Offering an incentive might raise response rate but does not by itself fix the representativeness problem, and it is not the core statistical criticism.",
+        "D": "Percentages are perfectly valid for survey data; the problem is the biased sample, not the arithmetic."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the y-intercept of the line given by the equation 3x − 6y = 12?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "-2",
+    "accepted_answers": ["-2"],
+    "explanation": {
+      "solution": "The y-intercept occurs where x = 0. Substituting: 3(0) − 6y = 12, so −6y = 12 and y = −2. (Equivalently, solving for y gives y = (1/2)x − 2.)"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the slope of the line that passes through the points (1, 5) and (4, 11)?",
+    "answer_type": "mc",
+    "choices": [
+      "3/2",
+      "2",
+      "3",
+      "6"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Slope = (change in y)/(change in x) = (11 − 5)/(4 − 1) = 6/3 = 2.",
+      "wrong": {
+        "A": "3/2 inverts the ratio, using the x-change over the y-change.",
+        "C": "3 is only the change in x (or the change in y would give 6); the slope requires dividing the changes.",
+        "D": "6 is only the change in y; the slope requires dividing by the change in x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Line ℓ is given by the equation y = 2x − 5. Which equation represents a line that is parallel to ℓ and passes through the point (1, 4)?",
+    "answer_type": "mc",
+    "choices": [
+      "y = −(1/2)x + (9/2)",
+      "y = 2x − 5",
+      "y = 2x + 2",
+      "y = 4x + 2"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Parallel lines have equal slopes, so the new line must have slope 2: y = 2x + b. Substituting (1, 4): 4 = 2(1) + b, so b = 2. The equation is y = 2x + 2.",
+      "wrong": {
+        "A": "Slope −1/2 is the negative reciprocal of 2, which gives a perpendicular line, not a parallel one.",
+        "B": "This is the same line as ℓ; it has the right slope but does not pass through (1, 4), since 2(1) − 5 = −3 ≠ 4.",
+        "D": "Slope 4 does not match the required slope of 2 for a parallel line."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which equation represents the line that passes through the point (3, 1) and is perpendicular to the line y = −2x + 4?",
+    "answer_type": "mc",
+    "choices": [
+      "y = −2x + 7",
+      "y = (1/2)x − (1/2)",
+      "y = −(1/2)x + (5/2)",
+      "y = (1/2)x + 4"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The given line has slope −2, so a perpendicular line has slope −1/(−2) = 1/2. Using point-slope form through (3, 1): y − 1 = (1/2)(x − 3), which simplifies to y = (1/2)x − 3/2 + 1 = (1/2)x − 1/2.",
+      "wrong": {
+        "A": "Slope −2 is parallel to the given line (it happens to pass through (3, 1) since −2(3) + 7 = 1), not perpendicular.",
+        "C": "Slope −1/2 takes the reciprocal but forgets to change the sign; the correct perpendicular slope is +1/2.",
+        "D": "This has the correct slope 1/2 but does not pass through (3, 1): (1/2)(3) + 4 = 11/2 ≠ 1."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In the xy-plane, a line is given by the equation 4x + 2y = 10. A second line passes through the point (2, 5) and is perpendicular to the first line. What is the y-intercept of the second line?",
+    "answer_type": "mc",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Rewrite 4x + 2y = 10 as y = −2x + 5, so the first line has slope −2. A perpendicular line has slope 1/2. Through (2, 5): y − 5 = (1/2)(x − 2), so y = (1/2)x + 4. The y-intercept is 4.",
+      "wrong": {
+        "B": "5 is the y-coordinate of the given point, not the y-intercept; it results from assuming the line passes through (0, 5).",
+        "C": "6 comes from using slope −1/2 (the reciprocal without the sign change): y − 5 = −(1/2)(x − 2) gives y = −(1/2)x + 6.",
+        "D": "9 comes from keeping the parallel slope −2: y − 5 = −2(x − 2) gives y = −2x + 9."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A school district recorded the average number of hours per week that members of four sports teams practiced and their average performance scores for the season.",
+      "columns": ["Team", "Average practice hours per week", "Average performance score"],
+      "rows": [
+        ["A", "2", "61"],
+        ["B", "4", "68"],
+        ["C", "6", "74"],
+        ["D", "8", "79"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Teams that practiced more hours per week generally had higher average performance scores.",
+      "Practicing more hours per week causes teams to earn higher performance scores.",
+      "Team B had a lower average performance score than Team A.",
+      "The data show no relationship between practice hours and performance scores."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Reading down the table, practice hours increase (2 → 4 → 6 → 8) and performance scores also increase (61 → 68 → 74 → 79) in every step. So the data support the association described in A.",
+      "wrong": {
+        "B": "The table shows an association, not causation; other factors (team talent, coaching, schedule) could explain the pattern, and the study did not randomly assign practice time.",
+        "C": "Team B scored 68 versus Team A's 61, so B actually scored higher.",
+        "D": "There is a clear positive pattern: every increase in practice hours corresponds to a higher score."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A utility company reported the average daily temperature and the average residential heating cost for four months in a northern city.",
+      "columns": ["Month", "Average temperature (°C)", "Average heating cost ($)"],
+      "rows": [
+        ["January", "2", "190"],
+        ["March", "10", "140"],
+        ["June", "24", "70"],
+        ["September", "15", "130"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Heating costs increased as average temperatures increased.",
+      "There is no clear relationship between temperature and heating cost.",
+      "Higher average temperatures were generally associated with lower average heating costs.",
+      "April had the lowest average heating cost of the four months."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "As temperature rises from 2°C to 24°C, heating cost falls from $190 to $70; the only mild exception is September (15°C, $130), which still fits the general inverse pattern. Higher temperatures are associated with lower heating costs.",
+      "wrong": {
+        "A": "This states the opposite of the data; costs fell as temperatures rose.",
+        "B": "There is a clear negative relationship: the warmest month (June, 24°C) had the lowest cost ($70).",
+        "D": "April is not in the table, and among the listed months June had the lowest cost, not April."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A city council survey asked adults whether they support a proposed transit levy. The table shows the percentage of respondents in each age group who said they support it.",
+      "columns": ["Age group", "Percent who support the levy"],
+      "rows": [
+        ["18–29", "64"],
+        ["30–44", "57"],
+        ["45–64", "49"],
+        ["65 and older", "38"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Exactly 64% of all adults in the city support the levy.",
+      "Age has no relationship to support for the levy.",
+      "The differences between age groups are due to sampling error.",
+      "Support for the levy is higher among younger adults than among older adults."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Support declines steadily with age: 64% (18–29), 57% (30–44), 49% (45–64), 38% (65+). Younger groups show clearly higher support than older groups, supporting choice D.",
+      "wrong": {
+        "A": "64% is the figure for the 18–29 group only, not for all adults; the table does not give an overall percentage.",
+        "B": "The data show a strong, consistent decline across every age bracket, which is a clear relationship with age.",
+        "C": "The table does not report margins of error or sample sizes, and the smooth monotonic pattern is larger than typical sampling noise; nothing supports this claim."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A school offers two versions of a certification course. The table shows enrollment and the number of students who passed for each version.",
+      "columns": ["Course version", "Students enrolled", "Students who passed"],
+      "rows": [
+        ["Online", "500", "300"],
+        ["In-person", "200", "150"]
+      ]
+    },
+    "stem": "A school board member claims the online course is more effective because more students passed it overall. Which choice best evaluates this claim using the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "The claim is supported because 300 students passed the online course, which is more than the 150 who passed the in-person course.",
+      "The data are insufficient to compare the courses because the enrollment numbers differ.",
+      "The claim is weakened because the online course enrolled more students than the in-person course did.",
+      "The claim is weakened because the in-person course had a higher pass rate — 150/200 = 75% versus 300/500 = 60% for the online course."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The board member compares raw counts (300 vs 150), but effectiveness should be measured by pass rate. Online: 300/500 = 60%. In-person: 150/200 = 75%. The in-person course actually had the higher pass rate, so the claim is undermined.",
+      "wrong": {
+        "A": "This repeats the board member's error: raw pass counts favor whichever course enrolls more students and say nothing about effectiveness.",
+        "B": "The differing enrollments do not prevent comparison — pass rates can be computed directly from the table.",
+        "C": "Higher enrollment is precisely why the online course had more total passes; it does not by itself weaken the claim about effectiveness."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "Researchers grouped participants by average daily screen time and recorded each group's mean sleep-quality rating, on a scale of 1 (poor) to 10 (excellent).",
+      "columns": ["Average daily screen time", "Mean sleep-quality rating"],
+      "rows": [
+        ["0–1 hour", "8.2"],
+        ["2–3 hours", "7.5"],
+        ["4–5 hours", "6.8"],
+        ["6 or more hours", "5.9"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Higher daily screen time is associated with lower mean sleep-quality ratings.",
+      "The data prove that reducing screen time would raise sleep-quality ratings.",
+      "The group with the least screen time had the lowest sleep-quality rating.",
+      "Sleep quality is unrelated to daily screen time."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "As screen time increases from 0–1 hour to 6+ hours, the mean sleep-quality rating falls steadily from 8.2 to 5.9. The data support the negative association in A.",
+      "wrong": {
+        "B": "The data show an association, not causation; the groups may differ in other ways, and the study described does not establish that changing screen time changes sleep.",
+        "C": "This is backwards: the 0–1 hour group had the highest rating (8.2), while the 6+ hour group had the lowest (5.9).",
+        "D": "The ratings decline in every step as screen time rises, which is a clear relationship, not an absence of one."
+      }
+    }
+  }
+]

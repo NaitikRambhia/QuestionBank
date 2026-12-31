@@ -1,0 +1,410 @@
+[
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A jar contains 5 red marbles and 3 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both marbles drawn are blue?",
+    "answer_type": "mc",
+    "choices": ["9/64", "3/32", "9/28", "3/28"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "There are 3 blue marbles out of 8 total. The probability the first marble is blue is 3/8. Given the first is blue, the probability the second is blue is 2/7. Multiplying gives (3/8)(2/7) = 6/56 = 3/28.",
+      "wrong": {
+        "A": "This is the probability if the draws were WITH replacement: (3/8)(3/8) = 9/64, but the marbles are not replaced.",
+        "B": "This comes from (3/8)(2/8) = 6/64 = 3/32, incorrectly keeping the total number of marbles at 8 for the second draw instead of reducing it to 7.",
+        "C": "This comes from (3/8)(3/4) or treating only one draw as conditional, e.g. (3/8)(9/?) — it overcounts the favorable outcomes relative to the 28 equally likely unordered pairs."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows the number of students in each grade who are members of the robotics club.",
+      "columns": ["Grade", "Club members", "Non-members"],
+      "rows": [
+        ["Grade 10", "18", "42"],
+        ["Grade 11", "24", "36"],
+        ["Grade 12", "30", "30"]
+      ]
+    },
+    "stem": "If a student is chosen at random from all Grade 11 students, what is the probability that the student is a robotics club member?",
+    "answer_type": "mc",
+    "choices": ["1/3", "2/15", "2/5", "2/3"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "There are 24 Grade 11 club members out of 24 + 36 = 60 Grade 11 students total, so the probability is 24/60 = 2/5.",
+      "wrong": {
+        "A": "This is 24/72, the probability that a club member is in Grade 11 (conditioning on the wrong group — the club members, not the Grade 11 students).",
+        "B": "This is 24/180, the joint probability of being a Grade 11 club member out of all 180 students, not the conditional probability.",
+        "D": "This is the ratio 24:36 simplified as members to non-members within Grade 11, which is a ratio, not a probability."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Events A and B are independent. The probability that event A occurs is 0.6, and the probability that event B occurs is 0.5. What is the probability that neither event occurs?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "0.2",
+    "accepted_answers": ["0.2", ".2", "1/5"],
+    "explanation": {
+      "solution": "Because the events are independent, P(A does not occur and B does not occur) = P(A does not occur) × P(B does not occur) = (1 − 0.6)(1 − 0.5) = 0.4 × 0.5 = 0.2. Check: P(at least one occurs) = 1 − 0.6(0.5)... equivalently, 1 − P(neither) = 0.8, consistent with independence."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For events A and B, P(A or B) = 0.8, P(A) = 0.5, and P(A and B) = 0.1. What is the probability that B occurs and A does not occur?",
+    "answer_type": "mc",
+    "choices": ["0.1", "0.3", "0.4", "0.2"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "First find P(B) using inclusion-exclusion: P(A or B) = P(A) + P(B) − P(A and B), so 0.8 = 0.5 + P(B) − 0.1, giving P(B) = 0.4. The probability that B occurs and A does not occur is P(B) − P(A and B) = 0.4 − 0.1 = 0.3.",
+      "wrong": {
+        "A": "This is just P(A and B) = 0.1, the overlap, not the part of B that lies outside A.",
+        "C": "This is P(B) itself (0.4), but it includes the 0.1 probability where both events occur.",
+        "D": "This is P(neither A nor B) = 1 − P(A or B) = 1 − 0.8 = 0.2, the complement of the union rather than the portion of B outside A."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A bag contains 8 tickets numbered 1 through 8. Two tickets are drawn at random without replacement. What is the probability that the sum of the two numbers on the tickets is even?",
+    "answer_type": "mc",
+    "choices": ["1/2", "1/4", "4/7", "3/7"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sum is even when both tickets are even or both are odd. There are 4 even numbers (2, 4, 6, 8) and 4 odd numbers (1, 3, 5, 7). Favorable pairs: C(4,2) + C(4,2) = 6 + 6 = 12 out of C(8,2) = 28 total pairs, giving 12/28 = 3/7.",
+      "wrong": {
+        "A": "This assumes the two draws are independent with a 1/2 chance each of being even, ignoring that there are exactly 4 even and 4 odd tickets and that the draws are without replacement.",
+        "B": "This is the probability of drawing one specific parity pair (e.g., both even only: 6/28 ≈ 3/14 is not 1/4 either); more precisely it reflects counting only one favorable combination out of four parity outcomes.",
+        "C": "This counts 16/28 favorable outcomes, which would result from miscounting the favorable pairs (e.g., including mixed-parity pairs or using 8 favorable pairs per parity)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In right triangle ABC, the right angle is at C. If sin B = 3/5 and BC = 16, what is the length of hypotenuse AB?",
+    "answer_type": "mc",
+    "choices": ["20", "15", "25", "12"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Relative to angle B, side BC is adjacent and AB is the hypotenuse. Since sin B = 3/5, cos B = 4/5 (3-4-5 triangle). Then cos B = BC/AB = 16/AB = 4/5, so AB = 16 × 5/4 = 20.",
+      "wrong": {
+        "B": "This treats BC = 16 as if it were the side opposite angle B (using sin B = 3/5 would give hypotenuse 80/3 ≈ 26.7, not 15); it does not satisfy any consistent ratio pairing.",
+        "C": "This results from applying the 3/5 ratio to the wrong side pairing, e.g. computing AC = 12 and then scaling incorrectly, or from 16 ÷ (3/5) rounded incorrectly.",
+        "D": "This is the length of leg AC (the side opposite angle B is AC = (3/5)(20) = 12), not the hypotenuse AB."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a right triangle, the hypotenuse has length 15 and the cosine of one of the acute angles is 4/5. What is the area of the triangle?",
+    "answer_type": "mc",
+    "choices": ["9", "108", "54", "36"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "cos θ = adjacent/hypotenuse = 4/5, so the leg adjacent to θ is (4/5)(15) = 12. Then sin θ = 3/5 (a 3-4-5 triangle), so the other leg is (3/5)(15) = 9. The area is (1/2)(12)(9) = 54.",
+      "wrong": {
+        "A": "9 is the length of the leg opposite θ, not the area of the triangle.",
+        "B": "108 = 12 × 9, the product of the legs without the 1/2 factor for area.",
+        "D": "36 is the perimeter of the triangle (9 + 12 + 15), not its area."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right triangle has legs of length 9 and 12. What is the sine of the measure of the smaller acute angle?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "0.6",
+    "accepted_answers": ["0.6", ".6", "3/5"],
+    "explanation": {
+      "solution": "The hypotenuse is √(9² + 12²) = √(81 + 144) = √225 = 15. The smaller acute angle is opposite the shorter leg, 9, so sin θ = 9/15 = 3/5 = 0.6. Check: the larger angle has sine 12/15 = 0.8, and 0.6² + 0.8² = 1, consistent."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A wheelchair ramp is 25 feet long and makes an angle θ with the horizontal ground, where tan θ = 3/4. How many feet does the top of the ramp sit above the ground?",
+    "answer_type": "mc",
+    "choices": ["10", "18.75", "20", "15"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "tan θ = 3/4 describes a 3-4-5 right triangle, so sin θ = 3/5. The height is the side opposite θ along the 25-foot ramp: height = 25 × (3/5) = 15 feet. Check: horizontal run = 25 × (4/5) = 20, and 15² + 20² = 225 + 400 = 625 = 25². ✓",
+      "wrong": {
+        "A": "10 feet would result from using sin θ = 2/5 or other incorrect ratio assignments.",
+        "B": "18.75 = 25 × (3/4) uses tan θ directly as a multiplier of the hypotenuse; tangent is a ratio of legs, not of the hypotenuse.",
+        "C": "20 feet is the horizontal run (25 × 4/5), not the vertical rise."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right triangle has acute angles measuring 30° and 60°, and its hypotenuse has length 8. What is the perimeter of the triangle?",
+    "answer_type": "mc",
+    "choices": ["12 + 4√3", "8 + 8√3", "12 + 8√3", "8 + 4√3"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "In a 30-60-90 triangle with hypotenuse 2k, the legs are k and k√3. Since 2k = 8, k = 4, so the legs are 4 and 4√3. Perimeter = 8 + 4 + 4√3 = 12 + 4√3.",
+      "wrong": {
+        "B": "8 + 8√3 treats the hypotenuse 8 as one leg or doubles the long leg incorrectly; the legs are 4 and 4√3, not 8 and 8√3-related values.",
+        "C": "12 + 8√3 doubles the long leg (using 8√3 instead of 4√3), which corresponds to k = 8 rather than k = 4.",
+        "D": "8 + 4√3 omits the short leg of length 4 from the perimeter."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle has a radius of 7 centimeters. What is the area of the circle, in terms of π?",
+    "answer_type": "mc",
+    "choices": ["49", "14π", "49π", "98π"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Area = πr² = π(7²) = 49π square centimeters.",
+      "wrong": {
+        "A": "49 is r² without multiplying by π, and it also lacks the π needed for an area in terms of π.",
+        "B": "14π = 2πr is the circumference, not the area.",
+        "D": "98π doubles the correct area, likely from using diameter 14 in πr² as if 14 were the radius squared incorrectly (14² = 196, not 98)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle has radius 12 and a central angle of 45°. What is the length of the arc intercepted by this angle, in terms of π?",
+    "answer_type": "mc",
+    "choices": ["3π", "18π", "6π", "9π"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Arc length = (central angle/360°) × circumference = (45/360) × 2π(12) = (1/8) × 24π = 3π.",
+      "wrong": {
+        "B": "18π is the area of the sector: (45/360) × π(12²) = (1/8) × 144π = 18π, which answers a different question.",
+        "C": "6π would correspond to a 90° central angle, not 45°.",
+        "D": "9π results from using (45/360) × 2π(18) or other radius errors; the correct fraction of the circumference 24π is 1/8, giving 3π."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a circle, a central angle measures 80°. What is the measure of an inscribed angle that intercepts the same arc?",
+    "answer_type": "mc",
+    "choices": ["40°", "80°", "100°", "160°"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An inscribed angle is half the measure of the central angle that intercepts the same arc: 80°/2 = 40°.",
+      "wrong": {
+        "B": "80° assumes the inscribed angle equals the central angle; inscribed angles are always half the intercepted arc's central angle.",
+        "C": "100° comes from taking the supplement (180° − 80°) rather than halving; the supplement relates to a different angle configuration.",
+        "D": "160° doubles the central angle, the opposite of the correct relationship."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circular sector has area 12π and a radius of 6. What is the measure of the central angle of the sector, in degrees?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "120",
+    "accepted_answers": ["120"],
+    "explanation": {
+      "solution": "Sector area = (θ/360) × πr². So 12π = (θ/360) × π(36) = (θ/360) × 36π. Dividing both sides by π: 12 = 36θ/360 = θ/10, so θ = 120. Check: (120/360) × 36π = (1/3)(36π) = 12π. ✓"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the equation of the line tangent to the circle x² + y² = 25 at the point (3, 4)?",
+    "answer_type": "mc",
+    "choices": ["4x − 3y = 0", "3x + 4y = 0", "4x + 3y = 25", "3x + 4y = 25"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The point (3, 4) lies on the circle since 9 + 16 = 25. For a circle centered at the origin, the tangent at (x₀, y₀) has equation x₀x + y₀y = r², i.e., 3x + 4y = 25. Check: the point satisfies 9 + 16 = 25, and the radius direction (3, 4) is perpendicular to the tangent's normal (3, 4)... more precisely the tangent line's direction (−4, 3) is perpendicular to the radius vector (3, 4) since (−4)(3) + (3)(4) = 0. ✓",
+      "wrong": {
+        "A": "4x − 3y = 0 passes through (3, 4) with slope 4/3, which is parallel to the radius, not perpendicular to it — this is the line through the origin in the radius direction, not the tangent.",
+        "B": "3x + 4y = 0 has the correct normal direction but does not pass through (3, 4), since 9 + 16 = 25 ≠ 0.",
+        "C": "4x + 3y = 25 passes through (3, 4) but its normal (4, 3) is not parallel to the radius vector (3, 4), so it is not perpendicular to the radius as a tangent must be."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The measures of the angles of a triangle are in the ratio 2 : 3 : 4. What is the measure of the largest angle?",
+    "answer_type": "mc",
+    "choices": ["40°", "60°", "80°", "90°"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let the angles be 2x, 3x, and 4x. Then 2x + 3x + 4x = 180°, so 9x = 180° and x = 20°. The largest angle is 4x = 80°.",
+      "wrong": {
+        "A": "40° is 2x, the smallest angle.",
+        "B": "60° is 3x, the middle angle.",
+        "D": "90° would require the angles to sum differently; it results from assuming a right triangle or miscomputing 4x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Lines m and n are parallel and are cut by a transversal. Two same-side interior angles formed by the transversal measure (3x + 10)° and (2x + 50)°. What is the value of x?",
+    "answer_type": "mc",
+    "choices": ["40", "24", "60", "20"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Same-side interior angles formed by parallel lines are supplementary, so (3x + 10) + (2x + 50) = 180. Then 5x + 60 = 180, so 5x = 120 and x = 24. Check: the angles are 82° and 98°, which sum to 180°. ✓",
+      "wrong": {
+        "A": "40 comes from setting the two expressions equal (3x + 10 = 2x + 50), which applies to congruent angles, not supplementary same-side interior angles.",
+        "C": "60 comes from setting the sum equal to 360° instead of 180°.",
+        "D": "20 comes from arithmetic errors such as 5x = 100 or dropping the constant terms."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, points D and E are the midpoints of sides AB and AC, respectively. If DE = 9, what is the length of BC?",
+    "answer_type": "mc",
+    "choices": ["18", "9", "13.5", "27"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The segment connecting the midpoints of two sides of a triangle (the midsegment) is parallel to the third side and half its length. So BC = 2 × DE = 2 × 9 = 18.",
+      "wrong": {
+        "B": "9 treats DE as equal to BC, ignoring that the midsegment is half the length of the third side.",
+        "C": "13.5 multiplies by 1.5 instead of 2.",
+        "D": "27 triples DE rather than doubling it."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, the exterior angle at vertex A measures 110°. If angle B is 30° less than angle C, what is the measure of angle C?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "70",
+    "accepted_answers": ["70"],
+    "explanation": {
+      "solution": "The exterior angle at A equals the sum of the two remote interior angles: angle B + angle C = 110°. Since angle B = angle C − 30, substitute: (angle C − 30) + angle C = 110, so 2(angle C) = 140 and angle C = 70. Check: angle B = 40, and 40 + 70 = 110. ✓"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, the bisector of angle A meets side BC at point D. Angle A measures 50°, and angle ADC measures 95°. What is the measure of angle B?",
+    "answer_type": "mc",
+    "choices": ["45°", "70°", "60°", "85°"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Since AD bisects angle A = 50°, angle BAD = 25°. Angles ADB and ADC are supplementary, so angle ADB = 180° − 95° = 85°. In triangle ABD, angle B = 180° − 25° − 85° = 70°.",
+      "wrong": {
+        "A": "45° comes from subtracting the full angle A (50°) from 95° instead of using the half-angle BAD = 25°.",
+        "C": "60° results from using angle ADB = 95° directly or other angle-chase errors, e.g., 180 − 50 − 70 misassigned.",
+        "D": "85° is the measure of angle ADB itself, not angle B."
+      }
+    }
+  }
+]

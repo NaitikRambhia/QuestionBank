@@ -1,0 +1,542 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Materials scientists have developed a lightweight fiber that draws its strength from the structure of spider silk. Unlike conventional synthetic fibers, the new material is fully biodegradable and can be produced without the high-energy processes used to manufacture petroleum-based polymers. The researchers emphasize that the fiber's real value lies not in any single property but in the combination of toughness, lightness, and environmental compatibility, a combination no commercial fiber currently offers."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Spider silk is the strongest natural fiber known to scientists.",
+      "Petroleum-based polymers are too energy-intensive to remain viable.",
+      "Biodegradable materials will soon replace all synthetic fibers.",
+      "The new fiber is significant because it combines several desirable properties that existing fibers lack."
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "solution": "The passage builds to the claim that the fiber's value is the combination of toughness, lightness, and biodegradability — a combination no commercial fiber offers. Choice D captures this directly.",
+      "wrong": {
+        "A": "The passage never claims spider silk is the strongest fiber; it only says the fiber draws strength from its structure.",
+        "B": "The passage notes petroleum-based polymers require high-energy production but does not argue they will become unviable.",
+        "C": "The passage does not predict that biodegradable materials will replace all synthetics."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Every autumn, monarch butterflies undertake a migration of up to 3,000 miles from breeding grounds in Canada and the northern United States to forests in central Mexico. For decades, scientists assumed the insects navigated primarily by the sun. Recent tracking studies complicate that picture: disoriented monarchs still head south on overcast days, suggesting they also rely on an internal magnetic compass. What remains unclear is how the two navigation systems interact — whether the magnetic sense acts as a backup, a calibrator, or a component of a single integrated mechanism."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Monarch butterflies migrate 3,000 miles each autumn.",
+      "New evidence shows monarch navigation is more complex than previously believed, and researchers have not yet determined how its components work together.",
+      "Monarchs use a magnetic compass to replace solar navigation.",
+      "Scientists disagree about whether monarchs migrate to Mexico."
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "The passage opens with the migration, then shows the old sun-only model is incomplete (monarchs navigate without sun) and closes by stating the interaction between systems is unknown. B captures both the revised understanding and the open question.",
+      "wrong": {
+        "A": "This is a supporting detail, not the main idea.",
+        "C": "The passage says the magnetic compass supplements rather than replaces solar navigation, and the relationship is unresolved.",
+        "D": "The migration itself is undisputed; only the navigation mechanism is in question."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For most of the twentieth century, historians treated the printing press as the decisive engine of the Reformation, arguing that cheap printed pamphlets spread reformist ideas faster than authorities could suppress them. That account, however, has been revised in two ways. First, manuscript copying remained widespread well into the print era, so print amplified rather than replaced older networks. Second, the timing no longer fits neatly: many reformers had built their movements before affordable print runs were common. Print mattered, the revisionists concede — but as an accelerant of processes already underway, not as the movement's sole cause."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The printing press had no meaningful effect on the Reformation.",
+      "Printed pamphlets mattered less than manuscript copying during the Reformation.",
+      "Historians now view print as an accelerant of the Reformation rather than its sole cause.",
+      "Reformist movements began only after affordable print became widespread."
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "The passage describes the old view, then the revision: print amplified existing networks and was not the sole cause — it was an accelerant of processes already underway. C restates that precisely.",
+      "wrong": {
+        "A": "The revisionists explicitly concede print mattered.",
+        "B": "Manuscript copying remained widespread, but the passage never ranks it above print.",
+        "D": "The text says reformers built movements before affordable print was common, the opposite of this choice."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A crew excavating a seventeenth-century shipwreck off the Atlantic coast expected to find evidence of a storm-driven sinking: scattered cargo, torn hull timbers, the debris field typical of a vessel lost in heavy weather. Instead, the cargo lay in unusually orderly rows, the hull showed deliberate breaches rather than storm damage, and ballast stones had been shifted to list the ship toward an inlet. Archaeologists now suspect the vessel was sunk on purpose — perhaps to conceal its manifest, perhaps as part of a smuggling operation — though they caution that the evidence remains circumstantial."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "New evidence suggests the shipwreck may have been deliberately constructed rather than caused by a storm.",
+      "Storms rarely damage shipwrecks as severely as archaeologists expect.",
+      "The ship's manifest has been recovered from the wreck site.",
+      "Smugglers sank many ships during the seventeenth century."
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "solution": "The passage contrasts the expected storm-sinking evidence with the orderly cargo, deliberate breaches, and shifted ballast, leading archaeologists to suspect a deliberate sinking. B captures this main idea while the caveat keeps it as a suspicion, not a certainty.",
+      "wrong": {
+        "B": "The passage says nothing about storms in general; it concerns one wreck's evidence.",
+        "C": "The manifest is mentioned only as a possible motive for sinking, not as recovered.",
+        "D": "Smuggling is offered as one possible explanation, not an established fact about many ships."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Rooftop solar panels are becoming common in suburban neighborhoods, where residents typically pay the full installation cost themselves and receive a modest credit on their electric bills. Community solar gardens work differently. Residents subscribe to a shared solar array, often sited on a nearby field or warehouse roof, and receive credits for the electricity their subscription generates — without installing anything on their own property. Because the array is shared, renters and homeowners alike can participate, which is the model's main appeal."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Rooftop solar panels are less popular than community solar gardens.",
+      "Electric bill credits are the only benefit of solar energy programs.",
+      "Community solar gardens let people benefit from solar energy without installing panels on their own homes.",
+      "Community solar arrays are built exclusively on warehouse roofs."
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "The passage explains how subscriptions to shared arrays provide credits without on-site installation, and identifies accessibility for renters and homeowners as the model's main appeal. B restates this.",
+      "wrong": {
+        "A": "The text calls rooftop panels 'becoming common,' not less popular.",
+        "B": "Bill credits are one mechanism described, not 'the only benefit.'",
+        "D": "Warehouse roofs are given only as one example of possible siting."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After reviewing three competing proposals over two marathon sessions that ran well past midnight, the budget committee ___ divided in its opinion on the proposed budget."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "The subject is the singular collective noun 'committee,' and the sentence describes a current state, so the singular present-tense verb 'is' is required.",
+      "wrong": {
+        "A": "Plural 'are' treats the committee as separate members rather than a single body.",
+        "C": "'Were' is plural and past tense; neither matches the singular subject nor the present context.",
+        "D": "'Have been' is plural and implies a completed past condition."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Of all the six candidates interviewed for the open position over the past month, the panel ultimately rated ___ as the most thoroughly prepared overall."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "she",
+      "herself",
+      "her and the others",
+      "her"
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "solution": "The blank follows the verb 'rated' and functions as the object of that verb, so the objective-case pronoun 'her' is required.",
+      "wrong": {
+        "A": "'She' is a subject pronoun and cannot serve as the object of 'rated.'",
+        "B": "'Herself' is reflexive and cannot be used as a simple object here.",
+        "C": "This phrase does not supply the needed objective pronoun and changes the meaning."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "By the time the three-year grant period officially comes to an end next June, the research laboratory ___ three separate working prototypes of its portable water-filtering device."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "will have built",
+      "will build",
+      "would have built",
+      "has built"
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "solution": "'By the time ... next June' marks a future deadline, and the verb must show that the building will be complete before that point, requiring the future perfect 'will have built.'",
+      "wrong": {
+        "B": "Simple future 'will build' does not convey completion before the deadline.",
+        "C": "'Would have built' is conditional and requires an 'if' clause that is absent.",
+        "D": "'Has built' is present perfect and cannot reach into a future deadline."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Not only ___ the rare disease's underlying mechanism in detail, but the researchers also successfully identified two promising early-stage candidate treatments for clinical trials last year."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "the researchers explained",
+      "the researchers did explain",
+      "did the researchers explain",
+      "explaining did the researchers"
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "When 'Not only' begins a sentence, the auxiliary verb must precede the subject for inversion: 'Not only did the researchers explain.'",
+      "wrong": {
+        "A": "Missing inversion; the auxiliary must precede the subject.",
+        "B": "Inversion is still required even though 'did' appears later in the clause.",
+        "D": "The gerund 'explaining' breaks the clause structure entirely."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The revised elementary curriculum, together with all of its supplementary workbooks and teacher guides, ___ designed to fit neatly within a standard fifty-minute class period."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "was",
+      "were",
+      "are",
+      "have been"
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "solution": "Phrases like 'along with its supplementary workbooks' are parenthetical and do not change the subject's number. The subject is the singular 'curriculum,' so the singular verb 'was' is correct.",
+      "wrong": {
+        "B": "'Were' incorrectly treats the parenthetical phrase as part of the subject.",
+        "C": "'Are' is plural and also ignores the sentence's past-tense context.",
+        "D": "'Have been' is plural and does not agree with the singular subject."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Dr. Okafor describes her team's five-year study of urban rooftop gardens as 'a snapshot, not a trend.' The gardens improved soil moisture and attracted pollinators in every neighborhood sampled, she notes, but the study tracked only forty sites in a single city and relied on volunteer-maintained plots. She cautions that the findings cannot be generalized to cities with different climates, budgets, or maintenance practices."
+    },
+    "stem": "Based on the text, it can most reasonably be inferred that Dr. Okafor believes:",
+    "answer_type": "mc",
+    "choices": [
+      "Rooftop gardens should be banned outside her study area.",
+      "The study's conclusions should be applied cautiously because the sample is limited.",
+      "Volunteer-maintained plots are more effective than professional ones.",
+      "Other cities have already replicated her team's findings."
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "Dr. Okafor calls the study 'a snapshot, not a trend,' notes the small single-city sample, and warns the findings cannot be generalized. B follows directly.",
+      "wrong": {
+        "A": "Nothing in the text suggests she opposes gardens; she reports positive local effects.",
+        "C": "She mentions volunteer plots as a limitation, not as evidence of superiority.",
+        "D": "She says findings cannot be generalized; she mentions no replication."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Chef Amara Diallo describes her restaurant's menu as 'a negotiation with the seasons.' Each week she visits the small farms that supply her kitchen, and whatever the fields yield that week — a glut of bitter greens after the first frost, say, or an early flush of tomatoes — shapes the dishes she offers. Diners who ask for the same dish year-round are politely redirected, because Diallo refuses to import produce out of season even when customers request it."
+    },
+    "stem": "Based on the text, it can most reasonably be inferred that Diallo's restaurant prioritizes:",
+    "answer_type": "mc",
+    "choices": [
+      "keeping a fixed menu that satisfies returning customers",
+      "minimizing food costs by using whatever is cheapest",
+      "importing exotic ingredients when local supply runs short",
+      "adapting the menu to what local farms can supply each week"
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "solution": "The menu changes weekly based on what the local farms yield, and Diallo refuses out-of-season imports even when asked. B captures this priority.",
+      "wrong": {
+        "A": "She redirects customers who want the same dish year-round — the opposite of a fixed menu.",
+        "B": "Her motivation is seasonal/local sourcing, not cost.",
+        "C": "She refuses to import produce out of season."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the school board moved lunch service from noon to 1:15 p.m., tardiness in the morning block fell by nearly a third over two semesters. Principal Vega acknowledges the timing shift as 'the most plausible explanation,' but she also notes that the district simultaneously hired twelve new teachers, expanded the counseling staff, and piloted a new attendance-tracking app. 'Correlation isn't proof,' she told the school paper. 'I'm not ready to say the lunch bell caused anything.'"
+    },
+    "stem": "Based on the text, it can most reasonably be inferred that Principal Vega believes:",
+    "answer_type": "mc",
+    "choices": [
+      "The later lunch time definitively caused the drop in tardiness.",
+      "The attendance-tracking app is responsible for the improvement.",
+      "Several changes happened at once, so the cause of the improvement cannot yet be isolated.",
+      "The new teachers are unrelated to student attendance."
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "Vega calls the lunch shift 'the most plausible explanation' yet lists three simultaneous changes and quotes 'correlation isn't proof.' She believes causation cannot yet be isolated — B.",
+      "wrong": {
+        "A": "She explicitly refuses to claim the lunch time caused anything.",
+        "B": "She lists the app as one of several confounding changes, not the cause.",
+        "D": "She does not say the teachers are unrelated; she says multiple factors changed at once."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The trail guide describes the final ridge crossing as 'manageable in dry weather but treacherous after rain.' Her map marks two reliable water sources along the route, yet she warns that seasonal streams can vanish by midsummer, and that the ridge's granite slabs become slick enough to defeat even experienced hikers. Groups are advised to carry extra water and to turn back rather than press on if the weather turns."
+    },
+    "stem": "Based on the text, it can most reasonably be inferred that the ridge crossing is most dangerous when:",
+    "answer_type": "mc",
+    "choices": [
+      "the slabs are wet, since the granite becomes slick",
+      "hikers attempt it without a map",
+      "water sources along the route are plentiful",
+      "the weather turns dry and clear"
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "solution": "The guide says the crossing is 'treacherous after rain' and that wet granite slabs 'become slick enough to defeat even experienced hikers.' B combines these two stated dangers.",
+      "wrong": {
+        "B": "The guide mentions carrying maps indirectly but never identifies maplessness as the key danger.",
+        "C": "Plentiful water sources would reduce risk; the concern is that streams can vanish.",
+        "D": "The guide says the crossing is manageable in dry weather — dry conditions are safer."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Marta's notes from the archaeology field school are obsessively precise: every trench is measured to the centimeter, every find is photographed from three angles, and every day's entries end with a weather report. Her instructor says the habit began after a 2019 season in which a poorly documented layer forced the team to re-excavate an entire square. 'We lost three days and a lot of trust in our own records,' she wrote. 'Never again.'"
+    },
+    "stem": "Based on the text, it can most reasonably be inferred that the instructor's meticulous record-keeping is:",
+    "answer_type": "mc",
+    "choices": [
+      "a requirement imposed by the funding agency",
+      "a response to a past failure in documentation",
+      "an attempt to impress visiting researchers",
+      "unrelated to the team's earlier work"
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "The text explicitly links the habit to the 2019 season where poor documentation forced re-excavation. A is directly supported.",
+      "wrong": {
+        "A": "No funding agency is mentioned.",
+        "C": "There is no mention of impressing anyone; the motive is avoiding a repeated loss.",
+        "D": "The text states the habit arose directly from the earlier documentation failure."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The restaurant critic's review was ___: she singled out the exact temperature of the bread, the vintage of the olive oil, and the two-second sear on the scallops, leaving little doubt that the meal had been scrutinized course by course."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "perfunctory",
+      "ambiguous",
+      "dismissive",
+      "detailed"
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "solution": "The passage emphasizes precise, exhaustive description of individual dishes, which 'detailed' captures.",
+      "wrong": {
+        "A": "'Perfunctory' means cursory or done without care — the opposite of the intense scrutiny described.",
+        "B": "The review is anything but ambiguous; it is extremely specific.",
+        "C": "'Dismissive' implies contempt, but the reviewer describes the meal with evident attention, not disdain."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the peace treaty was formally ___ by all signatory nations within a year, its provisions remained largely unenforced for decades, and observers still debate whether it ended the conflict or merely froze it in place."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "ratified",
+      "drafted",
+      "condemned",
+      "dissolved"
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "solution": "A treaty signed and approved by all nations 'within a year' has been ratified — formally confirmed. The contrast with 'unenforced' provisions fits.",
+      "wrong": {
+        "B": "'Drafted' means written initially; the passage describes completed approval by signatories.",
+        "C": "'Condemned' would mean denounced, contradicting 'all signatory nations' accepting it.",
+        "D": "'Dissolved' means ended or disbanded; the treaty remained in place, just unenforced."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The ambassador's remarks about the trade dispute were so ___ that several journalists initially read them as conciliatory, only to realize hours later that every sentence contained a carefully worded threat."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "transparent",
+      "overt",
+      "veiled",
+      "sincere"
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "solution": "The remarks sounded conciliatory at first but concealed threats, requiring journalists to look past the surface — 'veiled' (indirectly expressed) fits best.",
+      "wrong": {
+        "A": "'Transparent' means open and clear; the remarks required delayed decoding.",
+        "B": "'Overt' means openly expressed; the threats were disguised, not overt.",
+        "D": "'Sincere' is contradicted by the revelation that every sentence contained a threat."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The novelist's prose is ___: beneath its polished, almost courtly surface runs a current of dry, mordant humor that surfaces without warning, so that a scene of domestic tenderness can pivot, mid-paragraph, into something quietly savage."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "uniform",
+      "unpredictable",
+      "monotonous",
+      "sentimental"
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "solution": "The passage describes a register that shifts without warning — polished surface pivoting to savage humor — making 'unpredictable' the most precise choice.",
+      "wrong": {
+        "A": "'Uniform' is contradicted by the mid-paragraph tonal pivots.",
+        "C": "'Monotonous' implies flat repetition, the opposite of the described variation.",
+        "D": "'Sentimental' captures only the surface tenderness, ignoring the 'quietly savage' undercurrent."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After three days of unseasonable heat, the trail had become ___: loose gravel shifted under every footstep, and several hikers turned back rather than risk the exposed scramble to the summit."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "picturesque",
+      "serene",
+      "well-marked",
+      "treacherous"
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "solution": "Loose gravel, foot instability, and hikers turning back to 'avoid risk' all signal danger — 'treacherous' fits.",
+      "wrong": {
+        "A": "'Picturesque' describes scenic beauty and is irrelevant to the safety hazard described.",
+        "B": "'Serene' implies calm and safety, contradicted by the hazards.",
+        "C": "'Well-marked' is a positive trail feature and says nothing about the hazardous conditions."
+      }
+    }
+  }
+]

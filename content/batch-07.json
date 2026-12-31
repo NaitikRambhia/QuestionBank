@@ -1,0 +1,487 @@
+[
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Despite months of careful planning the product launch went smoothly and the team celebrated that evening."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "Despite, months of careful planning the product launch went smoothly and the team celebrated that evening.",
+      "Despite months of careful planning, the product launch went smoothly and the team celebrated that evening.",
+      "Despite months of careful planning; the product launch went smoothly and the team celebrated that evening.",
+      "Despite months of careful planning the product launch, went smoothly and the team celebrated that evening."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "\"Despite months of careful planning\" is an introductory dependent phrase; it must be separated from the main clause by a comma.",
+      "wrong": {
+        "A": "A comma cannot be placed immediately after a preposition like \"Despite\"; the whole introductory phrase needs to stay together before the comma.",
+        "C": "A semicolon cannot join a dependent phrase to an independent clause; a semicolon requires independent clauses on both sides.",
+        "D": "The comma is misplaced after \"launch\"; the boundary error is between the introductory phrase and the main clause."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The eclipse lasted only ninety seconds viewers across the country had gathered in parks and backyards to watch it."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The eclipse lasted only ninety seconds, viewers across the country had gathered in parks and backyards to watch it.",
+      "The eclipse lasted only ninety seconds viewers across the country, had gathered in parks and backyards to watch it.",
+      "The eclipse lasted only ninety seconds; viewers across the country had gathered in parks and backyards to watch it.",
+      "The eclipse lasted only ninety seconds: viewers across the country had gathered in parks and backyards to watch it."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Both sides of the boundary are independent clauses (each has a subject and verb and can stand alone), so they must be joined by a semicolon, a period, or a comma plus a coordinating conjunction. A semicolon is the cleanest fix.",
+      "wrong": {
+        "A": "A comma alone cannot join two independent clauses; this is a comma splice.",
+        "B": "The comma after \"country\" breaks the subject \"viewers across the country\" away from its verb; the real boundary error is between the two clauses.",
+        "D": "A colon introduces an explanation, list, or elaboration of what precedes it; the second clause is an independent clause of equal weight, not an elaboration of the eclipse's duration."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The seminar covers three topics history, economics, and ethics."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The seminar covers three topics, history, economics, and ethics.",
+      "The seminar covers three topics: history, economics, and ethics.",
+      "The seminar covers three topics; history, economics, and ethics.",
+      "The seminar covers three topics history: economics, and ethics."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A colon correctly introduces the list of three topics that explains \"three topics.\"",
+      "wrong": {
+        "A": "A comma cannot introduce a list after a complete clause; it produces a comma splice-like error and confuses the list items with independent elements.",
+        "C": "A semicolon joins independent clauses; what follows is a list, not a clause.",
+        "D": "The colon is placed before only part of the list and leaves \"history\" stranded; the colon must come before the entire list."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The novel's final chapter a meditation on grief was praised by reviewers for its restraint."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The novel's final chapter a meditation on grief, was praised by reviewers for its restraint.",
+      "The novel's final chapter; a meditation on grief; was praised by reviewers for its restraint.",
+      "The novel's final chapter: a meditation on grief, was praised by reviewers for its restraint.",
+      "The novel's final chapter, a meditation on grief, was praised by reviewers for its restraint."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "\"A meditation on grief\" is a nonrestrictive appositive renaming \"chapter\" — the sentence works without it — so it must be enclosed in a pair of commas (or dashes).",
+      "wrong": {
+        "A": "Only one comma is added, leaving the appositive half-open; nonrestrictive elements need a mark on each side.",
+        "B": "Semicolons cannot set off an appositive inside a clause; they separate independent clauses or items in a complex list.",
+        "C": "A colon cannot interrupt the subject \"chapter\" from its verb \"was praised\"; it also lacks a closing mark for the appositive."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The experiment's results were inconclusive, however, the research team decided to extend the study for another year."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The experiment's results were inconclusive; however, the research team decided to extend the study for another year.",
+      "The experiment's results were inconclusive however the research team decided to extend the study for another year.",
+      "The experiment's results were inconclusive, however the research team decided to extend the study for another year.",
+      "The experiment's results were inconclusive however, the research team decided to extend the study for another year."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "\"However\" is a conjunctive adverb, not a coordinating conjunction, so it cannot be joined to the first clause by a comma alone. A semicolon before \"however\" (with a comma after it) correctly separates the two independent clauses.",
+      "wrong": {
+        "B": "With no punctuation at all, the two independent clauses run together into a run-on.",
+        "C": "A single comma before \"however\" produces a comma splice; \"however\" is not one of the FANBOYS conjunctions that can follow a comma.",
+        "D": "The comma after \"however\" does not fix the boundary between the clauses; the clause boundary still lacks a semicolon, period, or conjunction."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which expression is equivalent to (x + 5)(x - 2)?",
+    "answer_type": "mc",
+    "choices": [
+      "x^2 + 3x - 10",
+      "x^2 - 3x - 10",
+      "x^2 + 3x + 10",
+      "x^2 - 7x - 10"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "FOIL: x·x = x^2, x·(-2) = -2x, 5·x = 5x, 5·(-2) = -10. Combining the middle terms gives x^2 + 3x - 10.",
+      "wrong": {
+        "B": "The sign of the x term is flipped; +5x and -2x combine to +3x, not -3x.",
+        "C": "The constant term should be -10 because 5 and -2 have opposite signs.",
+        "D": "-7x comes from adding -2x and -5x; the second factor contributes +5x, not -5x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x ≠ 4, the expression (x^2 - 16)/(x - 4) can be written as x + k, where k is a constant. What is the value of k?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "4",
+    "accepted_answers": [
+      "4",
+      "4.0"
+    ],
+    "explanation": {
+      "solution": "Factor the numerator: x^2 - 16 = (x - 4)(x + 4). Then (x - 4)(x + 4)/(x - 4) = x + 4 for x ≠ 4, so k = 4. Check: at x = 5, the original gives (25 - 16)/1 = 9 and x + k = 5 + 4 = 9."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x ≠ 0 and x ≠ -3, which expression is equivalent to (2x + 6)/(x^2 + 3x)?",
+    "answer_type": "mc",
+    "choices": [
+      "2/(x + 3)",
+      "2/x",
+      "(2x + 2)/x",
+      "2x/(x + 3)"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Factor numerator and denominator: 2x + 6 = 2(x + 3) and x^2 + 3x = x(x + 3). Canceling (x + 3) gives 2/x for x ≠ 0, -3.",
+      "wrong": {
+        "A": "This cancels the wrong factor: it treats the numerator as if only x + 3 were canceled but leaves the denominator's x missing.",
+        "C": "This results from canceling incorrectly term by term rather than factoring; 2x + 6 is not 2x + 2.",
+        "D": "The numerator was simplified to 2x instead of 2(x + 3); the constant 6 was dropped."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x^2 + 8x + 10. Which equivalent form shows the vertex of the graph of y = f(x)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-6",
+    "accepted_answers": [
+      "-6",
+      "-6.0"
+    ],
+    "explanation": {
+      "solution": "Complete the square: f(x) = (x^2 + 8x + 16) - 16 + 10 = (x + 4)^2 - 6. In vertex form (x + 4)^2 + b, b = -6. Check: f(-4) = 16 - 32 + 10 = -6."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For all real numbers x, which expression is equivalent to ((x + 4)^2 - x^2)/8?",
+    "answer_type": "mc",
+    "choices": [
+      "(x + 4)/8",
+      "x^2/8 + 2",
+      "x + 8",
+      "x + 2"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expand (x + 4)^2 = x^2 + 8x + 16. Subtracting x^2 gives 8x + 16. Dividing by 8 yields x + 2.",
+      "wrong": {
+        "A": "This incorrectly distributes the division over only part of the expansion; the x^2 terms cancel entirely, not partially.",
+        "B": "The square was not expanded correctly; (x + 4)^2 - x^2 is linear, not quadratic.",
+        "C": "8x + 16 divided by 8 is x + 2, not x + 8; the constant 16/8 = 2 was miscomputed."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the sum of the solutions of the equation x^2 - 7x + 12 = 0?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "7",
+    "accepted_answers": [
+      "7",
+      "7.0"
+    ],
+    "explanation": {
+      "solution": "Factor: x^2 - 7x + 12 = (x - 3)(x - 4) = 0, so the solutions are x = 3 and x = 4. Their sum is 3 + 4 = 7 (which also equals -b/a = 7 by Vieta's formulas)."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The system of equations y = x^2 - 3 and y = 2x has two solutions. What is the product of the x-coordinates of the two solutions?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-3",
+    "accepted_answers": [
+      "-3",
+      "-3.0"
+    ],
+    "explanation": {
+      "solution": "Set the expressions equal: x^2 - 3 = 2x, so x^2 - 2x - 3 = 0. Factor: (x - 3)(x + 1) = 0, giving x = 3 and x = -1. The product is 3 · (-1) = -3 (also the constant term of the monic quadratic)."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "How many distinct real solutions does the equation x^2 + 2x + 5 = 0 have?",
+    "answer_type": "mc",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The discriminant is b^2 - 4ac = 2^2 - 4(1)(5) = 4 - 20 = -16. A negative discriminant means the equation has no real solutions.",
+      "wrong": {
+        "B": "A single real solution occurs when the discriminant is 0; here it is -16.",
+        "C": "Two real solutions require a positive discriminant; the negative discriminant rules them out.",
+        "D": "A cubic or higher equation could have three real roots, but this is a quadratic, which has at most two real solutions."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What are the x-coordinates of the points where the graphs of y = x^2 and y = 3x - 2 intersect?",
+    "answer_type": "mc",
+    "choices": [
+      "x = -1 and x = -2",
+      "x = 1 and x = 2",
+      "x = 1 and x = -2",
+      "x = 2 and x = -2"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "At intersection points the y-values are equal: x^2 = 3x - 2, so x^2 - 3x + 2 = 0. Factor: (x - 1)(x - 2) = 0, giving x = 1 and x = 2.",
+      "wrong": {
+        "A": "These are the negatives of the correct roots; they satisfy x^2 + 3x + 2 = 0, not x^2 - 3x + 2 = 0.",
+        "C": "Mixing one positive and one negative root does not satisfy the equation; both roots are positive because the product of the roots is +2.",
+        "D": "x = -2 is not a solution: (-2)^2 = 4 but 3(-2) - 2 = -8."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the product of all real solutions of the equation x^4 - 5x^2 + 4 = 0?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "4",
+    "accepted_answers": [
+      "4",
+      "4.0"
+    ],
+    "explanation": {
+      "solution": "Let u = x^2: u^2 - 5u + 4 = 0, so (u - 1)(u - 4) = 0 and u = 1 or u = 4. Thus x^2 = 1 gives x = ±1, and x^2 = 4 gives x = ±2. The four real solutions are 1, -1, 2, -2, whose product is (1)(-1)(2)(-2) = 4. Check: the equation is monic with constant term 4, so by Vieta's formulas the product of all four roots is 4."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x^2 - 8x + 13. What is the minimum value of f(x)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-3",
+    "accepted_answers": [
+      "-3",
+      "-3.0"
+    ],
+    "explanation": {
+      "solution": "Complete the square: f(x) = (x^2 - 8x + 16) - 16 + 13 = (x - 4)^2 - 3. Since (x - 4)^2 ≥ 0, the minimum value is -3, occurring at x = 4. Check: f(4) = 16 - 32 + 13 = -3."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function g is defined by g(x) = 5 · 2^x. What is the value of g(2)?",
+    "answer_type": "mc",
+    "choices": [
+      "10",
+      "14",
+      "20",
+      "25"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "g(2) = 5 · 2^2 = 5 · 4 = 20.",
+      "wrong": {
+        "A": "This multiplies 5 by 2 instead of by 2^2; the exponent must be evaluated first.",
+        "B": "14 comes from 5 + 9 or other incorrect arithmetic; 2^2 = 4 and 5 · 4 = 20.",
+        "D": "25 would be 5 · 5, i.e., confusing 2^2 with 5 or squaring the wrong base."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function h is defined by h(t) = 3 · 2^t. What is the value of h(4)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "48",
+    "accepted_answers": [
+      "48",
+      "48.0"
+    ],
+    "explanation": {
+      "solution": "h(4) = 3 · 2^4 = 3 · 16 = 48. Check: 2^4 = 16 and 3 · 16 = 48."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A company's profit, in thousands of dollars, is modeled by P(x) = 2.5x^2 - 40x + 500, where x is the number of units produced, in hundreds."
+    },
+    "stem": "What is the minimum value of P(x), in thousands of dollars?",
+    "answer_type": "mc",
+    "choices": [
+      "160",
+      "320",
+      "340",
+      "500"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The vertex occurs at x = -b/(2a) = 40/(2 · 2.5) = 40/5 = 8. Then P(8) = 2.5(64) - 40(8) + 500 = 160 - 320 + 500 = 340. Since the coefficient of x^2 is positive, this is a minimum.",
+      "wrong": {
+        "A": "160 is the value of the first term 2.5x^2 alone at x = 8; the full function value is 340.",
+        "B": "320 is the magnitude of the linear term -40x at x = 8; it must be combined with all terms.",
+        "D": "500 is the constant term P(0), the profit at zero production — not the minimum over all x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A town's population, in thousands, is modeled by P(t) = 45 · 1.04^t, where t is the number of years after 2020."
+    },
+    "stem": "Which statement best interprets the number 1.04 in this model?",
+    "answer_type": "mc",
+    "choices": [
+      "The town's population increases by 4 thousand people each year.",
+      "The town's population increases by 4% each year.",
+      "The town's population increases by 0.04% each year.",
+      "The town's population reaches 1.04 thousand people after one year."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "In an exponential model a·b^t, the base b = 1 + r where r is the growth rate. Here 1.04 = 1 + 0.04, so the population grows by 4% per year.",
+      "wrong": {
+        "A": "Exponential growth is not a fixed linear amount per year; the absolute increase grows each year. Also, the model's units are thousands.",
+        "C": "The growth rate is the base minus 1, i.e., 0.04 = 4%, not 0.04%.",
+        "D": "At t = 1 the population is 45 · 1.04 ≈ 46.8 thousand, not 1.04 thousand."
+      }
+    }
+  }
+]

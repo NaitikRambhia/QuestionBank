@@ -40,17 +40,17 @@ for (const [i, q] of arr.entries()) {
   if (q.stimulus_type === "text" && !q.stimulus?.body) errors.push(`${at}: text stimulus missing body`);
   if (q.stimulus_type === "table" && (!q.stimulus?.columns || !q.stimulus?.rows)) errors.push(`${at}: table stimulus missing columns/rows`);
 
-  const key = norm(q.stem);
-  if (stems.has(key)) errors.push(`${at}: duplicate stem within batch`);
+  const key = norm(q.stem) + "|" + norm(q.stimulus?.body ?? "");
+  if (stems.has(key)) errors.push(`${at}: duplicate question within batch`);
   stems.add(key);
 }
 
 // near-dup vs DB
 const sql = postgres(process.env.DATABASE_URL, { prepare: false });
-const existing = await sql`select lower(regexp_replace(stem, '[^a-zA-Z0-9]+', ' ', 'g')) as s from questions`;
+const existing = await sql`select lower(regexp_replace(coalesce(stem,'') || '|' || coalesce(stimulus->>'body',''), '[^a-zA-Z0-9]+', ' ', 'g')) as s from questions`;
 const existingSet = new Set(existing.map((r) => r.s.trim()));
 for (const [i, q] of arr.entries()) {
-  if (existingSet.has(norm(q.stem))) errors.push(`#${i + 1}: stem already exists in DB`);
+  if (existingSet.has(norm(q.stem) + "|" + norm(q.stimulus?.body ?? ""))) errors.push(`#${i + 1}: question already exists in DB`);
 }
 await sql.end();
 
