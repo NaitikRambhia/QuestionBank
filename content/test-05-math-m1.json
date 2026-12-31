@@ -1,0 +1,456 @@
+[
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 3(x + 4) = 2x + 29, what is the value of x?",
+  "answer_type": "mc",
+  "choices": ["25", "17", "9", "-9"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Distribute the 3: 3x + 12 = 2x + 29. Subtract 2x from both sides: x + 12 = 29. Subtract 12: x = 17. Check: 3(17 + 4) = 3(21) = 63 and 2(17) + 29 = 34 + 29 = 63.",
+   "wrong": {
+    "A": "This comes from forgetting to distribute the 3, solving 3x + 4 = 2x + 29 instead.",
+    "C": "This results from an arithmetic slip after isolating x + 12 = 29, e.g. subtracting 20 instead of 12.",
+    "D": "This drops the sign when moving 12 to the other side, computing x = 29 - 38 or similar."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If (2/3)(x - 6) = x - 10, what is the value of x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "18",
+  "accepted_answers": ["18"],
+  "explanation": {
+   "solution": "Multiply both sides by 3 to clear the fraction: 2(x - 6) = 3(x - 10), so 2x - 12 = 3x - 30. Subtract 2x from both sides: -12 = x - 30. Add 30: x = 18. Check: (2/3)(18 - 6) = (2/3)(12) = 8 and 18 - 10 = 8."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which ordered pair (x, y) is a solution to the equation 5x - 2y = 18?",
+  "answer_type": "mc",
+  "choices": ["(2, 4)", "(1, 4)", "(4, 1)", "(5, 3)"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Substitute each pair into 5x - 2y. For (4, 1): 5(4) - 2(1) = 20 - 2 = 18, so (4, 1) works. The others give 5(2) - 2(4) = 2, 5(1) - 2(4) = -3, and 5(5) - 2(3) = 19.",
+   "wrong": {
+    "A": "5(2) - 2(4) = 10 - 8 = 2, not 18.",
+    "B": "5(1) - 2(4) = 5 - 8 = -3, not 18.",
+    "D": "5(5) - 2(3) = 25 - 6 = 19, not 18."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If f(x) = -4x + 21, what is the value of f(3)?",
+  "answer_type": "mc",
+  "choices": ["33", "9", "-33", "-9"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "f(3) = -4(3) + 21 = -12 + 21 = 9.",
+   "wrong": {
+    "A": "This ignores the negative sign on the coefficient, computing 4(3) + 21 = 33.",
+    "C": "This treats the constant term as negative, computing -4(3) - 21 = -33.",
+    "D": "This combines sign errors, e.g. computing 4(3) - 21 = -9 instead of -4(3) + 21."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the y-intercept of the graph of the equation y = 3x - 11 in the xy-plane?",
+  "answer_type": "mc",
+  "choices": ["11", "3", "-3", "-11"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The y-intercept of y = mx + b is b, the constant term. Here b = -11, so the y-intercept is (0, -11) and the value is -11.",
+   "wrong": {
+    "A": "This drops the negative sign on the constant term.",
+    "B": "This is the slope of the line, not the y-intercept.",
+    "C": "This confuses the slope with a negative of the intercept."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 3x + 2y = 22 and x - 2y = 2, what is the value of x in the solution to the system?",
+  "answer_type": "mc",
+  "choices": ["6", "4", "8", "2"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Add the two equations to eliminate y: 4x = 24, so x = 6. (Then y = 2.) Check: 3(6) + 2(2) = 18 + 4 = 22 and 6 - 2(2) = 2.",
+   "wrong": {
+    "B": "This results from subtracting the equations or an arithmetic slip when combining them.",
+    "C": "This comes from dividing 24 by 3 instead of by 4 after adding the equations.",
+    "D": "This is the value of y, not x; it comes from solving for y after finding x = 6."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "At a school concession stand, popcorn bags cost $4 each and drinks cost $2 each. During one hour the stand sold a total of 120 items for $396. How many popcorn bags were sold?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "78",
+  "accepted_answers": ["78"],
+  "explanation": {
+   "solution": "Let p be the number of popcorn bags and d the number of drinks. Then p + d = 120 and 4p + 2d = 396. From the first equation, d = 120 - p. Substitute: 4p + 2(120 - p) = 396, so 4p + 240 - 2p = 396, 2p = 156, and p = 78. Check: 78 bags and 42 drinks give 78 + 42 = 120 items and 4(78) + 2(42) = 312 + 84 = $396."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear inequalities in 1 or 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following represents all solutions to the inequality 5x + 8 < 33?",
+  "answer_type": "mc",
+  "choices": ["x > 5", "x <= 5", "x < 5", "x >= 5"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Subtract 8 from both sides: 5x < 25. Divide by 5 (positive, so the direction is unchanged): x < 5.",
+   "wrong": {
+    "A": "This reverses the inequality direction, which only happens when dividing by a negative number; here we divide by 5.",
+    "B": "This includes x = 5, but substituting x = 5 gives 33, which is not less than 33.",
+    "D": "This reverses the direction and uses a non-strict inequality, both incorrect."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following is equivalent to x(2x - 7) + 14x?",
+  "answer_type": "mc",
+  "choices": ["2x^2 - 7x", "2x^2 - 21x", "x^2 + 7x", "2x^2 + 7x"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Distribute x: x(2x - 7) = 2x^2 - 7x. Add 14x: 2x^2 - 7x + 14x = 2x^2 + 7x.",
+   "wrong": {
+    "A": "This forgets to add the 14x term entirely.",
+    "B": "This subtracts 14x instead of adding it, computing -7x - 14x = -21x.",
+    "C": "This expands x(2x - 7) as x^2 - 7x, dropping a factor of 2 on the x^2 term."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "For all values of x, the expression (x + 3)^2 - (x - 3)^2 is equivalent to kx, where k is a constant. What is the value of k?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "12",
+  "accepted_answers": ["12"],
+  "explanation": {
+   "solution": "Expand each square: (x + 3)^2 = x^2 + 6x + 9 and (x - 3)^2 = x^2 - 6x + 9. Subtracting: (x^2 + 6x + 9) - (x^2 - 6x + 9) = 12x. Therefore k = 12. Check: at x = 1, (4)^2 - (-2)^2 = 16 - 4 = 12 = 12(1)."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the sum of the solutions to the equation x^2 - 9x + 20 = 0?",
+  "answer_type": "mc",
+  "choices": ["4", "5", "9", "20"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Factor: x^2 - 9x + 20 = (x - 4)(x - 5) = 0, so the solutions are x = 4 and x = 5. Their sum is 4 + 5 = 9. (Equivalently, the sum of the roots of ax^2 + bx + c = 0 is -b/a = 9.) Check: (4 - 4)(4 - 5) and the product 4 · 5 = 20 matches the constant term.",
+   "wrong": {
+    "A": "This is one of the two solutions, not their sum.",
+    "B": "This is the other solution, not their sum.",
+    "D": "This is the product of the solutions (20), not the sum."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the larger solution to the equation sqrt(5x - 4) = x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "4",
+  "accepted_answers": ["4"],
+  "explanation": {
+   "solution": "Square both sides: 5x - 4 = x^2, so x^2 - 5x + 4 = 0, which factors as (x - 1)(x - 4) = 0, giving x = 1 or x = 4. Check both: x = 1 gives sqrt(1) = 1 = x, valid; x = 4 gives sqrt(16) = 4 = x, valid. The larger solution is 4."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If x and y satisfy the system x^2 + y^2 = 20 and x - y = 2, what is the value of xy?",
+  "answer_type": "mc",
+  "choices": ["8", "12", "4", "16"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Square the second equation: (x - y)^2 = 4, which expands to x^2 - 2xy + y^2 = 4. Substitute x^2 + y^2 = 20: 20 - 2xy = 4, so -2xy = -16 and xy = 8. Check: x = 4, y = 2 satisfies both equations (16 + 4 = 20 and 4 - 2 = 2), and 4 · 2 = 8.",
+   "wrong": {
+    "B": "This comes from adding instead of subtracting, e.g. solving 20 + 4 = 2xy.",
+    "C": "This is the value of (x - y)^2, not xy; it confuses the squared difference with the product.",
+    "D": "This forgets to divide by 2, computing xy = 20 - 4 = 16."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If f(x) = 2x^2 - 3x + 5, what is the value of f(-1)?",
+  "answer_type": "mc",
+  "choices": ["6", "10", "4", "-4"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "f(-1) = 2(-1)^2 - 3(-1) + 5 = 2(1) + 3 + 5 = 10.",
+   "wrong": {
+    "A": "This treats 2x^2 as 2x, computing -2 + 3 + 5 = 6.",
+    "C": "This drops the sign on the linear term, computing 2 - 3 + 5 = 4 instead of 2 + 3 + 5.",
+    "D": "This results from multiple sign errors when substituting x = -1, e.g. computing -2 - 3 - 1."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = (x - 3)(x + 5). What is the x-coordinate of the vertex of the graph of f in the xy-plane?",
+  "answer_type": "mc",
+  "choices": ["4", "1", "-4", "-1"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The zeros of f are x = 3 and x = -5. The vertex of a parabola lies halfway between its zeros, so the x-coordinate is (3 + (-5))/2 = -2/2 = -1.",
+   "wrong": {
+    "A": "This averages 5 and 3 with the wrong sign on the second root, computing (5 + 3)/2 = 4.",
+    "B": "This comes from averaging 5 and -3 or another sign slip, e.g. (5 - 3)/2 = 1.",
+    "C": "This results from adding the zeros without dividing by 2, computing 3 + (-5) = -2 and then erring, or similar mistakes."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The graph of y = x^2 - 6x + k in the xy-plane does not intersect the x-axis, where k is a constant. What is the smallest integer value of k for which this is true?",
+  "answer_type": "mc",
+  "choices": ["9", "10", "11", "36"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The graph does not intersect the x-axis when the discriminant is negative: b^2 - 4ac = (-6)^2 - 4(1)(k) = 36 - 4k < 0, so 4k > 36 and k > 9. The smallest integer greater than 9 is 10. Check: at k = 10, the discriminant is 36 - 40 = -4 < 0; at k = 9 it is 0, giving exactly one intersection.",
+   "wrong": {
+    "A": "k = 9 makes the discriminant 0, so the parabola touches the x-axis at exactly one point rather than not intersecting it.",
+    "C": "k = 11 also satisfies k > 9, but it is not the smallest such integer.",
+    "D": "This confuses the discriminant value with k itself; the condition involves 36 - 4k, not k = 36."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "One-variable data: Distributions and measures of center and spread",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the range of the data set 14, 22, 9, 31, 17?",
+  "answer_type": "mc",
+  "choices": ["22", "31", "9", "93"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The range is the difference between the maximum and minimum values. The maximum is 31 and the minimum is 9, so the range is 31 - 9 = 22.",
+   "wrong": {
+    "B": "This is the maximum value of the data set, not the range.",
+    "C": "This is the minimum value of the data set, not the range.",
+    "D": "This is the sum of the values (14 + 22 + 9 + 31 + 17 = 93), not the range."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Percentages",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A backpack originally priced at $90 is on sale for 20% off. What is the sale price of the backpack?",
+  "answer_type": "mc",
+  "choices": ["18", "70", "72", "108"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "A 20% discount means the customer pays 80% of the original price: 0.80 × $90 = $72. Equivalently, the discount is 0.20 × 90 = $18, and 90 - 18 = 72.",
+   "wrong": {
+    "A": "This is the amount of the discount ($18), not the sale price.",
+    "B": "This results from an arithmetic error when computing 80% of 90.",
+    "D": "This adds 20% of 90 to the original price instead of subtracting the discount."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A snowplow clears 8 kilometers of road in 40 minutes at a constant speed. At this rate, how many kilometers will the snowplow clear in 2 hours?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "24",
+  "accepted_answers": ["24"],
+  "explanation": {
+   "solution": "The rate is 8 km per 40 min = 0.2 km per minute, or equivalently 8 km in 40 minutes gives 12 km per hour. Two hours is 3 times 40 minutes, so the snowplow clears 3 × 8 = 24 kilometers. Check: 24 km / 2 h = 12 km/h = 8 km per 40 min."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A square pyramid has a base edge length of 6 centimeters and a height of 10 centimeters. What is the volume of the pyramid, in cubic centimeters?",
+  "answer_type": "mc",
+  "choices": ["360", "120", "180", "20"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The base is a square with area 6 × 6 = 36 cm^2. The volume of a pyramid is (1/3)Bh = (1/3)(36)(10) = 120 cubic centimeters.",
+   "wrong": {
+    "A": "This forgets the 1/3 factor in the pyramid volume formula, computing Bh = 360.",
+    "C": "This uses a factor of 1/2 instead of 1/3, computing (1/2)(36)(10) = 180.",
+    "D": "This treats the base edge length as the base area, computing (1/3)(6)(10) = 20."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A right triangle has a hypotenuse of length 13 and one leg of length 5. What is the length of the other leg?",
+  "answer_type": "mc",
+  "choices": ["12", "8", "18", "144"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "By the Pythagorean theorem, leg^2 + 5^2 = 13^2, so leg^2 = 169 - 25 = 144 and leg = 12.",
+   "wrong": {
+    "B": "This subtracts the leg from the hypotenuse, computing 13 - 5 = 8, which does not satisfy the Pythagorean theorem.",
+    "C": "This adds the hypotenuse and leg or otherwise misapplies the relationship.",
+    "D": "This is leg^2 = 144, the squared length, not the length itself."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Circles",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A chord of a circle has length 16. The perpendicular distance from the center of the circle to the chord is 6. What is the radius of the circle?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "10",
+  "accepted_answers": ["10"],
+  "explanation": {
+   "solution": "The perpendicular from the center to a chord bisects the chord, so it splits the chord into two segments of length 8. This forms a right triangle with legs 8 and 6 and hypotenuse equal to the radius r. Then r^2 = 8^2 + 6^2 = 64 + 36 = 100, so r = 10. Check: a 6-8-10 right triangle confirms the radius is 10."
+  },
+  "source": "test"
+ }
+]
