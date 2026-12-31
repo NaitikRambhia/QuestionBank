@@ -1,0 +1,822 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2019, the small city of Briarholt launched a curbside composting program that collects food scraps and yard waste from households. Within two years, the amount of waste sent to the Briarholt landfill had fallen by 30 percent, and the program's processed compost was sold to local farms. City officials credit the initiative with both environmental gains and a new source of revenue."
+    },
+    "stem": "Which choice best describes the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Briarholt's landfill reached capacity in 2019, forcing officials to seek alternatives.",
+      "Local farms in Briarholt produce more food waste than any other group.",
+      "Composting programs have consistently failed in small cities.",
+      "The Briarholt composting program reduced landfill waste while generating revenue for the city."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage describes Briarholt's composting program and states two results: landfill waste fell 30 percent and the compost was sold for revenue. Choice A captures both benefits, which together form the main idea.",
+      "wrong": {
+        "A": "The passage never says the landfill reached capacity; it says waste sent to it decreased.",
+        "B": "The farms buy the processed compost; the passage does not compare food-waste production.",
+        "C": "The program is presented as successful, the opposite of this claim."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Restorers of the Vesper Street Theater faced a dilemma in 2018: the 1920s auditorium had been altered repeatedly, and its original plasterwork survived only in fragments. Rather than reconstructing the theater to a single historical moment, the team preserved the surviving fragments where they were, installed modern climate control discreetly behind restored walls, and added a second performance space in the building's unused basement. Critics initially complained that the result lacked historical coherence, but the restorers argued that honesty about the building's layered past was more faithful than any single period's version."
+    },
+    "stem": "Which choice best describes the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The restorers reconstructed the theater to its 1920s condition after critics objected to earlier changes.",
+      "The second performance space in the basement attracted more visitors than the auditorium.",
+      "The restoration team preserved fragments of the original theater while modernizing the building for contemporary use.",
+      "Critics successfully persuaded the restorers to abandon their original plan."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage centers on the restorers' deliberate choice: keep surviving historical fragments, add modern systems discreetly, and build a new space, defending this layered approach against critics. Only B captures both the preservation and the modernization.",
+      "wrong": {
+        "A": "The restorers explicitly rejected reconstructing to a single historical moment.",
+        "B": "The basement space is mentioned as part of the plan; visitor numbers are never discussed.",
+        "D": "The restorers defended their approach rather than abandoning it."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In her study of nineteenth-century printing shops, historian Lucia Ferrand finds that apprentices often performed work historians had assumed was done by masters. Yet Ferrand cautions against overstating the finding: apprentices' contributions, she notes, were typically confined to routine tasks such as sorting type and cleaning presses, and the intellectual labor of composing and correcting remained firmly in masters' hands. \"The shops were collaborative,\" Ferrand writes, \"but the collaboration was hierarchical, and recognizing that hierarchy is essential to understanding how knowledge actually moved through these workshops.\""
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Ferrand proves that masters in printing shops did no hands-on work at all.",
+      "Ferrand argues that apprentices deserve more historical credit than masters.",
+      "Ferrand dismisses the idea that printing shops were collaborative workplaces.",
+      "Ferrand's research revises an assumption about apprentices' roles while cautioning that collaboration in printing shops remained hierarchical."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Ferrand both revises the old assumption (apprentices did more than believed) and qualifies it (their work was routine; the intellectual labor stayed with masters; collaboration was hierarchical). A captures this balanced central claim. The other options overstate or contradict her position.",
+      "wrong": {
+        "A": "She says masters retained the intellectual labor; she never claims they did no hands-on work, and \"proves\" overstates her cautious argument.",
+        "B": "She does not argue for reassigning credit; she emphasizes the hierarchy, not correcting an injustice.",
+        "C": "She calls the shops collaborative while noting the hierarchy, the opposite of dismissing collaboration."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Rural broadband expansion has long been treated as a purely technical problem: lay fiber, string cable, and connectivity follows. A recent study complicates this view. Researchers found that in districts where local governments had already digitized permit applications and tax records, new broadband subscriptions rose 18 percent faster than in comparable districts that had not. The effect held even after controlling for income, population density, and existing computer ownership."
+    },
+    "stem": "Which quotation from the text best supports the claim that factors beyond infrastructure influenced broadband adoption?",
+    "answer_type": "mc",
+    "choices": [
+      "\"Rural broadband expansion has long been treated as a purely technical problem: lay fiber, string cable, and connectivity follows.\"",
+      "\"Researchers found that in districts where local governments had already digitized permit applications and tax records, new broadband subscriptions rose 18 percent faster than in comparable districts that had not.\"",
+      "\"A recent study complicates this view.\"",
+      "\"The effect held even after controlling for income, population density, and existing computer ownership.\""
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The claim concerns demand-side readiness—existing digital government services—shaping adoption. Quotation B directly reports that districts with digitized records saw subscriptions rise 18 percent faster, showing a non-infrastructure factor mattered.",
+      "wrong": {
+        "A": "This describes the old view that the study complicates, not evidence that other factors mattered.",
+        "C": "It announces that the study complicates the view but gives no evidence itself.",
+        "D": "This is about statistical controls; it strengthens the finding but does not itself show a demand-side factor influenced adoption."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows net electricity generation, in gigawatt-hours, from four sources in a region.",
+      "columns": [
+        "Source",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "rows": [
+        [
+          "Coal",
+          "120",
+          "110",
+          "95",
+          "80"
+        ],
+        [
+          "Natural gas",
+          "150",
+          "160",
+          "170",
+          "185"
+        ],
+        [
+          "Solar",
+          "40",
+          "55",
+          "75",
+          "110"
+        ],
+        [
+          "Wind",
+          "60",
+          "70",
+          "85",
+          "100"
+        ]
+      ]
+    },
+    "stem": "Which statement is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Coal was the region's largest source of electricity in every year shown.",
+      "Wind generation exceeded solar generation in 2023.",
+      "Solar generation in 2023 was more than twice its 2020 level.",
+      "Natural gas generation fell by more than half over the period shown."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Solar rose from 40 GWh in 2020 to 110 GWh in 2023. 110 is more than double 40 (which would be 80), so B is supported.",
+      "wrong": {
+        "A": "Natural gas (150–185 GWh) exceeded coal in every year shown, and coal fell over time.",
+        "B": "In 2023 wind produced 100 GWh versus solar's 110 GWh, so wind did not exceed solar.",
+        "D": "Natural gas generation increased every year, from 150 to 185 GWh."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the Bellamy Street Library converted its periodicals room into a recording studio last spring, librarians expected complaints. Instead, the room's most loyal users—journalists who had been recording interviews in stairwells—were its strongest supporters. The library now reports that recording-studio bookings outnumber magazine checkouts in the converted space by three to one."
+    },
+    "stem": "Which inference is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The recording studio serves a need that the periodicals room had not been meeting.",
+      "Journalists no longer use the library's periodicals at all.",
+      "The library plans to convert additional rooms into recording studios.",
+      "Magazine checkouts have declined across the entire library system."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Journalists previously had to improvise in stairwells, and the studio is now heavily booked. This supports inferring the studio fills an unmet need. Nothing in the text supports the other inferences.",
+      "wrong": {
+        "B": "The text says nothing about whether journalists still use periodicals; checkouts still occur.",
+        "C": "The passage mentions only one converted room and no expansion plans.",
+        "D": "The comparison is limited to the converted space, not the whole library system."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Orchard owners in the Vale have long blamed late frosts for crop losses, and a 2019 study seemed to confirm the suspicion: losses peaked in years when April temperatures dipped below freezing. However, the same data show that orchards planted on south-facing slopes—which warm earlier in spring—suffered identical losses in those years. The study's author concludes that frost may be a trigger but that the underlying vulnerability lies in how the trees were sited."
+    },
+    "stem": "Which inference is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "South-facing slopes are unsuitable terrain for planting orchards.",
+      "The study's author believes the frost explanation rests on an unexamined assumption about the trees' locations.",
+      "Frost damage is unrelated to April temperatures.",
+      "Orchard owners refused to share their loss records with the researchers."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The author notes that even slopes warming earlier suffered identical losses, then locates the real vulnerability in siting. This supports inferring that the frost-only explanation assumed location was not a factor.",
+      "wrong": {
+        "A": "The text says nothing about suitability in general; both slope types suffered losses.",
+        "C": "The study found losses peaked in freezing Aprils; frost remains a trigger, so 'unrelated' is too strong and contradicted.",
+        "D": "No information about the owners' cooperation is given."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After three seasons of drought, the reservoir serving the town of Quillan dropped so low that officials imposed strict limits on outdoor watering and car washing."
+    },
+    "stem": "As used in the text, what does the word \"low\" most nearly mean?",
+    "answer_type": "mc",
+    "choices": [
+      "unusually high",
+      "steadily rising",
+      "artificially clean",
+      "dangerously reduced in level"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The drought context and the resulting watering restrictions show the reservoir's level was dangerously reduced. \"Low\" here means low in amount/level.",
+      "wrong": {
+        "A": "A drought lowers reservoir levels; the opposite is described.",
+        "B": "The level dropped, not rose.",
+        "C": "Cleanliness is not discussed; the issue is quantity."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When reporters asked whether the treaty would be signed before winter, the minister's reply was equivocal, declining to confirm or deny that negotiations were still ongoing."
+    },
+    "stem": "As used in the text, what does the word \"equivocal\" most nearly mean?",
+    "answer_type": "mc",
+    "choices": [
+      "deliberately ambiguous",
+      "warmly enthusiastic",
+      "legally binding",
+      "carefully rehearsed"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The minister neither confirmed nor denied the report, which is the definition of an equivocal—open to more than one interpretation—reply.",
+      "wrong": {
+        "B": "The reply avoided commitment rather than expressing enthusiasm.",
+        "C": "A verbal reply about ongoing negotiations is not itself legally binding.",
+        "D": "The issue is ambiguity, not whether the words were rehearsed."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Critics called the hypothesis unfalsifiable, noting that it could accommodate every possible experimental outcome, so that no observation could ever count against it. The hypothesis's defenders responded that such caution was simply good scientific practice."
+    },
+    "stem": "As used in the text, what does the word \"unfalsifiable\" most nearly mean?",
+    "answer_type": "mc",
+    "choices": [
+      "impossible to disprove through observation",
+      "too narrowly focused to be useful",
+      "easy to verify experimentally",
+      "widely popular among scientists"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The clause explains the term: because every outcome fits the hypothesis, no observation can count against it—i.e., it cannot be falsified.",
+      "wrong": {
+        "B": "The complaint is that the hypothesis explains everything, not that it is too narrow.",
+        "C": "The critics' point is precisely that it cannot be tested against observations.",
+        "D": "Popularity is never mentioned; the issue is testability."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Clearwater's cast-iron water mains, installed in 1938, were leaking an estimated 40 percent of the water they carried. In 2021 the town began replacing them with modern ductile-iron pipe, prioritizing the oldest neighborhoods first. Three years later, the utility reported that overall water loss had dropped below 8 percent, and emergency repair calls had fallen by half."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It presents two competing theories about water loss and evaluates both.",
+      "It recounts events in strict chronological order without comment.",
+      "It compares Clearwater's water system with those of two other towns.",
+      "It describes a problem, explains the response, and notes the outcome."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Sentence 1 states the problem (leaking mains), sentence 2 the response (replacement program), and sentence 3 the result (reduced loss and fewer repairs). That is a problem–response–outcome structure.",
+      "wrong": {
+        "A": "No theories are compared; the text reports one problem and one solution.",
+        "B": "Though events are roughly chronological, the text is organized around problem, response, and outcome, not mere chronology.",
+        "C": "No other towns are mentioned."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For decades, sleep was viewed as a passive state in which the body simply rested. Research in the late twentieth century overturned that view. Studies showed that the sleeping brain actively consolidates memories, regulates hormones, and clears metabolic waste. Sleep, scientists now argue, is better understood as a period of intense neurological maintenance than as downtime."
+    },
+    "stem": "What is the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To describe how scientific understanding of sleep shifted from a passive to an active process",
+      "To argue that people should sleep more hours each night",
+      "To compare two different sleep disorders and their treatments",
+      "To recount the history of sleep medicine as a profession"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text traces the change in scientific view: sleep was seen as passive, then research revealed active functions, and it is now understood as neurological maintenance. A matches this arc.",
+      "wrong": {
+        "B": "The text discusses what sleep does, not how much people should get.",
+        "C": "No sleep disorders or treatments are discussed.",
+        "D": "The history of the profession is not the subject; the subject is scientific understanding."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When archaeologists uncovered a cache of coins beneath the harbor floor in 2019, they initially dated them to the Roman period. Subsequent analysis of the alloy revealed, however, that the coins were minted centuries later, during a brief period when the harbor served as a pirate stronghold. The revised dating does not diminish the find's significance; if anything, it strengthens it, since coins from that era are exceedingly rare."
+    },
+    "stem": "Which choice best describes the function of the final sentence in the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It clarifies that the corrected dating increases rather than reduces the discovery's importance.",
+      "It expresses doubt that the coins are authentic.",
+      "It explains the chemical process used to analyze the alloy.",
+      "It compares the find to other discoveries made at the harbor."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "After the dating is corrected, the final sentence reassures the reader that the significance is not diminished but strengthened because such coins are rare. A captures this evaluative function.",
+      "wrong": {
+        "B": "The sentence affirms the coins' value; it raises no authenticity doubt.",
+        "C": "The analysis was already described in sentence 2; the final sentence interprets significance, not method.",
+        "D": "No other discoveries are compared."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nCity planners in Meridia have promoted green roofs as a way to cool the urban core. A 2022 study found that buildings with vegetated roofs were, on average, 4 degrees Celsius cooler at midday than neighboring bare-roofed buildings, and the study's authors concluded that widespread adoption could measurably reduce heat-related illness.\n\nText 2\nWhile green roofs cool the buildings they cover, their effect on the surrounding neighborhood is far smaller than advocates suggest. In a 2023 study, researchers measured street-level temperatures above and below green-roofed blocks and found differences of less than half a degree. The cooling benefit, they argue, stays largely on the roof itself."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the conclusion drawn in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By arguing that green roofs should be abandoned in favor of other cooling strategies.",
+      "By claiming the 2022 study measured temperatures incorrectly.",
+      "By granting that individual buildings cool but disputing that this effect meaningfully protects the wider urban population from heat.",
+      "By suggesting that heat-related illness is unaffected by temperature."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 accepts that green roofs cool the buildings they cover but reports street-level differences under half a degree, arguing the benefit stays on the roof. B reflects that concession plus the dispute about neighborhood-scale protection, which Text 1's conclusion assumes.",
+      "wrong": {
+        "A": "Text 2 never recommends abandoning green roofs, only questions the scale of their benefit.",
+        "B": "Text 2 cites its own measurements; it does not accuse the 2022 study of error.",
+        "D": "Text 2 addresses cooling effects, not whether illness relates to temperature."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nInstitutions holding artifacts taken during colonial expansion have a moral obligation to return them to their countries of origin. Long-term loans, the critics argue, merely perpetuate a relationship in which one nation holds another's heritage hostage.\n\nText 2\nRepatriation, while appealing in principle, raises practical difficulties that critics of return often overlook. Many objects cannot be safely conserved in their countries of origin, and some nations have asked museums to hold objects \"in trust\" precisely because their own facilities are inadequate."
+    },
+    "stem": "Based on the texts, the author of Text 1 would most likely characterize the position expressed in Text 2 as",
+    "answer_type": "mc",
+    "choices": [
+      "a complete refutation of the case for repatriation.",
+      "evidence that museums have always acted in good faith.",
+      "a proposal to expand museum funding.",
+      "a reasonable acknowledgment of practical constraints that does not address the underlying injustice."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 concedes repatriation is appealing in principle but raises conservation and facility concerns. From Text 1's moral framing, that is a practical caveat that sidesteps the justice claim—exactly what A says.",
+      "wrong": {
+        "A": "Text 2 calls repatriation appealing in principle, so it is not a complete refutation.",
+        "B": "Nothing in Text 2 addresses museums' good faith.",
+        "C": "Text 2 mentions no funding proposal."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n\n• In 2022, the town of Kettle Falls built a community solar array.\n• The array has 1,200 panels and powers about 15 percent of municipal buildings.\n• The project was funded by a state grant and a voter-approved bond.\n• Residents can subscribe to receive a share of the electricity at a fixed rate."
+    },
+    "stem": "The student wants to introduce the reader to the community solar array in Kettle Falls. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "In 2022, the town of Kettle Falls built a community solar array that now supplies roughly 15 percent of the electricity used by municipal buildings.",
+      "Many towns have considered community solar arrays, but few have completed them.",
+      "The state of Kettle Falls approved funding for several renewable energy projects in 2022.",
+      "Voters in Kettle Falls approved a bond measure that was later used to fund a solar array."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A introduces the array directly, combining the build date, the project itself, and its output—precisely what an introduction needs. The other choices omit the array's identity or add unsupported claims.",
+      "wrong": {
+        "B": "The notes say nothing about other towns or how rare completed arrays are.",
+        "C": "The notes do not mention other renewable projects or a state named Kettle Falls.",
+        "D": "This mentions the array only indirectly and omits what it is or does; it does not introduce the topic."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n\n• Researchers compared two methods of restoring coral reefs.\n• Method 1: transplanting lab-grown coral fragments; cheaper, with faster initial growth, but 40 percent died within two years.\n• Method 2: protecting existing reefs and reducing pollution; slower, but 85 percent of colonies survived two years."
+    },
+    "stem": "The student wants to emphasize a key difference in outcomes between the two restoration methods. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "Both restoration methods involved coral, but they differed in cost and timeline.",
+      "Coral reefs are declining worldwide because of warming oceans and pollution.",
+      "Lab-grown fragments grew faster initially, yet only 40 percent survived two years, compared with an 85 percent survival rate for reefs where pollution was reduced and existing colonies protected.",
+      "Researchers spent two years studying both methods before publishing their results."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is the outcome difference. B contrasts the two-year survival rates (40 percent vs. 85 percent) while accurately describing each method, using only the notes.",
+      "wrong": {
+        "A": "Cost and timeline are not the outcome difference requested, and the notes do not frame it that way.",
+        "B": "The notes say nothing about worldwide reef decline; it adds outside information.",
+        "D": "The notes give no information about when results were published or the study's duration."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n\n• A team at Harrow University tested whether listening to music affects concentration.\n• Sixty volunteers performed a 20-minute attention task.\n• Half the volunteers listened to instrumental music; half worked in silence.\n• The music group made 22 percent fewer errors on the task's hardest section."
+    },
+    "stem": "The student wants to summarize the study's design and main result. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "A Harrow University team found that music generally improves concentration.",
+      "The study proved that silence is the best environment for any cognitive task.",
+      "Volunteers who listened to instrumental music while performing a 20-minute attention task made 22 percent fewer errors than those working in silence.",
+      "Sixty volunteers participated in a study about music and attention at Harrow University."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "B captures both the design (music vs. silence during a timed attention task) and the result (22 percent fewer errors), staying within what the notes support.",
+      "wrong": {
+        "A": "\"Generally improves concentration\" overgeneralizes; the result was specific to one task and one type of music.",
+        "B": "The study compared two conditions on one task; it did not prove silence is best for any cognitive task, and the music group did better anyway on the hardest section.",
+        "D": "This gives only the design, not the result, and omits the comparison that produced the finding."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The volunteers planted the first saplings on Monday morning, working in teams of four along the north fence of the community garden. ____ , they returned on Tuesday to install an irrigation system before the summer heat arrived."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Nevertheless,",
+      "For example,",
+      "In contrast,",
+      "The following day,"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second event happened the next day, so a sequential transition is needed. \"The following day\" correctly signals the time sequence.",
+      "wrong": {
+        "A": "\"Nevertheless\" signals contrast, but the events are sequential, not opposing.",
+        "B": "\"For example\" introduces an illustration, not a subsequent event.",
+        "C": "\"In contrast\" signals opposition, which is absent here."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new bypass reduced average commute times on Route 9 by 15 minutes. ____ , it also funneled additional truck traffic through three residential neighborhoods that had previously seen little of it."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Accordingly,",
+      "For instance,",
+      "However,",
+      "Specifically,"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence introduces a downside that contrasts with the benefit in the first. A contrast transition is required, and \"However\" fits.",
+      "wrong": {
+        "A": "\"Accordingly\" signals a result or consequence of the first clause; the truck traffic is a drawback, not a consequence of shorter commutes in the intended sense.",
+        "B": "\"For instance\" introduces an example, but the sentence adds a new, contrasting fact rather than illustrating the first.",
+        "D": "\"Specifically\" narrows or details the preceding claim; it does not mark the contrast between benefit and harm."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After weeks of deliberation, the committee finally reviewed the proposal carefully and discussed its merits at length. ____ it identified three flaws that needed revision before the vote could proceed."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      ",",
+      ":",
+      "(no punctuation)",
+      ";"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The blank joins two independent clauses (\"The committee reviewed...\" and \"it identified...\") with no coordinating conjunction. A semicolon correctly separates them; a comma would create a comma splice.",
+      "wrong": {
+        "A": "A comma alone between two independent clauses is a comma splice.",
+        "B": "A colon introduces an explanation or list; the second clause is a separate claim, not an explanation of the first.",
+        "C": "Omitting punctuation merges the two independent clauses into a run-on."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Standing at the edge of the point, visitors can see the entire coastline spread out before them on a clear day. The lighthouse ____ tallest structure on the coast, was built in 1887 to warn ships away from the rocky shoals."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "the",
+      ", the",
+      "that is the",
+      "; the"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "\"The tallest structure on the coast\" is a nonrestrictive appositive describing the lighthouse, so it must be set off by commas. The opening comma is already present, so the choice must supply the closing comma plus \"the\": \", the\".",
+      "wrong": {
+        "A": "Without the comma, \"the tallest structure on the coast\" reads as a restrictive modifier and the sentence loses its appositive punctuation.",
+        "C": "\"That is the\" turns the phrase into a clause and breaks the appositive structure.",
+        "D": "A semicolon cannot appear inside this noun phrase; it would incorrectly split the subject from its verb."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The research team ran its first trial in the spring, using the standard protocol with thirty volunteers. The first trial produced inconclusive results ____ however, the second trial, conducted that fall with a larger sample, confirmed the hypothesis."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      ",",
+      ";",
+      ":",
+      "(no punctuation)"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Two independent clauses are joined by the conjunctive adverb \"however.\" A semicolon before \"however\" (with a comma after it) is the correct boundary; a comma alone would create a comma splice.",
+      "wrong": {
+        "A": "A comma before \"however\" joining two independent clauses is a comma splice; the adverb needs a stronger break.",
+        "C": "A colon introduces an explanation or list, but the second clause contrasts with the first rather than explaining it.",
+        "D": "Omitting punctuation merges the two independent clauses into a run-on."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city council released two competing plans for the old rail yard after months of public hearings. The two proposals differed in scope ____ the first focused on prevention while the second emphasized punishment."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      ",",
+      ";",
+      ":",
+      "(no punctuation)"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second clause explains or specifies the difference in scope announced in the first, so a colon is the appropriate boundary. A comma would create a splice, and no punctuation would run the clauses together.",
+      "wrong": {
+        "A": "A comma between two independent clauses without a conjunction is a comma splice.",
+        "B": "A semicolon would grammatically separate the clauses but fails to signal that the second clause specifies the difference just named; the colon is more precise.",
+        "D": "Omitting punctuation merges two independent clauses into a run-on."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The archive donated several hundred items to the library last year, and curators spent months cataloging the collection. The collection of photographs, along with several unpublished letters, ____ now on display at the library."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is \"collection\" (singular); \"along with several unpublished letters\" is an intervening phrase that does not change the number. The singular present \"is\" agrees with the subject and matches \"now.\"",
+      "wrong": {
+        "A": "\"Are\" is plural; it wrongly agrees with the nearby plural \"letters\" rather than the subject \"collection.\"",
+        "C": "\"Were\" is both plural and past; the sentence needs singular present to match \"now on display.\"",
+        "D": "\"Have been\" is plural; it has the same agreement error as \"are.\""
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Reporters gathered outside city hall on Tuesday evening, hoping for answers about the disputed contract. Neither the mayor nor the council members ____ available for comment after the vote."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "was",
+      "were",
+      "is",
+      "has been"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "With \"neither/nor,\" the verb agrees with the nearer subject. Here the nearer subject is the plural \"council members,\" so the plural \"were\" is correct; \"after the vote\" also signals past tense.",
+      "wrong": {
+        "A": "\"Was\" would agree with the farther singular \"mayor,\" but proximity agreement requires agreement with \"council members\"; it is also singular where plural is needed.",
+        "C": "\"Is\" is singular and present; the nearer subject is plural and the time frame is past.",
+        "D": "\"Has been\" is singular; it fails both the proximity agreement and the past-time context."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The summer internship program has placed dozens of students in local businesses over the past decade. The internship program teaches students to write clear reports, to analyze data accurately, and ____"
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "communicating effectively with clients",
+      "to communicate effectively with clients",
+      "effective communication with clients",
+      "how to communicate effectively"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence uses a parallel series of infinitives: \"to write,\" \"to analyze,\" and \"to communicate.\" Only B continues the infinitive pattern.",
+      "wrong": {
+        "A": "\"Communicating\" is a gerund and breaks the parallel infinitive structure.",
+        "C": "\"Effective communication\" is a noun phrase, not parallel with the infinitive verbs.",
+        "D": "\"How to communicate\" changes the grammatical structure; the series requires bare infinitives after \"to.\""
+      }
+    },
+    "source": "test"
+  }
+]
