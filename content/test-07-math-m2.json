@@ -1,0 +1,586 @@
+[
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 3(2x - 4) = 5x + 6, what is the value of x?",
+  "answer_type": "mc",
+  "choices": [
+   "-18",
+   "12",
+   "24",
+   "18"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Distribute on the left: 6x - 12 = 5x + 6. Subtract 5x from both sides: x - 12 = 6. Add 12 to both sides: x = 18. Check: 3(2(18) - 4) = 3(32) = 96 and 5(18) + 6 = 96.",
+   "wrong": {
+    "A": "Comes from moving the constant terms the wrong direction, producing x - 12 = -6 or an equivalent sign slip.",
+    "B": "Comes from treating the -12 as if it should be subtracted from 6 again, giving x = 6 - 12 handled incorrectly.",
+    "C": "Comes from distributing incorrectly, for example writing 6x - 12 = 5x + 6 as 6x = 5x + 30."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If (2x - 5)/3 = x + 1, what is the value of x?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "-8",
+  "accepted_answers": [
+   "-8",
+   "-8.0"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "Multiply both sides by 3: 2x - 5 = 3x + 3. Subtract 2x from both sides: -5 = x + 3. Subtract 3 from both sides: x = -8. Check: (2(-8) - 5)/3 = (-21)/3 = -7 and -8 + 1 = -7."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the slope of the line that passes through the points (2, 9) and (-2, 1) in the xy-plane?",
+  "answer_type": "mc",
+  "choices": [
+   "2",
+   "4",
+   "-2",
+   "1/2"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Slope = (9 - 1)/(2 - (-2)) = 8/4 = 2.",
+   "wrong": {
+    "B": "Comes from dividing the change in y by the change in x incorrectly, using only the y-difference of 8 against a difference of 2 taken without the sign change, or from using rise over run as (9-1)/(2-1).",
+    "C": "Comes from reversing the subtraction order for both coordinates and mishandling the sign of the x-difference.",
+    "D": "Comes from inverting the slope formula, computing run over rise instead of rise over run."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If f(x) = -5x + 3, what is the value of f(6)?",
+  "answer_type": "mc",
+  "choices": [
+   "-17",
+   "27",
+   "-33",
+   "-27"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "f(6) = -5(6) + 3 = -30 + 3 = -27.",
+   "wrong": {
+    "A": "Comes from computing -5(6) + 13 or adding 13 instead of 3, a sign and constant slip.",
+    "B": "Comes from dropping the negative sign on the slope term, computing 5(6) + 3 as 33 incorrectly or treating -5(6) as positive.",
+    "C": "Comes from adding -30 and -3 instead of adding 3, giving -33."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is linear, with f(2) = 13 and f(5) = 4. What is the value of f(10)?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "-11",
+  "accepted_answers": [
+   "-11",
+   "-11.0"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "The slope is (4 - 13)/(5 - 2) = -9/3 = -3. Using f(5) = 4: f(10) = 4 + (10 - 5)(-3) = 4 - 15 = -11. Check via the equation: f(x) = -3x + 19, and f(10) = -30 + 19 = -11."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the solution (x, y) to the system of equations y = 3x - 2 and y = -2x + 8?",
+  "answer_type": "mc",
+  "choices": [
+   "(4, 2)",
+   "(2, 4)",
+   "(-2, 14)",
+   "(2, -4)"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Set the expressions equal: 3x - 2 = -2x + 8, so 5x = 10 and x = 2. Substitute back: y = 3(2) - 2 = 4. The solution is (2, 4). Check: -2(2) + 8 = 4.",
+   "wrong": {
+    "A": "Comes from swapping the coordinates of the correct ordered pair.",
+    "C": "Comes from substituting x = -2 into the equation and reporting the resulting y = -8 incorrectly, or from a sign error solving 3x - 2 = -2x + 8.",
+    "D": "Comes from using the correct x-value but substituting it with a sign error into y = -2x + 8."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Tickets to a school play cost $8 for students and $14 for adults. On opening night, 120 tickets were sold for a total of $1,320. How many adult tickets were sold?",
+  "answer_type": "mc",
+  "choices": [
+   "60",
+   "48",
+   "54",
+   "66"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Let s = student tickets and a = adult tickets. Then s + a = 120 and 8s + 14a = 1320. Substitute s = 120 - a: 8(120 - a) + 14a = 1320, so 960 + 6a = 1320, giving 6a = 360 and a = 60. Check: 60 adults and 60 students give 60(14) + 60(8) = 840 + 480 = 1320.",
+   "wrong": {
+    "B": "Comes from solving for student tickets and reporting the wrong count, or from an arithmetic slip in 960 + 6a = 1320.",
+    "C": "Comes from a sign or arithmetic error when isolating a, such as computing 6a = 324.",
+    "D": "Comes from dividing the total revenue by the adult price only or from an incorrect substitution that ignores the student-ticket constraint."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear inequalities in 1 or 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which ordered pair (x, y) satisfies both y > 2x - 3 and y < -x + 6?",
+  "answer_type": "mc",
+  "choices": [
+   "(4, 0)",
+   "(0, 8)",
+   "(1, 1)",
+   "(3, 4)"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Test each pair against both inequalities. For (1, 1): 1 > 2(1) - 3 = -1 is true, and 1 < -1 + 6 = 5 is true, so it satisfies both. For (4, 0): 0 > 5 is false. For (0, 8): 8 < 6 is false. For (3, 4): 4 < 3 is false.",
+   "wrong": {
+    "A": "(4, 0) fails the first inequality: 0 > 2(4) - 3 = 5 is false.",
+    "B": "(0, 8) satisfies the first inequality but fails the second: 8 < -0 + 6 = 6 is false.",
+    "D": "(3, 4) satisfies the first inequality but fails the second: 4 < -3 + 6 = 3 is false."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which expression is equivalent to (3x - 2)(x + 5)?",
+  "answer_type": "mc",
+  "choices": [
+   "3x^2 + 13x - 10",
+   "3x^2 + 7x - 10",
+   "3x^2 + 15x - 10",
+   "3x^2 + 13x + 10"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Use FOIL: (3x)(x) = 3x^2, (3x)(5) = 15x, (-2)(x) = -2x, and (-2)(5) = -10. Combining gives 3x^2 + 13x - 10.",
+   "wrong": {
+    "B": "Comes from combining the middle terms incorrectly, for example computing 15x - 2x as 7x instead of 13x.",
+    "C": "Comes from dropping the -2x term when combining, leaving only the 15x contribution.",
+    "D": "Comes from a sign error on the constant term, writing +10 instead of -10."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "For x != 2, which expression is equivalent to (x^2 - 5x + 6)/(x - 2)?",
+  "answer_type": "mc",
+  "choices": [
+   "x + 3",
+   "x - 2",
+   "x - 3",
+   "x^2 - 3"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Factor the numerator: x^2 - 5x + 6 = (x - 2)(x - 3). For x != 2, cancel the common factor (x - 2) to get x - 3.",
+   "wrong": {
+    "A": "Comes from factoring the numerator as (x - 2)(x + 3), which expands to x^2 - x - 6, not x^2 - 5x + 6.",
+    "B": "Comes from canceling incorrectly or assuming the quotient is just the remaining factor without checking the product.",
+    "D": "Comes from treating the numerator's constant as the only term that matters and ignoring the linear terms."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the sum of the solutions of the equation 2x^2 - 8x - 10 = 0?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "4",
+  "accepted_answers": [
+   "4",
+   "4.0"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "Divide by 2: x^2 - 4x - 5 = 0. By Vieta's formulas (or by factoring as (x - 5)(x + 1) = 0, giving solutions 5 and -1), the sum of the solutions is -(-4)/1 = 4. Equivalently, the roots are 5 and -1 and 5 + (-1) = 4."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The system of equations y = x^2 - 2 and y = x + 2 has two solutions. What is the sum of the y-coordinates of the two solutions?",
+  "answer_type": "mc",
+  "choices": [
+   "5",
+   "1",
+   "3",
+   "7"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Set the equations equal: x^2 - 2 = x + 2, so x^2 - x - 4 = 0. By Vieta's formulas, the sum of the x-coordinates is 1. Since every solution satisfies y = x + 2, the sum of the y-coordinates is (sum of x) + 2(2) = 1 + 4 = 5.",
+   "wrong": {
+    "B": "Comes from reporting the sum of the x-coordinates instead of the y-coordinates.",
+    "C": "Comes from adding only one of the two intercept adjustments, using sum of y = 1 + 2 = 3.",
+    "D": "Comes from adding 6 instead of 4, for example using 1 + 3(2) = 7 from a miscount of the number of solutions."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The equation x^2 + bx + 16 = 0 has exactly one real solution. What is the positive value of b?",
+  "answer_type": "mc",
+  "choices": [
+   "4",
+   "6",
+   "8",
+   "12"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Exactly one real solution means the discriminant is zero: b^2 - 4(1)(16) = 0, so b^2 = 64 and b = ±8. The positive value is 8. Check: x^2 + 8x + 16 = (x + 4)^2 = 0 has the single solution x = -4.",
+   "wrong": {
+    "A": "Comes from setting b equal to sqrt(16) = 4 or from halving the correct value incorrectly.",
+    "B": "Comes from solving b^2 = 36, for example by using 4*9 or by an arithmetic slip in computing 4(1)(16) = 64.",
+    "D": "Comes from adding instead of solving: reporting 4 + 8 = 12 or using b^2 = 144."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x^2 - 6x + 5. What is the minimum value of f(x)?",
+  "answer_type": "mc",
+  "choices": [
+   "1",
+   "-1",
+   "5",
+   "-4"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The vertex occurs at x = -(-6)/(2*1) = 3. Then f(3) = 9 - 18 + 5 = -4, which is the minimum value since the parabola opens upward.",
+   "wrong": {
+    "A": "Comes from evaluating f at x = 1 or x = 5, the x-intercepts, instead of at the vertex.",
+    "B": "Comes from a sign error in evaluating f(3), such as computing 9 - 18 + 5 as -1.",
+    "C": "Comes from reporting the y-intercept f(0) = 5 rather than the minimum value."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A bacteria culture is modeled by N(t) = 200(1.5)^t, where N(t) is the number of bacteria t hours after the culture is first observed. Which statement best interprets the number 1.5 in this model?",
+  "answer_type": "mc",
+  "choices": [
+   "The number of bacteria increases by 200 each hour.",
+   "The number of bacteria is multiplied by 1.5 each hour.",
+   "The number of bacteria increases by 150 each hour.",
+   "The initial number of bacteria is 1.5."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "In an exponential model a(b)^t, the base b is the growth factor: each hour the population is multiplied by 1.5, which corresponds to a 50% increase per hour.",
+   "wrong": {
+    "A": "Confuses the coefficient 200 with the base 1.5; the coefficient is the initial value at t = 0.",
+    "C": "Treats 1.5 as an additive increase of 150 bacteria per hour rather than a multiplicative factor.",
+    "D": "Confuses the base with the initial value; the initial population is N(0) = 200."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The height, in feet, of a ball t seconds after it is launched is modeled by h(t) = -16t^2 + 48t + 6. After how many seconds does the ball reach its maximum height?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "1.5",
+  "accepted_answers": [
+   "1.5",
+   "3/2",
+   "1.50"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "The maximum occurs at t = -b/(2a) = -48/(2(-16)) = 48/32 = 1.5 seconds. Check: h(1.5) = -16(2.25) + 48(1.5) + 6 = -36 + 72 + 6 = 42 feet, and values on either side are lower."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Two-variable data: Models and scatterplots",
+  "difficulty": 2,
+  "stimulus_type": "table",
+  "stimulus": {
+   "body": "The table shows values of x and y for four data points.",
+   "columns": [
+    "x",
+    "y"
+   ],
+   "rows": [
+    [
+     "0",
+     "3"
+    ],
+    [
+     "1",
+     "6"
+    ],
+    [
+     "2",
+     "12"
+    ],
+    [
+     "3",
+     "24"
+    ]
+   ]
+  },
+  "stem": "Which type of model best describes the relationship between x and y in the table?",
+  "answer_type": "mc",
+  "choices": [
+   "Linear",
+   "Exponential",
+   "Quadratic",
+   "Inverse variation"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Each time x increases by 1, y is multiplied by 2 (3, 6, 12, 24). A constant multiplicative change indicates exponential growth.",
+   "wrong": {
+    "A": "A linear model requires a constant additive change; here the differences are 3, 6, and 12, which are not constant.",
+    "C": "A quadratic model would show constant second differences; the second differences here are not constant.",
+    "D": "Inverse variation would have y decreasing as x increases and a constant product xy; here y increases and xy is not constant."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Inference from sample statistics and margin of error",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A random sample of 200 residents of a town produced an estimate with a margin of error of ±5 percentage points. A second random sample of 800 residents from the same town is taken using the same method. What is the approximate margin of error for the second estimate?",
+  "answer_type": "mc",
+  "choices": [
+   "1.25%",
+   "5%",
+   "10%",
+   "2.5%"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The margin of error is inversely proportional to the square root of the sample size. The sample size increases by a factor of 4 (200 to 800), so the margin of error is divided by sqrt(4) = 2: 5%/2 = 2.5%.",
+   "wrong": {
+    "A": "Comes from dividing by 4 instead of by sqrt(4), treating the margin of error as inversely proportional to n rather than to sqrt(n).",
+    "B": "Comes from assuming the margin of error stays the same regardless of sample size.",
+    "C": "Comes from multiplying the margin of error instead of dividing it, or from using the inverse of the correct scaling factor."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Evaluating statistical claims: Observational studies and experiments",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "To test whether studying with background music affects test scores, researchers randomly assigned 80 students to study either with music or in silence before a common quiz. The music group studied in a quiet room with headphones, while the silence group studied in a noisy cafeteria. The music group scored higher on average. Which statement best evaluates the researchers' ability to draw a causal conclusion?",
+  "answer_type": "mc",
+  "choices": [
+   "Random assignment alone guarantees that the music caused the higher scores.",
+   "The study is invalid because only 80 students participated.",
+   "The result proves that background music improves test performance for all students.",
+   "The different study environments are a confounding factor, so the higher scores cannot be attributed to the music alone."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Although students were randomly assigned, the two groups studied under different conditions (quiet room versus noisy cafeteria). The environment differs along with the music variable, so any difference in scores may be due to the setting rather than the music. The confound weakens the causal claim.",
+   "wrong": {
+    "A": "Random assignment controls for pre-existing differences but cannot remove a confound introduced after assignment; the environments were not held constant.",
+    "B": "Sample size affects precision but is not the central flaw; 80 randomly assigned students can support a reasonable comparison if conditions are controlled.",
+    "C": "Overstates the evidence: the confounded design and single quiz limit both causality and generalizability."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A right circular cylinder has a base radius of 4 centimeters and a height of 9 centimeters. A right circular cone has a height of 12 centimeters and the same volume as the cylinder. What is the radius of the cone, in centimeters?",
+  "answer_type": "spr",
+  "choices": [],
+  "correct_answer": "6",
+  "accepted_answers": [
+   "6",
+   "6.0"
+  ],
+  "source": "test",
+  "explanation": {
+   "solution": "Cylinder volume = pi(4^2)(9) = 144pi. Cone volume = (1/3)pi(r^2)(12) = 4pi r^2. Set equal: 4pi r^2 = 144pi, so r^2 = 36 and r = 6. Check: cone volume = (1/3)pi(36)(12) = 144pi, matching the cylinder."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "In triangle ABC, the measure of angle A is 5 degrees more than twice the measure of angle B, and the measure of angle C is 15 degrees more than the measure of angle B. What is the measure, in degrees, of the largest angle of the triangle?",
+  "answer_type": "mc",
+  "choices": [
+   "40",
+   "55",
+   "85",
+   "105"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Let angle B = b. Then angle A = 2b + 5 and angle C = b + 15. The angles sum to 180: (2b + 5) + b + (b + 15) = 180, so 4b + 20 = 180 and b = 40. Then A = 85, B = 40, C = 55; the largest is 85 degrees.",
+   "wrong": {
+    "A": "40 is the measure of angle B, the smallest angle, not the largest.",
+    "B": "55 is the measure of angle C, which is not the largest angle.",
+    "D": "105 results from an algebra slip, such as writing 4b + 20 = 200 or misplacing the constant terms."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Circles",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A circular sector has a radius of 10 inches and a central angle of 72 degrees. What is the area of the sector, in terms of pi?",
+  "answer_type": "mc",
+  "choices": [
+   "10pi",
+   "20pi",
+   "40pi",
+   "72pi"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The sector is 72/360 = 1/5 of the full circle. The full circle has area pi(10)^2 = 100pi, so the sector area is (1/5)(100pi) = 20pi.",
+   "wrong": {
+    "A": "Comes from halving the correct area, perhaps by using 36/360 instead of 72/360.",
+    "C": "Comes from using 72/180 = 2/5 as the fraction instead of 72/360 = 1/5.",
+    "D": "Comes from reporting the central angle times pi rather than computing the sector fraction of the circle's area."
+   }
+  }
+ }
+]
