@@ -3,6 +3,7 @@ import { requireAdmin } from "@/lib/auth";
 import { sql } from "@/lib/db";
 import { TAXONOMY, SECTIONS, DIFFICULTIES, STATUSES } from "@/lib/taxonomy";
 import QuestionRow from "./QuestionRow";
+import AdminNav from "../nav";
 
 export const metadata = { title: "Question bank — Admin" };
 
@@ -54,6 +55,8 @@ export default async function QuestionsPage({ searchParams }: { searchParams: Pr
           <Link href="/admin/questions/new" className="rounded-md bg-zinc-900 px-3 py-1.5 text-sm font-medium text-white">New question</Link>
         </div>
       </div>
+
+      <div className="mt-4"><AdminNav /></div>
 
       <form className="mt-6 flex flex-wrap items-end gap-3 rounded-lg border border-zinc-200 bg-white p-4">
         <label className="text-xs text-zinc-500">Section

@@ -2,6 +2,7 @@ import { requireAdmin } from "@/lib/auth";
 import { sql } from "@/lib/db";
 import { logoutAction } from "@/app/actions";
 import StudentManager from "./StudentManager";
+import AdminNav from "./nav";
 
 export default async function AdminPage() {
   const admin = await requireAdmin();
@@ -25,6 +26,8 @@ export default async function AdminPage() {
           </button>
         </form>
       </header>
+
+      <div className="mt-4"><AdminNav /></div>
 
       <section className="mt-8">
         <h2 className="text-lg font-medium">Students</h2>
