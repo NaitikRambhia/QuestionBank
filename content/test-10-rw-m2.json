@@ -1,0 +1,796 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1904, the United States assumed control of a stalled French effort to build a canal across the isthmus of Panama. The project faced two formidable obstacles: dense jungle terrain and tropical diseases that had already killed thousands of workers. The U.S. approach differed sharply from its predecessor's. Before digging the main channel, sanitary crews drained swamps and fumigated neighborhoods to break the mosquito-borne transmission of yellow fever and malaria. With disease under control, construction accelerated, and the canal opened in 1914, roughly on schedule. By linking the Atlantic and Pacific, it cut the voyage between New York and San Francisco by about 8,000 miles and permanently reshaped global shipping routes."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "France abandoned its canal project in Panama because engineers concluded the isthmus could not be traversed.",
+      "The United States completed a canal across Panama that the French effort had failed to finish, in part by controlling tropical diseases before construction.",
+      "The Panama Canal required inventing new engineering techniques capable of cutting through dense jungle.",
+      "Yellow fever and malaria remain the greatest obstacles to large construction projects in tropical regions."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage contrasts the failed French attempt with the successful U.S. effort, emphasizing that disease control preceded accelerated construction and that the finished canal transformed shipping. The main idea combines the contrast, the disease-control strategy, and the canal's impact.",
+      "wrong": {
+        "A": "France did not abandon the project because the isthmus was impassable; it failed largely because of disease and financial problems, and the U.S. later succeeded.",
+        "C": "The text attributes success to disease control and drainage, not to newly invented engineering techniques.",
+        "D": "The passage describes diseases as an obstacle that was overcome, not as a continuing problem."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For much of the nineteenth century, ice was a luxury available only to the wealthy. That changed in the 1830s, when Frederic Tudor began harvesting ice from New England ponds and shipping it to ports as far away as Calcutta. The venture seemed doomed: more than half of a shipment could melt in transit, and skeptics predicted the ice would arrive as useless slush. Tudor solved the problem by insulating holds with sawdust, packing the ice more tightly, and selling quickly upon arrival. Within two decades, his 'ice king' enterprise had made frozen water a profitable international commodity."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Frederic Tudor turned a perishable natural resource into a profitable international commodity by solving the problem of melting in transit.",
+      "Ice remained a luxury item even after Tudor began shipping it to ports as far away as Calcutta.",
+      "Frederic Tudor abandoned his ice-shipping venture after most of his early cargoes melted at sea.",
+      "New England's ponds could not produce enough ice to satisfy international demand."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage opens by noting ice was a luxury, then describes Tudor's venture: shipments threatened by melting, insulation solutions, and the result — a profitable international ice trade. The main idea is that Tudor overcame the melting problem to commercialize natural ice.",
+      "wrong": {
+        "B": "This contradicts the text: Tudor's venture succeeded and made frozen water a profitable international commodity, ending ice's status as a luxury.",
+        "C": "Tudor did not abandon the venture; he persisted, solved the insulation problem, and built a profitable enterprise.",
+        "D": "The text says nothing about supply falling short of demand; the problem was preserving ice during shipment."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2013, the European Space Agency released the first data from its Gaia spacecraft, which had spent its first year measuring the positions of nearly two billion stars in the Milky Way. Astronomers had never before possessed a map of the galaxy this precise. The catalog revealed subtle stellar motions that betray the gravitational pull of unseen dark matter and allowed researchers to reconstruct the orbits of ancient star streams swallowed by the galaxy long ago. Subsequent data releases have only sharpened the picture, turning what began as a survey into a working atlas of galactic history."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Gaia's first data release contained significant measurement errors that later releases corrected.",
+      "Astronomers first discovered dark matter by measuring the positions of nearby stars.",
+      "Gaia's precise catalog of stellar positions has transformed astronomers' understanding of the structure and history of the Milky Way.",
+      "The Gaia spacecraft spent its first year photographing two billion stars for the first time."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage describes Gaia's unprecedented catalog of star positions and lists what it enabled: detecting dark matter's pull and reconstructing ancient star streams. The main idea is that Gaia's precise map transformed understanding of the galaxy.",
+      "wrong": {
+        "A": "The text says later releases 'sharpened the picture,' not that the first release contained significant errors.",
+        "B": "The catalog revealed motions betraying dark matter's pull; it does not say dark matter was first discovered this way.",
+        "D": "Gaia measured positions rather than taking photographs, and the text does not claim it was the first such observation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Dr. Farah Nasser argues that the city should require restaurants to post their health inspection grades where diners can see them. She notes that in jurisdictions that adopted such laws, inspections improved and reported foodborne illnesses declined. Some restaurant owners counter that a single low grade can devastate a business even after problems are fixed. Nasser responds that the posted grade gives diners information they currently lack, and that inspectors have discretion to raise a grade quickly once violations are corrected."
+    },
+    "stem": "Which quotation from the text best supports Nasser's response to the restaurant owners' concern?",
+    "answer_type": "mc",
+    "choices": [
+      "Some restaurant owners counter that a single low grade can devastate a business even after problems are fixed.",
+      "She notes that in jurisdictions that adopted such laws, inspections improved and reported foodborne illnesses declined.",
+      "Nasser responds that the posted grade gives diners information they currently lack, and that inspectors have discretion to raise a grade quickly once violations are corrected.",
+      "Dr. Farah Nasser argues that the city should require restaurants to post their health inspection grades where diners can see them."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The restaurant owners' concern is that a low grade could ruin a business even after problems are fixed. Nasser's direct response is that diners gain useful information and that inspectors can raise a grade quickly once violations are corrected — which is the only quotation that answers the stated concern.",
+      "wrong": {
+        "A": "This states the owners' concern itself; it does not support Nasser's response.",
+        "B": "This supports the broader argument for posting grades but does not address the owners' worry about being permanently damaged by one low grade.",
+        "D": "This merely restates Nasser's proposal; it offers no evidence addressing the concern."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A city parks department tracked injury outcomes at three playgrounds over one season to compare surface materials.",
+      "columns": [
+        "Surface material",
+        "Total visits",
+        "Reported falls",
+        "Injuries requiring treatment"
+      ],
+      "rows": [
+        ["Wood chips", "12,400", "310", "14"],
+        ["Rubber tiles", "11,800", "95", "6"],
+        ["Artificial turf", "13,100", "140", "9"]
+      ]
+    },
+    "stem": "According to the data in the table, which statement is best supported?",
+    "answer_type": "mc",
+    "choices": [
+      "Artificial turf had the lowest rate of injuries requiring treatment per visit.",
+      "Rubber tiles had the lowest rate of injuries requiring treatment per visit.",
+      "Wood chips recorded the fewest reported falls of the three surfaces.",
+      "Rubber tiles had the highest rate of injuries requiring treatment per reported fall."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Compute injuries per visit: wood chips 14/12,400 ≈ 0.00113, rubber tiles 6/11,800 ≈ 0.00051, artificial turf 9/13,100 ≈ 0.00069. Rubber tiles have the lowest injury rate per visit. Checking the other options: turf's rate is not the lowest; wood chips had the most falls (310), not the fewest; and injuries per fall are about 0.045 (chips), 0.063 (rubber), and 0.064 (turf), so turf — not rubber — is highest.",
+      "wrong": {
+        "A": "Artificial turf's injury rate per visit (about 0.00069) is higher than rubber tiles' (about 0.00051); raw counts mislead here.",
+        "C": "Wood chips recorded 310 falls, the most of the three surfaces, not the fewest.",
+        "D": "Injuries per reported fall are highest for artificial turf (9/140 ≈ 0.064), slightly above rubber tiles (6/95 ≈ 0.063)."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2022, the city of Port Davis posted real-time parking availability on a website and in a mobile app. Within a year, traffic cameras recorded an 18 percent drop in vehicles circling downtown blocks in search of spaces, and nearby businesses reported that delivery drivers reached their stops faster on average. Some shop owners noted, however, that the curbside spots they once used for quick loading had also become harder to find during the lunch rush."
+    },
+    "stem": "Which choice is most logically supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Drivers searching for parking downtown now spend less time circling than they did before 2022.",
+      "Most drivers have stopped circling downtown blocks entirely since the app launched.",
+      "Retail sales downtown have increased since parking availability was posted online.",
+      "The program has eliminated parking congestion throughout the city."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text reports an 18 percent drop in vehicles circling for parking, which supports the inference that drivers now spend less time searching. The other options overreach: an 18 percent drop is not 'most drivers stopping entirely,' sales are never mentioned, and congestion is not said to be eliminated.",
+      "wrong": {
+        "B": "An 18 percent reduction in circling does not mean most drivers stopped circling altogether.",
+        "C": "The passage mentions faster delivery times, not increased retail sales.",
+        "D": "The text describes a reduction in circling, not the elimination of congestion citywide."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the community center began offering free yoga classes on weekday mornings, attendance climbed steadily through the first month. The center also launched a membership discount at the same time, however, and by the third month overall membership renewals had doubled while yoga attendance leveled off. The director attributed the sustained enrollment growth to the discount rather than to the new classes."
+    },
+    "stem": "Which choice is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The yoga classes, rather than the discount, caused the initial rise in attendance.",
+      "Because the classes and the discount began simultaneously, the available data cannot show which change drove the first month's attendance increase.",
+      "The discount doubled yoga attendance within three months.",
+      "Yoga attendance would have continued rising even without the discount."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Two changes — free yoga classes and a membership discount — began at the same time, and attendance rose in the first month while renewals later doubled. The text gives no way to separate the classes' effect from the discount's on that initial increase, so the defensible inference is that the cause cannot be determined from the data.",
+      "wrong": {
+        "A": "The text does not isolate the classes as the cause; the discount began simultaneously and the director credited it with the sustained growth.",
+        "C": "It was overall membership renewals that doubled, not yoga attendance, which leveled off.",
+        "D": "Nothing in the text shows what attendance would have done without the discount."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The pond's surface was so ______ that swimmers could count the pebbles on the bottom, even near the dock where the water was deepest."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "clear",
+      "murky",
+      "choppy",
+      "deep"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The blank must explain why swimmers could see pebbles on the bottom. 'Clear' means transparent, which fits. 'Murky' and 'choppy' would hide the bottom, and 'deep' would make seeing the bottom harder, not easier.",
+      "wrong": {
+        "B": "Murky water is cloudy and would prevent seeing pebbles, contradicting the clue.",
+        "C": "Choppy describes surface waves, not visibility, and would not explain seeing the bottom.",
+        "D": "Greater depth would make the bottom harder to see, not easier."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the manuscript was ______—crossed-out lines filled every margin—it revealed a surprising clarity of thought."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "pristine",
+      "rough",
+      "illegible",
+      "polished"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The dash explains the blank with 'crossed-out lines filled every margin' — signs of a draft in disarray. 'Rough' (as in a rough draft) fits. 'Illegible' would contradict 'clarity of thought,' and 'pristine' and 'polished' oppose the crossed-out evidence.",
+      "wrong": {
+        "A": "Pristine means in perfect condition, the opposite of a manuscript covered in crossed-out lines.",
+        "C": "Illegible means unreadable, but the manuscript revealed 'a surprising clarity of thought,' so it was readable.",
+        "D": "Polished suggests a finished, refined text, contradicted by the heavy revision marks."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The commission's report was deliberately ______: it catalogued each agency's failures in detail while assigning blame to neither side."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "equivocal",
+      "perfunctory",
+      "evenhanded",
+      "partisan"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The colon defines the blank: detailed cataloguing of failures plus refusal to assign blame to either side. 'Evenhanded' means fair and impartial to both sides, which fits precisely. 'Equivocal' suggests vagueness or ambiguity, but the report is highly specific; 'perfunctory' means cursory, opposite of detailed; 'partisan' means biased toward one side, contradicted by 'assigning blame to neither.'",
+      "wrong": {
+        "A": "Equivocal means deliberately ambiguous or vague, but the report is described as cataloguing failures 'in detail' — specific, not vague.",
+        "B": "Perfunctory means done with minimal effort or care, which contradicts the detailed catalogue of failures.",
+        "D": "Partisan means favoring one side, but the text explicitly says blame was assigned to neither side."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Before the mechanical reaper, harvesting grain required every stalk to be cut by hand. In the 1830s, Cyrus McCormick's machine cut a swath six feet wide and could be pulled by a single horse and two workers. Skeptics dismissed it as too expensive for ordinary farms, but within a generation it had become standard equipment on American prairies."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It explains how the mechanical reaper was manufactured and marketed to farmers.",
+      "It identifies a problem in grain harvesting, introduces a machine designed to solve it, notes initial skepticism, and shows its eventual adoption.",
+      "It argues that the mechanical reaper displaced workers and harmed rural communities.",
+      "It contrasts European and American methods of harvesting grain in the nineteenth century."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage moves through four beats: the laborious status quo, McCormick's machine, skepticism about its cost, and eventual widespread adoption. Choice B captures this problem-solution-skepticism-adoption arc.",
+      "wrong": {
+        "A": "The text says nothing about manufacturing or marketing the reaper.",
+        "C": "The passage never discusses displaced workers or harm to communities.",
+        "D": "No European harvesting methods are mentioned; the contrast is with hand harvesting."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For years, scientists assumed that the deep ocean was lifeless. In 1977, researchers exploring the Galapagos Rift found dense colonies of tube worms and giant clams clustered around hydrothermal vents, thriving on chemicals rather than sunlight. The discovery forced marine biologists to revise their assumptions about where life could survive — and suggested that similar ecosystems might exist on other worlds."
+    },
+    "stem": "The discovery of the vent communities is mentioned primarily to:",
+    "answer_type": "mc",
+    "choices": [
+      "illustrate how advances in submarine technology made deep-sea exploration possible",
+      "describe the unusual species found near hydrothermal vents",
+      "argue that ocean exploration deserves more government funding",
+      "show that life can persist without sunlight, overturning earlier assumptions about where life could survive"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage frames the discovery against the prior assumption that the deep ocean was lifeless; the vent communities thrived without sunlight, forcing biologists to revise where life can survive. The discovery's function is to overturn that assumption.",
+      "wrong": {
+        "A": "The text does not discuss the technology used to reach the vents.",
+        "B": "Naming the species is incidental; the point is what their survival implies about life's requirements.",
+        "C": "The passage makes no funding argument."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the bronze statue of Admiral Kessler was removed from the harbor plaza in 2019, the city cited corrosion damage. Yet inspectors had documented the statue's condition for years without recommending removal. Local historians suspect the real reason was a petition by residents who objected to memorializing a commander whose fleet enforced a blockade that starved the port during the war. The city has never confirmed either explanation, and the statue's future remains undecided."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It explains why removing the statue was necessary to protect it from further corrosion.",
+      "It presents competing explanations for a statue's removal while noting that the actual reason remains uncertain.",
+      "It argues that the city acted hastily in removing the statue from the plaza.",
+      "It traces the history of the wartime blockade that the admiral's fleet once enforced."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage gives the city's stated reason (corrosion), raises doubt (inspectors had not recommended removal), offers historians' alternative explanation (the petition), and concludes that the true reason is unconfirmed. The structure presents competing explanations while withholding resolution.",
+      "wrong": {
+        "A": "Corrosion is the city's stated reason, but the text casts doubt on it rather than endorsing it as necessary.",
+        "C": "The text does not argue the city acted hastily; it stays neutral about which explanation is correct.",
+        "D": "The blockade is mentioned only in passing as background to historians' theory, not traced as the subject."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nState legislatures should authorize public banks — government-owned institutions that accept deposits and make loans. Proponents argue that public banks could finance affordable housing and small-business loans that private banks often decline, while returning interest income to state coffers rather than to out-of-state shareholders.\n\nText 2\nA public bank would put taxpayer money at risk in ventures private lenders have already judged too risky. Deposit insurance does not cover public banks, and history offers cautionary tales: publicly run lenders have repeatedly required bailouts when their loan portfolios soured. States would be better served by regulating private banks than by becoming one."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal described in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By noting that private banks already finance most affordable housing projects successfully.",
+      "By agreeing that public banks could fund housing but arguing they should be limited to rural areas.",
+      "By claiming that public banks would earn higher returns for state coffers than private banks.",
+      "By warning that public banks expose taxpayers to the risk of losses on loans private lenders consider too risky."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2's core objection is that public banks would invest taxpayer money in loans private lenders judge too risky, without deposit insurance, citing past bailouts. Choice D restates exactly this objection.",
+      "wrong": {
+        "A": "Text 2 never claims private banks already finance these projects; Text 1 asserts they often decline them, and Text 2 does not contest that point.",
+        "B": "Text 2 proposes no rural limitation; its alternative is regulating private banks.",
+        "C": "Text 2 makes no claim about returns; it focuses on risk and bailouts."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nState legislatures should pass 'right to repair' laws requiring manufacturers of tractors, phones, and appliances to sell replacement parts and service manuals to independent repair shops and consumers. Proponents note that repair restrictions inflate costs, shorten product lifespans, and push customers toward replacements they cannot afford.\n\nText 2\nMandating access to parts and manuals sounds consumer-friendly, but the details matter. For medical devices and farm equipment, unrestricted repair access can compromise safety certifications and warranty protections, and small manufacturers warn that complying would be ruinously expensive. A better approach would target specific product categories rather than imposing a blanket requirement."
+    },
+    "stem": "Which choice best describes a point on which the authors of the two texts differ?",
+    "answer_type": "mc",
+    "choices": [
+      "Whether the scope of repair-part mandates should cover all products or be limited to specific categories.",
+      "Whether independent repair shops provide better service than manufacturer-authorized ones.",
+      "Whether product lifespans have shortened in recent decades.",
+      "Whether manufacturers have lobbied against right-to-repair legislation."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 proposes broad mandates covering tractors, phones, and appliances; Text 2 accepts the idea's appeal but argues for targeting specific categories because blanket requirements raise safety and compliance concerns. The texts differ on how widely such mandates should apply.",
+      "wrong": {
+        "B": "Neither text compares the service quality of independent versus authorized shops.",
+        "C": "Only Text 1 asserts that lifespans have shortened; Text 2 does not address the claim, so there is no disagreement.",
+        "D": "Neither text mentions lobbying by manufacturers."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- In 2022, the city of Hollis began offering rebates of up to $2 per square foot to homeowners who replace turf grass with drought-tolerant native plants.\n- The program is funded by a state water-conservation grant.\n- In its first year, 340 households participated, covering about 18 acres.\n- City officials estimate the conversions will save 12 million gallons of water annually.\n- Some residents say the rebate does not cover the full cost of removing existing turf."
+    },
+    "stem": "The student wants to describe the program's funding, participation, and a limitation. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The Hollis rebate program, funded by a state water-conservation grant, drew 340 households in its first year.",
+      "Native plants require less water than turf grass, saving the city millions of gallons annually.",
+      "Funded by a state water-conservation grant, Hollis's rebate program attracted 340 households covering about 18 acres in its first year, though some residents say the rebate does not cover turf-removal costs.",
+      "The program pays homeowners up to $2 per square foot to install native plants, the cheapest landscaping option available."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires funding source, participation figures, and a limitation. Only choice C includes all three: the state grant, 340 households and 18 acres, and residents' complaint about removal costs.",
+      "wrong": {
+        "A": "This gives funding and participation but omits the requested limitation.",
+        "B": "This cites the water-savings estimate but omits the funding source, participation, and the limitation entirely.",
+        "D": "The 'cheapest landscaping option' claim appears nowhere in the notes."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- Since 2017, the county has operated three 'safe haven' baby boxes — heated kiosks where parents can anonymously surrender newborns.\n- The boxes are checked daily by hospital staff, and surrendered infants are placed with foster families.\n- Fourteen infants have been received through the program since it opened.\n- Supporters say the boxes provide a last resort that prevents infant abandonment and saves lives.\n- Critics argue the anonymity may discourage parents from seeking prenatal care or support services."
+    },
+    "stem": "The student wants to present both a benefit of the program and a criticism of it. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The county's baby boxes have received 14 infants, all of whom were placed with foster families within 24 hours.",
+      "Supporters credit the county's baby boxes with providing a last-resort option that saves lives, while critics warn that anonymity may keep parents from seeking prenatal care.",
+      "Baby boxes are heated kiosks checked daily by hospital staff, ensuring surrendered infants receive immediate medical attention.",
+      "Critics of the baby box program outnumber supporters by a wide margin in recent county surveys."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is to present one benefit and one criticism. Only choice B does both: supporters' claim that the boxes save lives and critics' concern that anonymity may deter prenatal care. The other options each present only one side or add unsupported details.",
+      "wrong": {
+        "A": "This reports program statistics but presents no criticism, and 'within 24 hours' is not in the notes.",
+        "C": "This describes operations but includes neither the benefit claim nor the criticism, and 'immediate medical attention' is unsupported.",
+        "D": "No survey or margin of support is mentioned in the notes."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- Each Sunday from May through October, the city of Orison closes a two-mile stretch of downtown to motor vehicles, opening it to pedestrians, cyclists, and vendors.\n- The program, called 'Open Orison Sundays,' began in 2021 with monthly events and expanded to weekly in 2023.\n- Organizers report average attendance of 12,000 people per event.\n- Nearby restaurants say Sundays are now their busiest day of the week.\n- A merchants' association has asked the city to extend the closures to Friday evenings."
+    },
+    "stem": "The student wants to explain how the program grew and describe a request from local businesses. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Open Orison Sundays attracts 12,000 people weekly, making it the city's most popular summer event.",
+      "Restaurants near the closed streets report that Sundays are now their busiest day, proof that the program benefits local business.",
+      "The city began closing downtown streets monthly in 2021 and now holds the events weekly each summer.",
+      "What began in 2021 as monthly street closures grew into weekly summer events drawing 12,000 people; citing their busiest day of the week, nearby restaurants have asked the city to add Friday-evening closures."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires both the program's growth (monthly in 2021 to weekly in 2023) and the businesses' request (Friday-evening closures). Only choice D combines both elements accurately.",
+      "wrong": {
+        "A": "'Most popular summer event' is not in the notes, and the choice omits both growth details and the request.",
+        "B": "This mentions the busiest-day observation but omits the program's growth and the specific Friday-evening request.",
+        "C": "This covers the growth but omits the merchants' request entirely."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new office printer was supposed to cut printing costs in half. ______, toner expenses rose as staff printed longer documents than before."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "For example",
+      "Similarly",
+      "However",
+      "As a result"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence contradicts the expectation set by the first: costs were supposed to fall but instead rose. A contrast transition is needed, and 'However' supplies it.",
+      "wrong": {
+        "A": "The second sentence is not an example of the first; it contradicts it.",
+        "B": "The sentences are not similar; the outcome runs opposite to the expectation.",
+        "D": "The rising costs are not a result of the printer's success; they are an unexpected opposite outcome."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Researchers expected the new moisture sensors to fail in the humid lowlands. ______, the sensors ran accurately through an entire monsoon season, prompting the team to expand the trial to drier regions."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "As a result",
+      "Surprisingly",
+      "For instance",
+      "In particular"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sensors were expected to fail, yet they performed accurately — an outcome that runs against the expectation. 'Surprisingly' marks this unexpected contrast.",
+      "wrong": {
+        "A": "The accurate performance is not a result of the predicted failure; it contradicts the expectation.",
+        "C": "The second sentence does not illustrate the first; it reports an outcome opposite to what was expected.",
+        "D": "'In particular' would narrow the focus, but the sentence presents a surprising reversal rather than a specific instance."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After the final bell rang the students poured into the hallway."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "rang the",
+      "rang, the",
+      "rang; the",
+      "rang. The"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'After the final bell rang' is an introductory dependent clause and must be separated from the main clause 'the students poured into the hallway' by a comma. A semicolon cannot join a dependent clause to an independent one, and a period would leave the dependent clause as a fragment.",
+      "wrong": {
+        "A": "Without punctuation, the introductory clause runs into the main clause, violating standard boundary conventions.",
+        "C": "A semicolon joins two independent clauses; 'After the final bell rang' is dependent and cannot stand before a semicolon.",
+        "D": "A period would create the fragment 'After the final bell rang.' which cannot stand alone."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the hike was steep we reached the summit before noon."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "steep, we",
+      "steep we",
+      "steep; we",
+      "steep. We"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Although the hike was steep' is a subordinate clause opening the sentence and must be followed by a comma before the independent clause 'we reached the summit.'",
+      "wrong": {
+        "B": "Omitting the comma after an introductory subordinate clause is a boundary error.",
+        "C": "A semicolon cannot separate a dependent clause from the independent clause that follows it.",
+        "D": "A period would leave 'Although the hike was steep.' as a fragment that cannot stand alone."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The mural honors the town's founders ______ a merchant, a teacher, and a midwife."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "founders, a",
+      "founders a",
+      "founders: a",
+      "founders; a"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The list 'a merchant, a teacher, and a midwife' specifies the founders, so a colon correctly introduces it. A comma would create an awkward run-on, no punctuation fuses the clauses, and a semicolon requires an independent clause after it.",
+      "wrong": {
+        "A": "A single comma does not properly introduce the explanatory list here; the colon is the conventional mark.",
+        "B": "With no punctuation, the sentence runs the subject directly into its appositive list without a required boundary.",
+        "D": "A semicolon must be followed by an independent clause, but 'a merchant, a teacher, and a midwife' is only a noun phrase."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The repairs were projected to cost $3 million ______ however the contractor finished ahead of schedule and under budget."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "million however the",
+      "million; however the",
+      "million, however, the",
+      "million; however, the"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence contains two independent clauses: 'The repairs were projected to cost $3 million' and 'the contractor finished ahead of schedule and under budget.' They are joined by the conjunctive adverb 'however,' which requires a semicolon before it and a comma after it.",
+      "wrong": {
+        "A": "With no punctuation, two independent clauses run together, and 'however' is left without the punctuation it requires.",
+        "B": "The semicolon is correct, but 'however' as a conjunctive adverb must also be followed by a comma.",
+        "C": "Commas alone cannot join two independent clauses — this creates a comma splice, even though the comma after 'however' is correct."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The two finalists ______ presenting their portfolios on Friday afternoon."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "are",
+      "was",
+      "is",
+      "be"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject 'The two finalists' is plural, so it requires the plural present-tense verb 'are' before the participle 'presenting.'",
+      "wrong": {
+        "B": "'Was' is singular past tense and does not agree with the plural subject 'finalists.'",
+        "C": "'Is' is singular and does not agree with the plural subject.",
+        "D": "'Be' is the base form and cannot serve as the finite verb of this sentence."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The course requires students to read three novels, to write weekly responses, and ______ a research paper."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "presenting",
+      "presentation of",
+      "they present",
+      "to present"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence lists parallel infinitive phrases: 'to read,' 'to write,' and 'to present.' Only 'to present' maintains the parallel structure.",
+      "wrong": {
+        "A": "'Presenting' is a participle and breaks the parallel series of infinitives.",
+        "B": "'Presentation of' is a noun phrase, not an infinitive, and breaks parallelism.",
+        "C": "'They present' introduces a new subject and clause, breaking both parallelism and the sentence's structure."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Neither the manager nor the employees ______ aware of the policy change before it took effect."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "was",
+      "is",
+      "were",
+      "are"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "With 'neither...nor,' the verb agrees with the nearer subject, 'employees,' which is plural — so 'were' is required. The past tense also matches 'took effect.'",
+      "wrong": {
+        "A": "'Was' agrees with the farther subject 'manager,' but proximity agreement requires matching 'employees' (plural), and the tense is also wrong.",
+        "B": "'Is' is singular and present tense; it matches neither the plural nearer subject nor the past context.",
+        "D": "'Are' is plural but present tense; the clause refers to a change that 'took effect,' requiring past tense 'were.'"
+      }
+    },
+    "source": "test"
+  }
+]
