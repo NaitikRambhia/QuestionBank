@@ -1,0 +1,812 @@
+[
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 2022, the town of Ferrance opened its new history museum inside the grain elevator that had anchored the local economy for a century. Rather than demolish the empty tower, the council hired architects to gut its interior while preserving the exterior concrete. Exhibits now fill each floor, tracing the town's farming past through photographs, tools, and oral histories collected from residents. Visitors climb a new spiral staircase to a viewing deck once used by elevator workers. Attendance in the museum's first year exceeded projections, and nearby cafes report brisk trade. For Ferrance, the conversion has become a symbol of reinvention."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The museum's spiral staircase is its most popular feature.",
+   "Ferrance's conversion of an old grain elevator has given the town a successful new civic landmark.",
+   "Architects generally prefer gutting a building's interior to preserving its exterior.",
+   "Oral histories collected from residents are more reliable than photographs in museums."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text describes the elevator's conversion, the exhibits, strong attendance, and calls the project a symbol of reinvention. The main idea is that repurposing the elevator created a successful new civic landmark for Ferrance.",
+   "wrong": {
+    "A": "The staircase is mentioned only as a detail, not the main idea.",
+    "C": "The architects' preference is not discussed; only this project's approach is described.",
+    "D": "The text lists oral histories alongside photographs but never compares their reliability."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In recent years, neurologists have begun prescribing music therapy alongside medication for some patients with Parkinson's disease. Because the condition affects the brain regions that coordinate movement, patients often develop tremors and stiffness that make everyday tasks difficult. Studies suggest that rhythmic auditory cues, such as a steady beat, can help patients time their steps and reach for objects more smoothly. Patients also report that group singing sessions lift their mood during long treatment regimens. Researchers caution that music therapy is a complement to, not a replacement for, conventional treatment."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Music therapy can alleviate both motor and emotional symptoms for some Parkinson's patients.",
+   "Parkinson's disease is caused by damage to neurons in the auditory cortex.",
+   "Patients with Parkinson's should avoid listening to music during treatment.",
+   "Music therapy is gradually replacing drug-based treatments for Parkinson's."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage describes music therapy helping with movement (rhythmic cues for steps and reaching) and mood (group singing), while noting it complements rather than replaces medication. Choice A captures both benefits.",
+   "wrong": {
+    "B": "The passage locates the problem in movement-coordinating brain regions, not the auditory cortex.",
+    "C": "The text says the opposite: music therapy is prescribed as a beneficial adjunct.",
+    "D": "The final sentence explicitly states music therapy is not a replacement for conventional treatment."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In rural counties where utilities have delayed grid upgrades for decades, community solar gardens offer a workaround. Members lease panels on shared arrays, receive credits on their electricity bills, and need not own land or a suitable roof. Since 2019, three counties have pooled funds to build such arrays on brownfield sites. Critics note that the credits reach mainly homeowners who can afford the subscriptions, and some tenants report the savings barely cover their share. Nevertheless, the model has expanded the reach of solar beyond city limits. Proponents argue that even imperfect access beats continued exclusion from the clean-energy transition."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Community solar gardens have eliminated all barriers to renewable energy access in rural areas.",
+   "Utilities have finally completed long-delayed grid upgrades in three rural counties.",
+   "Community solar gardens extend solar access to underserved areas, though the benefits remain uneven.",
+   "Critics believe community solar subscriptions cost more than the credits they generate."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage explains how community solar gardens let rural residents without land or roofs benefit from solar, then acknowledges the uneven distribution of credits. The main idea is expanded but imperfect access.",
+   "wrong": {
+    "A": "The text says access remains uneven; 'eliminated all barriers' overstates the claim.",
+    "B": "The grid upgrades are described as delayed for decades, not completed.",
+    "D": "Critics say savings 'barely cover' costs for some tenants; the text does not say subscriptions cost more than credits overall."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Writing instructor Dr. Renata Okafor claims that her drop-in workshops help participants more by building confidence than by teaching technique. In her view, most improvement in adult writers comes from the willingness to share work publicly, not from mastering grammar rules, so sessions that focus on peer feedback outpace sessions focused on drills."
+  },
+  "stem": "Which finding, if true, would most directly support Okafor's claim that the workshops build confidence more than technique?",
+  "answer_type": "mc",
+  "choices": [
+   "Participants' self-rated confidence rose after the workshops, while their scores on a standardized writing assessment stayed essentially unchanged.",
+   "Enrollment in the workshops doubled within a single semester.",
+   "Participants produced noticeably longer first drafts by the end of each session.",
+   "Two workshop instructors received district teaching awards that year."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Okafor claims confidence, not technique, drives the benefit. Evidence showing confidence rose while measured technique stayed flat directly supports that claim.",
+   "wrong": {
+    "B": "Higher enrollment shows popularity, not that confidence improved more than technique.",
+    "C": "Longer drafts suggest improved technique, which would undercut the claim rather than support it.",
+    "D": "Instructor awards say nothing about what participants gained."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "difficulty": 1,
+  "stimulus_type": "table",
+  "stimulus": {
+   "body": "A county library system recorded average daily visitors for its four branches during a single month.",
+   "columns": [
+    "Branch",
+    "Days open per week",
+    "Average daily visitors"
+   ],
+   "rows": [
+    [
+     "Northgate",
+     "7",
+     "210"
+    ],
+    [
+     "Eastside",
+     "6",
+     "185"
+    ],
+    [
+     "Westfield",
+     "5",
+     "160"
+    ],
+    [
+     "Old Town",
+     "4",
+     "130"
+    ]
+   ]
+  },
+  "stem": "Which statement is best supported by the data in the table?",
+  "answer_type": "mc",
+  "choices": [
+   "The branch open the fewest days had the highest average daily attendance.",
+   "Branches open more days per week tended to draw more daily visitors.",
+   "The number of days a branch is open has no relationship to its attendance.",
+   "Eastside drew more daily visitors than Northgate."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "As days open increase (4, 5, 6, 7), average daily visitors also increase (130, 160, 185, 210). Choice B describes this consistent pattern.",
+   "wrong": {
+    "A": "Old Town, open 4 days, had the lowest attendance (130), not the highest.",
+    "C": "The data show a clear positive pattern, so 'no relationship' is contradicted.",
+    "D": "Eastside had 185 visitors versus Northgate's 210."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In March 2023, the bakery on Larkin Street introduced online pre-ordering for morning pickup. By December, average wait times during the breakfast rush had fallen by 40 percent, yet total daily sales were essentially unchanged from the previous year."
+  },
+  "stem": "Which inference is best supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The bakery attracted many new customers through its online ordering.",
+   "The pre-order system moved existing demand earlier rather than increasing total demand.",
+   "Wait times fell because the bakery hired additional morning staff.",
+   "Customers preferred pickup orders to eating inside the bakery."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Wait times dropped while total sales stayed flat, meaning the same volume of orders was redistributed earlier in the day rather than growing.",
+   "wrong": {
+    "A": "Flat sales contradict the idea of many new customers.",
+    "C": "No staffing changes are mentioned; the drop in waits is attributed to pre-ordering.",
+    "D": "The text says nothing about where customers consumed their purchases."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For years, visitors to Cascade Gorge waited up to two hours for the free shuttle that serves the trailheads. In 2024 the park introduced same-day reservations for the shuttle. Within a season, average waits dropped to ten minutes, and shuttle ridership rose by a third. Park staff noted that many new riders were hikers who had previously avoided the trailheads entirely because of the wait."
+  },
+  "stem": "Which choice is best supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The reservation system reduced total shuttle ridership by limiting seats.",
+   "The shuttle began charging fares that offset the cost of running it.",
+   "Long waits had been discouraging some visitors who now ride the shuttle.",
+   "The park added more shuttle buses to accommodate the new riders."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Ridership rose by a third and staff identified new riders who had avoided the trailheads because of waits. The inference is that the long waits were deterring visitors who now ride.",
+   "wrong": {
+    "A": "Ridership rose, not fell, so the system did not reduce use.",
+    "B": "The shuttle is still described as free; no fares are mentioned.",
+    "D": "The text credits reservations, not added buses, for the change."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "By the final mile, the trail had gained nearly a thousand feet of elevation, and the hikers' pace slowed to a crawl. Several members of the group admitted the climb felt ______."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "effortless",
+   "brief",
+   "scenic",
+   "arduous"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The steep elevation gain and slowed pace show the climb required great effort. 'Arduous' means requiring strenuous effort.",
+   "wrong": {
+    "A": "'Effortless' contradicts the slowed pace and steep climb.",
+    "B": "A final mile after a long trail is not brief, and the context concerns difficulty, not length.",
+    "C": "'Scenic' describes beauty, which the passage does not address."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The auditor's report was ______: it listed every invoice number, date, and dollar amount, leaving nothing to chance."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "hasty",
+   "vague",
+   "meticulous",
+   "opinionated"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Listing every detail and leaving nothing to chance describes careful, precise work. 'Meticulous' means showing great attention to detail.",
+   "wrong": {
+    "A": "'Hasty' means rushed, the opposite of the thorough listing described.",
+    "B": "'Vague' means imprecise, contradicted by the exhaustive detail.",
+    "D": "'Opinionated' refers to personal views, which the passage does not mention."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Although the columnist's thesis was sweeping, her support for it was ______: a single customer's complaint, repeated in three paragraphs."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "systematic",
+   "empirical",
+   "circumstantial",
+   "anecdotal"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The evidence is one customer's complaint, which is a personal story rather than systematic or empirical support. 'Anecdotal' means based on personal accounts rather than data.",
+   "wrong": {
+    "A": "'Systematic' implies an organized method, but the support is just one repeated story.",
+    "B": "'Empirical' implies observation or measurement; a single complaint is not empirical evidence.",
+    "C": "'Circumstantial' means indirectly related; the complaint is directly relevant but unrepresentative, so 'anecdotal' is more precise."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Turning seawater into drinking water takes several stages. First, seawater is forced through membranes that block salt and impurities. The resulting brine is returned to the sea while the filtered water moves to a second treatment stage, where minerals are added back for taste. Finally, the water is stored in tanks before reaching homes. Each stage depends on the one before it, so a failure at any point can halt the entire supply."
+  },
+  "stem": "Which choice best describes the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It describes the stages of a process in the order they occur.",
+   "It contrasts two competing methods of water treatment.",
+   "It argues that desalination is too costly for most communities.",
+   "It recounts the history of a single desalination plant."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text walks through the stages of desalination sequentially: filtration, remineralization, storage. Choice A captures this step-by-step process structure.",
+   "wrong": {
+    "B": "Only one method is described; nothing is contrasted.",
+    "C": "Cost is never discussed.",
+    "D": "No specific plant or history is mentioned."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 1911, the town of Kessler replaced its cable ferry with a toll bridge across the Narrows. The bridge eliminated the winter crossings that had stranded residents for weeks whenever ice closed the river. It also ended a ferry route that had run for sixty years, disappointing commuters who preferred the quieter water crossing."
+  },
+  "stem": "How does the second sentence function in the text as a whole?",
+  "answer_type": "mc",
+  "choices": [
+   "It describes a drawback of the bridge that residents came to regret.",
+   "It provides background on how the ferry originally operated.",
+   "It explains one benefit the bridge provided to the town.",
+   "It introduces the central argument that the bridge was a mistake."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The second sentence says the bridge ended winter stranding, which is a benefit of the change. The third sentence supplies the drawback.",
+   "wrong": {
+    "A": "The drawback appears in the third sentence, not the second.",
+    "B": "The sentence describes a problem solved, not how the ferry operated.",
+    "D": "The text is neutral; it does not argue the bridge was a mistake."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Public health researchers have long claimed that urban parks reduce neighborhood crime. A widely cited study seemed to confirm this: blocks near renovated parks reported fewer incidents than comparable blocks without them. Yet when the researchers mapped the incidents, the drop was concentrated almost entirely near park entrances, where more people were present. Interior paths and surrounding alleys showed little change. The findings suggest that the apparent crime reduction may reflect increased foot traffic and visibility rather than the park itself."
+  },
+  "stem": "Which choice best describes the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It presents a claim, cites supporting evidence, and then rejects the claim entirely.",
+   "It compares the crime rates of two different cities over several decades.",
+   "It argues that parks increase crime by attracting disorder.",
+   "It presents a widely held claim and then qualifies it with evidence about where the effect actually occurs."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text first states the claim that parks reduce crime, cites the study, then shows the reduction was confined near entrances and offers an alternative explanation. This is claim followed by qualification, not rejection.",
+   "wrong": {
+    "A": "The text qualifies the claim; it never rejects it outright.",
+    "B": "No two cities or decades are compared.",
+    "C": "The text argues the crime reduction may reflect foot traffic, not that parks increase crime."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nSleep researchers argue that high schools should push back their start times to 8:30 a.m. or later. They cite studies showing that adolescents' circadian rhythms shift during puberty, making early classes biologically mistimed. Schools that delayed start times reported better attendance and fewer tardies.\n\nText 2\nTransportation director Mara Quill acknowledges that later start times improve student sleep, but she argues that the benefits do not justify the costs. Later starts would require a second round of bus routes, force after-school activities to end after dark, and conflict with working parents' schedules. She recommends a carefully designed pilot program rather than a district-wide change."
+  },
+  "stem": "Based on the texts, the author of Text 2 would most likely respond to Text 1's recommendation by",
+  "answer_type": "mc",
+  "choices": [
+   "dismissing the sleep research as irrelevant to school scheduling.",
+   "supporting an immediate district-wide change to later start times.",
+   "endorsing the sleep benefits while urging attention to implementation costs.",
+   "arguing that schools should abandon set start times altogether."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 2 explicitly acknowledges the sleep benefits ('improve student sleep') but raises costs and recommends a pilot. Choice C captures this partial endorsement.",
+   "wrong": {
+    "A": "Quill accepts the sleep research; she does not dismiss it.",
+    "B": "She recommends a pilot, not an immediate district-wide change.",
+    "D": "No such proposal appears in Text 2."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nLabor researcher Priya Anand argues that algorithmic hiring tools reduce discrimination because software cannot see applicants' names, photos, or addresses. Stripped of identity markers, she contends, screening decisions rest on qualifications rather than demographic cues, making the process fairer than human review.\n\nText 2\nEconomist Tomas Reyes counters that algorithmic tools merely automate past bias. Because the systems are trained on historical hiring data, he argues, they learn to reward the same candidates humans rewarded before, and seemingly neutral proxies like commute distance or club membership can encode discrimination. He warns that the tools make bias harder to detect, not easier."
+  },
+  "stem": "On which point do the authors of Text 1 and Text 2 disagree?",
+  "answer_type": "mc",
+  "choices": [
+   "Whether employers should use software at all in the hiring process.",
+   "Whether algorithmic screening considers applicants' names and photos.",
+   "Whether historical hiring data accurately reflects worker qualifications.",
+   "Whether removing identity markers makes algorithmic screening less biased than human review."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Anand claims removing identity markers makes screening fairer than human review; Reyes argues the tools replicate and conceal bias through proxies. That is the core disagreement.",
+   "wrong": {
+    "A": "Reyes questions the tools' fairness, not whether software should be used.",
+    "B": "Both texts agree the tools exclude names and photos; they disagree about what remains.",
+    "C": "Neither author directly disputes the accuracy of historical data as a record."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a flyer, a student has taken the following notes:\n- The Harborview Tool Library opened in March and lends power tools, ladders, and garden equipment.\n- Membership is free for all Harborview residents.\n- New members complete a 20-minute safety orientation before their first checkout.\n- More than 1,200 households joined in the library's first year."
+  },
+  "stem": "The student wants to emphasize the library's accessibility to all residents. Which choice most effectively uses relevant information from the notes?",
+  "answer_type": "mc",
+  "choices": [
+   "The Harborview Tool Library requires new members to complete a 20-minute safety orientation before borrowing equipment.",
+   "Open to every Harborview resident at no cost, the Tool Library has signed up more than 1,200 households since opening in March.",
+   "The Harborview Tool Library lends power tools, ladders, and garden equipment to its members.",
+   "Since opening in March, the Harborview Tool Library has grown to serve over 1,200 households."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Accessibility is best shown by free membership for all residents combined with the large membership. Choice B uses both relevant facts.",
+   "wrong": {
+    "A": "The orientation describes a barrier, not accessibility, and omits the free, open-to-all details.",
+    "C": "The equipment list says nothing about who can join or at what cost.",
+    "D": "Growth in membership is mentioned but nothing about accessibility or cost."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a report, a student has taken the following notes:\n- In 2023 the city extended its late-night bus service to cover three new corridors.\n- Ridership on the extended routes rose 22 percent in the first six months.\n- The transit agency cites a shortage of night-shift drivers as the main obstacle to further expansion.\n- Fares on the night routes are half the standard daytime fare."
+  },
+  "stem": "The student wants to describe both the expansion's success and the obstacle to further growth. Which choice most effectively uses relevant information from the notes?",
+  "answer_type": "mc",
+  "choices": [
+   "After extending late-night bus service to three corridors in 2023, the city saw ridership rise 22 percent, though a shortage of night-shift drivers now limits further expansion.",
+   "In 2023 the city extended its late-night bus service to three new corridors, and ridership on those routes rose 22 percent in six months.",
+   "A shortage of night-shift drivers is the transit agency's main obstacle to expanding late-night bus service.",
+   "The city's late-night buses charge half the standard daytime fare to encourage ridership."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The goal requires both the success (22 percent ridership increase) and the obstacle (driver shortage). Only choice A includes both.",
+   "wrong": {
+    "B": "Covers the success but omits the obstacle entirely.",
+    "C": "Covers only the obstacle, not the expansion's success.",
+    "D": "The fare detail is irrelevant to both the growth and the obstacle."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a grant proposal, a student has taken the following notes:\n- The after-school tutoring program served 340 students in 2024, up from 210 in 2022.\n- Participating students' average math scores rose 11 percent over two years.\n- The program costs the district $95 per student per month.\n- A private donor has offered to cover half the program's cost for one year if the district renews it."
+  },
+  "stem": "The student wants to persuade the school board that renewing the program is worthwhile. Which choice most effectively uses relevant information from the notes?",
+  "answer_type": "mc",
+  "choices": [
+   "The tutoring program costs the district $95 per student per month to run.",
+   "A private donor has offered to cover half the cost of the tutoring program for one year.",
+   "Having grown from 210 to 340 students, the program raised participants' average math scores by 11 percent, and a donor will cover half its cost for a year.",
+   "In 2024 the after-school tutoring program served 340 students across the district."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "To persuade the board, the strongest choice combines evidence of results (score gains, growth) with reduced cost (donor funding). Choice C does both.",
+   "wrong": {
+    "A": "States only the cost, which does not argue for renewal.",
+    "B": "Mentions funding but ignores the program's demonstrated results.",
+    "D": "Enrollment alone is weaker evidence than combining growth with score gains and donor support."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The city installed new composting bins in every neighborhood park last spring, hoping to cut landfill waste. ______, contamination rates stayed high all summer because residents kept adding meat scraps and plastic bags."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "Moreover",
+   "In practice",
+   "For example",
+   "Similarly"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The second sentence describes what actually happened, which contrasts with the hopeful expectation. 'In practice' signals real-world results versus expectation.",
+   "wrong": {
+    "A": "'Moreover' adds a similar point; here the outcome contrasts with the hope.",
+    "C": "The contamination is not an example of the hope; it undercuts it.",
+    "D": "'Similarly' indicates likeness, but the sentences contrast."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Several industry analysts predicted that the merger of the two regional airlines would fail within a year. ______, the combined company now serves twice as many passengers as either airline did before the merger."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "Consequently",
+   "Instead",
+   "Similarly",
+   "Meanwhile"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The second sentence contradicts the prediction, so a contrast transition is needed. 'Instead' introduces the opposite outcome.",
+   "wrong": {
+    "A": "'Consequently' implies the prediction caused the outcome, but the outcome opposes the prediction.",
+    "C": "'Similarly' signals agreement, but the sentences contradict each other.",
+    "D": "'Meanwhile' indicates simultaneous events, not a contrast."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The storm knocked out power to three neighborhoods ___ crews worked through the night to restore it."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   ",",
+   ";",
+   ".",
+   ":"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Both sides are independent clauses ('The storm knocked out power...' and 'crews worked through the night...'), so they need a semicolon or a period, not a comma.",
+   "wrong": {
+    "A": "A comma alone creates a comma splice between two independent clauses.",
+    "C": "A period would end the sentence but leave 'crews' lowercase, starting a new sentence incorrectly.",
+    "D": "A colon introduces an explanation or list, which this relationship is not."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The volunteers ___ set up the tables before the festival opened."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "who arrived early",
+   ", who arrived early,",
+   ", who arrived early",
+   "who arrived early,"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Who arrived early' is a restrictive clause identifying which volunteers; restrictive clauses take no commas. The sentence reads 'The volunteers who arrived early set up the tables.'",
+   "wrong": {
+    "B": "Commas around the clause make it nonrestrictive, implying all volunteers arrived early, which contradicts the identifying function.",
+    "C": "The opening comma without a closing comma leaves the clause incorrectly punctuated.",
+    "D": "The comma after 'early' wrongly separates the clause from the main verb."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The expedition carried only essentials ___ a compass, two water filters, and emergency rations."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   ":",
+   ";",
+   ",",
+   "."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "A colon correctly introduces the list that specifies what the essentials were.",
+   "wrong": {
+    "B": "A semicolon must join two independent clauses; what follows is a list, not a clause.",
+    "C": "A comma cannot introduce this kind of list after a complete clause.",
+    "D": "A period would end the sentence, leaving the list as a fragment starting with a lowercase letter."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The museum's oldest artifact ___ still rings at noon each day."
+  },
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "a bronze bell cast in 1804",
+   ", a bronze bell cast in 1804,",
+   ", a bronze bell cast in 1804",
+   "a bronze bell cast in 1804,"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'A bronze bell cast in 1804' is a nonrestrictive appositive renaming the artifact; it needs a comma before and after it.",
+   "wrong": {
+    "A": "No commas leaves the appositive unmarked, making the sentence unreadable.",
+    "C": "Only one comma leaves the appositive open on one side.",
+    "D": "The comma is misplaced after the appositive without an opening comma before it."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The collection of vintage postcards from the harbor towns ______ displayed in the museum's lobby."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The subject is 'collection' (singular); 'of vintage postcards' is a prepositional phrase that does not change the number. Present tense 'is displayed' is correct.",
+   "wrong": {
+    "B": "'Are' would agree with 'postcards,' but the subject is 'collection.'",
+    "C": "'Were' is plural and past tense; the subject is singular and the sentence uses present tense.",
+    "D": "'Have been' is plural and does not agree with 'collection.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The new safety policy requires technicians to arrive early, to wear identification badges, and ______ their equipment before each shift."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "checking",
+   "they check",
+   "check",
+   "to check"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The sentence uses parallel infinitives: 'to arrive,' 'to wear,' and 'to check.' Choice D maintains that parallel structure.",
+   "wrong": {
+    "A": "'Checking' breaks the parallel infinitive pattern set by 'to arrive' and 'to wear.'",
+    "B": "'They check' creates a new clause and breaks both parallelism and the infinitive pattern.",
+    "C": "'Check' without 'to' breaks the infinitive pattern."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "By the time the auditors finished their review, the company ______ the missing funds."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "had recovered",
+   "recovered",
+   "recovers",
+   "has recovered"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The recovery happened before the auditors finished, so the past perfect 'had recovered' is needed to show the earlier of two past events.",
+   "wrong": {
+    "B": "Simple past 'recovered' does not clearly show the recovery preceded the audit's completion.",
+    "C": "Present tense 'recovers' conflicts with the past-time frame.",
+    "D": "Present perfect 'has recovered' refers to a time extending to the present, not before a past event."
+   }
+  },
+  "source": "test"
+ }
+]
