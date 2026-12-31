@@ -1,0 +1,796 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city of Alder Creek spent a decade converting a decommissioned granite quarry into a public park. Workers filled the deepest pit with rainwater collected on-site, creating a spring-fed lake, then terraced the quarry walls for hiking trails and planted more than 4,000 native trees. The park now draws roughly 300 visitors a day, and the old quarry equipment has been preserved as an open-air museum along the entrance trail."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Alder Creek's granite quarry produced stone for buildings across the region before it closed.",
+      "Alder Creek transformed an abandoned quarry into a popular park that combines recreation and local history.",
+      "The lake in Alder Creek Park is artificially heated to keep it swimmable year-round.",
+      "Most of Alder Creek's quarry equipment was sold for scrap when the park opened."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage describes how a decommissioned quarry was converted into a park with a lake, trails, trees, and preserved equipment that now attracts hundreds of visitors. Choice B captures this transformation and its dual recreational and historical character.",
+      "wrong": {
+        "A": "The quarry's former commercial output is never described; the text is about the park conversion.",
+        "C": "The lake is fed by collected rainwater, not artificially heated.",
+        "D": "The equipment was preserved as a museum, not sold for scrap."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In the 1790s, the French government built a chain of towers across the countryside. Each tower's operator used a system of pivoting wooden arms to relay signals from tower to tower, so a message could cross much of the country in minutes — faster than any horse relay. Napoleon's armies used the network during their campaigns, and it remained in government service until the electric telegraph made it obsolete in the 1850s."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The optical telegraph network let messages cross France in minutes by relaying signals between towers, and it served until the electric telegraph replaced it.",
+      "The French government built the tower network to warn coastal towns of incoming naval attacks.",
+      "Napoleon's armies abandoned the tower network because operators could not read the signals quickly enough.",
+      "The electric telegraph was invented to replace the wooden arms used on the towers."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage describes towers relaying signals via pivoting arms at speeds faster than horse relays, its use by Napoleon's armies, and its replacement by the electric telegraph. Choice A captures this rise, service, and obsolescence.",
+      "wrong": {
+        "B": "The network relayed government and military messages; coastal attack warnings are never mentioned.",
+        "C": "The armies used the network; it fell out of use only when the electric telegraph arrived.",
+        "D": "The electric telegraph was an independent invention that made the system obsolete; it did not replace the wooden arms specifically."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For decades, historians credited wartime rationing alone for the surge in American backyard vegetable gardens during the 1940s. More recent research complicates that tidy account. Seed catalog sales and garden club records show that demand for vegetable seed had already climbed steeply through the late 1930s, well before rationing began. The clubs themselves, some historians now argue, deserve much of the credit: they distributed seed packets, published planting guides, and organized neighborhood competitions that turned victory gardening into a social movement."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Recent scholarship suggests that garden clubs, rather than wartime rationing alone, drove the home vegetable gardening boom of the 1940s.",
+      "Wartime rationing was the only factor that caused Americans to plant vegetable gardens in the 1940s.",
+      "Seed catalog companies deliberately created the victory gardening movement to sell more seed.",
+      "Victory gardening declined once the war ended because seed catalogs stopped publishing planting guides."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage contrasts the older view (rationing alone caused the boom) with recent work showing seed demand rose in the late 1930s and that garden clubs promoted the movement through seed distribution, guides, and competitions. Choice A states this revised main idea.",
+      "wrong": {
+        "B": "This is the older view the passage says recent research complicates; 'only factor' is exactly what is challenged.",
+        "C": "The passage credits garden clubs, not seed catalog companies, with organizing the movement.",
+        "D": "The passage says nothing about victory gardening declining after the war."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Dr. Lena Osei argues that honeybees living in cities may be healthier than their rural counterparts. Rural bees forage across farmland treated with neonicotinoid pesticides, she notes, while city hives draw nectar largely from window boxes, parks, and rooftop gardens that receive no chemical treatments."
+    },
+    "stem": "Which finding, if true, would most strongly support Osei's claim that urban honeybees are healthier than rural ones?",
+    "answer_type": "mc",
+    "choices": [
+      "Colonies placed near agricultural fields had higher pesticide residues in their wax and lower overwinter survival rates than colonies kept in downtown neighborhoods.",
+      "City beekeepers tend to be more experienced than rural beekeepers.",
+      "Rural honeybees produce more honey per hive than urban honeybees do.",
+      "Cities contain more flowering plants overall than surrounding farmland."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Osei's claim is that urban bees are healthier, and her reasoning is that rural bees encounter pesticides while city bees do not. Evidence that rural colonies carry higher pesticide residues and survive winter less often directly supports the claim.",
+      "wrong": {
+        "B": "Beekeeper experience is unrelated to the pesticide-exposure argument.",
+        "C": "Honey yield says nothing about bee health.",
+        "D": "More flowers in cities does not show that city bees are healthier; it addresses food supply, not the health comparison."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A bakery tested four flour blends for its sandwich bread over a six-week period.",
+      "columns": [
+        "Blend",
+        "Protein (%)",
+        "Average crumb score (1-10)"
+      ],
+      "rows": [
+        ["A", "9", "6.2"],
+        ["B", "11", "7.4"],
+        ["C", "13", "7.9"],
+        ["D", "10", "8.6"]
+      ]
+    },
+    "stem": "Which statement is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Blend C received the highest crumb score.",
+      "Blend A had the highest protein content and the lowest crumb score.",
+      "Blend D earned the highest crumb score even though Blend C had more protein.",
+      "Blends B and D received nearly identical crumb scores."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Reading the table: protein percentages are A=9, B=11, C=13, D=10, so C has the most protein. Crumb scores are A=6.2, B=7.4, C=7.9, D=8.6, so D has the highest score. Choice C states exactly this contrast.",
+      "wrong": {
+        "A": "Blend C scored 7.9, but Blend D scored 8.6, which is higher.",
+        "B": "Blend C, not A, had the highest protein, though A did have the lowest crumb score.",
+        "D": "Blends B (7.4) and D (8.6) differ by more than a full point, which is not 'nearly identical' on a 10-point scale."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A school cafeteria replaced its cracked plastic meal trays with stainless steel ones. Within a semester, complaints about broken trays disappeared entirely, though custodians began reporting that the metal trays clattered loudly when stacked."
+    },
+    "stem": "Which conclusion is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The stainless steel trays solved the durability problem but introduced a new noise problem.",
+      "Students preferred the plastic trays because they were quieter.",
+      "The cafeteria plans to return to plastic trays next semester.",
+      "The stainless steel trays broke more often than the plastic ones."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Broken-tray complaints vanished (durability solved), while custodians now report loud clattering (new noise issue). Choice A captures this trade-off exactly.",
+      "wrong": {
+        "B": "No student preference is reported; only custodians mention the noise.",
+        "C": "Nothing suggests a return to plastic trays.",
+        "D": "The metal trays did not break; the durability complaints disappeared."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After the town repaved its main street with a quieter asphalt mix, noise complaints from nearby residents dropped by half. However, the new surface began cracking after a single winter, and the highway department estimates it will need resurfacing within three years, roughly a decade sooner than the previous pavement."
+    },
+    "stem": "Which conclusion is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The quieter asphalt will remain the town's preferred pavement for at least a decade.",
+      "The quieter asphalt reduced noise but appears to sacrifice durability for that benefit.",
+      "Residents' noise complaints were caused by traffic volume rather than pavement type.",
+      "The highway department regrets choosing the quieter asphalt mix."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text pairs a benefit (complaints dropped by half) with a drawback (cracking after one winter, resurfacing needed a decade sooner). Choice B states this trade-off.",
+      "wrong": {
+        "A": "The pavement will need resurfacing within three years, not remain in service for a decade.",
+        "C": "The same street and traffic produced fewer complaints after repaving, pointing to the pavement, not volume.",
+        "D": "No regret is expressed; the department simply provides a resurfacing estimate."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The lighthouse keeper's log was famously ______: each day received one line — 'wind NE, glass unbroken, no sail in sight' — and nothing more."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "terse",
+      "elaborate",
+      "effusive",
+      "meandering"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Each day gets a single clipped line, so the log is extremely brief. 'Terse' means using few words, which matches exactly.",
+      "wrong": {
+        "B": "'Elaborate' means detailed and lengthy, the opposite of one line per day.",
+        "C": "'Effusive' means expressing feelings freely and warmly; a three-item weather note is unemotional and brief.",
+        "D": "'Meandering' means wandering without direction; the entries are clipped and orderly, not rambling."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The committee's discussion grew ______ as members repeated the same objections for the third time, and several attendees began checking their phones."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "vigorous",
+      "decisive",
+      "circular",
+      "focused"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Members repeating the same objections means the discussion is going in circles rather than progressing. 'Circular' captures this lack of forward movement, and the phone-checking detail reinforces boredom.",
+      "wrong": {
+        "A": "'Vigorous' suggests energetic progress, contradicted by repetition and disengagement.",
+        "B": "'Decisive' means reaching firm conclusions, but the group is stuck repeating itself.",
+        "D": "'Focused' implies concentrated purpose, while the passage describes aimless repetition."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The historian's account is deliberately ______: she quotes each source's known bias, flags gaps in the archive, and leaves readers to weigh the evidence themselves rather than announcing a verdict."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "dogmatic",
+      "tendentious",
+      "impartial",
+      "glib"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "She quotes each source's known bias and withholds her own verdict, presenting the evidence without favoring any side — the behavior of an impartial scholar. 'Impartial' means treating all sides fairly, which fits precisely.",
+      "wrong": {
+        "A": "'Dogmatic' means asserting opinions as incontrovertible, the opposite of deferring judgment to readers.",
+        "B": "'Tendentious' means promoting a particular viewpoint; her method is designed to avoid pushing one.",
+        "D": "'Glib' means superficially fluent but insincere; her careful treatment of evidence is the opposite of glibness."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Most covered bridges in the region were replaced decades ago by steel truss spans, yet the town of Pell still maintains its 1870s bridge for everyday traffic. The town argues that the structure, with its wooden siding and foot-wide gaps in the floor, is a working piece of engineering history, and local schools use it to teach students about timber framing."
+    },
+    "stem": "Which choice best states the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To explain how covered bridges were engineered to carry heavy loads in the nineteenth century",
+      "To describe the repairs needed to keep Pell's covered bridge safe for traffic",
+      "To explain why Pell has preserved its old covered bridge",
+      "To compare the cost of maintaining covered and steel-truss bridges"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text contrasts other towns' replacement of covered bridges with Pell's continued maintenance and gives the reasons: engineering heritage and classroom use. Its purpose is to explain why the bridge is preserved.",
+      "wrong": {
+        "A": "No engineering methods or load capacities are described; heritage value is the point.",
+        "B": "No repairs are mentioned; the passage concerns why the bridge is kept, not upkeep work.",
+        "D": "No costs of either bridge type are mentioned."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Turning sap into syrup takes patience and cold weather. First, taps are drilled into sugar maples and buckets hang beneath them. Next, the collected sap — a drinkable but barely sweet liquid — flows to a sugarhouse, where it is boiled for hours until enough water has evaporated. Finally, the finished syrup is graded by color and bottled."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It identifies a problem with traditional sugaring and proposes a modern solution.",
+      "It presents the steps of a process in the order they occur.",
+      "It compares sugaring methods used in different regions.",
+      "It argues that making syrup by hand is impractical."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text uses 'First... Next... Finally' to walk through syrup production from tapping to boiling to grading and bottling — a chronological, step-by-step structure.",
+      "wrong": {
+        "A": "No problem is identified and no alternative solution is proposed.",
+        "C": "Only one method is described; no regional comparison is made.",
+        "D": "The passage describes the traditional process without judging its practicality."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Bees can recognize human faces, a talent once thought unique to primates. In one experiment, honeybees trained on photographs learned to distinguish one person's face from others, even when the faces were photographed from different angles."
+    },
+    "stem": "Which choice best describes the function of the second sentence in the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It defines the term 'primates' for readers unfamiliar with it.",
+      "It provides an example that supports the claim made in the first sentence.",
+      "It contrasts bees' abilities with those of other insects.",
+      "It explains why bees need to recognize human faces."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence claims bees can recognize faces. The second sentence describes an experiment in which bees distinguished faces across angles — concrete evidence illustrating that claim.",
+      "wrong": {
+        "A": "'Primates' is not defined; it is used only to mark how surprising the ability is.",
+        "C": "No other insects are mentioned, so no contrast is drawn.",
+        "D": "The passage never explains a purpose or reason for the ability."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: High school should start later in the morning, argues sleep researcher Dr. Amara Chen. Adolescent body clocks shift during puberty, she notes, making it biologically difficult for teenagers to fall asleep before 11 p.m. — yet most schools require them at their desks by 7:30 a.m. Districts that delayed start times past 8:30 a.m. report better attendance, higher grades, and fewer car accidents involving teen drivers.\n\nText 2: School superintendent Ray Delgado accepts the sleep research but is skeptical of a wholesale schedule change. Later start times, he argues, would push athletic practices and part-time jobs past dinnertime, and after-school bus routes — shared with elementary schools that must start early — would become far more expensive. He favors a modest 30-minute shift for high schools only, pending a family survey."
+    },
+    "stem": "How would the author of Text 2 most likely respond to the proposal in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "He would reject the sleep research entirely and keep current start times.",
+      "He would agree that later starts improve academic outcomes for every grade level.",
+      "He would argue that the benefits of a later start outweigh the logistical costs.",
+      "He would accept the sleep evidence but consider a later start harder to implement than Text 1 assumes."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Delgado 'accepts the sleep research' but raises concrete logistical obstacles — sports, jobs, shared bus routes — and proposes only a modest shift pending a survey. That is agreement with the problem but doubt about the scale of the solution.",
+      "wrong": {
+        "A": "He explicitly accepts the sleep research; he questions implementation, not the science.",
+        "B": "He proposes the shift for high schools only, not every grade level.",
+        "C": "He emphasizes the costs and calls for caution, not endorsement of benefits outweighing costs."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: Fisheries biologist Dr. Ruth Adler argues that warming river temperatures are the primary driver of the decline in wild salmon runs. Warmer water holds less oxygen and stresses adults during their spawning migration, she explains, and runs have shrunk most steeply in watersheds where summer temperatures have climbed fastest.\n\nText 2: Fishery ecologist Tom Beck agrees that warming matters but argues Adler's account is incomplete. In his tagging studies, hatchery-released juveniles consistently outcompeted wild fish for spawning gravel and insect prey, even in cool years. Hatchery stocking, he concludes, may be the dominant local factor; temperature sets the stage, but supplementation often determines which runs persist."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to Text 1's claim that rising river temperatures are the primary driver of declining salmon runs?",
+    "answer_type": "mc",
+    "choices": [
+      "He would agree that temperature is the sole cause of decline in all salmon runs.",
+      "He would argue that salmon declines are a natural cycle unrelated to human activity.",
+      "He would claim that hatchery stocking, rather than temperature, is the only real threat to wild salmon.",
+      "He would concede temperature plays a role but argue that hatchery stocking better explains decline patterns in many runs."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Beck 'agrees that warming matters' but presents tagging data showing hatchery fish outcompeting wild fish even in cool years, concluding stocking 'may be the dominant local factor.' He grants temperature a role while arguing a local factor better explains the patterns — exactly choice D.",
+      "wrong": {
+        "A": "'Sole cause' contradicts Beck's argument that stocking is often dominant.",
+        "B": "He attributes decline to warming and hatchery stocking — both human influences — not a natural cycle.",
+        "C": "He says temperature 'sets the stage'; he does not dismiss it, only demote it relative to hatchery stocking."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- In 2023, the city of Fenwick built 120 bioswales — planted depressions that filter stormwater — in neighborhoods that previously flooded.\n- Runoff entering the municipal storm drains from those neighborhoods fell 30 percent in the first year.\n- The 120 bioswales cost about $480,000 to install in total, compared with the $1.8 million engineers estimated for expanding underground pipes to handle the same runoff.\n- Crews now maintain the planted basins twice a year."
+    },
+    "stem": "The student wants to emphasize the project's cost-effectiveness at managing stormwater. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "The city of Fenwick built 120 bioswales in neighborhoods that previously flooded.",
+      "Bioswales are planted depressions that filter stormwater before it enters city drains.",
+      "Runoff from the target neighborhoods fell 30 percent in the first year, and the $480,000 bioswale project cost far less than the $1.8 million pipe-expansion estimate for the same area.",
+      "Crews now maintain the city's 120 bioswales twice a year."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Cost-effectiveness requires both the benefit (30 percent runoff reduction) and the low cost ($480,000 vs the $1.8 million pipe-expansion estimate). Only choice C combines both figures accurately.",
+      "wrong": {
+        "A": "Mentions the project scale but neither the runoff benefit nor the cost comparison.",
+        "B": "Defines the technology but gives no results or cost data.",
+        "D": "Mentions only maintenance, omitting both the benefit and the cost comparison."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- The Westbrook Public Library extended its weekend hours in 2024.\n- Sunday openings rose from 4 hours to 12.\n- Weekend visitors increased 45 percent in the first year, with the largest gains among students and job seekers.\n- The library added two study rooms and extended wifi hours to meet demand."
+    },
+    "stem": "The student wants to emphasize the surge in weekend use and who was driving it. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "The Westbrook Public Library extended its Sunday hours from 4 to 12 in 2024.",
+      "Weekend visitors to the Westbrook Public Library increased 45 percent in the first year after hours were extended, with the largest gains among students and job seekers.",
+      "The Westbrook Public Library added two study rooms and extended wifi hours in 2024.",
+      "The Westbrook Public Library saw more weekend visitors after extending its hours, though the notes do not identify who they were."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The surge is the 45 percent increase and the drivers are students and job seekers. Choice B combines both elements with accurate figures. Choice D is wrong because the notes do identify the groups.",
+      "wrong": {
+        "A": "States the schedule change but gives no evidence of increased use or who drove it.",
+        "C": "Describes facility additions, not visitor growth or its drivers.",
+        "D": "Incorrect: the notes explicitly say the largest gains were among students and job seekers."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- A regional food bank launched the 'Ugly Fruit' program in 2023.\n- Partner farms donated 38 tons of cosmetically imperfect but edible produce that would otherwise have been discarded.\n- Forty-two pantries received the produce at no cost.\n- The program saved farms an estimated $120,000 in disposal costs."
+    },
+    "stem": "The student wants to emphasize how the program reduces food waste while benefiting farmers. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "The 'Ugly Fruit' program distributed produce to 42 pantries at no cost to recipients.",
+      "Forty-two food pantries received cosmetically imperfect but edible produce through a food bank program launched in 2023.",
+      "Launched in 2023, the food bank's 'Ugly Fruit' program rescued 38 tons of edible produce that farms would otherwise have discarded, saving them an estimated $120,000 in disposal costs.",
+      "The 'Ugly Fruit' program encourages shoppers to buy produce with unusual shapes at their local markets."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Reducing food waste is shown by the 38 tons rescued from disposal; benefiting farmers by the $120,000 saved. Choice C combines both accurately. Choices A and B omit the farmer benefit, and D describes a consumer campaign that does not exist in the notes.",
+      "wrong": {
+        "A": "Mentions pantry distribution but omits both the tonnage rescued and the farmers' savings.",
+        "B": "Covers the donation to pantries but not waste reduction figures or farmer savings.",
+        "D": "The program channels cull produce to food pantries, not to shoppers at markets; this invents a different program."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Sales of the regional cookbook surged after the author's television appearance. ______, the publisher ordered a third printing within two weeks."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Nevertheless,",
+      "As a result,",
+      "For example,",
+      "In contrast,"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The third printing was ordered because sales surged — a cause-and-effect relationship. 'As a result' signals that the second event follows from the first.",
+      "wrong": {
+        "A": "'Nevertheless' signals contrast, but the printing is a consequence, not a contradiction.",
+        "C": "'For example' would require the printing to illustrate the sales surge, but it is a result of it.",
+        "D": "'In contrast' signals opposition between the sentences; there is none."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The candidate's concession speech was praised for its candor. ______, several reporters noted that its promises were vague and none included cost estimates."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "For instance,",
+      "Likewise,",
+      "As a result,",
+      "However,"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence praises the speech's candor; the second points out vagueness and missing details — a drawback set against the praise. A contrast transition is needed: 'However.'",
+      "wrong": {
+        "A": "'For instance' would make the criticism an example of the candor, but vagueness is a criticism, not an illustration of honesty.",
+        "B": "'Likewise' signals similarity; the reporters' critique contrasts with the praise rather than extending it.",
+        "C": "'As a result' implies the vagueness was caused by the candor, which is not the relationship described."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The bakery opens at six the line usually stretches around the block."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The bakery opens at six the line usually stretches around the block.",
+      "The bakery opens at six, the line usually stretches around the block.",
+      "The bakery opens at six; the line usually stretches around the block.",
+      "The bakery opens at six: the line usually stretches around the block."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence has two independent clauses ('The bakery opens at six' and 'the line usually stretches around the block') with no punctuation between them. A semicolon correctly joins two related independent clauses.",
+      "wrong": {
+        "A": "This is the original run-on with no punctuation between the clauses.",
+        "B": "A comma alone cannot join two independent clauses; this is a comma splice.",
+        "D": "A colon introduces an explanation or list; the second clause is a related consequence, not an elaboration of the opening time."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The scholarship winner a senior from the robotics club accepted the trophy."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The scholarship winner a senior from the robotics club accepted the trophy.",
+      "The scholarship winner; a senior from the robotics club; accepted the trophy.",
+      "The scholarship winner: a senior from the robotics club accepted the trophy.",
+      "The scholarship winner, a senior from the robotics club, accepted the trophy."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'A senior from the robotics club' is an appositive renaming 'winner' and must be set off by a pair of commas.",
+      "wrong": {
+        "A": "This is the original sentence with the appositive unpunctuated, leaving it ungrammatical.",
+        "B": "Semicolons cannot set off an appositive inside a clause; they separate independent clauses.",
+        "C": "A colon cannot introduce an appositive in the middle of a clause."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The pilot reported heavy turbulence therefore the flight attendants instructed passengers to remain seated."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The pilot reported heavy turbulence therefore the flight attendants instructed passengers to remain seated.",
+      "The pilot reported heavy turbulence, therefore, the flight attendants instructed passengers to remain seated.",
+      "The pilot reported heavy turbulence: therefore, the flight attendants instructed passengers to remain seated.",
+      "The pilot reported heavy turbulence; therefore, the flight attendants instructed passengers to remain seated."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Two independent clauses are joined by the conjunctive adverb 'therefore,' which requires a semicolon before it and a comma after it: 'turbulence; therefore, the flight attendants.'",
+      "wrong": {
+        "A": "This is the original run-on with no punctuation around 'therefore.'",
+        "B": "Commas alone cannot join two independent clauses; this is a comma splice.",
+        "C": "A colon cannot be used before a conjunctive adverb joining two independent clauses."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For the camping trip we packed tents sleeping bags and a camp stove."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "For the camping trip we packed tents sleeping bags and a camp stove.",
+      "For the camping trip we packed tents, sleeping bags, and a camp stove.",
+      "For the camping trip we packed tents; sleeping bags; and a camp stove.",
+      "For the camping trip we packed tents sleeping bags, and a camp stove."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence contains a list of three items — 'tents, sleeping bags, and a camp stove' — which requires commas between the items (including the serial comma before 'and').",
+      "wrong": {
+        "A": "This is the original sentence with the list items unseparated, making the boundaries unreadable.",
+        "C": "Semicolons are used between independent clauses or complex list items containing internal commas, not simple list items.",
+        "D": "This places a comma only before 'and,' leaving 'tents sleeping bags' unseparated."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Everyone in the choir ______ asked to arrive ten minutes early for rehearsal."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "were",
+      "have been",
+      "are",
+      "was"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'Everyone,' which is singular, and the past context calls for the simple past 'was.' 'Everyone in the choir was asked' is correct.",
+      "wrong": {
+        "A": "'Were' agrees with a plural subject; 'everyone' is singular even though 'choir' names a group.",
+        "B": "'Have been' is plural present perfect and does not match the singular subject or past context.",
+        "C": "'Are' is plural present tense, matching neither the singular subject nor the past event."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "By the time the rescue team arrived, the stranded hikers ______ without food for three days."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "went",
+      "have gone",
+      "were going",
+      "had gone"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The going without food happened before the team's arrival, so the earlier of two past events requires the past perfect: 'had gone.'",
+      "wrong": {
+        "A": "'Went' is simple past and does not mark the food deprivation as occurring before the arrival.",
+        "B": "'Have gone' is present perfect, inappropriate for a completed past situation.",
+        "C": "'Were going' is past progressive and describes ongoing action, not a completed three-day span before arrival."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The revised policy requires employees to arrive on time, dress professionally, and that they submit reports weekly."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The revised policy requires employees to arrive on time, dress professionally, and that they submit reports weekly.",
+      "The revised policy requires employees to arrive on time, dress professionally, and submitting reports weekly.",
+      "The revised policy requires employees to arrive on time, dress professionally, and to submit reports weekly.",
+      "The revised policy requires employees to arrive on time, dress professionally, and submit reports weekly."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "After 'requires employees to,' the verbs must be parallel bare infinitives: 'to arrive..., dress..., and submit reports weekly.' Choice D restores that parallel structure.",
+      "wrong": {
+        "A": "This is the original sentence; 'that they submit' breaks the parallel infinitive pattern.",
+        "B": "'Submitting' is a gerund and does not match the infinitive forms 'arrive' and 'dress.'",
+        "C": "A second 'to' before 'submit' breaks the established parallel structure of bare verbs after the shared 'to.'"
+      }
+    },
+    "source": "test"
+  }
+]
