@@ -1,0 +1,422 @@
+[
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A gym surveyed its 200 members about their yoga attendance.",
+      "columns": ["Member type", "Attends yoga", "Does not attend yoga"],
+      "rows": [
+        ["Monthly member", "45", "75"],
+        ["Annual member", "55", "25"]
+      ]
+    },
+    "stem": "If a member is selected at random from the annual members, what is the probability that the member attends yoga?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "11/16",
+    "accepted_answers": ["11/16", "0.6875", ".6875"],
+    "explanation": {
+      "solution": "There are 55 annual members who attend yoga out of 55 + 25 = 80 annual members in total. The probability is 55/80 = 11/16 = 0.6875."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "During a power outage, two backup generators, Generator A and Generator B, are started. The probability that Generator A starts is 0.95, and the probability that Generator B starts is 0.90. The two events are independent. What is the probability that at least one of the generators starts?",
+    "answer_type": "mc",
+    "choices": ["0.14", "0.855", "0.95", "0.995"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The probability that neither generator starts is (1 - 0.95)(1 - 0.90) = 0.05 × 0.10 = 0.005. The probability that at least one starts is 1 - 0.005 = 0.995.",
+      "wrong": {
+        "A": "0.14 is the probability that exactly one generator starts (0.95 × 0.10 + 0.05 × 0.90), not at least one.",
+        "B": "0.855 is the probability that both generators start (0.95 × 0.90), which is only part of the 'at least one' event.",
+        "C": "0.95 is the probability that Generator A starts; it ignores the possibility that only Generator B starts."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A box contains 4 green balls and 6 yellow balls. Two balls are drawn at random without replacement. What is the probability that the two balls drawn are different colors?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "8/15",
+    "accepted_answers": ["8/15", "48/90"],
+    "explanation": {
+      "solution": "The first ball can be either color. If it is green (probability 4/10), the second must be yellow with probability 6/9. If it is yellow (probability 6/10), the second must be green with probability 4/9. Adding: (4/10)(6/9) + (6/10)(4/9) = 24/90 + 24/90 = 48/90 = 8/15."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Events A and B are independent. The probability that event A occurs is 2/5, and the probability that event B occurs is 3/5. What is the probability that exactly one of the two events occurs?",
+    "answer_type": "mc",
+    "choices": ["6/25", "9/25", "13/25", "21/25"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Exactly one event occurs when A occurs and B does not, or B occurs and A does not. Because the events are independent, this is (2/5)(2/5) + (3/5)(3/5) = 4/25 + 9/25 = 13/25.",
+      "wrong": {
+        "A": "6/25 is the probability that both events occur: (2/5)(3/5) = 6/25.",
+        "B": "9/25 is only the probability that B occurs and A does not; it omits the case where A occurs and B does not.",
+        "D": "21/25 is the probability that at least one event occurs, which includes the 6/25 case where both occur."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A fair coin is flipped 4 times. What is the probability that exactly 2 of the 4 flips show heads?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "3/8",
+    "accepted_answers": ["3/8", "6/16", "0.375"],
+    "explanation": {
+      "solution": "There are 2^4 = 16 equally likely outcomes. The number of outcomes with exactly 2 heads is C(4,2) = 6 (choose which 2 of the 4 flips are heads). The probability is 6/16 = 3/8. Check: outcomes with 0, 2, or 4 heads are 1, 6, and 1, totaling 8 of 16, which is consistent."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A veterinarian prescribes a medication at a dose of 0.5 milligrams per kilogram of body weight. What dose, in milligrams, should be given to a dog that weighs 96 kilograms?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "48",
+    "accepted_answers": ["48"],
+    "explanation": {
+      "solution": "Multiply the dose rate by the weight: 0.5 mg/kg × 96 kg = 48 mg."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A pump can move 480 gallons of water in 50 minutes at a constant rate. At this rate, how many minutes will it take the pump to move 720 gallons of water?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "75",
+    "accepted_answers": ["75"],
+    "explanation": {
+      "solution": "The pump's rate is 480/50 = 9.6 gallons per minute. The time for 720 gallons is 720 ÷ 9.6 = 75 minutes. Alternatively, 720/480 = 1.5, so the time is 1.5 × 50 = 75 minutes."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A clock loses 5 seconds every hour. At this rate, how many seconds will the clock lose in one day (24 hours)?",
+    "answer_type": "mc",
+    "choices": ["120", "5", "30", "300"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Multiply the loss rate by the number of hours in a day: 5 seconds/hour × 24 hours = 120 seconds.",
+      "wrong": {
+        "B": "5 is the number of seconds lost per hour, not per day.",
+        "C": "30 would result from multiplying by 6 instead of 24 hours.",
+        "D": "300 results from multiplying 5 by 60, confusing seconds with minutes."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "At a fruit stand, the ratio of oranges to apples is 4 to 9. If there are 45 apples, how many oranges are there?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "20",
+    "accepted_answers": ["20"],
+    "explanation": {
+      "solution": "Set up the proportion oranges/apples = 4/9. With 45 apples: oranges = (4/9) × 45 = 4 × 5 = 20."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A train travels at a constant speed of 120 kilometers per hour. How many meters does the train travel in 4 minutes? (1 kilometer = 1,000 meters)",
+    "answer_type": "mc",
+    "choices": ["8", "480", "8,000", "48,000"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Convert the time: 4 minutes = 4/60 = 1/15 hour. Distance = 120 km/h × 1/15 h = 8 km. Convert to meters: 8 × 1,000 = 8,000 meters.",
+      "wrong": {
+        "A": "8 is the distance in kilometers, not meters; the unit conversion to meters was skipped.",
+        "B": "480 comes from multiplying 120 × 4 and forgetting to divide by 60 to convert minutes to hours.",
+        "D": "48,000 comes from using 4 hours instead of 4 minutes (or equivalently skipping the division by 60 in the wrong direction)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right triangle has legs of length 7 and 24. What is the length of the hypotenuse?",
+    "answer_type": "mc",
+    "choices": ["17", "31", "625", "25"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "By the Pythagorean theorem, the hypotenuse is √(7² + 24²) = √(49 + 576) = √625 = 25.",
+      "wrong": {
+        "A": "17 results from subtracting the legs (24 - 7) instead of applying the Pythagorean theorem.",
+        "B": "31 results from adding the legs (7 + 24), which gives the perimeter of two legs, not the hypotenuse.",
+        "C": "625 is 7² + 24², the value under the square root, before taking the square root."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a right triangle, angle θ is an acute angle and sin θ = 5/13. What is the value of cos θ?",
+    "answer_type": "mc",
+    "choices": ["8/13", "5/13", "12/13", "13/12"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Since sin θ = opposite/hypotenuse = 5/13, the legs are 5 and √(13² - 5²) = 12, so cos θ = adjacent/hypotenuse = 12/13. Equivalently, cos θ = √(1 - (5/13)²) = √(144/169) = 12/13.",
+      "wrong": {
+        "A": "8/13 comes from subtracting 5 from 13, which is not how the missing side is found.",
+        "B": "5/13 is the value of sin θ, not cos θ; the two are not equal unless θ = 45°.",
+        "D": "13/12 is the reciprocal of 12/13, which is sec θ, not cos θ."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "From a point 60 meters from the base of a vertical tower, the angle of elevation to the top of the tower is θ, where tan θ = 7/4. What is the height of the tower, in meters?",
+    "answer_type": "mc",
+    "choices": ["60", "105", "240", "420"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The 60-meter horizontal distance is adjacent to θ and the tower's height h is opposite θ. tan θ = opposite/adjacent = h/60 = 7/4, so h = 60 × 7/4 = 105 meters.",
+      "wrong": {
+        "A": "60 is the horizontal distance from the tower, not its height.",
+        "C": "240 comes from multiplying 60 by 4 instead of dividing the ratio correctly (60 × 7/4, not 60 × 4).",
+        "D": "420 comes from multiplying 60 by 7 and ignoring the denominator of the tangent ratio."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, AB = 14, AC = 10, and the measure of angle BAC is 30°. What is the area of triangle ABC?",
+    "answer_type": "mc",
+    "choices": ["17.5", "70", "35", "140"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The area of a triangle with two sides and the included angle is (1/2)ab·sin C. Here, area = (1/2)(14)(10) sin 30° = (1/2)(140)(1/2) = 35.",
+      "wrong": {
+        "A": "17.5 results from an extra factor of 1/2, using (1/2)(1/2)(14)(10) instead of (1/2)(14)(10)(1/2).",
+        "B": "70 omits the sine factor, computing only (1/2)(14)(10).",
+        "D": "140 omits both the 1/2 in the area formula and the sin 30° factor, giving 14 × 10."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a right triangle, θ is an acute angle and tan θ = 3/4. What is the value of sin θ + cos θ?",
+    "answer_type": "mc",
+    "choices": ["7/5", "1", "12/5", "5/7"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "tan θ = 3/4 means the opposite and adjacent legs are in the ratio 3:4, so the triangle is a 3-4-5 right triangle and the hypotenuse is 5. Thus sin θ = 3/5 and cos θ = 4/5, giving sin θ + cos θ = 3/5 + 4/5 = 7/5.",
+      "wrong": {
+        "B": "1 would result from treating sin θ and cos θ as 3/4 and 1/4 or similar incorrect values; for a 3-4-5 triangle the sum is 7/5.",
+        "C": "12/5 comes from adding the legs 3 + 4 = 7 over 5 incorrectly scaled, or from using sin θ = 8/5-type errors; it does not equal 3/5 + 4/5.",
+        "D": "5/7 is the reciprocal of 7/5, which is cot-style inversion, not the sum of sine and cosine."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows values of x and y for four data points that lie on a line.",
+      "columns": ["x", "y"],
+      "rows": [
+        ["1", "6"],
+        ["3", "10"],
+        ["5", "14"],
+        ["7", "18"]
+      ]
+    },
+    "stem": "What is the slope of the line that contains these points?",
+    "answer_type": "mc",
+    "choices": ["1", "2", "3", "4"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Using any two points, slope = (change in y)/(change in x). From (1, 6) to (7, 18): (18 - 6)/(7 - 1) = 12/6 = 2. Every step of 2 in x produces a step of 4 in y, confirming the slope is 2.",
+      "wrong": {
+        "A": "1 results from dividing the total change in y by the number of points or other miscounting.",
+        "C": "3 is the average x-value's difference pattern misread; it does not match (18 - 6)/(7 - 1).",
+        "D": "4 is the change in y for each interval of 2 in x, but the slope must be divided by the change in x (4/2 = 2)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A city tracks the number of months x since January and the average monthly cost y, in dollars, of a streaming subscription bundle. The line of best fit is y = 3.5x + 18. Which statement best interprets the value 18 in this equation?",
+    "answer_type": "mc",
+    "choices": [
+      "The monthly cost increases by $18 for each additional month.",
+      "The bundle costs $18 per month regardless of the value of x.",
+      "The predicted cost is $18 when x = 3.5.",
+      "The predicted monthly cost was $18 in January (when x = 0)."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "In y = mx + b, the intercept b is the predicted value of y when x = 0. Since x counts months since January, x = 0 is January, so 18 is the predicted monthly cost in January.",
+      "wrong": {
+        "A": "The monthly increase is given by the slope 3.5, not the intercept 18.",
+        "B": "The cost is not constant; the slope 3.5 means it increases by $3.50 each month.",
+        "C": "When x = 3.5, the predicted cost is y = 3.5(3.5) + 18 = 30.25, not $18."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows four (x, y) data points. Two candidate lines of best fit are proposed: L1: y = x + 2 and L2: y = 2x + 1.",
+      "columns": ["x", "y"],
+      "rows": [
+        ["1", "3"],
+        ["2", "4"],
+        ["3", "6"],
+        ["4", "5"]
+      ]
+    },
+    "stem": "Which line is the better fit for the data?",
+    "answer_type": "mc",
+    "choices": ["L1: y = x + 2", "L2: y = 2x + 1", "y = x + 1", "y = 2x"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Compare the sum of squared residuals. For L1 (y = x + 2), the predicted values are 3, 4, 5, 6 and residuals are 0, 0, 1, -1, giving a sum of squared residuals of 0 + 0 + 1 + 1 = 2. For L2 (y = 2x + 1), predicted values are 3, 5, 7, 9 and residuals are 0, -1, -1, -4, giving 0 + 1 + 1 + 16 = 18. L1 fits much better.",
+      "wrong": {
+        "B": "L2 produces a large residual of -4 at x = 4 (actual 5 vs predicted 9), so it fits poorly.",
+        "C": "y = x + 1 predicts 2, 3, 4, 5 with residuals 1, 1, 2, 0, giving a sum of squared residuals of 6, worse than L1's 2.",
+        "D": "y = 2x predicts 2, 4, 6, 8 with residuals 1, 0, 0, -3, giving a sum of squared residuals of 10, worse than L1's 2."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For a data set, the line of best fit is y = 0.8x + 3. If every x-value in the data set is increased by 10 and the y-values are left unchanged, which equation gives the new line of best fit?",
+    "answer_type": "mc",
+    "choices": ["y = 0.8x + 11", "y = 0.8x - 5", "y = 0.8x + 3", "y = 1.6x - 5"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Shifting every x-value by the same constant does not change the spread of the x-values, so the slope stays 0.8. The old line predicted y = 0.8x_old + 3; with x_new = x_old + 10, we have x_old = x_new - 10, so the new line is y = 0.8(x_new - 10) + 3 = 0.8x_new - 8 + 3 = 0.8x - 5.",
+      "wrong": {
+        "A": "y = 0.8x + 11 results from adding 8 to the intercept instead of subtracting it; shifting x right moves the line's y-intercept down.",
+        "C": "y = 0.8x + 3 keeps the old intercept, but the intercept must change because the x-values were shifted.",
+        "D": "y = 1.6x - 5 doubles the slope, but a constant shift of x-values does not change the slope at all."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A scatterplot of 50 data points shows a strong negative linear association between x and y. Which value could be the correlation coefficient r for this data set?",
+    "answer_type": "mc",
+    "choices": ["0.15", "-0.4", "0.9", "-0.95"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The correlation coefficient r is negative when there is a negative association and its absolute value is close to 1 for a strong linear association. A strong negative linear association corresponds to r near -1, so -0.95 is the only plausible value.",
+      "wrong": {
+        "A": "0.15 is positive and close to 0, indicating essentially no linear association.",
+        "B": "-0.4 is negative but indicates only a weak-to-moderate association, not a strong one.",
+        "C": "0.9 indicates a strong positive association, the opposite direction of the data."
+      }
+    }
+  }
+]
