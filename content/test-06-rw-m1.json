@@ -1,0 +1,798 @@
+[
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In the port city of Brackenport, freight tricycles—electric cargo bikes with a front cargo box—now make thousands of deliveries each year. Because the bikes use dedicated lanes along the old rail corridor, they move parcels across downtown faster than vans during rush hour, and merchants report fewer missed delivery windows. The city plans to add twelve more cargo-bike depots by 2028."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Brackenport banned diesel delivery vans from its downtown streets last year.",
+   "Electric cargo bikes have become an efficient freight option for the city's downtown deliveries.",
+   "The old rail corridor was converted into a passenger subway in 2025.",
+   "Merchants prefer cargo bikes mainly because they are cheaper than hiring drivers."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage explains that electric cargo bikes move parcels faster than vans during rush hour, reduce missed deliveries, and will expand further. The main idea is that they have become an efficient freight option for downtown deliveries.",
+   "wrong": {
+    "A": "The passage never mentions a ban on vans; vans are only compared unfavourably to the bikes.",
+    "C": "The rail corridor became bike lanes, not a subway.",
+    "D": "The passage credits speed and fewer missed delivery windows, not lower cost than hiring drivers."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Every spring since 2015, volunteers have banded migratory songbirds in a restored salt marsh outside the town of Dunmere. Each captured bird receives a numbered band before release, and the records feed a regional database that tracks bird movements across the valley. The program also runs public banding demonstrations, turning a routine scientific survey into a popular community event."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Salt marshes are the only habitats where migratory songbirds can be safely captured.",
+   "The Dunmere banding program has been funded by the regional database since 2015.",
+   "Numbered bands allow scientists to identify individual birds decades after release.",
+   "The Dunmere program combines scientific bird monitoring with public education."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage describes two functions of the program: collecting banding data for a regional database and running public demonstrations. The main idea is that the program serves both science and community education.",
+   "wrong": {
+    "A": "The passage says the marsh was restored and used for banding; it does not claim marshes are the only suitable habitat.",
+    "B": "Funding is never mentioned; the database receives the records.",
+    "C": "The passage says records feed a tracking database but never claims bands identify birds decades later."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Restoration ecologists once assumed that planting native dune grasses would be enough to rebuild eroded coastlines. A decade-long study of the Marroway barrier islands complicates that view: the plots with the highest plant survival were those where crews first rebuilt the underlying sand berms. Where the berms remained low, even the hardiest grasses washed away within two seasons. The researchers now argue that dune restoration begins below ground."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Sand berms must be rebuilt before dune grasses can survive, so planting alone is insufficient.",
+   "Dune grasses on the Marroway islands are hardier than grasses on any other coastline.",
+   "Crews should plant dune grasses in the spring rather than in the fall.",
+   "Decade-long studies are the only reliable way to measure plant survival."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The study found that grass survived only where sand berms had been rebuilt; where berms stayed low, grasses washed away. The researchers' conclusion is that restoration must start with the underlying sand structure, not just planting.",
+   "wrong": {
+    "B": "The passage compares plots on the same islands, not grasses across coastlines.",
+    "C": "Planting season is never discussed.",
+    "D": "The passage praises the study's findings, not the study method as the main point."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Reading researcher Dr. Sofia Lindqvist argues that children who practise forming letters by hand develop stronger letter recognition than children who type on tablets alone. In her view, the motor act of writing links visual and kinesthetic memory in a way that tapping a screen does not."
+  },
+  "stem": "Which finding, if true, would most directly support Lindqvist's claim?",
+  "answer_type": "mc",
+  "choices": [
+   "Children who used tablets for story time showed faster vocabulary growth than children who read printed books.",
+   "Many schools have replaced handwriting workbooks with tablet applications in the past decade.",
+   "In a controlled study, first-graders who practised handwriting scored higher on letter-identification tests than peers who typed the same letters on tablets.",
+   "Tablet keyboards can be programmed to produce letters in any font or size."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Lindqvist claims handwriting builds stronger letter recognition than tablet typing. The finding in C directly compares the two methods and shows handwriting students outperforming tablet students on letter identification.",
+   "wrong": {
+    "A": "Vocabulary growth from tablets is unrelated to letter recognition or handwriting.",
+    "B": "A trend in schools does not provide evidence about learning outcomes.",
+    "D": "Font flexibility on keyboards says nothing about how letters are learned."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "difficulty": 1,
+  "stimulus_type": "table",
+  "stimulus": {
+   "body": "A wetland restoration team tracked planting hours and resulting fish biomass for four methods used at a coastal marsh.",
+   "columns": [
+    "Method",
+    "Planting hours",
+    "Fish biomass (kg)"
+   ],
+   "rows": [
+    [
+     "Deep-fill planting",
+     "120",
+     "60"
+    ],
+    [
+     "Shallow shelves",
+     "80",
+     "64"
+    ],
+    [
+     "Pile planting",
+     "100",
+     "40"
+    ],
+    [
+     "Riparian buffers",
+     "50",
+     "25"
+    ]
+   ]
+  },
+  "stem": "A biologist claims that the shallow-shelf method produced the greatest fish biomass per planting hour. Which choice best describes the data in the table?",
+  "answer_type": "mc",
+  "choices": [
+   "Shallow shelves produced the highest biomass overall but also required the most planting hours.",
+   "Shallow shelves yielded about 0.8 kilogram of fish biomass per planting hour, more than any other method.",
+   "Deep-fill planting yielded more fish biomass per planting hour than shallow shelves.",
+   "Riparian buffers produced the lowest fish biomass per planting hour of the four methods."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Compute biomass per planting hour: deep-fill 60/120 = 0.5, shallow shelves 64/80 = 0.8, pile planting 40/100 = 0.4, riparian buffers 25/50 = 0.5. Shallow shelves have the highest ratio, about 0.8 kg per hour, which supports the biologist's claim.",
+   "wrong": {
+    "A": "Shallow shelves did not require the most hours; deep-fill planting used 120 hours versus 80 for shallow shelves.",
+    "C": "Deep-fill planting yielded only 0.5 kg per hour, less than shallow shelves' 0.8.",
+    "D": "Pile planting had the lowest ratio at 0.4 kg per hour; buffers' 0.5 tied with deep-fill."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "At the Tiller Street bakery, online orders have climbed steadily since 2021, and the owner now finds that most online customers pick up their orders within an hour of placing them. The bakery's café seating, by contrast, is often empty on weekday afternoons."
+  },
+  "stem": "Which choice is the most reasonable inference from the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Most online customers live or work near the bakery.",
+   "The bakery's delivery service is faster than its pickup service.",
+   "The café is losing customers to online ordering.",
+   "Online ordering has reduced the bakery's total sales."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Customers who can pick up an order within an hour of placing it must be close to the bakery, so the reasonable inference is that most online customers live or work nearby.",
+   "wrong": {
+    "B": "The text compares pickup times to café seating, not delivery versus pickup speeds.",
+    "C": "The empty café seating on weekday afternoons does not establish that online ordering caused it.",
+    "D": "Online orders have risen, which does not support a claim of reduced total sales."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Crews that trim hedgerows for the county road program now wait until mid-June before cutting, down from early April. The change followed nest surveys showing that most songbirds had already fledged by mid-June but that April trimming destroyed dozens of active nests each year. Residents initially complained about unkempt hedges, but complaints have since fallen."
+  },
+  "stem": "Which choice is the most reasonable inference from the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The county has reduced its total spending on roadside maintenance.",
+   "Mid-June trimming now costs the county more than April trimming did.",
+   "Songbirds prefer hedgerows that are trimmed in April.",
+   "The crews delayed trimming in order to reduce harm to nesting birds."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage links the schedule change directly to nest surveys: April cutting destroyed active nests, and by mid-June most birds had fledged. The inference is that the crews timed the work to protect nesting birds.",
+   "wrong": {
+    "A": "Spending is never mentioned; only the timing of trimming changed.",
+    "B": "Cost differences are not discussed.",
+    "C": "The passage shows April trimming harmed birds, the opposite of this claim."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Although the antique telescope's brass fittings gleamed with polish, its lenses were ___: each one was fogged, scratched, or cracked, making night-sky observation nearly impossible."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "pristine",
+   "delicate",
+   "deteriorated",
+   "valuable"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The lenses are fogged, scratched, or cracked and nearly unusable, so 'deteriorated'—worn down or damaged over time—fits the context.",
+   "wrong": {
+    "A": "'Pristine' means in perfect condition, the opposite of fogged and cracked lenses.",
+    "B": "'Delicate' describes fragility, not the damaged state described.",
+    "D": "'Valuable' is a judgement about worth, not a description of the lenses' condition."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Asked to evaluate the proposal, the consultant wrote two paragraphs praising its 'ambitious scope' and concluded that it would require 'substantially more detail before it could be assessed.' Colleagues described her endorsement as ___."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "enthusiastic",
+   "tepid",
+   "glowing",
+   "unequivocal"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The consultant offered faint praise and said the proposal could not even be assessed yet, so her endorsement was lukewarm—'tepid' captures that reserved, unenthusiastic support.",
+   "wrong": {
+    "A": "'Enthusiastic' contradicts the consultant's refusal to endorse the proposal as assessable.",
+    "C": "'Glowing' implies strong praise, which two paragraphs and a demand for more detail do not show.",
+    "D": "'Unequivocal' means clear and unambiguous, but her assessment was conditional and hesitant."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The tasting menu was ___: every course arrived precisely on schedule and tasted exactly as the menu promised, but no dish offered a single surprise."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "erratic",
+   "exquisite",
+   "predictable",
+   "inventive"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The meal was flawless in execution but offered no surprises, which points to 'predictable'—everything went exactly as expected.",
+   "wrong": {
+    "A": "'Erratic' means irregular or unreliable, but the courses arrived precisely on schedule.",
+    "B": "'Exquisite' praises quality but ignores the key detail that nothing was surprising.",
+    "D": "'Inventive' means creative or original, contradicted by the absence of surprises."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 1912 the city retired its last horse-drawn omnibus, replacing it with an electric streetcar. For decades the streetcar itself was the backbone of downtown transit, but by the 1970s declining ridership led officials to dismantle the tracks. Today, express buses follow the old streetcar route."
+  },
+  "stem": "Which choice best describes the primary purpose of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "To trace how public transit on the route has changed over time.",
+   "To explain why electric streetcars were invented in the early twentieth century.",
+   "To compare the operating costs of horse-drawn and electric vehicles.",
+   "To describe the technology used in modern express buses."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text moves chronologically from the omnibus to the streetcar to today's buses, tracing how transit on the route has evolved.",
+   "wrong": {
+    "B": "The invention of streetcars is never explained; only their service history is given.",
+    "C": "No costs of either vehicle type are discussed.",
+    "D": "Modern bus technology is mentioned only in passing; the focus is historical change."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Some historians credit the 1906 earthquake solely for San Francisco's post-disaster building boom. Recent archival work complicates that picture: building permits were issued for years before the quake in areas it never touched, and post-quake spending focused on infrastructure rather than new homes. The boom, these historians argue, had deeper roots in the city's growing population."
+  },
+  "stem": "Which choice best describes the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It presents a widely held claim, introduces evidence that challenges it, and offers a revised explanation.",
+   "It describes a historical event chronologically and then lists the technologies it produced.",
+   "It compares two cities' responses to the same earthquake and concludes they were identical.",
+   "It argues that earthquakes have never influenced the growth of American cities."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text first states the common claim that the earthquake caused the boom, then presents archival evidence complicating it, and ends with the revised explanation that population growth was the deeper cause.",
+   "wrong": {
+    "B": "The text is not chronological and lists no technologies.",
+    "C": "Only one city's response is discussed, and no comparison is made.",
+    "D": "The text does not deny earthquakes' influence; it argues the boom had deeper roots."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 2019, botanists sprayed a copper fungicide across a test plot of apple trees to suppress a fungal blight. The treatment failed: the blight spread anyway. But the failure produced an unexpected discovery—trees near the plot's edge developed resistance to a second fungus that the spray had never targeted. The team now suspects that even ineffective treatments can trigger broad immune responses in orchard trees."
+  },
+  "stem": "Which choice best describes the function of the final sentence in the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It summarizes the confirmed results of the spray trial for a scientific audience.",
+   "It connects the failed treatment to a new research direction suggested by the discovery.",
+   "It introduces a counterargument that undermines the discovery reported earlier.",
+   "It defines the technical terms used in the description of the fungal blight."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The final sentence explains the significance of the unexpected resistance discovery: it suggests ineffective treatments may still trigger useful immune responses, pointing the team toward new research.",
+   "wrong": {
+    "A": "The trial's results were a failure plus a discovery, and the sentence frames a hypothesis ('suspects'), not a summary of confirmed results.",
+    "C": "The sentence builds on the discovery rather than undermining it.",
+    "D": "No technical terms are defined in the final sentence."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nThe city should convert the surface parking lot behind the central library into a pocket park. Downtown already lacks green space, and the lot sits empty most weekdays. A pocket park would give residents a place to rest and could raise nearby property values.\n\nText 2\nA pocket park on the library lot would look attractive in renderings, but the proposal ignores practical constraints. The lot provides 140 parking spaces used daily by library visitors and nearby businesses, and the city's own traffic study projects that removing them would push drivers into residential streets. If the city wants green space downtown, it should first expand the existing riverside park, which has room to grow without displacing parking."
+  },
+  "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal described in Text 1?",
+  "answer_type": "mc",
+  "choices": [
+   "By endorsing it, because new green space would benefit downtown residents.",
+   "By rejecting it entirely, because pocket parks are always more expensive than expanding existing parks.",
+   "By acknowledging its appeal but arguing that the lost parking outweighs the benefits and suggesting an alternative site.",
+   "By claiming that the city's traffic study actually supports the conversion."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 2 concedes the park 'would look attractive' but objects that it would remove 140 used parking spaces and redirect traffic into residential streets, proposing instead to expand the riverside park. That is a qualified rejection with an alternative.",
+   "wrong": {
+    "A": "Text 2 explicitly criticizes the proposal rather than endorsing it.",
+    "B": "Text 2 never compares costs; its objection is about parking and traffic, not expense.",
+    "D": "Text 2 cites the traffic study as evidence against the conversion, not for it."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nThe school board should extend the lunch period from 25 to 40 minutes. Students currently eat in shifts, and teachers report that rushed lunches contribute to afternoon behaviour problems.\n\nText 2\nLonger lunches sound appealing, but the schedule is already packed. Carving out fifteen more minutes would require cutting into core instruction or extending the school day, neither of which the district can afford this year."
+  },
+  "stem": "Which choice best describes how the author of Text 2 would respond to the proposal described in Text 1?",
+  "answer_type": "mc",
+  "choices": [
+   "By endorsing it, because the reported behaviour problems justify the change.",
+   "By opposing it, because the current schedule cannot absorb the added time.",
+   "By suggesting that lunches be shortened to fifteen minutes instead.",
+   "By arguing that students should eat their lunches in classrooms."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 2 calls longer lunches 'appealing' but explains that the schedule is full and the district cannot afford to cut instruction or extend the day, so the author would oppose the proposal on practical grounds.",
+   "wrong": {
+    "A": "Text 2 does not engage with the behaviour-problem argument and ultimately resists the change.",
+    "C": "Shortening lunches is never proposed.",
+    "D": "Where students eat is never discussed."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a history project, a student has taken the following notes:\n- The Hollowbrook Carousel, built in 1921, still operates at the town fairgrounds.\n- Its hand-carved horses are original; only the mechanism was rebuilt, in 1998.\n- The carousel was added to the state historic register in 2016.\n- Attendance averages about 8,000 riders each summer."
+  },
+  "stem": "The student wants to emphasize the carousel's historical significance. Which choice most effectively uses relevant information from the notes?",
+  "answer_type": "mc",
+  "choices": [
+   "The Hollowbrook Carousel attracts about 8,000 riders each summer at the town fairgrounds.",
+   "Built in 1921, the Hollowbrook Carousel still operates with its original hand-carved horses; only the mechanism was rebuilt, in 1998.",
+   "The Hollowbrook Carousel's mechanism was rebuilt in 1998 after nearly a century of use.",
+   "The Hollowbrook Carousel, built in 1921 and added to the state historic register in 2016, preserves a century of fairground history."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "To emphasize historical significance, the sentence should foreground the carousel's age and official historic status. Choice D pairs the 1921 construction date with the 2016 historic-register listing, directly supporting that emphasis.",
+   "wrong": {
+    "A": "Attendance figures say nothing about historical significance.",
+    "B": "This stresses originality of the horses and the mechanism rebuild but omits the historic-register status and the century of history.",
+    "C": "The mechanism rebuild alone does not convey the carousel's historical significance."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching an article, a student has taken the following notes:\n- The Kestrel Community Radio station has broadcast continuously since 1987.\n- It operates entirely on listener donations and two small grants.\n- It needs twelve volunteer DJs to cover its weekday schedule; currently only seven are active.\n- Its signal reaches about 30,000 listeners in the valley."
+  },
+  "stem": "The student wants to explain why the station is seeking volunteers. Which choice most effectively uses relevant information from the notes?",
+  "answer_type": "mc",
+  "choices": [
+   "Because the donation-funded Kestrel Community Radio station needs twelve volunteer DJs for its weekday schedule but currently has only seven, it is seeking volunteers.",
+   "Kestrel Community Radio has broadcast since 1987 and reaches about 30,000 listeners across the valley.",
+   "Kestrel Community Radio operates on listener donations and two small grants, employing no paid staff.",
+   "Seven volunteer DJs currently host Kestrel Community Radio's weekday programming."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "To explain why the station seeks volunteers, the sentence must link the staffing shortfall (needs twelve, has seven) to the request. Choice A does exactly that, with the donation-funded detail reinforcing why volunteers are needed.",
+   "wrong": {
+    "B": "Longevity and audience size do not explain a volunteer shortage.",
+    "C": "Funding sources hint at why volunteers matter but never state the actual shortage or the need for volunteers.",
+    "D": "This states the current number of DJs but not the gap that motivates recruiting."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a report, a student has taken the following notes:\n- The city's Night Owl bus route was a six-month pilot serving the hospital district and two nightlife corridors.\n- Ridership averaged 900 passengers per night, triple the projected figure.\n- Average wait times on the route fell from 40 to 12 minutes after dedicated lanes were added.\n- The transit board voted in June to make the route permanent and add two evening trips."
+  },
+  "stem": "The student wants to explain why the route was made permanent. Which choice most effectively uses relevant information from the notes?",
+  "answer_type": "mc",
+  "choices": [
+   "The Night Owl bus route was a six-month pilot serving the hospital district and two nightlife corridors.",
+   "The transit board voted in June to make the Night Owl route permanent and add two evening trips.",
+   "Because the pilot's ridership averaged 900 passengers per night—triple projections—and dedicated lanes cut waits from 40 to 12 minutes, the transit board made the Night Owl route permanent.",
+   "Average wait times on the Night Owl route fell from 40 to 12 minutes after dedicated lanes were added."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "To explain why the route became permanent, the sentence needs the evidence of success (ridership triple the projection, waits cut by two-thirds) leading to the board's decision. Choice C combines the performance data with the outcome.",
+   "wrong": {
+    "A": "Describing the pilot's service area does not explain the decision to make it permanent.",
+    "B": "This states the decision but gives no reason for it.",
+    "D": "The wait-time improvement is only part of the evidence and omits ridership and the decision itself."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The community garden added a second rainwater barrel this spring. ___, the plot's water bills dropped by half."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "As a result,",
+   "However,",
+   "In fact,",
+   "For example,"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The second sentence describes a consequence of adding the barrel, so a result transition—'As a result'—is correct.",
+   "wrong": {
+    "B": "'However' signals contrast, but the water-bill drop follows from the new barrel.",
+    "C": "'In fact' adds emphasis or confirmation, not the cause-and-effect relationship here.",
+    "D": "'For example' introduces an illustration, but the second sentence is an outcome, not an example of the first."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The clinic bought software that was supposed to automate appointment reminders. ___, staff found themselves spending more time fixing errors in the automated messages than they had spent sending reminders by hand."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "Therefore,",
+   "Similarly,",
+   "Meanwhile,",
+   "Instead,"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The outcome contradicts the software's purpose: rather than saving time, it created extra work. 'Instead' signals this substitution of the expected result by an opposite one.",
+   "wrong": {
+    "A": "'Therefore' implies the extra work was a logical consequence of automation, but it defeats the automation's purpose.",
+    "B": "'Similarly' compares like things; the second sentence describes a reversal, not a parallel.",
+    "C": "'Meanwhile' marks simultaneous events, not the ironic outcome described."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?\n\nAlthough the storm knocked out power for six hours ___ the clinic stayed open using backup generators.",
+  "answer_type": "mc",
+  "choices": [
+   "Although the storm knocked out power for six hours, the clinic stayed open using backup generators.",
+   "Although the storm knocked out power for six hours the clinic stayed open using backup generators.",
+   "Although the storm knocked out power for six hours; the clinic stayed open using backup generators.",
+   "Although the storm knocked out power for six hours: the clinic stayed open using backup generators."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The sentence begins with the dependent clause 'Although the storm knocked out power for six hours,' which must be followed by a comma before the independent clause.",
+   "wrong": {
+    "B": "Omitting the comma after an introductory dependent clause violates standard punctuation.",
+    "C": "A semicolon cannot join a dependent clause to an independent clause.",
+    "D": "A colon cannot separate an introductory dependent clause from the main clause."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?\n\nThe museum's newest exhibit ___ a collection of hand-tinted lantern slides from the 1890s ___ opens to the public Friday.",
+  "answer_type": "mc",
+  "choices": [
+   "The museum's newest exhibit, a collection of hand-tinted lantern slides from the 1890s opens to the public Friday.",
+   "The museum's newest exhibit, a collection of hand-tinted lantern slides from the 1890s, opens to the public Friday.",
+   "The museum's newest exhibit; a collection of hand-tinted lantern slides from the 1890s; opens to the public Friday.",
+   "The museum's newest exhibit: a collection of hand-tinted lantern slides from the 1890s: opens to the public Friday."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The phrase 'a collection of hand-tinted lantern slides from the 1890s' is a nonrestrictive appositive renaming 'exhibit,' so it must be set off by a pair of commas.",
+   "wrong": {
+    "A": "A single opening comma leaves the appositive unclosed before the main verb 'opens.'",
+    "C": "Semicolons cannot set off an appositive inside a clause.",
+    "D": "Colons cannot be paired to set off an appositive this way."
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?\n\nThe city council approved the annual budget ___ however several members announced they would vote against the transit line.",
+  "answer_type": "mc",
+  "choices": [
+   "The city council approved the annual budget; however, several members announced they would vote against the transit line.",
+   "The city council approved the annual budget, however, several members announced they would vote against the transit line.",
+   "The city council approved the annual budget however several members announced they would vote against the transit line.",
+   "The city council approved the annual budget: however, several members announced they would vote against the transit line."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Two independent clauses joined by the conjunctive adverb 'however' require a semicolon before it and a comma after it.",
+   "wrong": {
+    "B": "A comma alone before 'however' creates a comma splice between two independent clauses.",
+    "C": "With no punctuation, the sentence runs two independent clauses together.",
+    "D": "A colon cannot introduce an independent clause after a complete clause in this construction; 'however' also requires a following comma, which this option lacks after 'however.'"
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?\n\nThe old kiln ___ had been unused for nearly a decade ___ finally produced its first firing in thirty years.",
+  "answer_type": "mc",
+  "choices": [
+   "The old kiln; had been unused for nearly a decade; finally produced its first firing in thirty years.",
+   "The old kiln had been unused for nearly a decade finally produced its first firing in thirty years.",
+   "The old kiln, had been unused for nearly a decade, finally produced its first firing in thirty years.",
+   "The old kiln, had been unused for nearly a decade finally produced its first firing in thirty years."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Had been unused for nearly a decade' is a nonrestrictive clause describing the kiln and must be enclosed by a pair of commas.",
+   "wrong": {
+    "A": "Semicolons cannot set off an embedded descriptive clause.",
+    "B": "Without commas, 'had been unused' reads as part of the main predicate and the sentence becomes ungrammatical.",
+    "D": "A single opening comma leaves the clause unclosed before 'finally produced.'"
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?\n\nThe committee members, along with the chair, ______ to attend tonight's vote.",
+  "answer_type": "mc",
+  "choices": [
+   "are",
+   "is",
+   "was",
+   "were"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The subject is 'committee members' (plural); 'along with the chair' is a parenthetical phrase that does not change the subject's number. With 'tonight' signalling present time, 'are' is correct.",
+   "wrong": {
+    "B": "'Is' agrees with a singular subject, but 'members' is plural and the phrase 'along with the chair' does not make the subject singular.",
+    "C": "'Was' is both singular and past tense; the subject is plural and 'tonight' calls for the present.",
+    "D": "'Were' is plural but past tense, conflicting with 'tonight's vote.'"
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?\n\nThe foundation's charter requires that each trustee ______ a financial disclosure statement every year.",
+  "answer_type": "mc",
+  "choices": [
+   "files",
+   "filed",
+   "will file",
+   "file"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Verbs in clauses introduced by 'that' after expressions of requirement ('requires that') take the subjunctive mood, which uses the base form of the verb without -s: 'each trustee file.'",
+   "wrong": {
+    "A": "'Files' is the indicative third-person singular form; the subjunctive requires the base form 'file.'",
+    "B": "'Filed' is past tense, but the requirement is ongoing and subjunctive clauses use the base form.",
+    "C": "'Will file' is a future indicative construction; the subjunctive uses the bare base form 'file.'"
+   }
+  }
+ },
+ {
+  "section": "rw",
+  "source": "test",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?\n\nWalking along the harbor wall at dusk, ______",
+  "answer_type": "mc",
+  "choices": [
+   "the lighthouse beam swept across the water.",
+   "we watched the lighthouse beam sweep across the water.",
+   "the sunset painted the sky a deep orange.",
+   "the fishing boats returned slowly to harbor."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The opening participial phrase 'Walking along the harbor wall at dusk' must modify the subject that follows it. Only 'we' can logically be the ones walking, so choice B supplies the correct subject.",
+   "wrong": {
+    "A": "The lighthouse beam cannot walk along the harbor wall; this is a dangling modifier.",
+    "C": "The sunset cannot walk along the harbor wall; dangling modifier.",
+    "D": "The fishing boats cannot walk along the harbor wall; dangling modifier."
+   }
+  }
+ }
+]
