@@ -1,0 +1,461 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation 4(2x - 3) = 7x + 5?",
+    "answer_type": "mc",
+    "choices": ["7", "17", "23", "-7"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Distribute on the left: 8x - 12 = 7x + 5. Subtract 7x from both sides: x - 12 = 5. Add 12 to both sides: x = 17. Check: 4(2·17 - 3) = 4·31 = 124 and 7·17 + 5 = 124.",
+      "wrong": {
+        "A": "Comes from combining constants incorrectly, such as moving -12 to the right side without changing its sign or adding 5 and 12 incorrectly.",
+        "C": "Comes from distributing incorrectly, e.g. writing 8x - 3 = 7x + 5, which leads to x = 8 plus further errors.",
+        "D": "Comes from subtracting instead of adding when isolating x, giving x = 5 - 12."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation (5x - 2)/3 - (x + 4)/2 = 2?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "4",
+    "accepted_answers": ["4"],
+    "source": "test",
+    "explanation": {
+      "solution": "Multiply both sides by the least common denominator 6: 2(5x - 2) - 3(x + 4) = 12. Distribute: 10x - 4 - 3x - 12 = 12, so 7x - 16 = 12. Add 16: 7x = 28, so x = 4. Check: (5·4 - 2)/3 - (4 + 4)/2 = 18/3 - 8/2 = 6 - 4 = 2."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In the equation 3x - 4y = 10, what is the value of y when x = 6?",
+    "answer_type": "mc",
+    "choices": ["-2", "8", "2", "12"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Substitute x = 6: 3(6) - 4y = 10, so 18 - 4y = 10. Subtract 18: -4y = -8, so y = 2.",
+      "wrong": {
+        "A": "Comes from a sign error when isolating y, dividing -8 by 4 instead of -4.",
+        "B": "Comes from computing 18 - 10 = 8 and stopping before dividing by 4, or forgetting to divide.",
+        "D": "Comes from adding instead of subtracting when moving terms, e.g. 10 + 18 = 28 then mishandling the division."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = 7x - 4. For all values of x, what is the value of f(2x) - 2f(x)?",
+    "answer_type": "mc",
+    "choices": ["0", "4", "-4", "8x"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Compute each part: f(2x) = 7(2x) - 4 = 14x - 4, and 2f(x) = 2(7x - 4) = 14x - 8. Then f(2x) - 2f(x) = (14x - 4) - (14x - 8) = 14x - 4 - 14x + 8 = 4 for every x.",
+      "wrong": {
+        "A": "Assumes f(2x) = 2f(x) for a linear function, which would give a difference of 0; that property holds only for functions through the origin.",
+        "C": "Comes from computing 2f(x) - f(2x) instead, which reverses the order and gives -4.",
+        "D": "Comes from failing to distribute correctly, leaving an x term in the result; the x terms actually cancel completely."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A ride-share company charges a flat fee of $3.50 plus $1.20 for each mile traveled. The total cost C, in dollars, for a trip of m miles is modeled by C(m) = 3.50 + 1.20m. What is the total cost, in dollars, for a 25-mile trip?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "33.5",
+    "accepted_answers": ["33.5", "67/2", "33.50"],
+    "source": "test",
+    "explanation": {
+      "solution": "Substitute m = 25: C(25) = 3.50 + 1.20(25) = 3.50 + 30.00 = 33.5. The trip costs $33.50."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x, y) is the solution to the system of equations 5x - 2y = 3 and 3x + y = 15, what is the value of y?",
+    "answer_type": "mc",
+    "choices": ["6", "3", "9", "12"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "From the second equation, y = 15 - 3x. Substitute into the first: 5x - 2(15 - 3x) = 3, so 5x - 30 + 6x = 3, giving 11x = 33 and x = 3. Then y = 15 - 3(3) = 6.",
+      "wrong": {
+        "B": "This is the value of x, not y; the question asks for y.",
+        "C": "Comes from a substitution or arithmetic error, such as computing 15 - 6 = 9 by using x = 2.",
+        "D": "Comes from stopping after finding 15 - 3 = 12 without substituting the correct value of x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x/2 + y/4 = 3 and x/3 + y/2 = 4, what is the value of x + y?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "9",
+    "accepted_answers": ["9"],
+    "source": "test",
+    "explanation": {
+      "solution": "Clear the fractions: multiplying the first equation by 4 gives 2x + y = 12, and multiplying the second by 6 gives 2x + 3y = 24. Subtract the first new equation from the second: 2y = 12, so y = 6. Then 2x + 6 = 12 gives x = 3. Therefore x + y = 9. Check: 3/2 + 6/4 = 1.5 + 1.5 = 3 and 3/3 + 6/2 = 1 + 3 = 4."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x + 3)/2 ≥ x - 1, which of the following represents all solutions for x?",
+    "answer_type": "mc",
+    "choices": ["x ≥ 5", "x ≤ -5", "x ≤ 5", "x ≥ -5"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Multiply both sides by 2: x + 3 ≥ 2x - 2. Subtract x from both sides: 3 ≥ x - 2. Add 2: 5 ≥ x, which is equivalent to x ≤ 5.",
+      "wrong": {
+        "A": "Comes from reversing the inequality direction when collecting terms; dividing or rearranging does not require flipping here.",
+        "B": "Comes from a sign error, such as writing x + 3 ≥ 2x - 2 as -5 ≥ x.",
+        "D": "Comes from moving terms incorrectly and ending with x ≥ -5, which is the opposite direction of the true solution set."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to 12x² + 18x?",
+    "answer_type": "mc",
+    "choices": ["6x(2x - 3)", "6x(2x + 9)", "12x(x + 3)", "6x(2x + 3)"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Factor out the greatest common factor 6x: 12x² + 18x = 6x(2x) + 6x(3) = 6x(2x + 3). Check by expanding: 6x(2x + 3) = 12x² + 18x.",
+      "wrong": {
+        "A": "Comes from distributing with a sign error: 6x(2x - 3) = 12x² - 18x, which has the wrong sign on the second term.",
+        "B": "Comes from pairing the factor 6x with the wrong coefficient, giving 12x² + 54x instead of 12x² + 18x.",
+        "C": "Comes from factoring out only 12x and mishandling the second term: 12x(x + 3) = 12x² + 36x."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For all values of x, (x - 1)(x + 2)(x - 3) = x³ + ax² + bx + c, where a, b, and c are constants. What is the value of a + b + c?",
+    "answer_type": "mc",
+    "choices": ["-5", "-1", "3", "6"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Expanding gives (x - 1)(x + 2) = x² + x - 2, and multiplying by (x - 3) gives x³ - 2x² - 5x + 6. So a = -2, b = -5, and c = 6, and a + b + c = -2 - 5 + 6 = -1. Shortcut: at x = 1, the left side is 0, so 1 + a + b + c = 0 and a + b + c = -1.",
+      "wrong": {
+        "A": "This is the value of b alone; the question asks for the sum of all three coefficients.",
+        "C": "Comes from adding the roots 1, -2, and 3 to get 2 and then making a further arithmetic error, or from mis-expanding the product.",
+        "D": "This is the value of c alone; the question asks for the sum a + b + c."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the larger solution to the equation x² - 6x + 8 = 0?",
+    "answer_type": "mc",
+    "choices": ["2", "3", "4", "8"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Factor: x² - 6x + 8 = (x - 2)(x - 4) = 0, so x = 2 or x = 4. The larger solution is 4. Check: 16 - 24 + 8 = 0.",
+      "wrong": {
+        "A": "This is the smaller solution, not the larger one.",
+        "B": "Comes from an incorrect factor pair, such as treating the equation as having roots 1 and 3.",
+        "D": "Comes from confusing a root with the constant term or product of the roots (2 · 4 = 8)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The equation x² + px + q = 0 has solutions x = -3 and x = 5, where p and q are constants. What is the value of p + q?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-17",
+    "accepted_answers": ["-17"],
+    "source": "test",
+    "explanation": {
+      "solution": "By Vieta's formulas, the sum of the solutions is -p and the product is q. Sum: -3 + 5 = 2 = -p, so p = -2. Product: (-3)(5) = -15 = q, so q = -15. Therefore p + q = -2 + (-15) = -17. Check: x² - 2x - 15 = (x + 3)(x - 5), whose roots are -3 and 5."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graphs of y = x² and y = x + 6 intersect at two points in the xy-plane. What is the sum of the y-coordinates of the two intersection points?",
+    "answer_type": "mc",
+    "choices": ["1", "5", "9", "13"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Set the equations equal: x² = x + 6, so x² - x - 6 = 0, which factors as (x - 3)(x + 2) = 0. The x-coordinates are 3 and -2. The corresponding y-coordinates are y = 9 and y = 4, so the sum is 9 + 4 = 13.",
+      "wrong": {
+        "A": "This is the sum of the x-coordinates (3 + (-2) = 1), not the y-coordinates.",
+        "B": "Comes from adding the absolute values of the x-coordinates or another partial computation rather than finding both y-values.",
+        "C": "This is only the y-coordinate of the intersection point with the greater x-coordinate, not the sum of both."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The functions f and g are defined by f(x) = x² - 4x and g(x) = x + 3. What is the value of f(g(2))?",
+    "answer_type": "mc",
+    "choices": ["-4", "-1", "5", "25"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Evaluate the inner function first: g(2) = 2 + 3 = 5. Then f(g(2)) = f(5) = 5² - 4(5) = 25 - 20 = 5.",
+      "wrong": {
+        "A": "This is f(2) = 4 - 8 = -4; it ignores g and evaluates f at x = 2 instead of at g(2).",
+        "B": "This is g(f(2)) = g(-4) = -4 + 3 = -1; the composition order was reversed.",
+        "D": "This comes from computing 5² = 25 and forgetting to subtract 4(5) = 20."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The value of a rare trading card is modeled by V(t) = 320(1.25)^t, where V(t) is the value in dollars t years after it was purchased. What is the value of the card, in dollars, 3 years after it was purchased?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "625",
+    "accepted_answers": ["625"],
+    "source": "test",
+    "explanation": {
+      "solution": "V(3) = 320(1.25)³. Compute 1.25³ = 1.953125, so V(3) = 320 × 1.953125 = 625. The card is worth $625 after 3 years."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x² - 2x. What is the average rate of change of f from x = 1 to x = 5?",
+    "answer_type": "mc",
+    "choices": ["4", "3", "8", "16"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Average rate of change = (f(5) - f(1))/(5 - 1). f(5) = 25 - 10 = 15 and f(1) = 1 - 2 = -1, so the rate is (15 - (-1))/4 = 16/4 = 4.",
+      "wrong": {
+        "B": "Comes from an arithmetic slip when computing f(1) or the difference of the function values.",
+        "C": "Comes from using f(4) = 8 or otherwise evaluating f at the midpoint rather than computing the slope of the secant line.",
+        "D": "Comes from finding f(5) - f(1) = 16 and forgetting to divide by the change in x, which is 4."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A scatterplot relates the number of laps a swimmer completes in a practice set (x) to the total practice time, in minutes (y). A line of best fit for the data passes through the points (4, 30) and (10, 48). Which equation represents this line of best fit?",
+    "answer_type": "mc",
+    "choices": ["y = 3x + 18", "y = 3x + 30", "y = 3x - 18", "y = 18x + 3"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The slope is (48 - 30)/(10 - 4) = 18/6 = 3. Using point-slope form with (4, 30): y - 30 = 3(x - 4), so y = 3x - 12 + 30 = 3x + 18. Check: at x = 10, y = 30 + 18 = 48.",
+      "wrong": {
+        "B": "Comes from using the y-value 30 of the given point as the y-intercept instead of solving for it.",
+        "C": "Comes from a sign error when computing the intercept: 30 - 3(4) = 18, not -18.",
+        "D": "Comes from swapping the slope and intercept or inverting the slope."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For a random sample, the margin of error for estimating a population mean can be approximated by 2s/√n, where s is the sample standard deviation and n is the sample size. A random sample of 64 observations has a sample standard deviation of 10. What is the approximate margin of error for this sample?",
+    "answer_type": "mc",
+    "choices": ["1.25", "5.0", "10.0", "2.5"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Substitute s = 10 and n = 64: margin of error ≈ 2(10)/√64 = 20/8 = 2.5.",
+      "wrong": {
+        "A": "Comes from forgetting the factor of 2 and computing only s/√n = 10/8 = 1.25.",
+        "B": "Comes from using √n = 4 instead of 8, i.e. treating n as 16 rather than 64.",
+        "C": "This is just the sample standard deviation s; the margin of error must also account for the sample size."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A researcher randomly selects 250 adults from a large city and randomly assigns each selected adult to either a group that reads for 20 minutes daily or a control group that does not, for 8 weeks. Which statement best describes this study design?",
+    "answer_type": "mc",
+    "choices": [
+      "It is an observational study, so it cannot support any causal conclusion about the reading group.",
+      "It is an observational study, but it can support causal conclusions because the participants were randomly selected.",
+      "It is an experiment; the random selection supports generalizing results to all adults in the city, and the random assignment supports causal conclusions about the reading group.",
+      "It is an experiment, but because participants were randomly selected, the results cannot be generalized to all adults in the city."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Because participants were randomly assigned to groups, this is an experiment, and random assignment helps support causal conclusions. Because the participants were also a random sample of the city's adults, the results can be generalized to that population. Both features are present and serve different purposes.",
+      "wrong": {
+        "A": "Incorrect: random assignment of treatments makes this an experiment, not an observational study, and it can support causal conclusions.",
+        "B": "Incorrect: random selection alone would describe an observational study; causal conclusions require random assignment, which is present here, but the study is not observational.",
+        "D": "Incorrect: random selection is exactly what allows results to be generalized to the larger population; random assignment supports causation, not a barrier to generalization."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the measure, in degrees, of each interior angle of a regular octagon?",
+    "answer_type": "mc",
+    "choices": ["120", "135", "144", "150"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The sum of the interior angles of an octagon is (8 - 2)(180) = 1080 degrees. A regular octagon has 8 equal angles, so each measures 1080/8 = 135 degrees.",
+      "wrong": {
+        "A": "This is the interior angle of a regular hexagon, not an octagon.",
+        "C": "Comes from using the wrong number of sides in the formula, such as dividing 1080 by a value other than 8 or using (n - 1)·180/n.",
+        "D": "Comes from an arithmetic error when dividing 1080 by 8 or from confusing the interior angle with the exterior angle relationship."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In right triangle ABC, the right angle is at C. The median from vertex C to the hypotenuse AB has length 12. What is the length of AB?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "24",
+    "accepted_answers": ["24"],
+    "source": "test",
+    "explanation": {
+      "solution": "In a right triangle, the median drawn from the right angle to the hypotenuse has length equal to half the hypotenuse (the midpoint of the hypotenuse is equidistant from all three vertices). Therefore AB = 2 × 12 = 24."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "From a point P outside a circle, two tangent segments PA and PB are drawn, touching the circle at points A and B. If the measure of angle APB is 56°, what is the measure, in degrees, of angle AOB, where O is the center of the circle?",
+    "answer_type": "mc",
+    "choices": ["56", "62", "112", "124"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "A radius to a point of tangency is perpendicular to the tangent line, so angles OAP and OBP are each 90°. The four angles of quadrilateral OAPB sum to 360°, so angle AOB = 360° - 90° - 90° - 56° = 124°.",
+      "wrong": {
+        "A": "This simply repeats the measure of angle APB; the central angle is not equal to the angle between the tangents.",
+        "B": "This halves 124°, incorrectly applying the inscribed-angle relationship; angle AOB is a central angle, not an inscribed angle.",
+        "C": "This comes from doubling the given angle or subtracting incorrectly from 180°; the correct computation uses the quadrilateral's angle sum."
+      }
+    }
+  }
+]
