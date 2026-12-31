@@ -1,0 +1,792 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For ninety years, fire lookout towers dotted the ridgelines of the Cascade Range, staffed by rangers who spent each summer scanning the horizon for smoke. When most towers were automated in the 1970s, the Forest Service left several unmanned, and their logbooks gathered dust. Last year, the agency partnered with a nonprofit to recruit volunteers to staff four towers once more. The volunteers lack professional training, but each tower still commands a clear view of forty miles of forest, and early reports suggest the program has already helped crews reach two small fires before they could spread."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Volunteer lookouts lack the training to replace automated detection systems.",
+      "Fire lookout towers were automated because rangers preferred desk work.",
+      "The Cascade Range has experienced fewer wildfires since towers were staffed again.",
+      "Reopening volunteer-staffed lookout towers restores early wildfire detection at low cost."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage describes a program that revived four unmanned lookout towers using volunteers. The volunteers' lack of training is a minor caveat; the point is that the towers again provide early detection of fires, which the last sentence confirms. The main idea is that the program restores early wildfire detection affordably.",
+      "wrong": {
+        "A": "This overstates the caveat: the passage says volunteers lack training but presents the program as a success, not a failure.",
+        "B": "The text never explains why towers were automated and never mentions rangers' preferences.",
+        "C": "The passage says crews reached fires earlier; it makes no claim about the overall number of wildfires."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the city of Brambleton launched curbside compost pickup in 2021, officials hoped the program would cut landfill waste by a fifth within two years. The first year fell short: inspectors found plastic bags and food wrappers in nearly a third of the bins. Rather than abandon the program, the sanitation department responded with a public education campaign, distributed compostable bags, and fined repeat offenders. By the third year, contamination had dropped to under eight percent, and the city had already surpassed its original waste-reduction target."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Brambleton's compost program initially failed because residents refused to separate waste.",
+      "Education and enforcement helped Brambleton's compost program overcome early problems and succeed.",
+      "Curbside compost pickup is less effective than other landfill-reduction strategies.",
+      "The city of Brambleton planned its compost program poorly from the beginning."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage traces an arc: the program struggled with contamination, the city intervened with education and fines, and the result exceeded targets. The main idea combines the initial problem with the eventual success driven by the city's response.",
+      "wrong": {
+        "A": "Residents did not refuse; the problem was contamination from improper materials, and the program was not abandoned.",
+        "C": "The passage says the city surpassed its landfill-reduction target; it does not compare strategies.",
+        "D": "The text describes early problems but credits the city's corrective response, not poor planning, as the story's point."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Engineers testing hydrokinetic turbines in the Merrimack River have placed the devices in stretches where the current regularly exceeds three knots, since faster water means more power. Early results are promising: a single turbine generated enough electricity for about forty homes during its first month. The main obstacle is environmental. Fish must pass safely through the turbine housing, so the team fitted fine mesh screens and slowed the rotor speed during spawning season. Regulators are watching closely, and a second test site is planned downstream for next spring."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Hydrokinetic turbines in the Merrimack River have proven too dangerous for fish to use commercially.",
+      "River turbines generate electricity efficiently but must be designed to protect fish.",
+      "The Merrimack River's current is too weak for hydrokinetic turbines to produce useful power.",
+      "Regulators have blocked all testing of hydrokinetic turbines in the Merrimack River."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage gives two sides: turbines produce encouraging power output, but the 'main obstacle is environmental' — fish safety. The team addressed it with mesh screens and slower rotors during spawning. The main idea balances the promise of the technology with the design challenge it must meet.",
+      "wrong": {
+        "A": "The turbines are still being tested with protective measures; nothing says they proved too dangerous.",
+        "C": "The text says the chosen sites have currents exceeding three knots and produced useful power.",
+        "D": "Regulators are 'watching closely' and a second site is planned; testing has not been blocked."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Transportation researcher Dana Whitfield argues that the city's bike-share program succeeds largely because its docking stations cluster within a quarter mile of subway entrances, letting commuters combine the two modes on a single trip."
+    },
+    "stem": "Which finding, if true, would most directly support Whitfield's claim?",
+    "answer_type": "mc",
+    "choices": [
+      "Riders report that the bikes themselves are comfortable and well maintained.",
+      "Trips connecting bike-share docks to subway stations account for a larger share of rides than trips between residential neighborhoods.",
+      "The program's annual budget has grown steadily since its launch.",
+      "Most bike-share users are under the age of forty."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Whitfield claims success comes from stations near subway entrances enabling combined trips. Evidence that dock-to-subway trips dominate usage directly confirms that the transit connection drives ridership.",
+      "wrong": {
+        "A": "Bike comfort is unrelated to the claimed mechanism of station placement near transit.",
+        "C": "Budget growth says nothing about why the program succeeds.",
+        "D": "User age does not test the claim about station placement and combined commuting."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A parks department tracked street trees planted in 2020 and recorded how many were still alive in 2023.",
+      "columns": ["Species", "Trees planted", "Alive in 2023"],
+      "rows": [
+        ["River birch", "600", "540"],
+        ["Red maple", "450", "405"],
+        ["London plane", "300", "270"],
+        ["Silver linden", "500", "450"]
+      ]
+    },
+    "stem": "Which statement is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "River birch had the highest survival rate of the four species.",
+      "More red maples were alive in 2023 than river birches.",
+      "London plane trees had the lowest number of trees planted.",
+      "Silver linden had a lower survival rate than red maple."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Check each option against the numbers. River birch: 540/600 = 90%; red maple: 405/450 = 90%; London plane: 270/300 = 90%; silver linden: 450/500 = 90%. All species had the same 90% survival rate, so A and D are false. River birch had 540 alive versus red maple's 405, so B is false. London plane had 300 planted, the smallest number, so C is supported.",
+      "wrong": {
+        "A": "All four species have a 90% survival rate; river birch does not have the highest.",
+        "B": "540 river birches were alive in 2023, more than the 405 red maples.",
+        "D": "Silver linden's survival rate is 450/500 = 90%, the same as red maple's 405/450 = 90%, not lower."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After the city museum extended its evening hours on Thursdays until 9 p.m., attendance during those hours rose by nearly 40 percent. A museum spokesperson noted that many of the new visitors arrived straight from work, and the museum café reported its highest weekday sales of the year."
+    },
+    "stem": "Based on the text, it can most reasonably be inferred that the museum's extended hours were intended to:",
+    "answer_type": "mc",
+    "choices": [
+      "appeal to visitors who cannot come during the day because of work schedules",
+      "compete directly with local movie theaters for evening customers",
+      "reduce the museum's operating costs by spreading visitors across more hours",
+      "attract visitors who prefer quieter weekday mornings"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The new visitors 'arrived straight from work,' and Thursday evening attendance jumped. The reasonable inference is that the extended hours were designed for working people who cannot visit during the day.",
+      "wrong": {
+        "B": "Nothing in the passage mentions movie theaters or competition with them.",
+        "C": "The passage describes increased attendance, not a goal of cutting costs.",
+        "D": "The hours were extended into the evening, the opposite of morning access."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Every spring, the head librarian at the Ashford Public Library notices the same pattern: returns of seed catalogs and vegetable gardening manuals triple between March and May, then drop off by July. To prepare, the library now orders extra copies of popular gardening titles each February and moves them to a prominent display near the entrance."
+    },
+    "stem": "Which inference about the library's display strategy is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The librarian believes gardening books are more popular than other subjects year-round.",
+      "The library moves the books to the entrance because staff find them difficult to shelve.",
+      "The librarian expects the demand for gardening books to peak each spring.",
+      "The library orders extra copies in February because publishers raise prices in spring."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The librarian observes a recurring March–May spike in gardening-book returns and responds by stocking extra copies in February and featuring them at the entrance. The inference best supported is that she anticipates the seasonal peak in spring.",
+      "wrong": {
+        "A": "The text describes a seasonal pattern, not year-round popularity of gardening books.",
+        "B": "The entrance display is a response to demand, not a shelving difficulty; nothing mentions shelving problems.",
+        "D": "No mention is made of publisher pricing; the February ordering is to meet anticipated demand."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The astronomer's eclipse predictions were so ______ that observers timed totality to within two seconds of her calculations."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "approximate",
+      "precise",
+      "frequent",
+      "cautious"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Predictions accurate to within two seconds demonstrate precision. 'Precise' is the only choice matching that meaning.",
+      "wrong": {
+        "A": "'Approximate' means roughly estimated, the opposite of timing within two seconds.",
+        "C": "'Frequent' describes how often something occurs, not its accuracy.",
+        "D": "'Cautious' describes a person's manner, not the accuracy of calculations."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The rivalry between the two vintners was so ______ that every conversation between them turned into a contest of one-upmanship."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "cordial",
+      "competitive",
+      "indifferent",
+      "ceremonial"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Every conversation 'turned into a contest,' so the rivalry is best described as competitive.",
+      "wrong": {
+        "A": "'Cordial' means warm and friendly, contradicted by one-upmanship.",
+        "C": "'Indifferent' means unconcerned; the clubs clearly care about outdoing each other.",
+        "D": "'Ceremonial' means done as a formality, which does not fit a rivalry that shapes every conversation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The temperature dataset was ______: it combined readings from three sensor manufacturers that used different calibration methods, sampled at different intervals, and reported values in mixed units."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "uniform",
+      "homogeneous",
+      "heterogeneous",
+      "sparse"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The colon introduces details showing the data comes from varied sources with different methods — the definition of heterogeneous. 'Sparse' refers to quantity, and the passage does not say readings were few.",
+      "wrong": {
+        "A": "'Uniform' means consistent throughout, contradicted by the mixed methods and units.",
+        "B": "'Homogeneous' means alike in kind, the opposite of combining disparate sensors.",
+        "D": "'Sparse' means thinly distributed; the problem described is inconsistency, not lack of data."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For years, the town of Kellerman relied on a single volunteer to maintain its community garden, and the beds often went untended during her vacations. In 2023, the garden club divided the work into weekly shifts among twelve families and set up a shared tool shed. Attendance at workdays doubled within a season, and the harvest that autumn was the largest in the garden's history."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It contrasts two gardens' harvests and explains the difference between them.",
+      "It describes a problem, the change made to address it, and the positive result.",
+      "It lists several reasons why volunteer gardening is difficult.",
+      "It argues that community gardens should be managed by the city rather than volunteers."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text moves in three steps: a problem (one volunteer, untended beds), an intervention (shift system and tool shed), and a result (doubled attendance, record harvest). That is a problem-solution-result structure.",
+      "wrong": {
+        "A": "There is only one garden; no contrast between two harvests is made.",
+        "C": "The passage gives one concrete problem and solution, not a list of reasons gardening is hard.",
+        "D": "The passage never advocates city management; it describes a volunteer-led fix."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the town of Harrowgate replaced its aging water mains in 2022, engineers expected the project to take fourteen months. Unexpected rock formations beneath two streets doubled the excavation time, and the crew worked through two winters to finish. Although the project ran eight months over schedule, the new pipes have leaked only twice in the two years since, compared with dozens of main breaks annually before the replacement."
+    },
+    "stem": "The mention of the 'two winters' of work most likely serves to:",
+    "answer_type": "mc",
+    "choices": [
+      "emphasize that the weather was the only cause of the project's delay",
+      "illustrate how severely the geological surprises disrupted the construction schedule",
+      "suggest that the engineers were unprepared for winter conditions",
+      "explain why the new pipes have leaked so rarely since installation"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence before mentions rock formations doubling excavation time; working through two winters quantifies how badly the schedule slipped. The detail supports the disruption, not the weather alone (the sentence says engineers expected fourteen months and unexpected rock doubled excavation time).",
+      "wrong": {
+        "A": "The delay is attributed to rock formations, not weather; 'two winters' is a consequence of the delay.",
+        "C": "Nothing suggests the crew was unprepared; the passage blames geology, not preparation.",
+        "D": "The leak comparison is explained by the new pipes' quality, not by the winters worked."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1968, linguist Eleanor Marsh spent a summer recording the speech of fishermen on a small Nova Scotia island, producing hundreds of hours of tapes that captured vocabulary and stories no one else had written down. The recordings sat in a university archive for decades, accessible only to specialists who could travel to listen to them. In 2019, a graduate student digitized the collection and posted it online with searchable transcripts. Downloads now exceed ten thousand a year, and several island families have used the recordings to revive words their grandparents used but never taught them."
+    },
+    "stem": "Which choice best describes the function of the final sentence in the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It explains why the recordings were ignored for fifty years.",
+      "It provides evidence that digitization achieved the practical goal of making the recordings useful.",
+      "It introduces a new controversy about who owns archival recordings.",
+      "It summarizes the technical process used to digitize the tapes."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text builds from Marsh's original recording, to decades of neglect, to digitization, to measurable reach (ten thousand downloads a year) and a concrete human benefit (families reviving vocabulary). The final sentence supplies concrete evidence that the digitization succeeded in its purpose.",
+      "wrong": {
+        "A": "The neglect is explained earlier (accessible only to specialists); the final sentence does not address it.",
+        "C": "No controversy or ownership dispute appears anywhere in the text.",
+        "D": "The final sentence reports outcomes — downloads and revived words — not the technical process."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe school board should extend library hours until 8 p.m. on weekdays so students who work after school can still study there.\n\nText 2\nWhile after-school access matters, the library's budget is already strained. Extending hours would require hiring evening staff and would likely force cuts to the book-purchasing fund, which serves far more students."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By arguing that the proposal's costs outweigh its benefits",
+      "By agreeing that working students need more study space",
+      "By proposing that the library open on weekends instead",
+      "By questioning whether students actually use the library after school"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 acknowledges the need but emphasizes budget strain, hiring costs, and cuts to the book fund. That is an argument that the costs outweigh the benefits of the proposal.",
+      "wrong": {
+        "B": "Text 2 concedes the issue matters ('while after-school access matters') but does not endorse the proposal.",
+        "C": "No weekend alternative is suggested anywhere in Text 2.",
+        "D": "Text 2 never disputes student usage; it disputes the cost."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe city should offer rebates to help residents replace gas stoves with electric induction ranges. Burning gas indoors releases nitrogen dioxide and fine particulates that worsen asthma, especially in small, poorly ventilated kitchens.\n\nText 2\nInduction ranges cost two to three times as much as comparable gas stoves, and renters cannot modify their kitchens anyway. A broad rebate program would cost millions while missing the households most exposed to indoor pollution. The city would serve residents better by targeting subsidies to low-income homeowners and pairing them with ventilation upgrades."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By denying that gas stoves contribute to indoor air pollution",
+      "By arguing that the rebate program is too costly and poorly targeted, and that narrower subsidies would help more",
+      "By claiming that induction ranges use more energy than gas stoves",
+      "By urging the city to ban the sale of all gas stoves immediately"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 does not dispute the health concern; it attacks the program's design: high cost, inability of renters to participate, and missed exposure. It proposes targeted subsidies instead. B captures that cost-and-targeting rebuttal.",
+      "wrong": {
+        "A": "Text 2 never denies the pollution problem; it argues about program design, implicitly accepting that indoor air quality is a concern.",
+        "C": "Text 2 discusses purchase cost and eligibility, not the operating efficiency of induction ranges.",
+        "D": "Text 2 proposes narrower subsidies, the opposite of an outright ban."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a volunteer program, a student has taken the following notes:\n- The Thistle Creek Trail Crew maintains 14 miles of footpaths in the county forest.\n- It was founded in 2019 by a retired trail ranger and a middle-school science teacher.\n- New volunteers can join any monthly workday; no experience is required.\n- The crew provides all tools, gloves, and on-site training.\n- In 2024, members logged over 1,900 volunteer hours."
+    },
+    "stem": "The student wants to emphasize the program's accessibility to newcomers. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Founded by a retired trail ranger and a teacher, the Thistle Creek Trail Crew welcomes volunteers of all experience levels and provides all tools and on-site training.",
+      "In 2024, members of the Thistle Creek Trail Crew logged more than 1,900 volunteer hours maintaining county footpaths.",
+      "The Thistle Creek Trail Crew, which maintains 14 miles of footpaths, holds workdays once a month.",
+      "The Thistle Creek Trail Crew was founded in 2019 by a retired trail ranger and a middle-school science teacher."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Accessibility to newcomers means low barriers: 'no experience is required' plus provided tools and training. Choice A combines the welcoming policy with the support details.",
+      "wrong": {
+        "B": "Volunteer hours show scale, not accessibility to newcomers.",
+        "C": "Trail mileage and workday frequency do not address whether newcomers can join easily.",
+        "D": "Founding details are interesting but say nothing about accessibility."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a program evaluation, a student has taken the following notes:\n- The city installed free public Wi-Fi in twelve parks between 2022 and 2024.\n- A survey of 800 park visitors found that 65% used the Wi-Fi at least once per visit.\n- The program cost $1.4 million, mostly for equipment and maintenance.\n- Some residents in adjacent neighborhoods without park access complained the service was unevenly distributed."
+    },
+    "stem": "The student wants to present both the program's success and a limitation of its coverage. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The city's $1.4 million Wi-Fi program was criticized by some residents for providing uneven service across neighborhoods.",
+      "Installed in twelve parks for $1.4 million, the city's Wi-Fi program was used by 65% of surveyed visitors, though some residents complained that areas without park access were left out.",
+      "A survey of 800 park visitors found that 65% used the free public Wi-Fi at least once per visit.",
+      "Between 2022 and 2024, the city spent $1.4 million installing free public Wi-Fi in twelve parks."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires both a success element (usage survey, cost, scale) and a limitation (uneven coverage complaints). Only B combines the survey result with the coverage complaint.",
+      "wrong": {
+        "A": "This gives only the limitation, omitting the success data.",
+        "C": "This gives only the usage success, omitting the coverage limitation.",
+        "D": "This gives program facts but neither usage results nor the limitation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a proposal, a student has taken the following notes:\n- The county proposes converting a closed landfill into a solar farm.\n- The project would generate enough electricity for roughly 15,000 homes.\n- Capped landfills are stable surfaces that require no new land clearing.\n- Some nearby residents worry about reduced property values and visual impact.\n- The county estimates the project would save taxpayers $2 million per year in energy costs."
+    },
+    "stem": "The student wants to argue that the proposal is financially sound while conceding that it will affect some residents. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Although some nearby residents worry about property values, the county projects that the landfill solar farm would save taxpayers $2 million a year while powering 15,000 homes.",
+      "The county proposes converting a closed landfill into a solar farm that would power roughly 15,000 homes.",
+      "A solar farm on capped landfill land would require no new land clearing and could generate power for 15,000 homes.",
+      "Some nearby residents worry that the proposed solar farm will reduce property values and harm views."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal has two required parts: concede the resident concern and argue financial soundness. A concedes the worry ('although some nearby residents worry...') and supplies the financial evidence ($2 million annual savings, 15,000 homes).",
+      "wrong": {
+        "B": "This states the proposal's scale but omits both the financial savings and the concession.",
+        "C": "This highlights land stability and capacity but ignores the resident concern and the cost savings.",
+        "D": "This gives only the concession with no financial argument at all."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new ferry service cut the commute across the harbor from forty minutes to twelve. ______, weekday ridership on the route tripled within its first month."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "For example",
+      "In contrast",
+      "As a result",
+      "Nevertheless"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence describes ridership tripling, which is a consequence of the shorter commute. A result transition fits.",
+      "wrong": {
+        "A": "Ridership tripling is not an example of the commute being shorter; it is a consequence.",
+        "B": "The sentences agree rather than contrast.",
+        "D": "'Nevertheless' signals concession, but there is no obstacle or contrary expectation stated."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The repairs to the Cedar Street bridge were projected to cost $3 million. ______, unforeseen corrosion in the support beams pushed the final bill to nearly $5 million."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Similarly",
+      "In fact",
+      "For instance",
+      "Specifically"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence reinforces and specifies the first: the estimate was $3 million, and the actual cost exceeded it. 'In fact' signals that the following statement strengthens the point.",
+      "wrong": {
+        "A": "'Similarly' compares two like things; here the second sentence intensifies rather than parallels the first.",
+        "C": "'For instance' introduces an example; the corrosion detail is the cause, not an example of the $3 million projection.",
+        "D": "'Specifically' narrows a general claim, but the second sentence contrasts with (exceeds) the first rather than detailing it."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The ferry departs promptly at noon, it returns to the dock at dusk."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "noon it returns",
+      "noon; it returns",
+      "noon, it returns",
+      "noon and it returns to the dock, at dusk"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The original joins two independent clauses with only a comma — a comma splice. A semicolon correctly separates two related independent clauses.",
+      "wrong": {
+        "A": "Removing the comma creates a run-on with no punctuation between the clauses.",
+        "C": "This is the original comma splice and remains incorrect.",
+        "D": "This creates a new comma splice ('dock, at dusk') and does not fix the first splice."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The committee, which met every month reviewed the annual budget in March."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "month, reviewed",
+      "month reviewed",
+      "month; reviewed",
+      "month and reviewed"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The nonessential clause 'which met every month' needs a closing comma before the main verb 'reviewed'. The correct version is 'The committee, which met every month, reviewed...'",
+      "wrong": {
+        "B": "This is the original error: the nonessential clause is never closed.",
+        "C": "A semicolon cannot close an introductory dependent clause and would wrongly separate the subject from its verb.",
+        "D": "'And' cannot substitute for the required closing comma after the nonessential clause."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The audit was lengthy however it was also thorough and fair."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "lengthy, however it was",
+      "lengthy however, it was",
+      "lengthy; however, it was",
+      "lengthy, however, it was"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'However' is a conjunctive adverb joining two independent clauses; it needs a semicolon (or period) before it and a comma after it: 'The audit was lengthy; however, it was also thorough and fair.'",
+      "wrong": {
+        "A": "A comma alone before 'however' creates a comma splice.",
+        "B": "This leaves the two independent clauses with no punctuation between them and misplaces the only comma.",
+        "D": "Commas on both sides of 'however' still join two independent clauses with only commas — a comma splice."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The sensors failed during the storm the backup system engaged automatically."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "storm, the backup system engaged automatically",
+      "storm the backup system, engaged automatically",
+      "storm. The backup system engaged automatically",
+      "storm the backup system engaged, automatically"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Two independent clauses need a period, semicolon, or conjunction between them. Ending the first sentence with a period and capitalizing 'The' correctly separates them.",
+      "wrong": {
+        "A": "A comma between two independent clauses is a comma splice.",
+        "B": "This leaves the run-on intact and inserts a meaningless comma before 'engaged'.",
+        "D": "This produces a comma splice within the second clause and leaves the two clauses unjoined."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Each of the volunteers at the wildlife rehabilitation center ______ required to complete a safety course."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "are",
+      "were",
+      "was",
+      "have been"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'Each', a singular pronoun; 'of the volunteers' is a prepositional phrase that does not change the number. The singular verb 'was' agrees.",
+      "wrong": {
+        "A": "'Are' is plural and also conflicts with the singular subject 'each'.",
+        "B": "'Were' is plural; the subject 'each' requires a singular verb.",
+        "D": "'Have been' is plural; 'each' requires the singular 'has been' or simple 'was'."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Walking along the canal on Saturday morning, the herons were spotted by several birdwatchers."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "Walking along the canal on Saturday morning, several birdwatchers spotted the herons.",
+      "Walking along the canal on Saturday morning, the herons were seen by several birdwatchers.",
+      "Walking along the canal on Saturday morning, it was the birdwatchers who spotted the herons.",
+      "Walking along the canal on Saturday morning, several birdwatchers were spotted by the herons."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The opening modifier 'Walking along the canal' must attach to the subject performing the action — the birdwatchers, not the herons. Recasting the sentence with 'several birdwatchers' as the subject fixes the dangling modifier.",
+      "wrong": {
+        "B": "This keeps 'the herons' as the subject of the modifier, so it still suggests the herons were walking.",
+        "C": "This still makes 'it' (the situation) the implied walker rather than the birdwatchers; the modifier remains misplaced.",
+        "D": "This reverses the roles, absurdly suggesting the herons spotted the birdwatchers."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The list of safety regulations, along with the updated training manual, ______ reviewed each year by the compliance officer."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'The list', singular. The phrase 'along with the updated training manual' is a parenthetical addition that does not make the subject plural. The singular verb 'is' is correct.",
+      "wrong": {
+        "A": "'Are' agrees with the intervening plural noun 'regulations'/'manual' but not with the actual singular subject 'list'.",
+        "B": "'Were' is both plural and past tense; the subject is singular and the sentence is present tense.",
+        "D": "'Have been' is plural; the singular subject 'list' requires 'has been' or 'is'."
+      }
+    },
+    "source": "test"
+  }
+]
