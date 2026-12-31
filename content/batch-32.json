@@ -1,0 +1,392 @@
+[
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Two chords of a circle intersect at a point inside the circle. The measures of the two intercepted arcs are 60° and 100°. What is the measure of the angle formed by the two chords at their point of intersection?",
+    "answer_type": "mc",
+    "choices": ["20°", "80°", "160°", "200°"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "When two chords intersect inside a circle, the measure of the angle formed equals half the sum of the measures of the two intercepted arcs. So the angle is (60° + 100°) / 2 = 160° / 2 = 80°.",
+      "wrong": {
+        "A": "20° comes from taking half the difference of the arcs, (100° − 60°) / 2, which applies to an angle whose vertex is outside the circle, not inside it.",
+        "C": "160° is the sum of the two arcs without dividing by 2; the intersecting-chords theorem requires halving that sum.",
+        "D": "200° adds an extra factor of the sum (60° + 100° + 40°, or simply doubling the correct computation) and does not correspond to any circle angle theorem."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A tangent line touches a circle at point P, and a chord drawn from P to another point Q on the circle intercepts an arc that does not contain P. If the measure of that arc is 130°, what is the measure of the angle between the tangent line and chord PQ?",
+    "answer_type": "mc",
+    "choices": ["32.5°", "65°", "115°", "130°"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The angle formed by a tangent and a chord through the point of tangency equals half the measure of the intercepted arc. The angle is therefore 130° / 2 = 65°.",
+      "wrong": {
+        "A": "32.5° results from dividing the arc measure by 4 instead of by 2; the tangent-chord theorem uses one factor of one-half only.",
+        "C": "115° is the supplement of the correct angle, 180° − 65°, which would be the measure of the angle on the other side of the chord, not the angle between the tangent and the chord.",
+        "D": "130° is simply the arc measure itself; the theorem requires halving it."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Quadrilateral ABCD is inscribed in a circle. If the measure of angle A is 78°, what is the measure of angle C?",
+    "answer_type": "mc",
+    "choices": ["78°", "12°", "102°", "156°"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Opposite angles of a cyclic quadrilateral (one inscribed in a circle) are supplementary. Therefore angle C = 180° − 78° = 102°.",
+      "wrong": {
+        "A": "78° assumes opposite angles of a cyclic quadrilateral are congruent, but they are supplementary, not equal.",
+        "B": "12° comes from subtracting 78° from 90°, incorrectly treating the quadrilateral's angles as if two of them formed a right angle.",
+        "D": "156° doubles 78°; there is no theorem making opposite angles of a cyclic quadrilateral sum to twice an angle."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle has radius 15. An arc of the circle has length 5π. What is the measure, in degrees, of the central angle that intercepts this arc?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "60",
+    "accepted_answers": ["60", "60°"],
+    "explanation": {
+      "solution": "The circumference is 2πr = 30π. The arc length 5π is 5π / 30π = 1/6 of the circumference, so the central angle is 1/6 of 360° = 60°. Check: arc length = (60/360) · 30π = 5π. ✓"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In the xy-plane, a circle is given by the equation x² + y² = 20 and a line is given by the equation y = x + 2. Which of the following points lies on both the circle and the line?",
+    "answer_type": "mc",
+    "choices": ["(2, 4)", "(2, 2)", "(4, 0)", "(0, −2)"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute y = x + 2 into x² + y² = 20: x² + (x + 2)² = 20, so 2x² + 4x − 16 = 0, giving x² + 2x − 8 = 0 and (x + 4)(x − 2) = 0. The intersection points are (2, 4) and (−4, −2). Of the choices, only (2, 4) satisfies both equations: 2² + 4² = 4 + 16 = 20 and 4 = 2 + 2.",
+      "wrong": {
+        "B": "(2, 2) does not lie on the line y = x + 2 (2 ≠ 4) and does not lie on the circle (2² + 2² = 8 ≠ 20).",
+        "C": "(4, 0) does not satisfy y = x + 2 (0 ≠ 6) and gives 4² + 0² = 16 ≠ 20.",
+        "D": "(0, −2) does not satisfy y = x + 2 (−2 ≠ 2) and gives 0² + (−2)² = 4 ≠ 20."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The measures of the three angles of a triangle are three consecutive even integers. What is the measure of the largest angle?",
+    "answer_type": "mc",
+    "choices": ["60°", "62°", "64°", "66°"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let the angles be 2n, 2n + 2, and 2n + 4. Their sum is 180°, so 6n + 6 = 180, giving n = 29. The angles are 58°, 60°, and 62°, so the largest is 62°. Equivalently, three consecutive even integers averaging 60 are 58, 60, 62.",
+      "wrong": {
+        "A": "60° is the middle angle, not the largest.",
+        "C": "64° would belong to the set 60, 62, 64, which sums to 186°, not 180°.",
+        "D": "66° would belong to the set 62, 64, 66, which sums to 192°, not 180°."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, the exterior angle at vertex C measures 130°. The measure of angle A is 10° greater than the measure of angle B. What is the measure of angle A?",
+    "answer_type": "mc",
+    "choices": ["60°", "65°", "75°", "70°"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An exterior angle equals the sum of the two remote interior angles, so angle A + angle B = 130°. Since A = B + 10, substituting gives (B + 10) + B = 130, so 2B = 120 and B = 60°, A = 70°.",
+      "wrong": {
+        "A": "60° is the measure of angle B, not angle A.",
+        "B": "65° comes from averaging 130° and 0°, ignoring the 10° difference between the two angles.",
+        "C": "75° would result from solving A + B = 140° or misplacing the 10° difference; the remote interior angles must sum to the exterior angle of 130°."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, the medians AD and BE intersect at the centroid G. If AG = 18, what is the length of GD?",
+    "answer_type": "mc",
+    "choices": ["6", "12", "9", "18"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The centroid divides each median in a 2:1 ratio, with the longer segment adjacent to the vertex. So AG : GD = 2 : 1, meaning GD = AG / 2 = 18 / 2 = 9.",
+      "wrong": {
+        "A": "6 comes from dividing 18 by 3, treating AG as two parts and GD as one part incorrectly reversed (that would give AG = 12, GD = 6 if GD were 12).",
+        "B": "12 is two-thirds of the whole median AD = 18, but GD is only one-third of the median: AD = AG + GD = 27, GD = 9.",
+        "D": "18 is just AG itself; GD must be smaller than AG because the centroid is closer to the midpoint of the side than to the vertex."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "An isosceles triangle has two congruent sides of length 13 and a base of length 10. What is the length of the altitude drawn from the vertex angle to the base?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "12",
+    "accepted_answers": ["12"],
+    "explanation": {
+      "solution": "The altitude to the base of an isosceles triangle bisects the base, creating a right triangle with legs 5 (half the base) and h (the altitude) and hypotenuse 13. Then h² + 5² = 13², so h² = 169 − 25 = 144 and h = 12. Check: 5-12-13 is a Pythagorean triple. ✓"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Two sides of a triangle have lengths 9 and 14. How many different integer lengths are possible for the third side?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "17",
+    "accepted_answers": ["17"],
+    "explanation": {
+      "solution": "By the triangle inequality, the third side x must satisfy 14 − 9 < x < 14 + 9, so 5 < x < 23. The integers from 6 through 22 inclusive give 22 − 6 + 1 = 17 possible values. The endpoints 5 and 23 are excluded because they would make a degenerate triangle. Check: 6 + 9 > 14 and 22 + 9 > 14, while 5 + 9 = 14 fails. ✓"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the mode of the following data set?\n\n12, 15, 12, 18, 15, 12, 20",
+    "answer_type": "mc",
+    "choices": ["15", "12", "18", "20"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The mode is the value that appears most frequently. The value 12 appears 3 times, 15 appears 2 times, and 18 and 20 each appear once, so the mode is 12.",
+      "wrong": {
+        "A": "15 appears twice, but 12 appears three times, so 15 is not the mode.",
+        "C": "18 appears only once; a value appearing once cannot be the mode when another value repeats.",
+        "D": "20 appears only once and is not the most frequent value."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the median of the data set 4, 9, 11, 14, 17, 22?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "12.5",
+    "accepted_answers": ["12.5", "25/2", "12.50"],
+    "explanation": {
+      "solution": "The data are already in order and there are 6 values, so the median is the average of the 3rd and 4th values: (11 + 14) / 2 = 25 / 2 = 12.5. Check: 12.5 lies exactly halfway between 11 and 14. ✓"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Each of the following data sets has a mean of 10. Which data set has the greatest standard deviation?\n\nA) 8, 9, 10, 13\nB) 6, 9, 11, 14\nC) 7, 9, 11, 13\nD) 4, 8, 10, 18",
+    "answer_type": "mc",
+    "choices": ["A) 8, 9, 10, 13", "B) 6, 9, 11, 14", "C) 7, 9, 11, 13", "D) 4, 8, 10, 18"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Standard deviation measures spread around the mean, which is 10 for every set. Compute the sum of squared deviations: A) (−2)²+(−1)²+0²+3² = 14; B) (−4)²+(−1)²+1²+4² = 34; C) (−3)²+(−1)²+1²+3² = 20; D) (−6)²+(−2)²+0²+8² = 104. Set D has the largest sum, so it has the greatest standard deviation.",
+      "wrong": {
+        "A": "Set A is clustered tightly around 10 (values range only from 8 to 13), giving the smallest squared-deviation sum of the four.",
+        "B": "Set B has moderate spread (sum of 34) but is far less dispersed than set D, which contains both 4 and 18.",
+        "C": "Set C is symmetric and tightly packed around 10, with a squared-deviation sum of only 20."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A data set contains one value that is extremely large compared with all the other values. Which measure of the data set is least affected by this extreme value?",
+    "answer_type": "mc",
+    "choices": ["The median", "The mean", "The range", "The standard deviation"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The median depends only on the middle position(s) of the ordered data, so a single extreme value barely changes it. The mean is pulled toward the extreme value, the range grows to include it, and the standard deviation increases because the value sits far from the center.",
+      "wrong": {
+        "B": "The mean uses every value equally, so one very large value shifts it noticeably toward that value.",
+        "C": "The range is the difference between the maximum and minimum; an extreme maximum directly increases it.",
+        "D": "Standard deviation measures average distance from the mean; a far-out value inflates it substantially."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the interquartile range (Q3 − Q1) of the following ordered data set?\n\n2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "12",
+    "accepted_answers": ["12"],
+    "explanation": {
+      "solution": "There are 11 values, so the median is the 6th value, 12. The lower half is 2, 4, 6, 8, 10 with Q1 = 6, and the upper half is 14, 16, 18, 20, 22 with Q3 = 18. The interquartile range is 18 − 6 = 12. Check: Q1 and Q3 are themselves medians of the halves. ✓"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a class, the ratio of boys to girls is 3 : 2. What percent of the class is girls?",
+    "answer_type": "mc",
+    "choices": ["20%", "60%", "40%", "66.7%"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The ratio 3 : 2 means 5 total parts, of which 2 are girls. Girls make up 2/5 = 0.4 = 40% of the class.",
+      "wrong": {
+        "A": "20% treats the 2 parts as 2 out of 10 rather than 2 out of the 5 total parts.",
+        "B": "60% is the percent of boys (3/5), not girls.",
+        "D": "66.7% is girls divided by boys (2/3), which is a ratio, not a percent of the whole class."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A customer buys a $65 item and pays a sales tax of 7% of the item's price. What is the total amount the customer pays, in dollars?",
+    "answer_type": "mc",
+    "choices": ["$4.55", "$69.55", "$72.00", "$68.55"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The tax is 7% of $65 = 0.07 × 65 = $4.55. The total is 65 + 4.55 = $69.55, equivalently 65 × 1.07 = $69.55.",
+      "wrong": {
+        "A": "$4.55 is only the tax amount, not the total price including the item.",
+        "C": "$72.00 results from adding $7 (7% misread as $7) instead of computing 7% of $65.",
+        "D": "$68.55 corresponds to a tax of only about $3.55, which does not match 7% of $65."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The value of quantity A is 60% greater than the value of quantity B. B is what percent of A?",
+    "answer_type": "mc",
+    "choices": ["40%", "60%", "166.7%", "62.5%"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "If A is 60% greater than B, then A = 1.60B. Solving for B in terms of A: B = A / 1.60 = 0.625A, so B is 62.5% of A.",
+      "wrong": {
+        "A": "40% subtracts 60% from 100%, but '60% greater' is not symmetric: going from A back down to B removes a smaller fraction of A.",
+        "B": "60% confuses 'A is 60% greater than B' with 'B is 60% of A'; the base of the percent matters.",
+        "C": "166.7% is A as a percent of B (1.6 × 100), which answers the reverse question."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A salesperson earns a commission of 6.5% on all sales. If the salesperson's total sales for the month were $3,200, what was the commission, in dollars?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "208",
+    "accepted_answers": ["208", "$208"],
+    "explanation": {
+      "solution": "Commission = 6.5% of $3,200 = 0.065 × 3200 = $208. Check: 0.065 × 3200 = 0.065 × 32 × 100 = 2.08 × 100 = 208. ✓"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "On a history exam, 30% of students received an A, 45% received a B, and 15% received a C. The rest received a D. What percent of the students received a D?",
+    "answer_type": "mc",
+    "choices": ["10%", "15%", "25%", "30%"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The percentages must sum to 100%. The D percentage is 100% − (30% + 45% + 15%) = 100% − 90% = 10%.",
+      "wrong": {
+        "B": "15% is the percent who received a C, not the remainder.",
+        "C": "25% results from adding only two of the three given percentages before subtracting (e.g., 100% − 45% − 30%), forgetting the 15% C group.",
+        "D": "30% is the percent who received an A, not the remainder."
+      }
+    }
+  }
+]
