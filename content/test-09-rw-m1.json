@@ -1,0 +1,757 @@
+[
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2019, the town of Bramblewick converted an empty lot behind its train station into a miniature golf course. Skeptics predicted the novelty would last a single season, but nine holes now draw families on weekends and league nights every Thursday. The course employs local teens as caddies in training and donates part of its profits to the parks fund. Its director says the real product is not golf but a cheap, walkable gathering place."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Miniature golf has become Bramblewick's most profitable recreation business.",
+      "The train station's empty lot was unsuitable for most other community uses.",
+      "Local teens operate the course's most challenging holes.",
+      "Bramblewick's miniature golf course endured because it functions mainly as a community gathering place."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage notes that skeptics expected the course to be a short-lived novelty, yet it thrives because it serves as an affordable gathering place. The director explicitly says the real product is not golf but a community space.",
+      "wrong": {
+        "A": "Profits are partly donated to the parks fund, and the text never calls golf the most profitable business in town.",
+        "B": "The text does not evaluate what else the lot could have been used for.",
+        "C": "Teens are employed as caddies in training, not as operators of the hardest holes."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The Wrenfield Farm Share, a community-supported agriculture program, lets members prepay for weekly boxes of whatever the farm harvests. Because members share both the risk and the reward of the season, a late frost or an early heat wave changes everyone's box rather than bankrupting a single farmer. The program now supplies sixty households and has inspired two neighboring farms to adopt the same model."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The Wrenfield Farm Share guarantees members a fixed assortment of produce every week.",
+      "Farm shares succeed only in regions with mild and predictable growing seasons.",
+      "By having members share both the risk and reward of each harvest, the farm share keeps small farms viable while supplying local households.",
+      "The program was founded in response to a single season's crop failure."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage centers on the shared risk-and-reward structure: members absorb bad seasons collectively instead of leaving one farmer to fail, and the program now feeds sixty households and spread to other farms.",
+      "wrong": {
+        "A": "Members receive whatever the farm harvests; no fixed assortment is guaranteed.",
+        "B": "The text does not limit the model to mild climates; it describes how risk is shared when weather turns bad.",
+        "D": "The passage describes a general seasonal risk, not a founding response to one specific failure."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "At most signalized intersections in the United States, the 'don't walk' button does nothing: the light is programmed to change on a fixed cycle regardless of whether anyone presses it. Traffic engineers call these 'placebo buttons.' The buttons remain on the poles anyway, partly because pedestrians feel more in control when they can register their presence, even though the signal ignores the input."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Most pedestrians press crosswalk buttons only once per signal cycle.",
+      "Although most pedestrian buttons do not change the signal, they remain because pressing them makes pedestrians feel in control.",
+      "Traffic engineers have admitted that crosswalk buttons are useless and plan to remove them.",
+      "Pedestrian signals in the United States are less responsive than those in other countries."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explains that the buttons have no effect on the signal, yet they stay in place because they give pedestrians a sense of control. The main idea is this contrast between function and perceived function.",
+      "wrong": {
+        "A": "The text says nothing about how often pedestrians press the buttons.",
+        "C": "Engineers call the buttons 'placebo,' but the passage never says they plan to remove them.",
+        "D": "No international comparison appears in the text."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A city transit planner argues that making weekend bus fares free caused weekend ridership to double, rather than the summer tourist season."
+    },
+    "stem": "Which finding, if true, would most directly support the planner's claim?",
+    "answer_type": "mc",
+    "choices": [
+      "Ridership on routes with free weekend fares doubled over the summer, while ridership on routes that kept normal fares stayed nearly flat.",
+      "The city spent $180,000 advertising the fare-free weekends to out-of-town visitors.",
+      "In a survey, most weekend riders said they rode the bus to save money.",
+      "Tourist visits to the city rose by 12 percent that summer."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The claim is causal: free fares, not tourism, caused the ridership increase. Evidence that ridership doubled only on fare-free routes while comparable routes stayed flat isolates the fare change as the cause.",
+      "wrong": {
+        "B": "Advertising to tourists offers an alternative explanation for ridership growth, which would weaken rather than support the claim.",
+        "C": "Riders' stated motives do not show that the fare change caused the doubling; many might have ridden anyway.",
+        "D": "Rising tourist visits support the rival explanation the planner is arguing against."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A municipal golf course recorded rounds played and green-fee revenue for four quarters.",
+      "columns": ["Quarter", "Rounds played", "Green-fee revenue"],
+      "rows": [
+        ["Q1", "2,850", "$198,000"],
+        ["Q2", "3,100", "$214,000"],
+        ["Q3", "3,650", "$252,000"],
+        ["Q4", "2,400", "$166,000"]
+      ]
+    },
+    "stem": "Which statement is best supported by the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Q4 was the course's most profitable quarter.",
+      "The course played more rounds in Q3 than in any other quarter.",
+      "Green-fee revenue increased in every quarter shown.",
+      "Q1 had fewer rounds played than Q4."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Q3's 3,650 rounds exceed the totals for Q1 (2,850), Q2 (3,100), and Q4 (2,400). The other statements conflict with the table.",
+      "wrong": {
+        "A": "Q4 had the lowest revenue ($166,000); Q3 had the highest ($252,000).",
+        "C": "Revenue fell from $252,000 in Q3 to $166,000 in Q4.",
+        "D": "Q1 had 2,850 rounds, more than Q4's 2,400."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city of Thistledown installed free public restrooms at four locations downtown this spring. Within two months, foot traffic to nearby shops rose by 15 percent, and two retailers told the city council that customers were staying longer. The mayor called the restrooms 'infrastructure for dignity.'"
+    },
+    "stem": "Based on the text, it can most reasonably be inferred that:",
+    "answer_type": "mc",
+    "choices": [
+      "The mayor expects the restrooms to reduce loitering near transit stops.",
+      "The city chose the restroom locations based on requests from downtown businesses.",
+      "Accessible restrooms may encourage shoppers to spend more time, and money, downtown.",
+      "The four restroom locations will be expanded to the suburbs next year."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Foot traffic rose and retailers reported customers staying longer after the restrooms opened, linking the facilities to longer, more comfortable visits and, by extension, more spending.",
+      "wrong": {
+        "A": "The passage never mentions loitering or transit stops.",
+        "B": "The text does not say how the four locations were chosen.",
+        "D": "No expansion plans appear in the text."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In December 2023, the town of Vellmarsh published a live online map showing where its snowplows were working. Within a week, calls to the public works department about unplowed streets had fallen by half. The public works director said the map 'turned guesses into facts' for residents waiting on plows."
+    },
+    "stem": "Which statement is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Publishing the map prompted the town to hire additional snowplow operators.",
+      "Residents complained more often after the map went live.",
+      "The map was created primarily to help plow drivers coordinate their routes.",
+      "Residents' complaints dropped because the map let them see which streets were already queued for plowing."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Complaints fell by half right after the map launched, and the director describes it as giving residents facts about plow locations. The reasonable inference is that visibility reduced redundant complaints about streets already scheduled.",
+      "wrong": {
+        "A": "The text attributes the drop to the map, not to new hiring.",
+        "B": "Complaints fell, not rose.",
+        "C": "The map is for residents waiting on plows, not for drivers coordinating routes."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The film's first two acts build toward a confrontation between the sisters, but the final scene resolves their conflict so quickly that many viewers found the ending ___."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": ["anticlimactic", "satisfying", "unforgettable", "predictable"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The buildup is followed by a resolution 'so quickly' that it disappoints viewers. 'Anticlimactic' precisely describes an ending that fails to deliver the expected impact.",
+      "wrong": {
+        "B": "'Satisfying' would describe an ending that fulfills expectations, the opposite of the viewers' reaction.",
+        "C": "Nothing suggests the ending was memorable; the complaint is that it was too quick.",
+        "D": "'Predictable' describes being foreseen, not being abrupt or deflating."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the contract was dense with legal jargon, the lawyer's explanation of its key terms was ___, giving even clients with no legal background a clear picture of their obligations."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": ["obscure", "cautious", "lucid", "cumbersome"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The contrast is between dense jargon and an explanation that produced a 'clear picture' for non-experts. 'Lucid' means clear and easy to understand.",
+      "wrong": {
+        "A": "'Obscure' means unclear, which contradicts giving clients a clear picture.",
+        "B": "'Cautious' describes carefulness, not clarity; it does not fit the contrast with jargon.",
+        "D": "'Cumbersome' means awkwardly complicated, the opposite of a clear explanation."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Asked whether the merger would lead to layoffs, the spokesperson's reply was so ___ that reporters left the briefing unable to say whether jobs were safe."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": ["definitive", "equivocal", "terse", "sincere"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The reporters could not tell whether jobs were safe, meaning the reply was ambiguous. 'Equivocal' means open to more than one interpretation.",
+      "wrong": {
+        "A": "'Definitive' means clear and final, the opposite of the confusion described.",
+        "C": "'Terse' means brief; a short answer could still be clear, and brevity alone does not explain the ambiguity.",
+        "D": "'Sincere' describes honesty, not ambiguity, and does not fit the reporters' confusion."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2019, the town of Ostrander replaced its century-old wooden boardwalk with decking made from recycled plastic. The new surface requires no painting or sealing, and the town expects it to last fifty years. Though some longtime residents miss the smell of creosote, few dispute that the project was overdue."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It compares the costs of wooden and recycled-plastic decking.",
+      "It explains why Ostrander built its first boardwalk.",
+      "It argues that every historic boardwalk should be replaced.",
+      "It describes a boardwalk replacement and weighs its practical benefits against a minor sentimental loss."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text presents the new deck's practical advantages (no painting, long lifespan), acknowledges a small sentimental drawback (missing creosote), and concludes the project was overdue. That is a balanced description of a replacement project.",
+      "wrong": {
+        "A": "No cost figures for either material are given.",
+        "B": "The passage never explains the original boardwalk's construction.",
+        "C": "The text concerns one town's boardwalk and makes no general claim about all historic boardwalks."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2021, the city tested 'road diets' on three downtown streets, narrowing each from four lanes to three with a center turn lane. Crashes fell by nearly a third on the treated streets. Citywide crash rates, however, were essentially unchanged that year."
+    },
+    "stem": "The final sentence most likely serves to:",
+    "answer_type": "mc",
+    "choices": [
+      "Show that the road diets caused a citywide decline in crashes.",
+      "Indicate that the safety gains were confined to the treated streets rather than the whole city.",
+      "Suggest that the city should expand the program to more streets.",
+      "Explain why drivers avoided the treated streets."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence reports a large local improvement; the final sentence adds that citywide rates did not change. Its function is to qualify the result, showing the gain was limited to the treated streets.",
+      "wrong": {
+        "A": "The final sentence says citywide rates were unchanged, so it cannot show a citywide decline.",
+        "C": "The contrast actually warns against assuming the gains would generalize; it does not recommend expansion.",
+        "D": "Driver behavior is never mentioned."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Built in 1894, the one-room schoolhouse on Quillon's Main Street served farm families for sixty years before closing in 1954. When the town considered demolishing it in 2019, volunteers instead restored the building and opened it as a history museum. The state preservation grant that funded the work came with one condition: the building had to remain open to the public free of charge."
+    },
+    "stem": "The final sentence most likely serves to:",
+    "answer_type": "mc",
+    "choices": [
+      "Identify a requirement that limits how the restored schoolhouse can be operated.",
+      "Explain why the schoolhouse closed in 1954.",
+      "Criticize the state preservation grant program.",
+      "Show that the museum charges admission for special events."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The final sentence introduces a funding condition requiring free public access, which constrains the museum's operations. It functions to add an important qualification to the restoration story.",
+      "wrong": {
+        "B": "The 1954 closing is mentioned in the first sentence; the final sentence concerns the grant, not the closure.",
+        "C": "The sentence is neutral about the grant program; it reports a condition, not a criticism.",
+        "D": "The sentence says the opposite: the building must remain free of charge."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe town should cap short-term rentals—homes rented to visitors for stays under thirty days—at ten percent of housing units. Each conversion removes a unit from the long-term rental market, and the town's vacancy rate has fallen for three straight years.\n\nText 2\nA cap sounds appealing, but enforcement is nearly impossible: platforms list units under different addresses, owners rent through friends, and the town has two inspectors for hundreds of properties. Meanwhile, visitors spend an estimated $40 million a year locally, much of it in the neighborhoods where rentals cluster."
+    },
+    "stem": "Based on the texts, the authors would most likely disagree about:",
+    "answer_type": "mc",
+    "choices": [
+      "Whether short-term rentals have grown in the town.",
+      "Whether visitors spend money in the town.",
+      "Whether a cap on short-term rentals is an effective way to address housing shortages.",
+      "Whether the town has enough housing inspectors."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 proposes the cap as a remedy for shrinking rental supply; Text 2 argues the cap cannot be enforced and ignores tourism revenue. Their core disagreement is over whether the cap would work.",
+      "wrong": {
+        "A": "Text 1 implies rentals are removing units, and Text 2 does not deny that rentals exist and are widespread.",
+        "B": "Only Text 2 addresses visitor spending; Text 1 is silent on it, so there is no disagreement.",
+        "D": "Text 1 never mentions inspectors, so the texts do not disagree on staffing levels."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nSchool districts should replace letter grades with descriptive feedback. Grades reduce complex work to a single mark, encourage students to chase points rather than understanding, and tell parents little about what a child actually knows. Written evaluations give richer information.\n\nText 2\nDescriptive feedback sounds ideal, but most teachers already spend hours grading; adding written evaluations would multiply that burden without adding staff. More fundamentally, families need a common scale to compare students—especially students applying to college or tracking progress year to year. Abolishing grades may help the students who need feedback least."
+    },
+    "stem": "How would the author of Text 2 most likely respond to Text 1's proposal?",
+    "answer_type": "mc",
+    "choices": [
+      "By arguing that written evaluations would overburden teachers and that letter grades provide a needed common standard.",
+      "By claiming that letter grades accurately measure student understanding.",
+      "By agreeing that grades should be replaced once teachers receive more training.",
+      "By arguing that parents prefer letter grades because they are easier to understand."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 concedes descriptive feedback 'sounds ideal' but raises two objections: the added grading burden and the loss of a common scale for comparing students. Choice A captures both objections without overstating Text 2's position.",
+      "wrong": {
+        "B": "Text 2 never claims grades measure understanding accurately; it defends grades as a comparison tool, not as precise measurement.",
+        "C": "Text 2 proposes no training-based compromise; it argues the proposal would multiply workload 'without adding staff.'",
+        "D": "Text 2 mentions families needing a common scale, not parents preferring grades for ease of understanding."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a community event, a student has taken the following notes:\n- The Juniper Street Summer Concert Series performs free weekly concerts in Harwick's riverside park each July and August.\n- It was founded in 2014 by a retired music teacher and a local bookstore owner.\n- The series hosts twelve acts per season, ranging from string quartets to brass bands.\n- Average attendance rose from 900 per concert in 2019 to 1,800 in 2024.\n- Local businesses report that concert nights are their busiest evenings."
+    },
+    "stem": "The student wants to emphasize how the series has grown while remaining rooted in the community. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "In 2024, the Juniper Street Summer Concert Series hosted twelve free concerts featuring string quartets and brass bands in Harwick's riverside park.",
+      "Founded by a retired music teacher and a local bookseller, the free Juniper Street Summer Concert Series has doubled its average attendance since 2019, and local businesses report that concert nights are their busiest.",
+      "Local businesses report that Juniper Street Summer Concert nights are their busiest evenings of the year.",
+      "The Juniper Street Summer Concert Series was founded in 2014 by a retired music teacher and a local bookstore owner."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires both growth (attendance doubling) and community roots (local founders, free concerts, local business ties). Only choice B combines the founding details with the attendance growth and community impact.",
+      "wrong": {
+        "A": "This choice lists logistics—twelve acts, venues, genres—but says nothing about growth or community roots.",
+        "C": "This covers only the economic impact, not the series' growth or its community origins.",
+        "D": "This covers only the founding, not the growth in attendance."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a transit program, a student has taken the following notes:\n- Vantage County launched a commuter vanpool program in 2021 for workers traveling to the same employment centers.\n- Participants share a van and rotate driving duties; the county subsidizes fuel and provides the vans.\n- The program currently operates 14 routes with 180 registered riders.\n- Average commute time fell by 22 minutes per rider compared with driving alone.\n- Three employers now pay part of the monthly fee to help retain staff."
+    },
+    "stem": "The student wants to present the program's benefits to both riders and employers. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "By subsidizing vans and fuel, Vantage County's commuter vanpool program has cut riders' average commute by 22 minutes, and three employers now help cover fees to retain workers.",
+      "Vantage County's commuter vanpool program currently operates 14 routes and serves 180 registered riders.",
+      "Vanpool participants share a single vehicle and rotate driving duties among themselves.",
+      "The county launched the commuter vanpool program in 2021 for workers traveling to the same employment centers."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is benefits for both groups: riders gain shorter commutes and employers gain a retention tool. Choice A includes both—the 22-minute commute reduction and employers covering fees to retain staff—along with the subsidy mechanism.",
+      "wrong": {
+        "B": "Route and ridership counts describe scale, not benefits to riders or employers.",
+        "C": "This describes how the program works, not what it achieves.",
+        "D": "This gives background on the program's launch, not its benefits."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a land conservation program, a student has taken the following notes:\n- The Tansy Valley Agricultural Preserve buys 'development rights' from local farms, paying landowners to permanently restrict future development on their land.\n- Since 2016, the preserve has protected 4,200 acres across nine farms.\n- Protected farms remain working farmland; owners can still sell crops, host agritourism, and pass land to heirs.\n- The program is funded by a county bond and a small surcharge on hotel stays.\n- Opponents argue the surcharge burdens tourists and that some protected farms sit idle."
+    },
+    "stem": "The student wants to present both the program's achievements and a criticism of its funding. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The Tansy Valley Agricultural Preserve has protected 4,200 acres across nine farms since 2016.",
+      "Protected farms may still sell crops, host agritourism, and pass the land to their heirs.",
+      "Since 2016, the Tansy Valley Agricultural Preserve has used development-rights purchases to safeguard 4,200 acres of working farmland, though critics note its hotel-stay surcharge burdens tourists.",
+      "Critics argue that the preserve's hotel-stay surcharge burdens tourists and that some protected farms sit idle."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires an achievement (4,200 protected acres of working farmland) paired with a funding criticism (the hotel-stay surcharge). Choice C combines both; the other choices each cover only one side or a different aspect.",
+      "wrong": {
+        "A": "This states the achievement but omits any criticism of the funding.",
+        "B": "This describes what protected farms may still do, not achievements or funding criticism.",
+        "D": "This gives only the criticism, not the program's achievements."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The town shifted its street-sweeping schedule from nights to early mornings last month. ______, complaints about leaves blocking storm drains have fallen by half."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": ["For example", "In contrast", "Similarly", "As a result"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence describes an outcome of the schedule change, so a cause-and-effect transition is needed. 'As a result' correctly signals that the drop in complaints followed the change.",
+      "wrong": {
+        "A": "'For example' introduces an illustration, but the second sentence is a consequence, not an example.",
+        "B": "'In contrast' signals opposition, but the sentences are aligned cause and effect.",
+        "C": "'Similarly' signals comparison to a parallel case, which is absent here."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city expected the new sports complex to pay for itself within five years through event rentals and memberships. ______, fifteen years after opening, the complex still depends on annual public subsidies to cover its operating costs."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": ["As a result", "However", "For instance", "Likewise"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence contradicts the expectation in the first: the complex was supposed to be self-sustaining but still needs subsidies. 'However' signals this contrast.",
+      "wrong": {
+        "A": "'As a result' would mean the subsidies followed logically from the expectation, but they contradict it.",
+        "C": "'For instance' introduces an example of the preceding claim, not a reversal of it.",
+        "D": "'Likewise' signals similarity, but the outcome is the opposite of what was expected."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The model railroad club meets on Thursdays members bring their own layouts."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The model railroad club meets on Thursdays members bring their own layouts.",
+      "The model railroad club meets on Thursdays, members bring their own layouts.",
+      "The model railroad club meets on Thursdays; members bring their own layouts.",
+      "The model railroad club meets on Thursdays, members bring their own layouts, and the room is always full."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The original joins two independent clauses with no punctuation. A semicolon correctly links 'The model railroad club meets on Thursdays' and 'members bring their own layouts.'",
+      "wrong": {
+        "A": "This is a run-on: two complete sentences are fused with no punctuation.",
+        "B": "A comma alone creates a comma splice between two independent clauses.",
+        "D": "Adding 'and the room is always full' still leaves a comma splice between 'Thursdays' and 'members.'"
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The planetarium which opened in 2018 already hosts sold-out shows on weekend nights."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The planetarium, which opened in 2018, already hosts sold-out shows on weekend nights.",
+      "The planetarium which opened in 2018 already hosts sold-out shows, on weekend nights.",
+      "The planetarium, which opened in 2018 already hosts sold-out shows on weekend nights.",
+      "The planetarium which, opened in 2018, already hosts sold-out shows on weekend nights."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Which opened in 2018' is a nonrestrictive clause adding extra information about the planetarium, so it must be set off by a pair of commas.",
+      "wrong": {
+        "B": "The nonrestrictive clause still lacks its opening comma, and the comma before 'on weekend nights' wrongly separates a prepositional phrase.",
+        "C": "Only the opening comma is present; the closing comma before 'already' is missing, leaving the clause unclosed.",
+        "D": "The commas enclose only 'opened in 2018' rather than the full clause 'which opened in 2018.'"
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The kickball league's new field cost $18,000 however it ended years of scheduling conflicts."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The kickball league's new field cost $18,000 however it ended years of scheduling conflicts.",
+      "The kickball league's new field cost $18,000, however it ended years of scheduling conflicts.",
+      "The kickball league's new field cost $18,000 however, it ended years of scheduling conflicts.",
+      "The kickball league's new field cost $18,000; however, it ended years of scheduling conflicts."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence joins two independent clauses around the conjunctive adverb 'however.' The correct punctuation is a semicolon before 'however' and a comma after it.",
+      "wrong": {
+        "A": "No punctuation between the two independent clauses creates a run-on.",
+        "B": "A comma before 'however' without a semicolon creates a comma splice.",
+        "C": "A comma after 'however' but none before it still leaves a fused run-on."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The students reviewed the material carefully but they still missed the essay prompt."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The students reviewed the material carefully but they still missed the essay prompt.",
+      "The students reviewed the material carefully, but they still missed the essay prompt.",
+      "The students reviewed the material carefully; but they still missed the essay prompt.",
+      "The students reviewed the material carefully, but, they still missed the essay prompt."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Two independent clauses joined by the coordinating conjunction 'but' require a comma before 'but.'",
+      "wrong": {
+        "A": "The missing comma before 'but' makes the sentence run without required punctuation.",
+        "C": "A semicolon cannot be paired with the coordinating conjunction 'but' in this construction.",
+        "D": "The extra comma after 'but' wrongly splits the conjunction from its clause."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The mechanics at the auto repair shop ___ certified every two years."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": ["is", "was", "are", "has been"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject 'mechanics' is plural, so the verb must be plural: 'are certified.' The present-tense 'are' also matches the habitual 'every two years.'",
+      "wrong": {
+        "A": "'Is' is singular and does not agree with the plural subject 'mechanics.'",
+        "B": "'Was' is singular; it also conflicts with the ongoing 'every two years' schedule.",
+        "D": "'Has been' is singular and would require a singular subject."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Driving through the valley, the mountains seemed to lean over the road."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "Driving through the valley, we saw the mountains seem to lean over the road.",
+      "Driving through the valley, it seemed that the mountains leaned over the road.",
+      "Driving through the valley, the mountains seemed to lean over the road.",
+      "Driving through the valley, the road seemed to lean beneath the mountains."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The opening modifier 'Driving through the valley' must attach to the subject performing the driving. Choice A makes 'we' the drivers, who then see the mountains.",
+      "wrong": {
+        "B": "'It' cannot drive; the dangling modifier remains.",
+        "C": "The original sentence dangles: mountains cannot drive through the valley.",
+        "D": "This makes 'the road' the thing leaning and still leaves no logical driver for the modifier."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The number of applicants for the grant ___ doubled since last year."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": ["has", "have", "are", "were"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'the number,' which is singular, so the verb must be singular: 'has doubled.' The intervening phrase 'of applicants' does not change the subject's number.",
+      "wrong": {
+        "B": "'Have' is plural; it agrees with 'applicants' but not with the actual subject 'number.'",
+        "C": "'Are' is plural and also mismatched with 'doubled,' which requires a form of 'have.'",
+        "D": "'Were' is plural and past tense, conflicting with 'since last year,' which calls for present perfect 'has doubled.'"
+      }
+    }
+  }
+]
