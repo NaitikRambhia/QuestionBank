@@ -1,0 +1,456 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution to the equation 7x − 8 = 5x + 12?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "10",
+    "accepted_answers": ["10"],
+    "explanation": {
+      "solution": "Subtract 5x from both sides: 2x − 8 = 12. Add 8 to both sides: 2x = 20. Divide by 2: x = 10. Check: 7(10) − 8 = 62 and 5(10) + 12 = 62."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 6x − 9 = 3x + 18, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["5", "7", "9", "11"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 3x from both sides: 3x − 9 = 18. Add 9 to both sides: 3x = 27. Divide by 3: x = 9. Check: 6(9) − 9 = 45 and 3(9) + 18 = 45.",
+      "wrong": {
+        "A": "5 results from incorrectly combining constants, such as dividing 15 by 3 after mishandling the −9 term.",
+        "B": "7 comes from an arithmetic slip when moving terms, e.g. treating 18 − 9 as giving a different intermediate value.",
+        "D": "11 comes from adding the x-terms incorrectly, solving 6x − 3x as something other than 3x."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of the equation 3x + py = 12 in the xy-plane has a y-intercept of 4. What is the value of p?",
+    "answer_type": "mc",
+    "choices": ["2", "3", "4", "6"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A y-intercept of 4 means the point (0, 4) lies on the line. Substitute x = 0 and y = 4 into 3x + py = 12: 3(0) + p(4) = 12, so 4p = 12 and p = 3.",
+      "wrong": {
+        "A": "2 would give a y-intercept of 6, since 2y = 12 when x = 0.",
+        "C": "4 confuses the value of p with the y-intercept itself; the equation requires p·4 = 12, not p = 4.",
+        "D": "6 comes from solving 2p = 12 or otherwise misplacing the coefficient of x."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If f(x) = 4x − 9, what is the value of f(−2)?",
+    "answer_type": "mc",
+    "choices": ["−1", "1", "17", "−17"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute −2 for x: f(−2) = 4(−2) − 9 = −8 − 9 = −17.",
+      "wrong": {
+        "A": "−1 results from computing 4(−2) − 9 as −8 + 7 or another sign error near the constant term.",
+        "B": "1 comes from computing 4(−2) as +8 and then 8 − 9 incorrectly, or from mishandling the signs.",
+        "C": "17 is the value of f(2) with a sign flip: 4(2) − 9 = −1 is not it, but students who compute 8 + 9 = 17 ignore both the subtraction and the negative input."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A phone plan costs $55 per month plus $40 for each additional line. The total monthly cost, in dollars, for a plan with n additional lines is modeled by C(n) = 55 + 40n. What is the total monthly cost for a plan with 4 additional lines?",
+    "answer_type": "mc",
+    "choices": ["215", "175", "195", "255"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute n = 4 into C(n) = 55 + 40n: C(4) = 55 + 40(4) = 55 + 160 = 215.",
+      "wrong": {
+        "B": "175 comes from using 3 additional lines: 55 + 40(3) = 175.",
+        "C": "195 results from an arithmetic slip such as 55 + 140.",
+        "D": "255 comes from computing 55 + 40(5), i.e. using 5 lines instead of 4."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution (x, y) to the system of equations 2x + y = 10 and 3x − y = 5?",
+    "answer_type": "mc",
+    "choices": ["(2, 6)", "(4, 2)", "(5, 0)", "(3, 4)"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add the two equations to eliminate y: (2x + y) + (3x − y) = 10 + 5, so 5x = 15 and x = 3. Substitute into 2x + y = 10: 6 + y = 10, so y = 4. The solution is (3, 4).",
+      "wrong": {
+        "A": "(2, 6) satisfies the first equation (2(2) + 6 = 10) but not the second: 3(2) − 6 = 0, not 5.",
+        "B": "(4, 2) satisfies the first equation (8 + 2 = 10) but not the second: 12 − 2 = 10, not 5.",
+        "C": "(5, 0) satisfies the first equation but not the second: 15 − 0 = 15, not 5."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A florist sold 50 roses and tulips in one day for a total of $310. Each rose sold for $8 and each tulip sold for $5. How many roses were sold?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "20",
+    "accepted_answers": ["20"],
+    "explanation": {
+      "solution": "Let r be the number of roses and t the number of tulips. Then r + t = 50 and 8r + 5t = 310. Substituting t = 50 − r gives 8r + 5(50 − r) = 310, so 8r + 250 − 5r = 310, 3r = 60, and r = 20. Check: 20 roses and 30 tulips cost 20(8) + 30(5) = 160 + 150 = 310."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which ordered pair (x, y) is a solution to the system of inequalities x + 2y ≤ 9 and y > x?",
+    "answer_type": "mc",
+    "choices": ["(1, 4)", "(3, 2)", "(4, 3)", "(2, 5)"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Test each pair in both inequalities. For (1, 4): 1 + 2(4) = 9 ≤ 9 and 4 > 1, so it satisfies both. For (3, 2): 3 + 4 = 7 ≤ 9 but 2 > 3 is false. For (4, 3): 4 + 6 = 10 > 9 and 3 > 4 is false. For (2, 5): 2 + 10 = 12 > 9.",
+      "wrong": {
+        "B": "(3, 2) satisfies the first inequality but fails y > x because 2 is not greater than 3.",
+        "C": "(4, 3) fails both inequalities: 10 is not ≤ 9 and 3 is not greater than 4.",
+        "D": "(2, 5) satisfies y > x but fails the first inequality since 2 + 10 = 12 > 9."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which expression is equivalent to (x + 6)(x − 4)?",
+    "answer_type": "mc",
+    "choices": ["x² − 10x − 24", "x² + 10x − 24", "x² + 2x − 24", "x² + 2x + 24"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expand using FOIL: (x + 6)(x − 4) = x² − 4x + 6x − 24 = x² + 2x − 24.",
+      "wrong": {
+        "A": "x² − 10x − 24 comes from subtracting the middle terms (−4x − 6x) instead of adding them.",
+        "B": "x² + 10x − 24 adds 4x + 6x, treating both products as positive.",
+        "D": "x² + 2x + 24 has the correct middle term but the wrong constant: 6(−4) = −24, not +24."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which expression is equivalent to (2x − 3)(x + 6)?",
+    "answer_type": "mc",
+    "choices": ["2x² − 9x − 18", "2x² + 9x − 18", "2x² + 9x + 18", "2x² + 3x − 18"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expand: (2x − 3)(x + 6) = 2x² + 12x − 3x − 18 = 2x² + 9x − 18.",
+      "wrong": {
+        "A": "2x² − 9x − 18 subtracts 12x and 3x instead of combining 12x − 3x = 9x.",
+        "C": "2x² + 9x + 18 has the right middle term but the wrong constant: (−3)(6) = −18, not +18.",
+        "D": "2x² + 3x − 18 results from an incorrect middle-term combination such as 12x − 9x."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A rectangular garden is 4 meters longer than it is wide. If the area of the garden is 45 square meters, what is the width of the garden, in meters?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "5",
+    "accepted_answers": ["5"],
+    "explanation": {
+      "solution": "Let w be the width; the length is w + 4. The area equation is w(w + 4) = 45, so w² + 4w − 45 = 0. Factoring: (w + 9)(w − 5) = 0, giving w = 9 or w = −5. Since width must be positive, w = 5. Check: 5 × 9 = 45."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "How many distinct real solutions does the equation (x − 2)(x² + 4x + 5) = 0 have?",
+    "answer_type": "mc",
+    "choices": ["0", "2", "1", "3"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Set each factor equal to zero. The first factor gives x = 2. For the quadratic x² + 4x + 5, the discriminant is 4² − 4(1)(5) = 16 − 20 = −4 < 0, so it has no real roots. The equation has exactly 1 real solution.",
+      "wrong": {
+        "A": "0 is wrong because x = 2 is always a real solution from the linear factor.",
+        "B": "2 assumes the quadratic contributes a real root, but its negative discriminant means it has none.",
+        "D": "3 counts x = 2 plus two assumed roots of the quadratic, which does not have real roots."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+    "answer_type": "mc",
+    "choices": ["23", "21", "25", "27"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Square both sides of x + 1/x = 5: (x + 1/x)² = x² + 2·x·(1/x) + 1/x² = x² + 2 + 1/x² = 25. Subtract 2: x² + 1/x² = 23.",
+      "wrong": {
+        "B": "21 results from incorrectly subtracting 4 instead of 2 after squaring.",
+        "C": "25 is the value of (x + 1/x)² itself; the cross term 2 must still be removed.",
+        "D": "27 comes from adding 2 instead of subtracting it when isolating x² + 1/x²."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If f(x) = x² + 5x, what is the value of f(3)?",
+    "answer_type": "mc",
+    "choices": ["15", "21", "29", "24"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute 3 for x: f(3) = 3² + 5(3) = 9 + 15 = 24.",
+      "wrong": {
+        "A": "15 is just 5(3); the x² term was ignored.",
+        "B": "21 comes from computing 9 + 12 or another arithmetic slip in the sum.",
+        "C": "29 results from computing 3² as 14 or adding incorrectly."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = −x² + 4x + 5. What is the maximum value of f(x)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "9",
+    "accepted_answers": ["9"],
+    "explanation": {
+      "solution": "The parabola opens downward (coefficient of x² is negative), so the vertex gives the maximum. The vertex occurs at x = −b/(2a) = −4/(2(−1)) = 2. Then f(2) = −(2)² + 4(2) + 5 = −4 + 8 + 5 = 9. Check: f(1) = 8 and f(3) = 8, both less than 9."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = (x + a)(x + b), where a and b are constants. If f(0) = 12 and f(−1) = 6, what is the value of a + b?",
+    "answer_type": "mc",
+    "choices": ["5", "7", "8", "6"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "f(0) = (0 + a)(0 + b) = ab = 12. Also f(−1) = (a − 1)(b − 1) = ab − a − b + 1 = 12 − (a + b) + 1 = 13 − (a + b) = 6. Therefore a + b = 7.",
+      "wrong": {
+        "A": "5 would require ab − (a + b) + 1 = 12 − 5 + 1 = 8, not 6.",
+        "C": "8 gives f(−1) = 12 − 8 + 1 = 5, not 6.",
+        "D": "6 gives f(−1) = 12 − 6 + 1 = 7, not 6."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A data set consists of 8 values with a mean of 15. What is the sum of the 8 values?",
+    "answer_type": "mc",
+    "choices": ["15", "23", "120", "180"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The mean equals the sum divided by the number of values: mean = sum / count. So sum = mean × count = 15 × 8 = 120.",
+      "wrong": {
+        "A": "15 is the mean itself, not the sum.",
+        "B": "23 comes from adding 15 and 8 instead of multiplying them.",
+        "D": "180 results from multiplying 15 by 12 or another count error."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Percentages",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A basketball team won 27 of its 36 games this season. What percent of its games did the team win?",
+    "answer_type": "mc",
+    "choices": ["65%", "70%", "80%", "75%"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The fraction of games won is 27/36 = 3/4 = 0.75, which is 75%.",
+      "wrong": {
+        "A": "65% corresponds to roughly 23 of 36 games, not 27.",
+        "B": "70% is an underestimate; 27/36 simplifies to 3/4.",
+        "C": "80% would require winning about 29 of 36 games."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Probability and conditional probability",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A box contains 6 red pens, 4 blue pens, and 5 black pens. One pen is drawn at random. What is the probability that the pen is not blue?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "11/15",
+    "accepted_answers": ["11/15", "0.733"],
+    "explanation": {
+      "solution": "There are 6 + 4 + 5 = 15 pens total, and 6 + 5 = 11 are not blue. The probability is 11/15. Check: P(blue) = 4/15, so P(not blue) = 1 − 4/15 = 11/15."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A rectangular box has a length that is 3 times its width and a height equal to its width. If the volume of the box is 192 cubic units, what is the width of the box, in units?",
+    "answer_type": "mc",
+    "choices": ["4", "3", "5", "6"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let w be the width. Then the length is 3w and the height is w, so the volume is (3w)(w)(w) = 3w³. Setting 3w³ = 192 gives w³ = 64, so w = 4. Check: 12 × 4 × 4 = 192.",
+      "wrong": {
+        "B": "3 would give a volume of 3(27) = 81 cubic units, not 192.",
+        "C": "5 would give 3(125) = 375 cubic units.",
+        "D": "6 would give 3(216) = 648 cubic units."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A kite string is 130 meters long and makes an angle θ with the horizontal ground, where sin θ = 12/13. How many meters above the ground is the kite?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "120",
+    "accepted_answers": ["120"],
+    "explanation": {
+      "solution": "The string is the hypotenuse and the height is the side opposite θ, so height = 130 · sin θ = 130 · (12/13) = 120 meters. Check: this is a 50-120-130 right triangle."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle has radius 13. A chord of the circle is 12 units from the center of the circle. What is the length of the chord?",
+    "answer_type": "mc",
+    "choices": ["5", "10", "12", "24"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The perpendicular from the center to a chord bisects the chord, forming a right triangle with hypotenuse 13 (radius) and one leg 12 (distance from center). The other leg is √(13² − 12²) = √(169 − 144) = √25 = 5, which is half the chord. The chord length is 2 × 5 = 10.",
+      "wrong": {
+        "A": "5 is only half the chord length; the full chord is twice this value.",
+        "C": "12 is the distance from the center to the chord, not the chord length.",
+        "D": "24 doubles the given distance to the chord instead of using the Pythagorean result."
+      }
+    },
+    "source": "test"
+  }
+]
