@@ -1,0 +1,460 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 7x - 4 = 3x + 20, what is the value of x?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "6",
+    "accepted_answers": ["6"],
+    "explanation": {
+      "solution": "Subtract 3x from both sides: 4x - 4 = 20. Add 4 to both sides: 4x = 24. Divide by 4: x = 6. Check: 7(6) - 4 = 38 and 3(6) + 20 = 38."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What value of x satisfies the equation 4x + 9 = 25?",
+    "answer_type": "mc",
+    "choices": ["8.5", "4", "-4", "16"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 9 from both sides: 4x = 16. Divide by 4: x = 4. Check: 4(4) + 9 = 25.",
+      "wrong": {
+        "A": "This adds 9 to 25 instead of subtracting it: (25 + 9)/4 = 8.5.",
+        "C": "This keeps the magnitude but drops the sign; it would require 4x = -16.",
+        "D": "This computes 25 - 9 = 16 but stops before dividing by the coefficient 4."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which ordered pair (x, y) is a solution to the equation y = 2x - 7?",
+    "answer_type": "mc",
+    "choices": ["(3, 0)", "(0, 7)", "(4, 1)", "(-2, -3)"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute each pair into y = 2x - 7. For (4, 1): 2(4) - 7 = 8 - 7 = 1, which matches the y-value. No other listed pair satisfies the equation.",
+      "wrong": {
+        "A": "2(3) - 7 = -1, not 0.",
+        "B": "2(0) - 7 = -7, not 7; the sign of the y-intercept is negative.",
+        "D": "2(-2) - 7 = -11, not -3."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If f(x) = 12 - 3x, what is the value of f(5)?",
+    "answer_type": "mc",
+    "choices": ["-3", "-9", "27", "9"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "f(5) = 12 - 3(5) = 12 - 15 = -3.",
+      "wrong": {
+        "B": "This results from computing 3 - 12 instead of 12 - 15, i.e. reversing the subtraction order incorrectly.",
+        "C": "This adds instead of subtracting: 12 + 3(5) = 27.",
+        "D": "This ignores the multiplication: 12 - 3 = 9."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of the linear function h passes through the points (1, 4) and (3, 10). What is the value of h(6)?",
+    "answer_type": "mc",
+    "choices": ["18", "17", "19", "34"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The slope is (10 - 4)/(3 - 1) = 6/2 = 3. Using (1, 4): h(x) = 3x + b gives 4 = 3(1) + b, so b = 1 and h(x) = 3x + 1. Then h(6) = 3(6) + 1 = 19.",
+      "wrong": {
+        "A": "This forgets the y-intercept: 3(6) = 18.",
+        "B": "This comes from a sign error on the intercept, giving h(x) = 3x - 1 and h(6) = 17.",
+        "D": "This uses the rise, 6, as the slope without dividing by the run: h(x) = 6x - 2 gives h(6) = 34."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x, y) is the solution to the system x + y = 10 and x - y = 4, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["4", "7", "3", "14"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add the two equations: (x + y) + (x - y) = 10 + 4, so 2x = 14 and x = 7. Check: y = 10 - 7 = 3, and 7 - 3 = 4.",
+      "wrong": {
+        "A": "This is the constant 4 from the second equation, not the value of x.",
+        "C": "This is the value of y: y = 10 - 7 = 3.",
+        "D": "This is the value of 2x before dividing by 2."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x, y) is the solution to the system 3x + y = 14 and 2x - y = 1, what is the value of x - y?",
+    "answer_type": "mc",
+    "choices": ["2", "8", "-8", "-2"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add the equations to eliminate y: 5x = 15, so x = 3. Substitute into 3x + y = 14: 9 + y = 14, so y = 5. Then x - y = 3 - 5 = -2.",
+      "wrong": {
+        "A": "This is y - x = 5 - 3 = 2, the sign is reversed.",
+        "B": "This is x + y = 3 + 5 = 8.",
+        "C": "This is the negative of x + y, i.e. -(x + y) = -8, not x - y."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution set of the inequality 3(2x + 1) < 5x + 11?",
+    "answer_type": "mc",
+    "choices": ["x > 8", "x < 14", "x <= 8", "x < 8"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Distribute: 6x + 3 < 5x + 11. Subtract 5x from both sides: x + 3 < 11. Subtract 3: x < 8. The inequality sign does not flip because we never multiplied or divided by a negative number.",
+      "wrong": {
+        "A": "This flips the inequality sign even though no negative multiplication or division was performed.",
+        "B": "This adds 3 to 11 instead of subtracting it when isolating x: x < 11 + 3 = 14.",
+        "C": "The boundary value 8 is correct, but the inequality is strict: x = 8 gives 3(17) = 51 and 5(8) + 11 = 51, so 8 is not a solution."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to (2x + 5)(3x - 4)?",
+    "answer_type": "mc",
+    "choices": ["6x^2 - 7x - 20", "6x^2 + 7x - 20", "6x^2 + 23x - 20", "6x^2 - 23x - 20"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expand using FOIL: (2x)(3x) + (2x)(-4) + (5)(3x) + (5)(-4) = 6x^2 - 8x + 15x - 20 = 6x^2 + 7x - 20.",
+      "wrong": {
+        "A": "This adds the absolute values of the x coefficients: 8 + 15 = 23.",
+        "C": "This drops the negative sign on -8x, effectively computing -8x + 15x = 23x instead of 7x.",
+        "D": "This subtracts the coefficients as if both were negative: -8x - 15x = -23x, misreading the +15x term."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to (x - 4)^2 - (x^2 - 25)?",
+    "answer_type": "mc",
+    "choices": ["x^2 - 8x + 41", "-8x - 9", "-8x + 41", "-8x + 9"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expand the square: (x - 4)^2 = x^2 - 8x + 16. Subtracting (x^2 - 25) means subtracting each term: x^2 - 8x + 16 - x^2 + 25. The x^2 terms cancel, giving -8x + 41.",
+      "wrong": {
+        "A": "This forgets to subtract x^2 - 25 entirely, leaving the unexpanded x^2 term.",
+        "B": "This distributes the subtraction incorrectly: it computes 16 - 25 instead of 16 + 25, giving -8x - 9.",
+        "D": "This expands (x - 4)^2 with a sign error on the constant term, using x^2 - 8x - 16, which yields -8x - 16 + 25 = -8x + 9."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the larger solution to the equation x^2 - 5x + 6 = 0?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "3",
+    "accepted_answers": ["3"],
+    "explanation": {
+      "solution": "Factor: x^2 - 5x + 6 = (x - 2)(x - 3) = 0, so x = 2 or x = 3. The larger solution is 3. Check: 9 - 15 + 6 = 0."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x and y are positive numbers such that x + y = 7 and xy = 10, what is the value of x^2 + y^2?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "29",
+    "accepted_answers": ["29"],
+    "explanation": {
+      "solution": "Use the identity x^2 + y^2 = (x + y)^2 - 2xy. Substituting: (7)^2 - 2(10) = 49 - 20 = 29. Check: solving gives {x, y} = {2, 5}, and 4 + 25 = 29."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 2^(x+1) + 2^(x-1) = 20, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["5", "3", "4", "7"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Factor out 2^(x-1): since 2^(x+1) = 4 * 2^(x-1), the left side is 5 * 2^(x-1). Then 5 * 2^(x-1) = 20 gives 2^(x-1) = 4 = 2^2, so x - 1 = 2 and x = 3. Check: 2^4 + 2^2 = 16 + 4 = 20.",
+      "wrong": {
+        "A": "Plugging in x = 5 gives 2^6 + 2^4 = 64 + 16 = 80, not 20.",
+        "C": "Plugging in x = 4 gives 2^5 + 2^3 = 32 + 8 = 40, not 20.",
+        "D": "Plugging in x = 7 gives 2^8 + 2^6 = 256 + 64 = 320, not 20."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the minimum value of f(x) = x^2 - 4x + 3?",
+    "answer_type": "mc",
+    "choices": ["-1", "2", "3", "-4"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Complete the square: f(x) = (x - 2)^2 - 4 + 3 = (x - 2)^2 - 1. Since (x - 2)^2 >= 0, the minimum value is -1, occurring at x = 2.",
+      "wrong": {
+        "B": "This is the x-coordinate of the vertex, not the minimum value.",
+        "C": "This is f(0), the y-intercept, not the minimum.",
+        "D": "This forgets the +3 constant when finding the vertex value, reporting the minimum of (x - 2)^2 - 4 as -4."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The equation x^2 + bx + 9 = 0 has exactly one real solution. What is the positive value of b?",
+    "answer_type": "mc",
+    "choices": ["-6", "3", "9", "6"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Exactly one real solution means the discriminant is 0: b^2 - 4(1)(9) = 0, so b^2 = 36 and b = 6 or b = -6. The positive value is b = 6. Check: x^2 + 6x + 9 = (x + 3)^2 = 0 has the single solution x = -3.",
+      "wrong": {
+        "A": "This is the negative root of b^2 = 36; the question asks for the positive value.",
+        "B": "This results from setting the discriminant up incorrectly, e.g. b^2 - 4(9) = 0 -> b^2 = 36 was needed, not b = 3.",
+        "C": "This confuses the coefficient 9 with the value of b."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x^2 - 6x + k, where k is a constant. If f(4) = 1, what is the value of k?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "9",
+    "accepted_answers": ["9"],
+    "explanation": {
+      "solution": "Substitute x = 4: f(4) = 16 - 24 + k = -8 + k = 1, so k = 9. Check: f(4) = 16 - 24 + 9 = 1."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A printer uses 1.5 milliliters of ink for every 3 pages it prints. At this rate, how many pages can the printer produce with a full 200-milliliter ink cartridge?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "400",
+    "accepted_answers": ["400"],
+    "explanation": {
+      "solution": "The rate is 1.5/3 = 0.5 milliliters per page, or equivalently 2 pages per milliliter. With 200 milliliters: 200 * 2 = 400 pages. Check: 400 pages * 0.5 mL/page = 200 mL."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows the values of x and y for six data points collected in a study. A line of best fit for these data is y = 3x + 2.",
+      "columns": ["x", "y"],
+      "rows": [["1", "5"], ["2", "8"], ["3", "11"], ["4", "13"], ["5", "17"], ["6", "30"]]
+    },
+    "stem": "According to the line of best fit, which data point is best described as an outlier?",
+    "answer_type": "mc",
+    "choices": ["(4, 13)", "(2, 8)", "(6, 30)", "(5, 17)"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The predicted values are: x = 1 -> 5, x = 2 -> 8, x = 3 -> 11, x = 4 -> 14, x = 5 -> 17, x = 6 -> 20. The point (6, 30) has an actual value of 30 versus a predicted 20, a residual of 10, far larger than the others (at most 1 in absolute value). It is the outlier.",
+      "wrong": {
+        "A": "(4, 13) has a residual of only 13 - 14 = -1, which is small.",
+        "B": "(2, 8) lies exactly on the line of best fit (residual 0).",
+        "D": "(5, 17) lies exactly on the line of best fit (residual 0)."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A polling organization takes a random sample of 625 registered voters from a large city. For large random samples, the margin of error for a proportion can be approximated by 1/sqrt(n), where n is the sample size. Based on this approximation, which is the closest estimate of the margin of error, in percent, for this poll?",
+    "answer_type": "mc",
+    "choices": ["2%", "4%", "8%", "16%"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Margin of error approximately 1/sqrt(625) = 1/25 = 0.04 = 4%.",
+      "wrong": {
+        "A": "This results from using 1/(2*sqrt(n)) or halving incorrectly; the approximation given is 1/sqrt(n) = 0.04.",
+        "C": "This results from using 2/sqrt(n) = 2/25 = 0.08 instead of the stated approximation 1/sqrt(n).",
+        "D": "This results from using 4/sqrt(n) or squaring incorrectly; 4/25 = 0.16 does not follow from the formula."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A rectangular storage box has a length of 12 centimeters, a width of 7.5 centimeters, and a volume of 630 cubic centimeters. What is the height of the box, in centimeters?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "7",
+    "accepted_answers": ["7"],
+    "explanation": {
+      "solution": "Volume = length * width * height, so 630 = 12 * 7.5 * h = 90h. Then h = 630/90 = 7 cm. Check: 12 * 7.5 * 7 = 630."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, the measure of angle A is three times the measure of angle B, and the measure of angle C is 20 degrees. What is the measure of angle B, in degrees?",
+    "answer_type": "mc",
+    "choices": ["80", "45", "40", "20"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let angle B = x. Then angle A = 3x. The angles sum to 180: 3x + x + 20 = 180, so 4x = 160 and x = 40. Check: angles are 120, 40, and 20, which sum to 180.",
+      "wrong": {
+        "A": "This assumes angles A and B are equal: (180 - 20)/2 = 80.",
+        "B": "This forgets to subtract the 20-degree angle C: 4x = 180 gives x = 45.",
+        "D": "This is the measure of angle C, which was given."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle has radius 12. A central angle of the circle measures 150 degrees. What is the length of the arc intercepted by this central angle, in terms of pi?",
+    "answer_type": "mc",
+    "choices": ["10pi", "5pi", "20pi", "24pi"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The circumference is 2*pi*12 = 24pi. The arc is the fraction 150/360 = 5/12 of the circumference: (5/12) * 24pi = 10pi.",
+      "wrong": {
+        "B": "This forgets the factor of 2 in circumference, computing (5/12) * pi * 12 = 5pi.",
+        "C": "This uses the diameter, 24, as the radius: (5/12) * 2*pi*24 = 20pi.",
+        "D": "This reports the full circumference 24pi without taking the 150/360 fraction."
+      }
+    },
+    "source": "test"
+  }
+]
