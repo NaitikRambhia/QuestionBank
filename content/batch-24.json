@@ -1,0 +1,417 @@
+[
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a random survey of 250 diners at a restaurant, 64% said they would order dessert again on a future visit. The margin of error for this estimate is ±6 percentage points. Which of the following is the upper bound of the 95% confidence interval for the true proportion of all diners who would order dessert again?",
+    "answer_type": "mc",
+    "choices": ["58%", "70%", "64%", "76%"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The margin of error means the true population proportion is plausibly within ±6 percentage points of the sample estimate of 64%. The upper bound is 64% + 6% = 70%.",
+      "wrong": {
+        "A": "58% is the lower bound (64% − 6%), not the upper bound.",
+        "C": "64% is the sample estimate itself, not the upper bound of the confidence interval.",
+        "D": "76% results from adding the margin of error twice (64% + 2 × 6%), which double-counts the error."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A polling organization surveyed a random sample of 1,600 voters and reported an estimate with a margin of error of ±2.5 percentage points. Assuming the same population and sampling method, what sample size would be needed to obtain a margin of error of ±2 percentage points?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "2500",
+    "accepted_answers": ["2500"],
+    "explanation": {
+      "solution": "The margin of error is inversely proportional to the square root of the sample size. Write MoE = k/√n. From the first survey: 2.5 = k/√1600 = k/40, so k = 100. For a margin of error of 2: 2 = 100/√n, so √n = 50 and n = 2500. Check: 100/√2500 = 100/50 = 2."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of customers of Brand X found that 71% were satisfied with the product, with a margin of error of ±4 percentage points. A separate random sample of customers of Brand Y found that 74% were satisfied, with a margin of error of ±5 percentage points. Based on these results, which statement is best supported?",
+    "answer_type": "mc",
+    "choices": [
+      "Brand Y's product is more satisfying to customers than Brand X's product.",
+      "Brand X's product is more satisfying to customers than Brand Y's product.",
+      "It cannot be determined from these data which product customers find more satisfying.",
+      "The two products are equally satisfying to customers."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Brand X's plausible range is 71% ± 4%, or 67% to 75%. Brand Y's plausible range is 74% ± 5%, or 69% to 79%. These intervals overlap substantially, so the data are consistent with Brand X being more satisfying, Brand Y being more satisfying, or the two being about equal. No conclusion about which is better is justified.",
+      "wrong": {
+        "A": "The confidence intervals overlap, so the 3-point difference could easily be due to sampling variability; the data do not support concluding Brand Y is better.",
+        "B": "Nothing in the data suggests Brand X is preferred; its point estimate is lower than Brand Y's.",
+        "D": "Equal satisfaction is only one of many values consistent with the overlapping intervals; the data do not establish equality either."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A pilot survey of a random sample of 200 residents of a county estimated that 48% commute by bus, with a margin of error of ±6.9 percentage points. For the full study, the researchers plan to survey a random sample of 800 residents of the same county using the same method. Which of the following is closest to the margin of error expected for the full study?",
+    "answer_type": "mc",
+    "choices": ["±6.90 percentage points", "±1.73 percentage points", "±13.80 percentage points", "±3.45 percentage points"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The margin of error is inversely proportional to the square root of the sample size. Quadrupling the sample size from 200 to 800 divides the margin of error by √4 = 2, giving 6.9% ÷ 2 = 3.45%.",
+      "wrong": {
+        "A": "6.9% is the margin of error for the pilot sample of 200, not the larger sample.",
+        "B": "1.73% would result from dividing by 4 instead of by √4 = 2; the margin of error shrinks with the square root of the sample size, not linearly.",
+        "C": "13.8% doubles the margin of error, but increasing the sample size decreases, not increases, the margin of error."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of shoppers estimated that 45% of a store's customers pay with a mobile payment app, with a margin of error of ±4 percentage points. Which interval best represents the plausible range for the true percentage of all customers who pay with a mobile payment app?",
+    "answer_type": "mc",
+    "choices": [
+      "Between 41% and 49%",
+      "Between 45% and 49%",
+      "Exactly 45%",
+      "Between 4% and 45%"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A margin of error of ±4 percentage points around an estimate of 45% means the plausible range is 45% − 4% = 41% to 45% + 4% = 49%.",
+      "wrong": {
+        "B": "This interval only applies the margin of error in one direction; the lower bound must be 45% − 4% = 41%.",
+        "C": "The sample estimate of 45% is not exact; sampling variability means the true value could differ by up to 4 percentage points.",
+        "D": "The margin of error is ±4 percentage points, not 4% relative; it should be subtracted from and added to 45%, giving 41% and 49%."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following ordered pairs (x, y) is a solution to the equation 5x + 2y = 20?",
+    "answer_type": "mc",
+    "choices": ["(1, 6)", "(3, 2)", "(2, 4)", "(2, 5)"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Test each pair by substituting into 5x + 2y. For (2, 5): 5(2) + 2(5) = 10 + 10 = 20, which matches the right side.",
+      "wrong": {
+        "A": "5(1) + 2(6) = 5 + 12 = 17, not 20.",
+        "B": "5(3) + 2(2) = 15 + 4 = 19, not 20.",
+        "C": "5(2) + 2(4) = 10 + 8 = 18, not 20."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The equation 3x + 6y = 18 defines a line in the xy-plane. Which of the following is an equivalent equation of the same line?",
+    "answer_type": "mc",
+    "choices": [
+      "y = -3x + 18",
+      "y = -1/2 x + 3",
+      "y = 1/2 x - 3",
+      "y = -6x + 3"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Isolate y: 3x + 6y = 18 → 6y = -3x + 18 → y = (-3/6)x + 18/6 = -1/2 x + 3.",
+      "wrong": {
+        "A": "This comes from dividing only the constant by 6 or mishandling the x coefficient; the correct slope is -3/6 = -1/2, not -3.",
+        "C": "This has the wrong sign on the slope; dividing -3x by 6 gives -1/2 x, not +1/2 x.",
+        "D": "This treats the equation as if y were multiplied by -3/6 reversed and drops the correct constant; it does not produce the same line."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the slope of the line given by the equation 5x - 10y = 20?",
+    "answer_type": "mc",
+    "choices": ["-2", "-1/2", "1/2", "2"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Solve for y: 5x - 10y = 20 → -10y = -5x + 20 → y = (1/2)x - 2. The slope is the coefficient of x, which is 1/2.",
+      "wrong": {
+        "A": "-2 is the y-intercept of the line (y = 1/2 x - 2), not the slope.",
+        "B": "-1/2 has the wrong sign; moving 5x to the right side and dividing by -10 gives a positive coefficient of x.",
+        "D": "2 is the reciprocal of the correct slope, which results from dividing by 5 instead of by -10 when isolating y."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If the point (2, 3) lies on the line given by the equation 3x + ky = 9, what is the value of k?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "1",
+    "accepted_answers": ["1"],
+    "explanation": {
+      "solution": "Since (2, 3) lies on the line, substituting x = 2 and y = 3 must satisfy the equation: 3(2) + k(3) = 9 → 6 + 3k = 9 → 3k = 3 → k = 1. Check: 3(2) + 1(3) = 6 + 3 = 9."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The line given by the equation (m + 1)x - 4y = 8 has a slope of -2 and passes through the point (p, 1). What is the value of p?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-3/2",
+    "accepted_answers": ["-3/2", "-1.5"],
+    "explanation": {
+      "solution": "First find m from the slope. Solving for y: -4y = -(m + 1)x + 8 → y = ((m + 1)/4)x - 2, so the slope is (m + 1)/4. Setting (m + 1)/4 = -2 gives m + 1 = -8, so m = -9. The equation becomes -8x - 4y = 8. Substituting y = 1: -8p - 4(1) = 8 → -8p = 12 → p = -3/2. Check: -8(-3/2) - 4(1) = 12 - 4 = 8."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle has a circumference of 36π. What is the radius of the circle?",
+    "answer_type": "mc",
+    "choices": ["9", "18", "36", "72"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The circumference of a circle is C = 2πr. Setting 2πr = 36π and dividing by 2π gives r = 18.",
+      "wrong": {
+        "A": "9 comes from dividing 36 by 4 or confusing radius with diameter relationships; dividing 36π by 2π gives 18.",
+        "C": "36 is the numerical value of the circumference divided by π, not the radius; it forgets the factor of 2 in C = 2πr.",
+        "D": "72 doubles the correct radius, as if the formula were C = πr instead of C = 2πr."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle in the xy-plane is given by the equation x² + y² = 25. Which of the following points lies on the circle?",
+    "answer_type": "mc",
+    "choices": ["(0, 4)", "(6, 3)", "(4, 4)", "(3, 4)"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A point lies on the circle if its coordinates satisfy x² + y² = 25. For (3, 4): 3² + 4² = 9 + 16 = 25, so (3, 4) is on the circle.",
+      "wrong": {
+        "A": "0² + 4² = 16, which is less than 25, so (0, 4) is inside the circle.",
+        "B": "6² + 3² = 36 + 9 = 45, which is greater than 25, so (6, 3) is outside the circle.",
+        "C": "4² + 4² = 16 + 16 = 32, which is greater than 25, so (4, 4) is outside the circle."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of the equation x² + y² - 8x + 6y = 0 in the xy-plane is a circle. What is the radius of the circle?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "5",
+    "accepted_answers": ["5"],
+    "explanation": {
+      "solution": "Complete the square in both variables. x² - 8x becomes (x - 4)² - 16, and y² + 6y becomes (y + 3)² - 9. So x² + y² - 8x + 6y = 0 becomes (x - 4)² + (y + 3)² - 16 - 9 = 0, or (x - 4)² + (y + 3)² = 25. The radius is √25 = 5. Check: the circle has center (4, -3) and radius 5, consistent with the constant term 25."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle has radius 10. A chord of the circle is 6 units from the center of the circle. What is the length of the chord?",
+    "answer_type": "mc",
+    "choices": ["8", "12", "16", "20"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The perpendicular from the center of a circle to a chord bisects the chord, forming a right triangle with legs 6 (distance from center to chord) and half the chord length, and hypotenuse 10 (radius). By the Pythagorean theorem, half the chord length is √(10² - 6²) = √(100 - 36) = √64 = 8. The full chord length is 2 × 8 = 16.",
+      "wrong": {
+        "A": "8 is only half the chord length; the question asks for the full chord, which is 2 × 8 = 16.",
+        "B": "12 does not follow from the Pythagorean relationship; it may come from incorrectly computing √(10² - 6²) or adding instead of doubling.",
+        "D": "20 is the diameter, not the chord; the chord is shorter than the diameter because it is 6 units from the center."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A circle in the xy-plane is given by the equation x² + y² = 20. For what positive value of k is the line y = 2x + k tangent to the circle?",
+    "answer_type": "mc",
+    "choices": ["2√5", "5√2", "20", "10"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The line y = 2x + k, or 2x - y + k = 0, is tangent to the circle exactly when its distance from the center (0, 0) equals the radius √20 = 2√5. The distance from the origin to the line is |k|/√(2² + (-1)²) = |k|/√5. Setting |k|/√5 = 2√5 gives |k| = 2√5 · √5 = 10. The positive value is 10.",
+      "wrong": {
+        "A": "2√5 is the radius of the circle, not the value of k; it forgets to multiply by √5 when converting the distance condition into k.",
+        "B": "5√2 results from setting |k|/√5 equal to the radius incorrectly or from multiplying by √10 instead of √5; the correct product is 2√5 · √5 = 10.",
+        "C": "20 is the value of r² (the constant in the circle's equation), not r; using 20 instead of √20 = 2√5 as the radius gives a value that is far too large."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Angles A and B are supplementary. The measure of angle A is 20° less than three times the measure of angle B. What is the measure of angle A, in degrees?",
+    "answer_type": "mc",
+    "choices": ["50", "70", "130", "110"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Supplementary angles sum to 180°. Let angle B = x. Then angle A = 3x - 20. So x + (3x - 20) = 180 → 4x = 200 → x = 50. Angle A = 3(50) - 20 = 130. Check: 130 + 50 = 180.",
+      "wrong": {
+        "A": "50 is the measure of angle B, not angle A.",
+        "B": "70 does not satisfy either the supplementary condition or the stated relationship; it may come from solving for the wrong variable or an arithmetic slip.",
+        "D": "110 results from setting 3x - 20 + x = 180 incorrectly or from solving 4x = 180 without accounting for the -20 term properly."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In an isosceles triangle, the vertex angle measures 40°. What is the measure of each of the two equal base angles, in degrees?",
+    "answer_type": "mc",
+    "choices": ["70", "110", "40", "35"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The angles of a triangle sum to 180°, and the two base angles of an isosceles triangle are equal. Each base angle measures (180° - 40°)/2 = 140°/2 = 70°.",
+      "wrong": {
+        "B": "110° would be correct only if the vertex angle were supplementary to a base angle; base angles are equal to each other, not supplementary.",
+        "C": "40° is the vertex angle, which is generally different from the base angles unless the triangle is equilateral.",
+        "D": "35° comes from dividing 140° by 4 or halving incorrectly; each base angle is half of 140°, which is 70°."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Two parallel lines are cut by a transversal. Two same-side interior angles formed by the transversal measure (3x + 20)° and (x + 40)°. What is the measure of the larger of these two angles, in degrees?",
+    "answer_type": "mc",
+    "choices": ["70", "110", "60", "50"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Same-side interior angles formed by parallel lines are supplementary, so (3x + 20) + (x + 40) = 180 → 4x + 60 = 180 → 4x = 120 → x = 30. The two angles are 3(30) + 20 = 110° and 30 + 40 = 70°. The larger is 110°.",
+      "wrong": {
+        "A": "70° is the smaller of the two angles.",
+        "C": "60° does not satisfy the supplementary condition with either angle expression.",
+        "D": "50° results from solving 4x + 60 = 180 incorrectly, such as forgetting to include the constant terms when setting up the equation."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following sets of lengths could NOT be the lengths of the sides of a triangle?",
+    "answer_type": "mc",
+    "choices": ["4, 5, 8", "5, 6, 10", "6, 7, 8", "4, 5, 9"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Three lengths can form a triangle only if the sum of any two is greater than the third. For 4, 5, 9: 4 + 5 = 9, which equals the third side rather than exceeding it, so these lengths form a degenerate (flat) triangle, not a real triangle. The other sets all satisfy the inequality strictly.",
+      "wrong": {
+        "A": "4 + 5 = 9 > 8, and the other sums are larger, so 4, 5, 8 can form a triangle.",
+        "B": "5 + 6 = 11 > 10, and the other sums are larger, so 5, 6, 10 can form a triangle.",
+        "C": "6 + 7 = 13 > 8 and all other sums exceed the third side, so 6, 7, 8 can form a triangle."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, the exterior angle at vertex C measures 120°. The measure of angle A is twice the measure of angle B. What is the measure of angle A, in degrees?",
+    "answer_type": "mc",
+    "choices": ["40", "60", "80", "100"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An exterior angle of a triangle equals the sum of the two remote interior angles, so angle A + angle B = 120°. Since angle A = 2·angle B, we have 2B + B = 120 → 3B = 120 → B = 40. Then angle A = 2(40) = 80. Check: A + B + C = 80 + 40 + 60 = 180°, and the exterior angle at C is 180° - 60° = 120°.",
+      "wrong": {
+        "A": "40° is the measure of angle B, not angle A.",
+        "B": "60° is the measure of angle C, the interior angle at vertex C.",
+        "D": "100° may come from setting A + B = 120 with A = B incorrectly or from adding the exterior angle to the interior angle sum."
+      }
+    }
+  }
+]
