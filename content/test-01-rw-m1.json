@@ -1,0 +1,762 @@
+[
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Alpine 'glacier mice' are fist-sized balls of moss that drift slowly across glaciers. Researchers once assumed wind or animals moved them, but time-lapse cameras show that sunlight warms the dark moss unevenly, melting the ice beneath one side and creating a small slope. As each ball slides downhill, fresh moss is exposed to the sun, allowing the cycle to continue for years."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Wind carries most glacier mice across the ice during storms.",
+      "Glacier mice are unusually large compared with other alpine plants.",
+      "Glacier mice migrate because uneven solar heating creates a rolling cycle.",
+      "Glacier mice protect the ice beneath them from melting."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explains that solar heating melts ice unevenly beneath the moss balls, creating slopes that make them roll. The renewed exposure of moss allows the process to repeat, so the central idea is this self-sustaining migration cycle.",
+      "wrong": {
+        "A": "The text says researchers initially assumed wind or animals moved the balls, but observations showed solar heating was responsible.",
+        "B": "Their size is mentioned only descriptively; the passage is about how they move, not how they compare with other plants.",
+        "D": "The moss does not protect the ice. Instead, its uneven heating melts the ice beneath it and produces movement."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city of Halvard's rooftop apiaries are less a honey business than a teaching project. Each hive is paired with a nearby school, and volunteers lead monthly inspections that show students how bees navigate, forage, and survive winter. The honey is sold at a modest profit, but officials say the program's main success is giving children a concrete way to observe urban ecology."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Halvard's apiaries exist mainly to maximize honey production for local markets.",
+      "Halvard's rooftop apiaries primarily connect residents with urban ecology through hands-on education.",
+      "The city plans to replace school gardens with rooftop beehives next year.",
+      "Volunteers believe bees are more valuable for honey than for pollination."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explicitly says the apiaries are 'less a honey business than a teaching project' and identifies education and observation of urban ecology as their main success.",
+      "wrong": {
+        "A": "Honey is sold at only a modest profit, and the text says the program is not primarily a honey business.",
+        "C": "The passage says hives are paired with schools; it never mentions replacing school gardens.",
+        "D": "The passage does not rank honey against pollination and focuses on educational value rather than economic value."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Urban forestry programs often treat canopy cover as a simple proxy for heat relief. Researchers who mapped surface temperatures in three cities found, however, that the cooling effect of trees depends heavily on species traits, soil moisture, and placement relative to paved surfaces. Neighborhoods with nearly identical canopy percentages experienced surface-temperature differences of several degrees. The researchers argue that a city cannot assess heat equity by canopy cover alone; it must examine where cooling actually occurs."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Canopy cover should be removed as a measure because trees always increase surface temperatures.",
+      "All neighborhoods with similar canopy percentages receive similar heat relief.",
+      "Paved surfaces, rather than trees, determine whether a neighborhood becomes hotter.",
+      "Canopy percentage alone is an inadequate measure of a tree canopy's cooling benefits."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The researchers show that neighborhoods with similar canopy cover can experience very different temperatures because species, soil moisture, and placement matter. Their conclusion is that cities need more than canopy percentage to assess cooling and heat equity.",
+      "wrong": {
+        "A": "The passage does not claim trees increase temperatures; it argues that the amount of canopy does not tell the whole cooling story.",
+        "B": "The researchers found the opposite: similar canopy percentages produced temperature differences of several degrees.",
+        "C": "Paved surfaces are one factor affecting tree placement and cooling, but the passage does not claim they are the sole determinant."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "At St. Anselm Hospital, nurses introduced a 'pause point' requiring two clinicians to verify high-alert medications aloud during every shift handoff. Administrators claimed the practice reduced medication-reconciliation errors by catching mismatched doses and look-alike drug names before they reached patients."
+    },
+    "stem": "Which finding, if true, would most directly support the administrators' claim?",
+    "answer_type": "mc",
+    "choices": [
+      "Units that used the pause point had fewer medication errors even though staffing levels and dispensing technology remained unchanged.",
+      "Nurses reported feeling more confident during handoffs after the pause point was introduced.",
+      "The hospital replaced its medication-dispensing cabinets during the same period.",
+      "Patients on units with the pause point reported shorter waits for their medications."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The claim is specifically that the pause point caused fewer reconciliation errors. Evidence showing fewer errors while other likely causes stayed constant directly supports that causal claim.",
+      "wrong": {
+        "B": "Confidence is not the outcome the administrators claim improved; the claim concerns medication errors.",
+        "C": "New dispensing cabinets introduce an alternative explanation, which would weaken rather than support the pause point's causal role.",
+        "D": "Shorter waits concern medication delivery speed, not reconciliation errors between clinicians."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A community seed library recorded checkouts for four vegetable varieties.",
+      "columns": ["Bean variety", "2022 checkouts", "2023 checkouts"],
+      "rows": [
+        ["Scarlet runner beans", "412", "468"],
+        ["Cherokee purple tomatoes", "365", "402"],
+        ["Detroit dark red beets", "288", "241"],
+        ["Lemon basil", "198", "233"]
+      ]
+    },
+    "stem": "Which statement is best supported by the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Lemon basil had the largest numerical increase in checkouts from 2022 to 2023.",
+      "Scarlet runner beans had more checkouts than any other variety in both years.",
+      "Detroit dark red beets had more checkouts in 2023 than in 2022.",
+      "Lemon basil had more checkouts in 2022 than Cherokee purple tomatoes did."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Scarlet runner beans had 412 checkouts in 2022 and 468 in 2023, more than every other variety in both columns. The other statements conflict with the table.",
+      "wrong": {
+        "A": "Basil increased by 35 checkouts, but Cherokee purple tomatoes increased by 37 and Scarlet runner beans increased by 56.",
+        "C": "Beet checkouts fell from 288 in 2022 to 241 in 2023.",
+        "D": "Basil had 198 checkouts in 2022, fewer than the tomatoes' 365."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Orders placed through a bakery's new text line averaged larger and more detailed than orders placed by phone. Unlike phone calls, texts let customers attach photos of invitations, fabric samples, or sketches. The owner now encourages every customer to send a reference image before placing a custom order."
+    },
+    "stem": "Based on the text, it can most reasonably be inferred that the photo attachments are intended to help customers:",
+    "answer_type": "mc",
+    "choices": [
+      "avoid waiting on the phone for a response",
+      "receive faster delivery of their orders",
+      "qualify for a discount on custom cakes",
+      "communicate exactly what they want the bakery to create"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text links photo attachments to more detailed orders and gives examples such as invitations, fabric, and sketches. Those examples are visual references for a desired product, so the inference is that photos help customers specify their requests.",
+      "wrong": {
+        "A": "The passage never discusses response times or customers' preference for avoiding phone calls.",
+        "B": "Delivery speed is not mentioned; the difference described is order detail, not fulfillment time.",
+        "C": "No discount or pricing incentive appears in the text."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A museum curator shortened most object labels after visitor studies showed that many readers stopped after about 25 words. She moved extended historical context to optional digital essays linked by QR codes. Critics warned that the change might disadvantage visitors without smartphones, but attendance among older patrons did not decline during the first year."
+    },
+    "stem": "It can most reasonably be inferred that the curator believes museums should:",
+    "answer_type": "mc",
+    "choices": [
+      "remove all object labels because visitors do not read them",
+      "require visitors to use smartphones before entering galleries",
+      "provide concise labels while preserving access to deeper information",
+      "prioritize detailed scholarship over the experience of casual visitors"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The curator shortened labels for readability but preserved the longer material through optional digital essays. This indicates a balance: brief labels for quick visitors and deeper resources for those who want them.",
+      "wrong": {
+        "A": "The curator kept labels; she only shortened them, and did not remove them entirely.",
+        "B": "QR codes are optional, and the passage never suggests smartphones are required.",
+        "D": "The change favors accessibility and readability rather than privileging scholarly detail over casual visitors."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the recipe called for a gentle simmer, the sauce suddenly began to ___, bubbling violently and threatening to scorch on the bottom of the pan."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": ["boil", "rest", "cool", "thicken quietly"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The contrast with 'gentle simmer' and the description of violent bubbling show that the sauce rose to a full boil.",
+      "wrong": {
+        "B": "'Rest' does not describe bubbling or the risk of scorching.",
+        "C": "Cooling would reduce bubbling, not increase it.",
+        "D": "The sauce is already threatening to scorch; 'thicken quietly' contradicts the violent bubbling."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the dataset contained thousands of figures, the analyst's summary was ___, highlighting only the three values needed to test her hypothesis."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": ["cluttered", "ambiguous", "exhaustive", "economical"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The contrast is between a huge dataset and a summary that selects only the relevant values. 'Economical' means using the fewest necessary details.",
+      "wrong": {
+        "A": "'Cluttered' would mean the summary included excessive detail, the opposite of selecting only three values.",
+        "B": "Nothing suggests the summary is unclear; it simply omits irrelevant figures.",
+        "C": "'Exhaustive' means covering everything, which conflicts with highlighting only three values."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "At first glance the hiking map looked simple, but its sparse labels were ___, encoding elevation and hazards through omissions and indirect references as much as through printed symbols."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": ["explicit", "elliptical", "decorative", "redundant"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The labels communicate information indirectly, through what is omitted and implied rather than stated fully. 'Elliptical' describes expression that is brief and leaves things to be inferred.",
+      "wrong": {
+        "A": "'Explicit' means stated directly, which conflicts with encoding information through omissions and indirect references.",
+        "C": "'Decorative' suggests the labels are ornamental rather than meaningful.",
+        "D": "'Redundant' means unnecessarily repeated; the passage describes economical indirect communication, not repetition."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For most of the twentieth century, Millford's central creek ran through a concrete culvert beneath several downtown streets. In 2019, the city removed part of the pavement and daylighted a quarter-mile section of the waterway. The restored channel now supports fish, attracts birds, and gives residents a visible reminder of the landscape that once lay below their feet."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It compares two different methods of urban flood control.",
+      "It explains why Millford built its first concrete culvert.",
+      "It contrasts the creek's former hidden condition with its restored open channel.",
+      "It argues that all urban waterways should be moved above ground."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text moves from the creek's concealed, culverted past to its daylighted present and describes the results, creating a before-and-after contrast.",
+      "wrong": {
+        "A": "The passage mentions no comparison of flood-control methods.",
+        "B": "It does not explain why the culvert was originally built.",
+        "D": "The passage describes one restored section and never argues that every urban waterway should be daylighted."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After the 1886 Charleston earthquake, engineers initially blamed much of the damage on soft landfill soils that amplified ground shaking. Recent lidar surveys, however, show that surface rupture followed a previously unmapped fault line for nearly two miles. Geologists who conducted the surveys suggest that fault geometry, not soil conditions alone, determined which neighborhoods suffered the worst destruction."
+    },
+    "stem": "How does the second sentence function in the text as a whole?",
+    "answer_type": "mc",
+    "choices": [
+      "It presents evidence that complicates the explanation given in the first sentence.",
+      "It describes the surveying methods used to repair Charleston after the earthquake.",
+      "It proves that soil conditions had no effect on the earthquake's damage.",
+      "It explains why Charleston chose to rebuild on the same fault line."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence gives the earlier explanation based on soil. The second introduces new lidar evidence of fault rupture, and the final sentence says fault geometry mattered in addition to soil. Thus the second sentence complicates the original account rather than replacing it.",
+      "wrong": {
+        "B": "The sentence reports a finding from lidar surveys; it does not describe repair methods.",
+        "C": "The passage says fault geometry mattered 'not soil conditions alone,' which means soil may still have contributed; it does not prove soil had no effect.",
+        "D": "The text never discusses Charleston's rebuilding decisions."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2024, the city council debated whether food carts should be allowed to operate after 10 p.m. Supporters cited demand from late-shift workers, while opponents warned that extended hours would create noise in residential blocks. At the final hearing, Lucia Mendez, who runs a taco cart near the hospital, described how she lowers her speakers at night, uses battery-powered lights, and serves mostly nurses finishing twelve-hour shifts."
+    },
+    "stem": "The account of Mendez most likely is included to:",
+    "answer_type": "mc",
+    "choices": [
+      "show that noise complaints make late-night vending impossible to regulate",
+      "demonstrate that the permit fee is too expensive for small vendors",
+      "provide an example that supports both sides of the debate equally",
+      "personalize the benefits of late-night vending while addressing the noise concern"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Mendez's account gives concrete details about serving late-shift nurses and reducing noise through quieter equipment. It therefore illustrates how the benefits and the opponents' concern can coexist in one real case.",
+      "wrong": {
+        "A": "The passage does not say regulation is impossible; Mendez describes adaptations that may address the concern.",
+        "B": "Permit costs are never mentioned.",
+        "C": "The account mainly supports the vendors' side by showing practical benefits, although it acknowledges noise through her adaptations; it is not balanced equally."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: The city should convert the vacant rail yard into a public skate park. Such a space would give teenagers free recreation, create a gathering place for nearby residents, and reactivate a site that has sat unused for years.\n\nText 2: The recreation benefits of a skate park are undeniable, but converting the rail yard would cost an estimated $3.2 million. The parks department's maintenance budget is already strained, and the city has not identified a reliable source for long-term funding."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By denying that teenagers need additional places to gather",
+      "By questioning whether the city can afford the project despite its benefits",
+      "By arguing that the rail yard should remain vacant indefinitely",
+      "By claiming that skate parks always increase nearby property values"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 explicitly acknowledges the recreation benefits but focuses on the $3.2 million cost and uncertain maintenance funding. Its likely response is to accept the benefits while questioning affordability.",
+      "wrong": {
+        "A": "Text 2 calls the benefits 'undeniable'; it does not deny the need for recreation space.",
+        "C": "Text 2 does not argue that the site should stay vacant; it raises funding concerns.",
+        "D": "Property values are never mentioned in either text."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: Museum director Elena Voss argues that institutions should invest in immersive digital reconstructions of historical spaces. Traditional galleries, she says, often fail to engage younger visitors, while interactive reconstructions can make distant events feel immediate and help museums reach audiences that never enter the building.\n\nText 2: Conservator Daniel Reyes agrees that digital projects can attract new audiences, but he warns that reconstructions flatten the material evidence contained in original artifacts. A chipped tool, a faded textile, or a repaired ceramic vessel records use and time in ways a polished simulation cannot. Digital layers should supplement objects, he argues, not replace them as the center of interpretation."
+    },
+    "stem": "Based on the texts, how would Reyes (Text 2) most likely respond to Voss's (Text 1) claim that reconstructions increase access to history?",
+    "answer_type": "mc",
+    "choices": [
+      "By agreeing that original objects should be removed once accurate reconstructions are available",
+      "By claiming that younger visitors cannot understand historical objects without digital guides",
+      "By distinguishing access through original artifacts from access through simulated reconstructions",
+      "By arguing that museums should abandon all digital projects because they lack historical value"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Reyes does not reject digital projects; he accepts their ability to attract audiences. His objection is that reconstructions cannot convey the material evidence preserved in original objects. Therefore, he would distinguish between access created by artifacts and access created by simulations.",
+      "wrong": {
+        "A": "Reyes wants digital layers to supplement objects, not remove them.",
+        "B": "He never says younger visitors cannot understand objects; he says reconstructions flatten evidence.",
+        "D": "He explicitly says digital projects can attract new audiences, so he does not oppose all digital work."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- The Northfield Tool Library opened in 2018 and lends tools to local residents.\n- Members borrowed about 850 tools in 2024.\n- Sixty percent of the most-borrowed items are specialty tools owned by fewer than 10 percent of members.\n- Membership is free, with a suggested annual donation of $20.\n- In a 2024 survey, members reported avoiding the purchase of 210 new tools because they could borrow them instead."
+    },
+    "stem": "The student wants to emphasize the library's environmental benefit. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Opened in 2018, the Northfield Tool Library lends about 850 tools each year and asks members for a suggested annual donation of $20.",
+      "The Northfield Tool Library owns specialty tools that fewer than 10 percent of its members could afford to purchase individually.",
+      "The Northfield Tool Library has completely eliminated the need for members to buy household tools.",
+      "By lending about 850 tools a year — including specialty items few members own — the Northfield Tool Library helped members avoid buying 210 new tools in 2024, reducing consumption and waste."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The environmental benefit is reduced consumption: members avoided buying 210 tools. Choice D connects the library's lending scale and specialty-tool access to that outcome without overstating it.",
+      "wrong": {
+        "A": "This choice emphasizes membership logistics and donation, not environmental benefit.",
+        "B": "This focuses on access to expensive tools but omits the reported reduction in purchases.",
+        "C": "The notes say members avoided buying 210 tools, not that the library eliminated all tool purchases; 'completely eliminated' overstates the evidence."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- Repair Café Northgate began in 2019 in a former print shop.\n- Volunteer fixers repaired about 1,200 items in 2023.\n- Most repair requests involved clothing and small electronics.\n- Visitors pay a suggested donation of $5; repair materials are free.\n- In a 2023 survey, 68 percent of participants said a repair had prevented them from replacing an item."
+    },
+    "stem": "The student wants to summarize the program's scale and affordability. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "In 2023, Repair Café Northgate volunteers repaired about 1,200 mostly clothing and electronics items for visitors paying a suggested $5 donation, with free materials and 68 percent of surveyed participants saying repairs prevented planned replacements.",
+      "Repair Café Northgate repairs every type of household object for free, and its volunteers completed more than 5,000 repairs in 2023.",
+      "Founded in 2019 in a former print shop, Repair Café Northgate is one of the largest repair cafés in the country.",
+      "Because Repair Café Northgate charges a $5 donation, most visitors cannot afford to bring items for repair."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Choice A accurately reports the number of repairs, common item types, low suggested donation, free materials, and the survey result. It directly conveys scale and affordability.",
+      "wrong": {
+        "B": "The notes say most requests involved clothing and electronics, not every household object, and they report about 1,200 repairs rather than more than 5,000.",
+        "C": "The founding date and location are accurate, but 'one of the largest' is not supported by the notes.",
+        "D": "A $5 suggested donation is low-cost, and the notes give no evidence that most visitors cannot afford it."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a grant proposal, a student has taken the following notes:\n- A city program permits up to 120 beehives on flat rooftops.\n- Applications for rooftop hive permits exceeded available spaces three-to-one in 2024.\n- In three neighborhoods studied from 2023 to 2024, bee visits to flowering plants rose 31 percent, but surveyed vegetable yields did not change significantly.\n- Hives within half a mile of pesticide-treated orchards had 22 percent higher winter colony losses than hives farther away.\n- The program costs $48,000 per year and is partly offset by honey sales."
+    },
+    "stem": "The student wants to present evidence both for and against expanding the rooftop beekeeping program. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Rooftop beekeeping has proven that urban hives substantially increase vegetable yields, so the city should expand the program immediately.",
+      "Although applications exceed available permits three-to-one and bee visits rose 31 percent in three neighborhoods, surveyed yields did not change significantly and hives near pesticide-treated orchards suffered 22 percent higher winter losses, complicating expansion.",
+      "The rooftop beekeeping program should be canceled because honey sales cannot cover its $48,000 annual cost.",
+      "Because hives near pesticide-treated orchards had higher losses, the city should ban all pesticide use near residential rooftops."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Choice B includes evidence supporting expansion — strong demand and increased bee visits — while also reporting evidence complicating it: unchanged yields and higher colony losses near pesticide-treated orchards.",
+      "wrong": {
+        "A": "The notes say yields did not change significantly, so 'proven' yield increases are false.",
+        "C": "Honey sales only partly offset the $48,000 cost; the notes do not show that costs exceed revenue or that cancellation is warranted.",
+        "D": "The notes identify an association between proximity to pesticide-treated orchards and colony losses, but they do not support banning all pesticide use."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The greenhouse's new heater cut fuel use by nearly a third. ___, the owner expects annual heating costs to fall substantially next winter."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": ["For example", "Nevertheless", "In contrast", "Consequently"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence states a result of the reduced fuel use, so a result transition is needed: 'Consequently.'",
+      "wrong": {
+        "A": "The expected cost reduction is a consequence, not an example of the fuel-use reduction.",
+        "B": "'Nevertheless' signals contrast, but the sentences are consistent.",
+        "C": "'In contrast' also signals opposition, which is absent here."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Satellite records show widespread glacier retreat across the region. ___, ground sensors in two sheltered valleys recorded slight thickening over the same period."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": ["For example", "As a result", "However", "In other words"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence describes retreat, while the second describes thickening — an exception or contrast. 'However' signals that contrast.",
+      "wrong": {
+        "A": "The sensor readings are not an example of retreat; they describe the opposite trend.",
+        "B": "The thickening was not caused by the retreat and does not follow logically from it.",
+        "D": "'In other words' would mean the sentences say the same thing, but they describe opposite glacier changes."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After the lights dimmed ___ the audience settled into an unusual silence."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "the audience",
+      ", the audience",
+      "; the audience",
+      ", however, the audience"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'After the lights dimmed' is an introductory dependent clause, so it must be followed by a comma before the main clause.",
+      "wrong": {
+        "A": "Without a comma, the introductory clause and main clause run together.",
+        "C": "A semicolon cannot separate an introductory dependent clause from the main clause.",
+        "D": "Adding 'however' would require the contrastive adverb to make sense; here it also creates an awkward, ungrammatical boundary after the introductory phrase."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The hydrology report identified three concerns ___ declining water levels, reduced recharge, and uncertain future demand."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "concerns,",
+      "concerns;",
+      "concerns:",
+      "concerns"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The words after the blank form a list that explains the 'three concerns.' A colon correctly introduces that list.",
+      "wrong": {
+        "A": "A comma cannot introduce a list of this kind after an independent clause.",
+        "B": "A semicolon must be followed by an independent clause, not a list of noun phrases.",
+        "D": "Without punctuation, the list runs directly into the noun 'concerns' with no signal that an explanation follows."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The new spectrograph costs $120,000 ___ it will allow students to capture spectra that were previously impossible to record."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "; moreover,",
+      ", moreover,",
+      "; however,",
+      ", and"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text joins two independent clauses and adds a reinforcing point. A semicolon followed by the conjunctive adverb 'moreover' is the standard punctuation pattern: '; moreover,' with a comma after the adverb.",
+      "wrong": {
+        "B": "A comma alone cannot join two independent clauses, even when a conjunctive adverb follows.",
+        "C": "'; however,' would signal contrast, but the second clause adds a benefit rather than opposing the cost.",
+        "D": "', and' would create a comma splice because the first clause is already complete before 'and'; the clauses need a stronger boundary plus a logical connector."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The seedlings survived the first frost ___ the crew covered them with blankets before temperatures dropped."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "; because",
+      ", because",
+      "because",
+      "because;"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Because the crew covered them with blankets' is a dependent clause explaining why the seedlings survived. No punctuation is needed before it.",
+      "wrong": {
+        "A": "A semicolon cannot introduce a dependent clause.",
+        "B": "A comma before 'because' incorrectly separates the dependent clause from the clause it modifies.",
+        "D": "The semicolon after 'because' would incorrectly split the dependent clause from its own subject and verb."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The collection of tide logs from seventeen harbors ___ stored in a climate-controlled room at the maritime museum."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": ["are", "were", "have been", "is"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is the singular noun 'collection'; the phrase 'of tide logs' does not make the subject plural. The singular present-tense verb 'is' agrees with 'collection.'",
+      "wrong": {
+        "A": "'Are' is plural and would agree with 'logs,' but the subject is 'collection.'",
+        "B": "'Were' is both plural and past tense; the sentence needs a singular verb in the present.",
+        "C": "'Have been' is plural and also introduces an unnecessary perfect construction for this simple statement."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "___ a panorama stretched for nearly fifty miles across the valley."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "Hiking above the treeline, we saw",
+      "Hiking above the treeline, the",
+      "Hiking above the treeline, a",
+      "While hiking above the treeline, the"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The opening modifier describes people hiking, so the subject after the comma must be 'we.' Choice A produces 'Hiking above the treeline, we saw a panorama stretched...' with a logical subject.",
+      "wrong": {
+        "B": "This leaves 'the panorama' as the subject of 'Hiking,' producing a dangling modifier because a panorama cannot hike.",
+        "C": "This leaves 'a panorama' as the subject of 'Hiking,' producing the same dangling-modifier error.",
+        "D": "This makes 'the panorama' the subject of the hiking clause, again creating a dangling modifier."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "source": "test",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "By the time the glacier survey concludes next month, the research team ___ measurements at forty sites across the valley."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "collected",
+      "will collect",
+      "will have collected",
+      "has collected"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'By the time' refers to a future endpoint, and the measurements will be completed before that endpoint. The future perfect 'will have collected' correctly expresses completion before a future time.",
+      "wrong": {
+        "A": "Simple past 'collected' conflicts with the future-time frame 'next month.'",
+        "B": "'Will collect' suggests the collecting occurs at or after the survey concludes, not before it.",
+        "D": "'Has collected' is present perfect and does not fit the future deadline established by 'by the time ... next month.'"
+      }
+    }
+  }
+]
