@@ -1,0 +1,792 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Mycelium, the threadlike root structure of fungi, is being grown into packaging that replaces polystyrene foam. Agricultural waste is mixed with fungal spores and incubated for about a week, then the resulting material is molded into shapes and dried. It ships to electronics and food companies as a protective cushion, and because it is made of living tissue, it breaks down in soil within weeks."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Mycelium packaging is cheaper to produce than polystyrene foam.",
+      "Fungi grown on agricultural waste can replace foam packaging with a biodegradable alternative.",
+      "Polystyrene foam is being banned in most countries where electronics are assembled.",
+      "Fungal packaging requires industrial facilities that only large farms can afford."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explains that mycelium is cultivated on crop waste, molded into packaging shapes, and used as a foam substitute that biodegrades quickly. Choice B captures both the material's source (agricultural waste and fungi) and its role (a biodegradable packaging alternative).",
+      "wrong": {
+        "A": "The passage never compares the cost of mycelium packaging to foam; it discusses materials and biodegradability, not price.",
+        "C": "No ban on polystyrene is mentioned anywhere in the text.",
+        "D": "The passage describes a simple incubation and molding process and does not restrict production to large farms."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Desert kangaroo rats rarely drink water, yet they thrive in the driest deserts of North America. For decades, biologists assumed the rodents met all their moisture needs by eating seeds. Research in the 1990s complicated this picture: although seeds do supply some water, kangaroo rats also generate it internally, breaking down dry seeds through metabolism to release moisture their bodies can use."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Kangaroo rats are the only North American rodents that never drink water.",
+      "Dry seeds contain no usable moisture, forcing kangaroo rats to find water elsewhere.",
+      "Kangaroo rats can survive without drinking because their bodies break down dry seeds to release usable moisture.",
+      "Kangaroo rats obtain most of their water by drinking dew collected on desert plants."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage explains how kangaroo rats survive with almost no drinking: they eat dry seeds and use metabolism to extract water internally. Choice C states this central mechanism accurately.",
+      "wrong": {
+        "A": "The text says the rats rarely drink, not that they never do, and makes no 'only rodent' claim.",
+        "B": "This contradicts the passage, which says seeds supply some water and are the basis of the rodents' internal water production.",
+        "D": "Dew-drinking is invented; the passage attributes the rodents' water to seed metabolism, not to collecting dew."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2014, a mid-sized city converted an abandoned rail corridor into a 'pollinator pathway' — a connected chain of native-plant gardens spaced so bees and butterflies could move safely between them. Critics dismissed the project as cosmetic, noting that the gardens covered less than two percent of the city's land. Within five years, however, native bee diversity along the corridor had risen by forty percent, and two rare butterfly species had returned. The episode suggests that small, well-placed habitat patches can succeed where isolated green space fails: connectivity, not acreage, may be the limiting factor."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The city's rail corridor was a poor location for a pollinator project.",
+      "Large parks are always more effective than small gardens at supporting pollinators.",
+      "Connected patches of habitat can restore pollinator populations even when they cover a small fraction of a city.",
+      "Critics were correct that the gardens were mostly decorative."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage presents critics who dismissed the small gardens, then reports that bee diversity rose forty percent and rare butterflies returned — evidence the author uses to argue that connected small habitat patches can succeed where isolated green space fails.",
+      "wrong": {
+        "A": "The passage reports the corridor project as a success, not a poor location choice.",
+        "B": "The author's conclusion is the opposite: small connected patches succeeded precisely because connectivity mattered more than size.",
+        "D": "The critics' dismissal is contradicted by the five-year results the passage highlights."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Dr. Lena Voss argues that urban pigeons benefit more from safe perches than from food. She notes that when a mid-sized city installed raised 'pigeon ledges' on building cornices, collisions between birds and windows fell by a third within a year. By contrast, the same city's ban on public feeding did little to reduce the pigeon population, which remained steady through the following winter."
+    },
+    "stem": "Which choice best uses information from the text to support Dr. Voss's argument?",
+    "answer_type": "mc",
+    "choices": [
+      "The city's ban on public feeding did little to reduce the pigeon population.",
+      "The pigeon ledges were installed on the cornices of several downtown buildings.",
+      "Pigeons are among the most common birds in many large cities.",
+      "The city spent more money on ledges than it did on enforcing the feeding ban."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Dr. Voss's claim compares the value of perches versus food. The feeding ban — the food side of the comparison — had little effect on the population, which supports the idea that food is less beneficial to pigeons than safe perches. Choice A supplies exactly that comparative evidence.",
+      "wrong": {
+        "B": "Where the ledges were installed is a detail that neither supports nor tests the claim about perches versus food.",
+        "C": "The pigeons' general abundance says nothing about whether perches or food benefit them more.",
+        "D": "The text never compares the costs of the two interventions, so this statement is unsupported."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A farm tested four irrigation methods on identical plots of the same crop. The table shows each method's total yield and the volume of water used.",
+      "columns": ["Method", "Yield (kg)", "Water used (L)"],
+      "rows": [
+        ["Drip", "42", "900"],
+        ["Sprinkler", "55", "2100"],
+        ["Flood", "60", "4000"],
+        ["Furrow", "38", "1600"]
+      ]
+    },
+    "stem": "A researcher claims that drip irrigation produced the highest crop yield per liter of water used. Which choice provides data from the table that best supports this claim?",
+    "answer_type": "mc",
+    "choices": [
+      "Sprinkler irrigation produced 55 kg of yield using 2,100 L of water.",
+      "Drip irrigation produced 42 kg of yield using 900 L of water.",
+      "Flood irrigation produced 60 kg of yield using 4,000 L of water.",
+      "Furrow irrigation produced 38 kg of yield using 1,600 L of water."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Yield per liter must be compared as a ratio, not by yield alone. Drip: 42/900 ≈ 0.047 kg/L; sprinkler: 55/2100 ≈ 0.026; flood: 60/4000 = 0.015; furrow: 38/1600 ≈ 0.024. Drip has the highest yield per liter of water, so choice B best supports the claim.",
+      "wrong": {
+        "A": "Sprinkler's yield is higher in absolute terms, but 55/2100 ≈ 0.026 kg/L is well below drip's ratio.",
+        "C": "Flood produced the most total yield (60 kg) but used far more water, giving only 0.015 kg/L — the lowest ratio.",
+        "D": "Furrow's ratio of about 0.024 kg/L is also below drip's."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A veterinary clinic began accepting donations of unused pet medications in 2022. Donations stayed modest until the clinic installed a clearly marked drop-off bin in its lobby. Over the following year, donations rose by 40 percent, and the clinic reported that most gifts arrived within a week of a pet's prescription refill."
+    },
+    "stem": "Which inference is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Most donated medications were dispensed to other animals within a week of being donated.",
+      "Pet owners stopped filling prescriptions after the clinic began accepting donations.",
+      "The clinic's donations program earned enough money to fund new equipment.",
+      "The lobby drop-off bin made donating medications more convenient for pet owners."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Donations rose sharply only after the clinic added a visible, convenient drop-off point, and gifts arrived soon after refills — evidence that ease of donation drove the increase. Choice D states this reasonable inference.",
+      "wrong": {
+        "A": "The text says donations arrived within a week of a prescription refill; it never says the medications were dispensed within a week of donation.",
+        "B": "The text reports donations arriving after refills, which actually suggests prescriptions were still being filled.",
+        "C": "The passage mentions no revenue or equipment purchases."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2019, a town replaced its downtown streetlights with warmer 'amber' LEDs to reduce glare for residents. Complaints about glare fell by half within a year. At the same time, reported pedestrian accidents at two signalized intersections rose, and a traffic engineer suggested that the amber light may make it harder for drivers to distinguish pedestrians' clothing from the background."
+    },
+    "stem": "Which inference about the engineer's suggestion is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The amber lights directly caused the rise in pedestrian accidents.",
+      "Drivers were behaving more carelessly after the lighting change.",
+      "The warmer light likely reduced drivers' ability to see pedestrians, contributing to the accident increase.",
+      "The two intersections had unusually high accident rates before 2019."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The engineer only suggests a possible mechanism: amber light may reduce contrast between pedestrians and backgrounds, making them harder to see. Choice C restates this as a likely contributing factor without overstating it.",
+      "wrong": {
+        "A": "The passage says the engineer 'suggested' a possibility; it does not establish that the lights caused the accidents.",
+        "B": "Nothing in the text addresses driver behavior or carelessness.",
+        "D": "The text gives no pre-2019 accident figures, so this cannot be inferred."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The wiring manual was so ______ that even licensed electricians asked the manufacturer for a simpler guide."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "detailed",
+      "lengthy",
+      "illustrated",
+      "opaque"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The context shows the manual was hard to understand — even professionals requested a simpler version. 'Opaque' means unclear or difficult to interpret, fitting the context.",
+      "wrong": {
+        "A": "'Detailed' means thorough, which would not explain why electricians needed a simpler guide.",
+        "B": "'Lengthy' describes length, not clarity; a long manual can still be clear.",
+        "C": "'Illustrated' says nothing about whether the manual was understandable."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The committee praised the intern's report as ______: every claim carried a citation, and every statistic could be traced to a published source."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "speculative",
+      "rigorous",
+      "terse",
+      "repetitive"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The colon explains the praise: every claim is cited and every statistic traced. A report with that level of verification is 'rigorous' — thorough and careful.",
+      "wrong": {
+        "A": "'Speculative' means based on guesswork, the opposite of a fully cited report.",
+        "C": "'Terse' means brief to the point of curtness; it says nothing about accuracy or thoroughness.",
+        "D": "'Repetitive' describes redundancy, not the careful sourcing the sentence highlights."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The ambassador's statement was ______: on the surface it praised the trade agreement's 'ambitious spirit,' but every sentence quietly warned of consequences if talks failed."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "earnest",
+      "blunt",
+      "disingenuous",
+      "casual"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The statement praises the agreement on the surface while embedding warnings underneath — a mismatch between appearance and reality. 'Disingenuous' describes speech that is not candid or sincere.",
+      "wrong": {
+        "A": "'Earnest' means sincere and serious, which contradicts the hidden warnings.",
+        "B": "'Blunt' means direct and frank; this statement is indirect, concealing its warnings behind praise.",
+        "D": "'Casual' describes an informal tone, not the insincerity described here."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A 'bike bus' is a group of children who ride bicycles to school together under adult supervision. Each morning, volunteer 'conductors' lead a line of riders along a set route, stopping at a few designated 'bus stops' where more children join. The idea borrows from walking school buses: parents take turns shepherding a group rather than driving each child separately."
+    },
+    "stem": "Which choice best describes the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To explain how a bike bus operates",
+      "To argue that children should not ride bicycles to school",
+      "To describe the history of walking school buses",
+      "To compare bicycle and automobile safety standards"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage defines a bike bus, describes how conductors, routes, and bus stops work, and notes its model. Its purpose is to explain how the arrangement operates.",
+      "wrong": {
+        "B": "The text presents bike buses as an established, supervised practice; it does not argue against children cycling.",
+        "C": "Walking school buses are mentioned only as the model for the idea; their history is not the subject.",
+        "D": "No safety standards for bicycles or automobiles are discussed."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A single dandelion head can release a hundred seeds, each topped with a feathery 'parachute' called a pappus. For decades, botanists assumed the pappus existed mainly to slow the seeds' fall. New measurements complicate that picture: seeds released from a height traveled several times farther than identical seeds dropped from a table. The pappus, it turns out, generates lift the way an airplane wing does, letting seeds glide on rising air rather than merely drifting down."
+    },
+    "stem": "According to the passage, what is the function of comparing seeds released from a height with identical seeds dropped from a table?",
+    "answer_type": "mc",
+    "choices": [
+      "To show that taller dandelions produce more seeds",
+      "To demonstrate that wind alone determines how far dandelion seeds travel",
+      "To provide evidence that the pappus generates lift rather than simply slowing descent",
+      "To argue that parachute-like structures are rare among plants"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The comparison is the key evidence for the passage's revised claim: seeds released high traveled much farther than those dropped from a table, which only makes sense if the pappus produces lift like a wing. Choice C identifies this evidentiary role.",
+      "wrong": {
+        "A": "The comparison concerns travel distance, not the number of seeds a plant produces.",
+        "B": "The passage credits the pappus's lift, not wind alone, for long-distance travel.",
+        "D": "Nothing in the passage compares the pappus to structures on other plants."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For most of the twentieth century, biologists assumed that bats navigate by echolocation alone — emitting calls and reading the echoes. Recent experiments complicate this picture. When researchers placed bats in rooms with textured walls, the animals' flight paths changed even when their calls were masked, suggesting they also use vision or touch. Yet when vision was blocked, bats in cluttered rooms still avoided obstacles, indicating echolocation remains their primary sense. The emerging view is not that echolocation is unimportant, but that bats integrate several senses, shifting reliance depending on conditions."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Echolocation is less important to bats than previously believed.",
+      "Vision has replaced echolocation as bats' main way of finding their way.",
+      "Bats rely on echolocation as their primary navigational sense, though other senses contribute under some conditions.",
+      "Experiments that mask bat calls produce unreliable results."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage presents evidence that bats use more than echolocation, but then notes that with vision blocked they still navigate cluttered rooms — supporting a main idea that echolocation remains primary while other senses play conditional roles.",
+      "wrong": {
+        "A": "The passage concludes echolocation 'remains their primary sense,' so it is not less important overall.",
+        "B": "Vision was only shown to play a supporting role; it never replaced echolocation as primary.",
+        "D": "The masked-call experiments are treated as valid evidence, not dismissed as unreliable."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: Schools should replace letter grades with detailed narrative report cards. A single letter compresses months of learning into one symbol, and studies suggest students focus on the score rather than the skill it represents. Written feedback lets teachers describe what a student actually mastered and what still needs work, without ranking children against one another.\n\nText 2: Narrative report cards sound humane, but they fail in practice. Without a common scale, parents cannot compare one student's progress with another's, and colleges lose an inexpensive screening tool. Grading is imperfect, but it is at least transparent and comparable across schools — qualities that lengthy prose cannot easily replicate."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that letter grades cause students to focus on scores rather than skills?",
+    "answer_type": "mc",
+    "choices": [
+      "By agreeing that grades distort learning but arguing that their transparency and comparability outweigh the harm.",
+      "By denying that students focus on grades rather than on what they learn.",
+      "By arguing that narrative report cards are too expensive for most districts to adopt.",
+      "By claiming that colleges rely on grades because teachers cannot write detailed feedback."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 does not dispute that grading is imperfect; it argues that grades' transparency and comparability are practical advantages narrative cards cannot match. Choice A captures this qualified disagreement.",
+      "wrong": {
+        "B": "Text 2 never denies the claim about student focus; it shifts the argument to practical comparability.",
+        "C": "Cost is never raised in Text 2; the objection is about comparability and screening, not expense.",
+        "D": "Text 2 says colleges lose a screening tool, not that teachers are incapable of detailed feedback."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1: Cities should plant 'microforests' — dense clusters of native trees and shrubs — in vacant lots. Because the trees grow shoulder to shoulder, a microforest can deliver forest-level benefits, including cooling, stormwater absorption, and habitat, in a space smaller than a tennis court. Urban planners increasingly see these pocket forests as the most cost-effective way to expand a city's canopy.\n\nText 2: Pocket forests are appealing, but calling them cost-effective ignores their maintenance burden. The dense plantings require frequent watering for their first two years and regular thinning thereafter — costs that erase much of the savings over a bare lawn. Spreading the same budget across fewer, larger parks may produce more lasting canopy per dollar."
+    },
+    "stem": "Which choice best describes how the author of Text 2 would respond to Text 1's claim that microforests are the most cost-effective way to expand urban canopy?",
+    "answer_type": "mc",
+    "choices": [
+      "By agreeing that microforests deliver forest-level benefits in small spaces.",
+      "By denying that vacant lots can support dense tree plantings.",
+      "By claiming that cooling and stormwater benefits are negligible in small forests.",
+      "By arguing that microforests' maintenance costs make larger parks a better use of funds."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 concedes the appeal of pocket forests ('appealing') but attacks the cost-effectiveness claim directly: watering and thinning costs, and the suggestion that larger parks yield more lasting canopy per dollar. Choice D states this rebuttal precisely.",
+      "wrong": {
+        "A": "Text 2 does not focus on affirming the benefits; its argument targets the cost claim, so mere agreement misses the response.",
+        "B": "Text 2 never questions whether vacant lots can support plantings — only the economics.",
+        "C": "Text 2 does not dispute the environmental benefits; it disputes the cost accounting."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a flyer, a student has taken the following notes:\n- In November 2023, volunteers in the town of Pembrook collected 2,100 coats through a two-week donation drive.\n- The coats were sorted by size and condition, then distributed free at three pop-up sites over a single weekend.\n- Organizers report that every coat was claimed, and they plan to repeat the drive each winter."
+    },
+    "stem": "The student wants to emphasize how efficiently the coat drive distributed donations. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "In November 2023, volunteers in Pembrook collected 2,100 coats through a two-week donation drive.",
+      "The donated coats were sorted by size and condition before being handed out.",
+      "The three pop-up distribution sites together gave away all 2,100 donated coats in a single weekend.",
+      "Organizers plan to repeat the coat drive each winter."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Efficiency in distribution is best shown by combining the number of coats with the speed of handout: all 2,100 coats were claimed across three sites in one weekend. Choice C uses exactly those relevant details.",
+      "wrong": {
+        "A": "This describes collection, not distribution, and says nothing about how quickly coats were given away.",
+        "B": "Sorting is a process detail; it does not demonstrate efficiency of distribution.",
+        "D": "Future plans say nothing about how efficiently this drive distributed donations."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- The Riverton Community Center hosts a 'Swap Shop' every three months.\n- Residents bring clothes, books, and small household items to trade; no money changes hands.\n- Each event diverts an estimated two tons of goods from landfills, according to the center's waste audit.\n- Attendance has grown from about 80 people at the first event to over 300 at the most recent one."
+    },
+    "stem": "The student wants to emphasize the Swap Shop's environmental benefit. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "The Riverton Community Center hosts a Swap Shop every three months.",
+      "Residents trade clothes, books, and household items without exchanging money.",
+      "Each Swap Shop diverts an estimated two tons of goods from landfills.",
+      "Attendance at the Swap Shop has grown from about 80 to over 300 people."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An environmental benefit is measured by waste diverted. The note that each event keeps an estimated two tons of goods out of landfills is the only choice that quantifies that benefit directly.",
+      "wrong": {
+        "A": "The schedule tells readers when the event occurs, not what it does for the environment.",
+        "B": "Describing what is traded explains the mechanism but not the environmental payoff.",
+        "D": "Rising attendance shows popularity, not environmental benefit."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- In 2023, the city of Marrow Creek piloted a 'deconstruction' program for homes slated for demolition.\n- Instead of tearing buildings down, crews carefully removed reusable lumber, fixtures, windows, and appliances.\n- The first six homes yielded about 40 tons of reusable material.\n- A local nonprofit resold the salvaged materials for roughly $18,000."
+    },
+    "stem": "The student wants to emphasize the economic value of salvaged building materials. Which choice most effectively uses relevant information from the notes?",
+    "answer_type": "mc",
+    "choices": [
+      "The city of Marrow Creek piloted a deconstruction program for homes slated for demolition in 2023.",
+      "Crews carefully removed lumber, fixtures, windows, and appliances from the first six homes.",
+      "The first six homes yielded about 40 tons of reusable material.",
+      "A local nonprofit resold the salvaged materials for roughly $18,000."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Economic value means money. Only the statement that the salvaged materials were resold for about $18,000 gives the materials a concrete dollar value, which is what the student wants to emphasize.",
+      "wrong": {
+        "A": "This introduces the program but gives no information about the value of salvaged materials.",
+        "B": "The removal process shows how materials were recovered, not what they were worth.",
+        "C": "Forty tons measures quantity, not economic value; weight alone does not show the materials' worth."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The airport added a second security lane last month. ______, average wait times at peak hours dropped by ten minutes."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "For example,",
+      "As a result,",
+      "In contrast,",
+      "Similarly,"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence describes a consequence of adding the lane: wait times fell. A result transition is needed, and 'As a result' fits.",
+      "wrong": {
+        "A": "'For example' introduces an illustration, but the second sentence is an outcome, not an example.",
+        "C": "'In contrast' signals opposition, but the sentences agree in direction.",
+        "D": "'Similarly' compares two like things; there is only one situation here."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city installed smart water meters expecting households to cut usage after seeing hourly consumption data. ______, many residents reported higher bills, largely because the new meters detected slow leaks that older meters had missed."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Surprisingly,",
+      "Consequently,",
+      "In addition,",
+      "For example,"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence reports an outcome opposite to the city's expectation: bills went up, not down. A contrast-with-expectation transition such as 'Surprisingly' is required.",
+      "wrong": {
+        "B": "'Consequently' would mean the higher bills followed logically from the meters' purpose, but they contradict the expected outcome.",
+        "C": "'In addition' adds a point but ignores the reversal between expectation and result.",
+        "D": "'For example' would introduce an illustration of the expectation, not its unexpected opposite."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The lecture hall seats 200 students and the balcony holds another 60."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The lecture hall seats 200 students, and the balcony holds another 60.",
+      "The lecture hall seats 200 students and the balcony holds another 60.",
+      "The lecture hall seats 200 students; and the balcony holds another 60.",
+      "The lecture hall seats 200 students. And the balcony holds another 60."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence joins two independent clauses with the coordinating conjunction 'and,' which requires a comma before it. Choice A adds that comma.",
+      "wrong": {
+        "B": "Without the comma, the two independent clauses run together — a comma splice in reverse (a fused sentence).",
+        "C": "A semicolon cannot be used together with a coordinating conjunction like 'and.'",
+        "D": "A period before 'And' leaves 'And the balcony holds another 60' as a sentence fragment."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The festival's youngest volunteer a ten-year-old named Priya helped serve meals all afternoon."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The festival's youngest volunteer; a ten-year-old named Priya; helped serve meals all afternoon.",
+      "The festival's youngest volunteer, a ten-year-old named Priya, helped serve meals all afternoon.",
+      "The festival's youngest volunteer: a ten-year-old named Priya: helped serve meals all afternoon.",
+      "The festival's youngest volunteer a ten-year-old named Priya helped serve meals all afternoon."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'A ten-year-old named Priya' is a nonrestrictive appositive renaming 'volunteer,' so it must be set off with a pair of commas. Choice B supplies both commas.",
+      "wrong": {
+        "A": "Semicolons cannot set off an appositive inside a clause; they separate independent clauses.",
+        "C": "Colons cannot be paired around an appositive in the middle of a sentence.",
+        "D": "With no punctuation, the appositive blends into the sentence and the structure breaks down."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Unless the forecast changes the race will begin at eight."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "Unless the forecast changes; the race will begin at eight.",
+      "Unless the forecast changes: the race will begin at eight.",
+      "Unless the forecast changes the race will begin at eight.",
+      "Unless the forecast changes, the race will begin at eight."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An introductory dependent clause ('Unless the forecast changes') must be followed by a comma before the main clause. Choice D adds the comma.",
+      "wrong": {
+        "A": "A semicolon cannot follow a dependent clause; it joins independent clauses only.",
+        "B": "A colon after a dependent clause is incorrect here.",
+        "C": "Without the comma, the boundary between the dependent and independent clauses is lost."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The committee approved three measures a new tax, a hiring freeze, and a spending review."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The committee approved three measures: a new tax, a hiring freeze, and a spending review.",
+      "The committee approved three measures; a new tax, a hiring freeze, and a spending review.",
+      "The committee approved three measures. A new tax, a hiring freeze, and a spending review.",
+      "The committee approved three measures, a new tax, a hiring freeze, and a spending review."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The phrase after 'measures' is a list that specifies what the measures are, introduced by a complete thought ('The committee approved three measures'). A colon correctly introduces the list.",
+      "wrong": {
+        "B": "A semicolon must be followed by an independent clause; 'a new tax...' is only a noun phrase.",
+        "C": "A period leaves 'A new tax, a hiring freeze, and a spending review' as a fragment.",
+        "D": "A comma cannot introduce the list here: it collides with the commas separating the list items and does not mark the boundary after 'measures.'"
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Every spring, the instruments at the weather station ______ calibrated before readings begin."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "is",
+      "are",
+      "was",
+      "were"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is the plural noun 'instruments' — 'at the weather station' is a prepositional phrase, not part of the subject — and 'every spring' signals a present-tense habit. The plural present form 'are' is required.",
+      "wrong": {
+        "A": "'Is' is singular and present; 'instruments' is plural.",
+        "C": "'Was' is singular and past; neither the number nor the habitual present time frame fits.",
+        "D": "'Were' agrees in number but is past tense, conflicting with the recurring 'every spring' time frame."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After the first coat dried overnight, the painters ______ the second coat the next morning."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "apply",
+      "will apply",
+      "applied",
+      "have applied"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence recounts a completed past event: the coat dried overnight and the painters acted the next morning. The simple past 'applied' matches the past time frame set by 'dried' and 'the next morning.'",
+      "wrong": {
+        "A": "'Apply' is present tense and does not fit the past narrative.",
+        "B": "'Will apply' is future tense; the event already happened 'the next morning' after a past drying.",
+        "D": "'Have applied' is present perfect, which needs a present-time anchor; the sentence is set entirely in the past."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The data from the three sensors ______ inconsistent with the earlier readings."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "was",
+      "is",
+      "has been",
+      "were"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Data' is plural (the singular is 'datum'), and 'from the three sensors' is a prepositional phrase, not part of the subject. The plural past 'were' agrees with 'data.'",
+      "wrong": {
+        "A": "'Was' treats 'data' as singular, but in standard usage 'data' takes a plural verb.",
+        "B": "'Is' is both singular and present; the plural past 'were' is needed.",
+        "C": "'Has been' is singular present perfect; it cannot agree with plural 'data.'"
+      }
+    },
+    "source": "test"
+  }
+]
