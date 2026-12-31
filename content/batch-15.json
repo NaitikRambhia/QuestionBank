@@ -1,0 +1,546 @@
+[
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right circular cone has a base radius of 6 centimeters and a height of 8 centimeters. Which of the following is the volume of the cone, in cubic centimeters?",
+    "answer_type": "mc",
+    "choices": ["24π", "48π", "96π", "288π"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The volume of a cone is V = (1/3)πr²h. Substituting r = 6 and h = 8: V = (1/3)π(36)(8) = (1/3)(288)π = 96π cubic centimeters.",
+      "wrong": {
+        "A": "This results from using (1/6)πr²h or halving the correct value; the cone formula requires one-third, not one-sixth.",
+        "C": "This comes from using r = 6 and h = 12 or doubling the height; the height is 8, giving 288/3 = 96π, not 288π/2-style arithmetic.",
+        "D": "This is πr²h, the volume of a cylinder with the same base and height. A cone has one-third that volume."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A sphere has a radius of 6 inches. What is the volume of the sphere, in cubic inches?",
+    "answer_type": "mc",
+    "choices": ["96π", "144π", "216π", "288π"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The volume of a sphere is V = (4/3)πr³. With r = 6: V = (4/3)π(216) = 288π cubic inches.",
+      "wrong": {
+        "A": "This equals 16πr²-style surface-area arithmetic divided incorrectly; it is neither the surface area (144π) nor the volume.",
+        "B": "This is the surface area of the sphere, 4πr² = 4π(36) = 144π, not the volume.",
+        "C": "This is πr³, which omits the factor 4/3 in the sphere volume formula."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A grain silo consists of a right circular cylinder with radius 3 meters and height 8 meters topped by a hemisphere of the same radius. What is the total volume of the silo, in cubic meters?",
+    "answer_type": "mc",
+    "choices": ["90π", "72π", "108π", "126π"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Cylinder volume: πr²h = π(9)(8) = 72π. Hemisphere volume: (1/2)(4/3)πr³ = (2/3)π(27) = 18π. Total = 72π + 18π = 90π cubic meters.",
+      "wrong": {
+        "B": "This is only the cylindrical part of the silo; the hemisphere on top must be added.",
+        "C": "This results from adding a full sphere, (4/3)π(27) = 36π, to the cylinder: 72π + 36π = 108π. Only half the sphere sits on top.",
+        "D": "This treats the cap as more than a hemisphere, e.g., adding 54π for the top; the hemisphere contributes exactly 18π."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A closed right circular cylindrical tank has a radius of 5 feet and a height of 6 feet. Which of the following is the total surface area of the tank, in square feet?",
+    "answer_type": "mc",
+    "choices": ["60π", "85π", "110π", "150π"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The total surface area is the lateral area plus two circular bases: 2πrh + 2πr² = 2π(5)(6) + 2π(25) = 60π + 50π = 110π square feet.",
+      "wrong": {
+        "A": "This is only the lateral (curved) surface area, 2πrh = 60π; the two circular ends are missing.",
+        "B": "This adds only one base (25π) to the lateral area: 60π + 25π = 85π. A closed tank has two bases.",
+        "D": "This overcounts, e.g., using 4πrh or adding extra base areas; the correct sum is 60π + 50π."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A right circular cone has the same base radius and height as a right circular cylinder whose volume is 600 cubic centimeters. If the cone's radius is then halved and its height is doubled, what is the new volume of the cone, in cubic centimeters?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "100",
+    "accepted_answers": ["100"],
+    "explanation": {
+      "solution": "A cone with the same base and height as a cylinder has one-third the cylinder's volume, so the original cone's volume is 600/3 = 200 cm³. Scaling the radius by 1/2 multiplies volume by (1/2)² = 1/4, and doubling the height multiplies volume by 2. New volume = 200 × (1/4) × 2 = 100 cm³. Check: V = (1/3)π(r/2)²(2h) = (1/6)πr²h, which is half of the original cone's (1/3)πr²h = 200, giving 100."
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In July 2023, the city of Aldervale coated the rooftops of 400 downtown buildings with a reflective \"cool roof\" material. Average temperatures in the coated district fell 3°F that summer compared with the previous year, while the rest of the metropolitan area saw average temperatures fall only 1°F. A city spokesperson attributes the entire 3°F drop in the coated district to the new material."
+    },
+    "stem": "Which finding, if true, would most directly support the spokesperson's claim?",
+    "answer_type": "mc",
+    "choices": [
+      "Rooftop surface temperatures on coated buildings averaged 15°F lower than those on uncoated buildings in the same district.",
+      "Aldervale received less rainfall in July 2023 than it had in July 2022.",
+      "The reflective material is manufactured by a company based in Aldervale.",
+      "Residents of the coated district reported higher electricity bills in August 2023."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The claim is that the coating caused the temperature drop in the district. Evidence that coated rooftops were measurably cooler than uncoated ones in the same district directly supports a cooling mechanism.",
+      "wrong": {
+        "B": "Less rainfall could itself explain cooler temperatures, offering an alternative cause that weakens rather than supports the claim.",
+        "C": "Where the material is made has no bearing on whether it cooled the district.",
+        "D": "Higher electricity bills, if anything, cut against the idea that the coating cooled buildings, and they concern energy use, not temperature."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1892, the Millbrook Valley Fruit Growers' Association lobbied the railroad to reduce freight rates on apple shipments, arguing that high rates—not disease—had caused local orchards to fail. Modern historians largely agree with the growers: orchard acreage in the valley had been stable until rates tripled in 1887, and the blight that arrived in 1891 affected only isolated trees."
+    },
+    "stem": "Which finding, if true, would most weaken the historians' conclusion?",
+    "answer_type": "mc",
+    "choices": [
+      "Millbrook apples sold for higher prices than apples shipped from valleys with lower freight rates.",
+      "Orchards in neighboring valleys served by the same railroad also failed in 1888, before the freight rates increased.",
+      "The railroad's shipping records show freight volumes through Millbrook rose steadily from 1880 to 1892.",
+      "Several Millbrook growers testified that they could not afford to replant after the blight."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The historians credit high freight rates with the orchard failures. If orchards in neighboring valleys served by the same railroad also failed before the rate increase, some other cause—such as disease or weather—must have been responsible, undermining the claimed link between rates and failure.",
+      "wrong": {
+        "A": "Higher prices for Millbrook apples are consistent with the growers' economic argument and do not challenge the historians' conclusion.",
+        "C": "Rising freight volumes say nothing about why orchards failed; they are neutral evidence.",
+        "D": "Growers' testimony about being unable to replant actually supports the idea that the blight mattered little compared with economic pressures."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Marine biologist Dr. Okafor argues that naval sonar, not pollution, is the primary driver of the recent decline in a local dolphin population. She points out that the steepest drops occurred in shipping channels used heavily by naval exercises, while populations in quiet protected bays have remained stable."
+    },
+    "stem": "Which finding, if true, would most directly support Dr. Okafor's argument?",
+    "answer_type": "mc",
+    "choices": [
+      "Water samples from the shipping channels showed elevated levels of industrial pollutants.",
+      "The protected bay dolphin population declined slightly during the same period.",
+      "During weeks with scheduled sonar exercises, dolphins in the channels made 40% fewer feeding dives than during quiet weeks, while bay dolphins showed no change.",
+      "Naval exercises have been conducted in the area since the 1970s."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Okafor claims sonar specifically harms the channel dolphins. A finding that feeding dives dropped exactly during sonar weeks in the channels while the bay population was unaffected provides a direct link between sonar exposure and harm.",
+      "wrong": {
+        "A": "Elevated pollutants in the channels support the competing pollution explanation, weakening rather than supporting Okafor's claim.",
+        "B": "A decline in the bay population would contradict the text's claim that bay populations have remained stable and would blur the sonar-versus-pollution contrast.",
+        "D": "The long history of naval exercises does not connect sonar to the recent population decline."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "After extending its evening hours to 9 p.m. in September, the Ridgeline Public Library saw teen patronage climb. Librarian Ana Duarte attributes the increase to the later closing time, noting that most new teen visits occur between 7 and 9 p.m."
+    },
+    "stem": "Which finding, if true, would most directly support Duarte's explanation?",
+    "answer_type": "mc",
+    "choices": [
+      "The library hired two new teen librarians in October.",
+      "A competing bookstore chain closed its Ridgeline location in November.",
+      "The library's budget for evening staffing increased by 12%.",
+      "Between September and the following August, visits by teens aged 13–17 increased 55%, with most of the new visits occurring between 7 and 9 p.m."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Duarte claims the later closing time caused the teen increase. Data showing the teen surge was concentrated in exactly the 7–9 p.m. window that the extension created directly links the policy change to the outcome.",
+      "wrong": {
+        "A": "New teen librarians offer an alternative explanation for the increase, which would weaken rather than support the hours explanation.",
+        "B": "A bookstore closing is an unrelated event and does not specifically connect evening hours to library visits.",
+        "C": "A staffing budget increase does not show that teens came because the library stayed open later."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Economist Lena Marsh argues that small restaurants weathered the 2020 shutdowns better than large chains because they pivoted quickly to takeout and outdoor dining. She notes that closures among small restaurants were concentrated among those that lacked the kitchen capacity to offer takeout, not among particular cuisine types."
+    },
+    "stem": "Which finding, if true, would most directly support Marsh's argument?",
+    "answer_type": "mc",
+    "choices": [
+      "Large restaurant chains reported higher takeout sales than small restaurants during 2020.",
+      "The number of food trucks operating nationwide increased during 2020.",
+      "Small restaurants employ, on average, fewer workers than large chains.",
+      "Among 300 surveyed independent restaurants, those that launched takeout within six weeks of the shutdown were twice as likely to reopen within a year, regardless of cuisine type."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Marsh argues that the speed of pivoting to takeout, not cuisine type, determined survival. Data showing early takeout adopters survived at twice the rate across all cuisine types directly supports that mechanism.",
+      "wrong": {
+        "A": "Higher chain takeout sales do not address whether small restaurants survived because of pivoting.",
+        "B": "An increase in food trucks is about a different sector and does not test Marsh's claim about restaurant survival.",
+        "C": "Workforce size is irrelevant to the pivot-to-takeout explanation."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A city planner claims that neighborhoods with more street trees tend to have lower average summer temperatures.",
+      "columns": ["Neighborhood", "Street trees (per km²)", "Average July high (°F)"],
+      "rows": [
+        ["Maplewood", "120", "86"],
+        ["Cedar Hills", "85", "88"],
+        ["Riverside", "60", "91"],
+        ["Foundry District", "20", "94"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Neighborhoods with more street trees tend to have lower average July temperatures.",
+      "Planting street trees will lower a neighborhood's July temperature by about 8°F.",
+      "July temperature determines how many street trees a neighborhood can support.",
+      "All four neighborhoods had average July highs above 90°F."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "As street-tree density rises from 20 to 120 per km², average July highs fall from 94°F to 86°F, a clear negative association that supports the planner's claim.",
+      "wrong": {
+        "B": "The table shows an association, not a guaranteed effect size for a new planting; claiming a specific 8°F drop overstates the data.",
+        "C": "The data show correlation only and cannot establish that temperature determines tree counts; the claimed direction is also unsupported.",
+        "D": "Two neighborhoods (Maplewood and Cedar Hills) had July highs below 90°F, so this is factually contradicted by the table."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A researcher claims that Program C produced the largest average test-score improvement of four tutoring programs.",
+      "columns": ["Program", "Average pre-test score", "Average post-test score"],
+      "rows": [
+        ["Program A", "71", "78"],
+        ["Program B", "68", "79"],
+        ["Program C", "74", "80"],
+        ["Program D", "69", "70"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Program C produced the largest average improvement.",
+      "Program B produced the largest average improvement, about 11 points.",
+      "Program C produced no improvement on average.",
+      "Program D produced no improvement at all."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Score gains are: A +7, B +11, C +6, D +1. Program B's gain of 11 points is the largest, contradicting the researcher's claim about Program C.",
+      "wrong": {
+        "A": "Program C's gain was only 6 points; Program B improved by 11 points, so C did not produce the largest improvement.",
+        "C": "Program C's average rose from 74 to 80, a gain of 6 points, so 'no improvement' is false.",
+        "D": "Program D's average rose from 69 to 70, a gain of 1 point, so 'no improvement' is false."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A researcher claims that students who report more daily screen time tend to go to bed later.",
+      "columns": ["Daily screen time", "Average bedtime"],
+      "rows": [
+        ["0–1 hour", "10:30 p.m."],
+        ["2–3 hours", "11:00 p.m."],
+        ["4–5 hours", "11:40 p.m."],
+        ["6 or more hours", "12:20 a.m."]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "There is no relationship between screen time and bedtime.",
+      "Screen time causes students to sleep fewer hours.",
+      "There is an association between more screen time and later bedtimes.",
+      "All students who use screens for 6 or more hours go to bed after midnight."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Average bedtime gets later in each successively higher screen-time category, from 10:30 p.m. to 12:20 a.m., supporting an association between more screen time and later bedtimes.",
+      "wrong": {
+        "A": "The data show a clear stepwise pattern, so 'no relationship' is contradicted.",
+        "B": "The table reports bedtimes, not hours slept, and an association cannot establish causation.",
+        "D": "12:20 a.m. is an average; the table does not show that every student in that group goes to bed after midnight."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A botanist measured the height of identical seedlings after four weeks under three lighting conditions.",
+      "columns": ["Light condition", "Average height after 4 weeks (cm)"],
+      "rows": [
+        ["Full sun", "22"],
+        ["Partial shade", "15"],
+        ["Full shade", "9"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Seedlings grown in partial shade were tallest on average.",
+      "Seedlings in full shade showed no measurable growth.",
+      "Seedlings grown in full sun were tallest on average.",
+      "Light intensity had no measurable effect on seedling height."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Average heights decrease as light decreases: 22 cm in full sun, 15 cm in partial shade, and 9 cm in full shade. Full-sun seedlings were tallest.",
+      "wrong": {
+        "A": "Partial-shade seedlings averaged 15 cm, less than the 22 cm of full-sun seedlings.",
+        "B": "Full-shade seedlings reached 9 cm, so they did show measurable growth.",
+        "D": "Height varied substantially across light conditions, so light clearly had an effect."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A student claims that increased ice cream sales cause more drowning incidents.",
+      "columns": ["Month", "Average temperature (°C)", "Ice cream sales (units)", "Drowning incidents"],
+      "rows": [
+        ["May", "18", "400", "8"],
+        ["June", "24", "650", "14"],
+        ["July", "29", "900", "22"],
+        ["August", "28", "850", "20"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Ice cream sales directly cause drowning incidents.",
+      "Both ice cream sales and drowning incidents peaked in July, the month with the highest average temperature.",
+      "Drowning incidents are unrelated to temperature.",
+      "Ice cream sales were higher in August than in July."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Both ice cream sales (900 units) and drowning incidents (22) reached their highest values in July, when the average temperature was also highest at 29°C. This pattern is consistent with temperature driving both variables rather than ice cream causing drownings.",
+      "wrong": {
+        "A": "The table shows only a correlation; a lurking variable—hot weather—plausibly explains both increases, so causation is not supported.",
+        "C": "Drownings tracked temperature closely (8, 14, 22, 20 against 18, 24, 29, 28°C), so they are clearly related.",
+        "D": "August sales were 850 units, below July's 900, so this is contradicted by the table."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following describes a randomized experiment?",
+    "answer_type": "mc",
+    "choices": [
+      "Researchers surveyed 500 gym members about their exercise habits and health outcomes.",
+      "Researchers randomly assigned 120 volunteers to either a new study app or a control group, then compared changes in grades.",
+      "Researchers compared final exam scores of students who had chosen morning versus afternoon tutoring sessions.",
+      "Researchers matched volunteers by age and then let each volunteer choose which study group to join."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A randomized experiment requires researchers to randomly assign participants to treatment and control groups. Only option B does this, allowing a causal comparison between the study app and the control condition.",
+      "wrong": {
+        "A": "This is an observational survey; participants self-selected into gym membership, so no causal claim about exercise is possible.",
+        "C": "Students chose their own session times, so differences could reflect pre-existing ability rather than the tutoring time.",
+        "D": "Letting volunteers choose their groups reintroduces self-selection bias even though matching by age was attempted."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A school reported that students in morning tutoring sessions scored, on average, 12 points higher on final exams than students in afternoon sessions. The principal concluded that morning sessions are more effective. Which finding, if true, would most weaken the principal's conclusion?",
+    "answer_type": "mc",
+    "choices": [
+      "Students who enrolled in morning sessions had average GPAs 0.8 points higher than afternoon enrollees before tutoring began.",
+      "Morning sessions cost the school $200 more per week to run than afternoon sessions.",
+      "Some students attended both morning and afternoon sessions during the semester.",
+      "The afternoon tutor has been teaching for 20 years, while the morning tutor has 5 years of experience."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "If morning enrollees already had higher GPAs, the score gap could reflect prior achievement rather than session time. This confounding variable offers an alternative explanation and directly weakens the causal claim.",
+      "wrong": {
+        "B": "Cost differences have no bearing on whether morning sessions cause higher scores.",
+        "C": "Some overlap between groups does not explain the average gap and does not weaken the conclusion.",
+        "D": "Tutor experience could matter, but the finding actually favors afternoon sessions; it does not provide an alternative explanation for morning students' higher scores."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A farm randomly assigned 300 fertilized eggs to two incubators: 150 received a new humidity-control system and 150 received the standard system. The hatch rate was 92% in the new-system group and 81% in the standard group. Which conclusion is best supported by these results?",
+    "answer_type": "mc",
+    "choices": [
+      "Every egg in the new-system group hatched successfully.",
+      "The standard system is superior for all farms.",
+      "Humidity has no effect on egg hatch rates.",
+      "The humidity-control system caused the higher hatch rate."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Because eggs were randomly assigned, the only systematic difference between groups was the humidity-control system. The new system's group hatched at 92% versus 81% for the standard group, so the results support the causal conclusion that the new system produced the higher hatch rate.",
+      "wrong": {
+        "A": "A 92% hatch rate means about 8% of eggs did not hatch, so 'every egg' is false.",
+        "B": "The new system outperformed the standard one in this trial, and the data say nothing about other farms.",
+        "C": "The groups differed only in humidity control and had different hatch rates, contradicting 'no effect.'"
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A researcher notices that towns with more public libraries tend to have lower crime rates. She concludes that libraries reduce crime. Which is the most serious flaw in the researcher's reasoning?",
+    "answer_type": "mc",
+    "choices": [
+      "She did not survey residents about how often they visit libraries.",
+      "The study is observational and cannot rule out confounding variables such as town wealth or policing levels.",
+      "Crime rates are notoriously difficult to measure accurately.",
+      "She should have studied more than a few dozen towns."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The researcher observed an association without manipulating any variable. Towns with more libraries may also be wealthier or better policed, and either factor could independently lower crime. Because the study is observational, it cannot establish that libraries cause the lower crime rates.",
+      "wrong": {
+        "A": "Not surveying library use is a measurement gap, but the deeper problem is that no causal design was used at all.",
+        "C": "Measurement difficulty is a generic concern and does not identify why the causal conclusion is unwarranted here.",
+        "D": "A larger sample would make the association more precise but would still not resolve confounding or establish causation."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A nutritionist wants to determine whether a new supplement improves memory. She plans to compare memory scores of volunteers who choose to take the supplement with those who choose not to. Which change would best allow her to draw a causal conclusion?",
+    "answer_type": "mc",
+    "choices": [
+      "Randomly assign volunteers to take the supplement or a placebo, then compare memory scores.",
+      "Increase the number of volunteers who choose to take the supplement.",
+      "Survey all volunteers about their supplement use after the study ends.",
+      "Compare supplement takers in different age groups with non-takers in the same groups."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Random assignment ensures the two groups are comparable in all respects except supplement use, isolating the supplement's effect. Only a randomized experiment can support a causal conclusion about memory improvement.",
+      "wrong": {
+        "B": "More self-selected volunteers do not remove confounding; motivated or health-conscious people may be more likely to choose the supplement.",
+        "C": "Post-study surveys remain observational and cannot separate the supplement's effect from other differences between groups.",
+        "D": "Comparing across age groups introduces additional confounding variables rather than controlling for them."
+      }
+    }
+  }
+]
