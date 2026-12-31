@@ -1,0 +1,539 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A streaming service tracked the number of episodes released and the total hours watched for four original series during one month.",
+      "columns": ["Series", "Episodes released", "Total watch hours (thousands)"],
+      "rows": [
+        ["A", "12", "480"],
+        ["B", "8", "410"],
+        ["C", "15", "350"],
+        ["D", "10", "520"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Series A had the highest average watch time per episode.",
+      "Series D had the highest average watch time per episode.",
+      "Series C was watched for more total hours than any other series.",
+      "Series B released more episodes than any other series."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Compute average watch hours per episode by dividing total watch hours by episodes released: Series A = 480/12 = 40 thousand hours per episode; Series B = 410/8 = 51.25 thousand; Series C = 350/15 ≈ 23.3 thousand; Series D = 520/10 = 52 thousand. Series D has the highest per-episode average, so choice B is supported.",
+      "wrong": {
+        "A": "Series A averages only 40 thousand hours per episode, far below Series D's 52 thousand.",
+        "C": "Series C has the lowest total watch hours (350 thousand), not the most.",
+        "D": "Series C released 15 episodes, more than Series B's 8."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "To test its new energy drink, a company randomly assigned 80 adults to drink either the new beverage or a similar-tasting control drink. Thirty minutes later, each participant completed a reaction-time test. The table shows the mean reaction times.",
+      "columns": ["Drink", "Mean reaction time (seconds)", "Participants"],
+      "rows": [
+        ["Energy Plus", "0.31", "40"],
+        ["Control", "0.38", "40"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "The new drink improves reaction time for all adults.",
+      "The control drink produces faster reaction times than the new drink.",
+      "The data support the company's claim that the drink improves reaction time in the adults studied.",
+      "The new drink has no effect on reaction time because both means are under one second."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Lower reaction times mean faster reactions. The Energy Plus group averaged 0.31 seconds versus 0.38 seconds for the control group. Because participants were randomly assigned to the two drinks, the difference can reasonably be attributed to the drink within the studied group, supporting the company's claim for the adults tested.",
+      "wrong": {
+        "A": "The study only included 80 adults, so the result cannot be extended to all adults.",
+        "B": "The control group's mean (0.38 s) is higher, meaning slower reactions, not faster.",
+        "D": "A 0.07-second difference in means is meaningful for a timed test; being under one second does not erase the difference."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A city recorded the number of public electric-vehicle charging stations and the percentage of new car registrations that were electric in five districts.",
+      "columns": ["District", "Charging stations", "Electric share of new registrations (%)"],
+      "rows": [
+        ["Alder", "4", "8"],
+        ["Birch", "9", "13"],
+        ["Cedar", "15", "18"],
+        ["Delta", "22", "23"],
+        ["Elm", "31", "29"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Each additional charging station causes a fixed increase in electric registrations.",
+      "The district with the fewest charging stations had no electric registrations.",
+      "Charging stations and electric registrations are unrelated.",
+      "Districts with more charging stations tend to have a higher share of electric registrations."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "As the number of charging stations rises from 4 to 31, the electric share of new registrations rises from 8% to 29%. Districts with more stations consistently show higher electric shares, which supports choice D.",
+      "wrong": {
+        "A": "The increase is not fixed per station: going from 4 to 9 stations adds 5 percentage points, while going from 22 to 31 adds only 6 points for 9 more stations.",
+        "B": "Alder, with the fewest stations (4), still had 8% of new registrations be electric.",
+        "C": "The clear upward trend across all five districts contradicts the claim that the variables are unrelated."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A city recorded the number of protected bike lanes and the average weekday commute time for six districts.",
+      "columns": ["District", "Protected bike lanes", "Average commute (minutes)"],
+      "rows": [
+        ["North", "3", "38"],
+        ["East", "7", "34"],
+        ["South", "12", "29"],
+        ["West", "18", "26"],
+        ["Central", "25", "23"],
+        ["Harbor", "31", "21"]
+      ]
+    },
+    "stem": "A city official claims that adding bike lanes has reduced average commute times in the city. Which statement best evaluates this claim using the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "The data are consistent with the claim, but the table alone does not establish that the bike lanes caused the decrease.",
+      "The claim is proven because districts with more bike lanes have shorter commute times.",
+      "The claim is contradicted because even the district with the most bike lanes still has a commute time above 20 minutes.",
+      "The data show no relationship between bike lanes and commute time."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "As the number of bike lanes increases from 3 to 31, average commute times fall from 38 to 21 minutes, so the data are consistent with the claim. However, the table shows only an association across districts; other factors (traffic patterns, transit access, population density) could explain the pattern, so causation is not established.",
+      "wrong": {
+        "B": "A consistent association does not prove causation; districts with more lanes may differ in other ways that shorten commutes.",
+        "C": "Commute times still being substantial does not contradict the claim that lanes reduced them relative to other districts.",
+        "D": "The steady downward trend in commute time as lane count rises is a clear relationship, not an absence of one."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A publisher recorded the number of copies sold and the total revenue for five titles during one quarter.",
+      "columns": ["Title", "Copies sold", "Total revenue ($ thousands)"],
+      "rows": [
+        ["A", "12000", "96"],
+        ["B", "8000", "88"],
+        ["C", "20000", "140"],
+        ["D", "6000", "78"],
+        ["E", "15000", "105"]
+      ]
+    },
+    "stem": "Which conclusion is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "Title B generated the highest revenue per copy sold.",
+      "Title D generated the highest total revenue.",
+      "Title D generated the highest revenue per copy sold.",
+      "Title A sold more copies than any other title."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Revenue per copy is total revenue divided by copies sold: A = 96,000/12,000 = $8.00; B = 88,000/8,000 = $11.00; C = 140,000/20,000 = $7.00; D = 78,000/6,000 = $13.00; E = 105,000/15,000 = $7.00. Title D has the highest revenue per copy.",
+      "wrong": {
+        "A": "Title B earned $11.00 per copy, less than Title D's $13.00.",
+        "B": "Title C generated the highest total revenue ($140,000), not Title D ($78,000).",
+        "D": "Title C sold the most copies (20,000), not Title A (12,000)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a clinical trial of a new allergy medication, neither the participants nor the researchers who assessed symptoms knew which participants received the medication and which received a placebo. Which choice best describes the primary advantage of this design?",
+    "answer_type": "mc",
+    "choices": [
+      "It guarantees that the results apply to all adults with allergies.",
+      "It reduces the risk that expectations about the treatment will influence the reported or observed outcomes.",
+      "It eliminates the need for a control group.",
+      "It ensures that every participant receives the active medication."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "When neither participants nor assessors know who received the real treatment, expectations (the placebo effect) and unconscious bias in recording outcomes are minimized. This strengthens the internal validity of the trial.",
+      "wrong": {
+        "A": "Blinding does not address who was selected for the trial; applying results to all adults would require a representative sample.",
+        "C": "A placebo group is still needed as the control; blinding only hides which group is which.",
+        "D": "Half the participants still receive the placebo; blinding hides assignments rather than changing them."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A teacher randomly assigns the 30 students in her own class to learn history with either Method A or Method B, then compares their scores on a common final exam. Which statement best describes a limitation of drawing conclusions from this study?",
+    "answer_type": "mc",
+    "choices": [
+      "Because all participants come from a single class, the results may not generalize to other students.",
+      "Because students were randomly assigned, the results cannot be used to compare the two methods.",
+      "Because the sample includes only 30 students, no conclusion about the methods can be drawn at all.",
+      "Because the final exam was common to both groups, it cannot measure learning."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Random assignment supports a causal comparison between the two methods within this class, but every participant comes from one classroom, so the findings may not extend to students in other classes, schools, or districts.",
+      "wrong": {
+        "B": "Random assignment is exactly what allows a fair comparison of the two methods within the study.",
+        "C": "Thirty students is a small sample, which affects precision, but it does not make every conclusion impossible; it mainly limits generalizability.",
+        "D": "A common final exam is a reasonable outcome measure for comparing the methods."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A company tested a new scheduling software on 400 warehouse employees. All 400 employees were randomly assigned to use either the software or the old system. After three months, the 250 software-group employees who used the tool at least twice a week were compared with the old-system group, and the frequent users were 15% faster. Which issue most weakens the conclusion that the software improves productivity?",
+    "answer_type": "mc",
+    "choices": [
+      "Random assignment was not used, so no causal claim is possible.",
+      "The sample of frequent users is too small to measure productivity.",
+      "Three months is too short a period for any productivity study.",
+      "Employees who stopped using the software were excluded, so the comparison may reflect only the most engaged users."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Only software-group employees who used the tool at least twice a week were included in the comparison; employees who tried the software but stopped using it were dropped. Removing the least successful users selectively can inflate the measured benefit — a form of attrition bias that undermines the causal comparison.",
+      "wrong": {
+        "A": "The stem states all 400 employees were randomly assigned, so random assignment was used.",
+        "B": "250 employees is a reasonably large group for comparison; the problem is which employees were included, not the count.",
+        "C": "Three months is a substantial trial period; duration alone does not explain the selective exclusion of non-users."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A university wants to test whether a new online homework system improves grades. Which study design would provide the strongest evidence of a causal effect?",
+    "answer_type": "mc",
+    "choices": [
+      "Randomly select students from across the university and randomly assign them to use either the new system or the current one.",
+      "Survey students who currently use the new system and compare their grades with grades of students who do not use it.",
+      "Compare the average grades of all students before the system was introduced with average grades after its introduction.",
+      "Let students choose whether to use the new system, then compare the grades of users and non-users."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The strongest design combines random selection (so results can generalize to the university population) with random assignment (so differences between groups can be attributed to the system rather than to pre-existing differences). Only choice A does both.",
+      "wrong": {
+        "B": "Comparing current users with non-users is observational; students who choose the system may differ in motivation or ability.",
+        "C": "A before-and-after comparison has no control group, so any grade change could be due to other factors like a different semester or instructor.",
+        "D": "Letting students self-select reintroduces the confounding that random assignment is designed to remove."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a randomized controlled trial, 300 adults with mild insomnia were randomly assigned to take a melatonin supplement or a placebo each night for eight weeks. At the end, the melatonin group fell asleep an average of 18 minutes faster than the placebo group. Which conclusion is best supported?",
+    "answer_type": "mc",
+    "choices": [
+      "The supplement causes faster sleep onset in all adults.",
+      "The supplement is likely to improve sleep onset for adults with mild insomnia similar to those in the study.",
+      "The study shows only a correlation and cannot support any causal conclusion.",
+      "The placebo group proves that melatonin has no effect."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Random assignment lets the researchers attribute the 18-minute difference to the supplement rather than to chance differences between groups. Because the participants were adults with mild insomnia, the supported conclusion is limited to people similar to them.",
+      "wrong": {
+        "A": "The trial only included adults with mild insomnia, so the result cannot be claimed for all adults.",
+        "C": "A randomized controlled trial is an experiment, and random assignment supports a causal conclusion within the studied population.",
+        "D": "The placebo group is the control; the melatonin group slept significantly faster, which is evidence of an effect, not its absence."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "An online survey invited 10,000 randomly selected residents of a city to share their opinion on a park proposal. Only 320 responded, and 61% of respondents supported the proposal, with a margin of error of ±5 percentage points. A critic argues the margin of error does not capture the main source of uncertainty in this estimate. Which concern best supports the critic?",
+    "answer_type": "mc",
+    "choices": [
+      "The sample of 320 respondents is too small to estimate a percentage.",
+      "The margin of error is too large to be useful.",
+      "People who chose to respond may differ systematically from those who did not, and the margin of error does not account for that bias.",
+      "The survey should have asked more than one question."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "With only 320 responses out of 10,000 invitations, the respondents are self-selected. The margin of error measures only random sampling variability; it does not correct for the possibility that people who answer online surveys differ from those who ignore them (nonresponse bias).",
+      "wrong": {
+        "A": "A sample of 320 is large enough to produce a reasonably precise estimate; the issue is who chose to respond.",
+        "B": "±5 percentage points is a typical, useful margin of error; its size is not the critic's main concern.",
+        "D": "The number of questions asked does not address whether respondents represent all residents."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of 360 voters produced an estimate with a margin of error of ±5%. A second random sample of 1,440 voters is taken from the same population using the same method. What is the approximate margin of error for the second estimate?",
+    "answer_type": "mc",
+    "choices": [
+      "±1.25%",
+      "±5%",
+      "±10%",
+      "±2.5%"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The margin of error is inversely proportional to the square root of the sample size. The new sample is 1,440/360 = 4 times larger, so the margin of error is divided by √4 = 2: 5%/2 = ±2.5%.",
+      "wrong": {
+        "A": "±1.25% would result from dividing the margin of error by 4, but quadrupling the sample size only halves the margin of error because of the square-root relationship.",
+        "B": "The margin of error does not stay the same; increasing the sample size reduces it.",
+        "C": "The margin of error decreases, not increases, when the sample size grows."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of 600 shoppers produced an estimate with a margin of error of ±4%. A follow-up random sample of 150 shoppers is planned from the same population using the same method. What is the approximate margin of error expected for the follow-up estimate?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "8",
+    "accepted_answers": ["8", "8%", "±8", "8 percentage points"],
+    "explanation": {
+      "solution": "The margin of error is inversely proportional to the square root of the sample size. The new sample is 150/600 = 1/4 as large, so the margin of error is multiplied by √4 = 2: 4% × 2 = 8%."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of 80 employees at a company had a mean commute time of 34 minutes. The margin of error for this estimate is ±5 minutes. Which statement best interprets this result?",
+    "answer_type": "mc",
+    "choices": [
+      "95% of employees at the company commute between 29 and 39 minutes.",
+      "We are 95% confident that the mean commute time of all employees at the company is between 29 and 39 minutes.",
+      "There is a 5% chance that the true mean commute time is outside the interval from 29 to 39 minutes.",
+      "The margin of error means the sample mean could be anywhere between 29 and 39 minutes."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The confidence interval is 34 ± 5 = 29 to 39 minutes. It estimates the plausible range for the true mean commute time of the entire population of employees, not for individual employees.",
+      "wrong": {
+        "A": "The interval describes the mean of the population, not the range in which 95% of individual employees fall.",
+        "C": "The 95% confidence level describes how often the method captures the true value across repeated samples; it is not a 5% probability statement about this particular interval.",
+        "D": "The sample mean is fixed at 34 minutes; the margin of error applies to estimating the population mean, not to the observed sample value."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Poll A used a random sample of 300 residents and estimated support for a measure at 54%, with a margin of error of ±6 percentage points. Poll B used a random sample of 1,200 residents and estimated support at 51%, with a margin of error of ±3 percentage points. Which conclusion is best supported?",
+    "answer_type": "mc",
+    "choices": [
+      "Poll B's estimate is more precise than Poll A's because its margin of error is smaller.",
+      "More residents support the measure in Poll A's population than in Poll B's.",
+      "The two polls prove that support for the measure decreased between the polls.",
+      "Poll A's larger estimate of support means its sample was more representative."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A smaller margin of error means a narrower, more precise estimate of the population value. Poll B's ±3% interval (48%–54%) is tighter than Poll A's ±6% interval (48%–60%).",
+      "wrong": {
+        "B": "Both polls sampled residents; nothing indicates they measured different populations, and 54% versus 51% is a point-estimate difference, not a population count.",
+        "C": "The polls may have been conducted at different times or in different places; the stem gives no evidence of a time trend, and the intervals overlap.",
+        "D": "Representativeness comes from random sampling, which both polls used; a larger point estimate does not make a sample more representative."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the equation of the line that passes through the points (2, 7) and (6, 3) in the xy-plane?",
+    "answer_type": "mc",
+    "choices": [
+      "y = x + 5",
+      "x − y = −5",
+      "x + y = 9",
+      "2x + y = 11"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Slope = (3 − 7)/(6 − 2) = −4/4 = −1. Using point (2, 7): y − 7 = −1(x − 2), so y = −x + 9, which rearranges to x + y = 9. Check: 2 + 7 = 9 and 6 + 3 = 9, so both points lie on the line.",
+      "wrong": {
+        "A": "y = x + 5 passes through (2, 7) but gives y = 11 at x = 6, not 3; it has slope +1 instead of −1.",
+        "B": "x − y = −5 passes through (2, 7) but at x = 6 gives y = 11, not 3; it also has slope +1.",
+        "D": "2x + y = 11 passes through (2, 7) but at x = 6 gives y = −1, not 3; its slope is −2."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 3x − y = 8, what is the value of y when x = 5?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "7",
+    "accepted_answers": ["7"],
+    "explanation": {
+      "solution": "Substitute x = 5: 3(5) − y = 8, so 15 − y = 8. Subtract 15 from both sides: −y = −7, so y = 7. Check: 3(5) − 7 = 15 − 7 = 8."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following points does NOT lie on the line given by the equation 2x + 3y = 12?",
+    "answer_type": "mc",
+    "choices": [
+      "(3, 2)",
+      "(0, 4)",
+      "(−3, 6)",
+      "(6, −3)"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Test each point by substituting into 2x + 3y: (3, 2): 6 + 6 = 12, on the line. (0, 4): 0 + 12 = 12, on the line. (−3, 6): −6 + 18 = 12, on the line. (6, −3): 12 − 9 = 3, which is not 12, so this point is not on the line.",
+      "wrong": {
+        "A": "(3, 2) gives 2(3) + 3(2) = 12, so it lies on the line.",
+        "B": "(0, 4) gives 0 + 12 = 12, so it lies on the line.",
+        "C": "(−3, 6) gives −6 + 18 = 12, so it lies on the line."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A line has slope −1/2 and passes through the point (4, 6). Which equation represents this line?",
+    "answer_type": "mc",
+    "choices": [
+      "x + 2y = 16",
+      "2x + y = 14",
+      "x − 2y = −8",
+      "2x − y = 2"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Write the line in slope-intercept form: y − 6 = −(1/2)(x − 4), so y = −(1/2)x + 8. Multiply by 2 and rearrange: 2y = −x + 16, or x + 2y = 16. Check slope: solving for y gives y = −(1/2)x + 8, slope −1/2, and 4 + 2(6) = 16 confirms the point.",
+      "wrong": {
+        "B": "2x + y = 14 gives slope −2, not −1/2, though it does pass through (4, 6).",
+        "C": "x − 2y = −8 gives slope 1/2, the wrong sign, though it passes through (4, 6).",
+        "D": "2x − y = 2 gives slope 2, not −1/2, though it passes through (4, 6)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If the point (a + 1, 2a) lies on the line 2x + y = 10, what is the value of a?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "2",
+    "accepted_answers": ["2"],
+    "explanation": {
+      "solution": "Substitute x = a + 1 and y = 2a into the equation: 2(a + 1) + 2a = 10. This gives 2a + 2 + 2a = 10, so 4a + 2 = 10, 4a = 8, and a = 2. Check: the point is (3, 4), and 2(3) + 4 = 10."
+    }
+  }
+]

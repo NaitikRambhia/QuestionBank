@@ -17,18 +17,21 @@ if (!Array.isArray(list)) {
 }
 
 const sql = postgres(process.env.DATABASE_URL, { prepare: false });
+const testRef = process.env.TEST_REF ?? null;
 let inserted = 0;
-for (const q of list) {
+for (const [i, q] of list.entries()) {
   await sql`
     insert into questions
       (section, domain, skill, difficulty, stimulus_type, stimulus, stem,
-       answer_type, choices, correct_answer, accepted_answers, explanation, status, source)
+       answer_type, choices, correct_answer, accepted_answers, explanation, status, source,
+       test_ref, item_index)
     values
       (${q.section}, ${q.domain}, ${q.skill}, ${q.difficulty},
        ${q.stimulus_type ?? "none"}, ${q.stimulus ? sql.json(q.stimulus) : null}, ${q.stem},
        ${q.answer_type}, ${q.choices ? sql.json(q.choices) : null}, ${q.correct_answer},
        ${q.accepted_answers ? sql.json(q.accepted_answers) : null},
-       ${sql.json(q.explanation)}, ${q.status ?? "draft"}, ${q.source ?? "bank"})
+       ${sql.json(q.explanation)}, ${q.status ?? "draft"}, ${q.source ?? "bank"},
+       ${testRef ?? q.test_ref ?? null}, ${i + 1})
   `;
   inserted++;
 }
