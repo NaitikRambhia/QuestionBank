@@ -1,0 +1,794 @@
+[
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "When dusk settles over the Sonoran Desert, a quiet migration begins. Saguaro cacti open their white, waxy flowers within minutes of sunset, releasing a sweet fragrance that draws nectar-feeding bats, hawk moths, and hummingbirds away from other blooms. Because these visitors are active only at night, the flowers face little competition for their nectar, and a single visit can leave a pollinator thoroughly dusted with pollen. Researchers who monitor the cacti have found that the flowering schedule is so precise that entire groves open within the same few minutes each evening, as though synchronized by an invisible clock."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Saguaro cacti are the tallest plants in the Sonoran Desert.",
+   "Saguaro flowers time their opening to coincide with the activity of night-feeding pollinators.",
+   "Researchers have discovered the clock that controls desert plant flowering.",
+   "Nocturnal animals compete intensely for saguaro nectar."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage centers on saguaro flowers opening right after sunset to attract bats, moths, and hummingbirds, with little competition and a strikingly synchronized schedule. The main idea is that the flowers are timed to serve nocturnal pollinators.",
+   "wrong": {
+    "A": "The text never discusses the height of saguaros; this is an unsupported detail.",
+    "C": "The 'invisible clock' is a metaphor for synchronized timing, not a discovered mechanism.",
+    "D": "The text says the opposite: because visitors are active only at night, the flowers face little competition."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Antonio Stradivari's violins, built in Cremona in the late seventeenth and early eighteenth centuries, still command prices in the millions and are prized by soloists for a tone that modern makers struggle to replicate. For centuries, the 'secret' of Stradivari's varnish or wood was thought to hold the answer, and countless experiments have tested everything from Alpine spruces to secret chemical baths. Acoustic researchers who have scanned the instruments note, however, that the violins' geometry—archings, f-hole placement, and wood thickness—differs subtly from earlier models in ways that measurably affect resonance. The instruments' greatness, these researchers suggest, may lie less in any lost ingredient than in a systematic refinement of shape that happened to coincide with Cremona's finest period."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Stradivari's varnish recipe remains the key unsolved mystery of violin making.",
+   "Stradivari's violins are valuable mainly because of their great age.",
+   "Modern violin makers have finally replicated the Stradivari tone.",
+   "The exceptional quality of Stradivari's violins may come from refined geometry rather than a lost material secret."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage moves from the traditional hunt for a lost material secret to researchers' finding that the instruments' geometry differs in ways that measurably affect resonance. The main idea is that refined shape, not a secret ingredient, may explain their greatness.",
+   "wrong": {
+    "A": "The passage treats the varnish-and-wood theory as a centuries-old assumption that acoustic researchers are moving away from, not the main idea.",
+    "B": "Age explains part of their mystique but is not the passage's central claim about why they sound superior.",
+    "C": "The text says modern makers 'struggle to replicate' the tone, the opposite of what this choice claims."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For much of the twentieth century, historians treated the thousands of manuscripts stored in Timbuktu's libraries as evidence chiefly of Arab influence on West Africa, assuming that the region's intellectual life consisted largely of preserving texts brought from the Middle East. Recent cataloging has complicated this picture. Many volumes are not copies of imported works at all but original compositions—medical treatises, legal commentaries, and poetry—written in Arabic, but also in local languages such as Songhay and Fulfulde, by scholars working in Timbuktu itself. Some manuscripts even record debates among West African jurists about questions with no parallel in the imported texts. The libraries, it turns out, were not merely warehouses of foreign knowledge but centers of local scholarship."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Timbuktu's libraries preserved more manuscripts than any other West African city.",
+   "Arabic became the dominant language of scholarship in medieval Timbuktu.",
+   "Arab influence on West African scholarship was negligible.",
+   "West African scholars produced original works, including in local languages, rather than merely copying imported texts."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage argues that the old 'Arab transmission' picture was wrong: cataloging shows original compositions by local scholars in Arabic and indigenous languages, making Timbuktu a center of local scholarship.",
+   "wrong": {
+    "A": "The number of manuscripts is never compared to other cities' holdings.",
+    "B": "The text says works appeared in local languages too, so Arabic was not simply dominant.",
+    "C": "The passage 'complicates' the Arab-influence picture; it does not claim Arab influence was negligible."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Medieval cathedral projects frequently outlasted the patrons who commissioned them, sometimes continuing for two centuries or more. Yet construction rarely stalled for lack of ambition; historians argue that civic rivalry supplied much of the urgency. When one town completed a taller nave or finer spire than its neighbor, rival cities responded with still more ambitious designs. The result was a landscape of ever-grander churches as each town tried to outdo the last."
+  },
+  "stem": "Which quotation from the text most effectively illustrates the claim that civic rivalry intensified cathedral construction?",
+  "answer_type": "mc",
+  "choices": [
+   "\"Cathedral projects frequently outlasted the patrons who commissioned them\"",
+   "\"construction rarely stalled for lack of ambition\"",
+   "\"When one town completed a taller nave or finer spire than its neighbor, rival cities responded with still more ambitious designs\"",
+   "\"a landscape of ever-grander churches\""
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The claim is that rivalry between towns drove ever-more-ambitious building. Only the quoted sentence in C shows one town's achievement directly triggering a rival's grander response.",
+   "wrong": {
+    "A": "This describes how long projects lasted, not the role of rivalry.",
+    "B": "This states the claim about ambition but gives no example of rival cities responding to each other.",
+    "D": "This summarizes the outcome vaguely; it does not illustrate the mechanism of rivalry."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "difficulty": 3,
+  "stimulus_type": "table",
+  "stimulus": {
+   "body": "A hospital network tracked patients discharged under four protocols and counted how many were readmitted within 30 days.",
+   "columns": [
+    "Discharge protocol",
+    "Patients discharged",
+    "Readmitted within 30 days"
+   ],
+   "rows": [
+    [
+     "Standard discharge; no follow-up call",
+     "200",
+     "50"
+    ],
+    [
+     "Standard discharge; nurse follow-up call",
+     "400",
+     "60"
+    ],
+    [
+     "Extended discharge education; no follow-up call",
+     "300",
+     "39"
+    ],
+    [
+     "Extended discharge education; nurse follow-up call",
+     "800",
+     "64"
+    ]
+   ]
+  },
+  "stem": "Which statement about the data is best supported?",
+  "answer_type": "mc",
+  "choices": [
+   "The protocol with the most readmissions had the highest readmission rate.",
+   "The extended-education-plus-call protocol accounted for the most readmissions yet had the lowest readmission rate.",
+   "The nurse follow-up call reduced the readmission rate more than extended discharge education did.",
+   "The group with the fewest readmissions had the highest readmission rate."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Readmission rates are 25% (50/200), 15% (60/400), 13% (39/300), and 8% (64/800). The last group has the highest raw count (64) but the lowest rate, so only B captures the count-versus-rate distinction.",
+   "wrong": {
+    "A": "The group with the most readmissions (64) had the lowest rate (8%), not the highest.",
+    "C": "Education reduced the rate more than the call did: without a call, education cut the rate from 25% to 13% (12 points), while the call cut it from 25% to 15% (10 points).",
+    "D": "The fewest readmissions (39) belonged to the extended-education group at 13%, not the highest rate (25%)."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Before 1954, the four-minute mile was widely regarded as the outer limit of human running ability—some physiologists argued it was impossible, and several elite runners avoided attempting it for fear of failure. That year, Roger Bannister ran 3:59.4, and within a year dozens of runners had broken four minutes. The rapid cascade of sub-four-minute times suggests that the barrier had been as much a matter of belief as of physiology: once one runner demonstrated it could be done, others could calibrate their training and tactics to the new target."
+  },
+  "stem": "Which inference about elite middle-distance runners before 1954 is best supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "They lacked access to training methods that later runners used.",
+   "They were physically incapable of running under four minutes regardless of effort.",
+   "Their performances were constrained partly by a widely held belief that the barrier was insurmountable.",
+   "Medical restrictions prevented them from attempting maximal effort."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text says the barrier was 'as much a matter of belief as of physiology' and that dozens broke four minutes within a year once the belief was broken, supporting the inference that a shared belief constrained earlier runners.",
+   "wrong": {
+    "A": "The text never compares available training methods across eras.",
+    "B": "The rapid cascade of sub-four-minute times after 1954 contradicts the idea of a fixed physiological limit.",
+    "D": "No medical restrictions are mentioned anywhere in the passage."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For most of the twentieth century, marine biologists assumed that coelacanths—a group of fish with fleshy, limb-like fins—had vanished from the oceans alongside the dinosaurs, roughly 65 million years earlier. In 1938, a South African museum curator recognized the fish in a trawler's catch, and subsequent finds confirmed that small populations still inhabit deep, cold reef caves. The discovery forced scientists to reconsider how 'living fossils' persist: species long thought extinct can survive for millions of years in habitats that remain largely unexplored."
+  },
+  "stem": "Which inference is best supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Deep-sea habitats may harbor species that scientists assumed were extinct.",
+   "Coelacanths migrated to deep reef caves only after the 1938 discovery.",
+   "Coelacanths are more closely related to modern fish than to ancient ones.",
+   "Trawler catches provide the most reliable evidence of extinct species."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage's final sentence generalizes the coelacanth discovery: species thought extinct can survive in largely unexplored habitats, so deep-sea environments may still contain such species.",
+   "wrong": {
+    "B": "The text says populations 'still inhabit' the caves; nothing suggests they moved there because of the discovery.",
+    "C": "The passage calls coelacanths 'living fossils' but never compares their relatedness to modern versus ancient fish.",
+    "D": "The trawler's catch merely happened to reveal the fish; the text makes no claim about trawling's reliability."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Asked why the river cleanup had taken two years longer than promised, the project director was ___: she listed every contractor delay by name and date, leaving nothing out."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "evasive",
+   "boastful",
+   "candid",
+   "dismissive"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The director openly admits delays and itemizes them, which is candid—truthful and direct—behavior.",
+   "wrong": {
+    "A": "Evasive means avoiding giving a straight answer, the opposite of listing every delay.",
+    "B": "Boastful implies bragging about achievements, not confessing setbacks.",
+    "D": "Dismissive means treating something as unimportant, but she took the delays seriously enough to detail them."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The new hire was almost ___: she color-coded her to-do lists, rewrote every email twice before sending it, and kept a spreadsheet tracking her own punctuality."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "haphazard",
+   "indifferent",
+   "punctilious",
+   "careless"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Color-coding, rewriting emails, and tracking punctuality all show excessive attention to detail, which is exactly what punctilious means.",
+   "wrong": {
+    "A": "Haphazard means random and careless, the opposite of the described habits.",
+    "B": "Indifferent means unconcerned, yet she clearly cares about details.",
+    "D": "Careless contradicts every example given in the sentence."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Under the acquisition agreement, the startup's engineers were expected to ___ to the larger company's codebase and workflows within a year."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "acquiesce",
+   "object",
+   "innovate",
+   "mediate"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "In an acquisition, the acquired firm's engineers are expected to reluctantly accept the larger company's systems. Acquiesce means to accept something unwillingly, fitting the implied reluctance of 'were expected to.'",
+   "wrong": {
+    "B": "Object means to protest, which contradicts 'expected to' under the agreement.",
+    "C": "Innovate means to create something new, the opposite of conforming to existing systems.",
+    "D": "Mediate means to negotiate between parties; engineers adapting to one codebase are not mediating."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The QWERTY keyboard layout, designed in the 1870s for mechanical typewriters, persists on nearly every computer today despite being objectively inefficient: common letters sit far from the home row, and typists' fingers travel farther than necessary. Defenders note that retraining hundreds of millions of users would cost far more than the layout's inefficiency, but the deeper reason may be historical accident. QWERTY's arrangement was chosen to slow typists down—preventing jams in early machines—not to speed them up, and once it became the standard, the cost of switching grew with every year it remained."
+  },
+  "stem": "Which choice best describes the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It presents a puzzle—an inefficient standard—and offers competing explanations for its persistence.",
+   "It traces the evolution of keyboard technology from typewriters to computers.",
+   "It argues that a more efficient keyboard layout should replace QWERTY.",
+   "It compares QWERTY with the Dvorak layout used by professional typists."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text opens with the puzzle of an inefficient layout persisting, then gives two explanations: retraining costs and the historical accident that the layout was designed to slow typists. That is a puzzle-plus-explanations structure.",
+   "wrong": {
+    "B": "The text covers one design lineage's survival, not a broad evolution of keyboard technology.",
+    "C": "The passage explains why QWERTY persists; it never advocates replacing it.",
+    "D": "Dvorak is never mentioned anywhere in the text."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Historians have long puzzled over why the Indus Valley civilization left almost no monumental architecture—no palaces or temples comparable to those of Egypt or Mesopotamia. [Some scholars suggest that the region's abundant rainfall and rivers reduced the need for large communal buildings, while others argue that Indus cities were planned so efficiently that monumental display was unnecessary.] The debate remains unresolved because the civilization's script has not yet been deciphered."
+  },
+  "stem": "Which choice best describes the function of the underlined sentence in the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It offers conclusive evidence that settles the puzzle introduced in the first sentence.",
+   "It introduces a new topic unrelated to the puzzle of missing monuments.",
+   "It summarizes the conclusions of earlier archaeological studies.",
+   "It presents two competing explanations for the absence of monumental architecture noted earlier."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The first sentence poses the puzzle of missing monuments; the underlined sentence offers two rival scholarly explanations, and the last sentence says the debate is unresolved. Its function is to present competing explanations.",
+   "wrong": {
+    "A": "The final sentence explicitly says the debate 'remains unresolved,' so the sentence cannot be conclusive.",
+    "B": "The sentence directly addresses the missing-monument puzzle, so it is not unrelated.",
+    "C": "The two views are presented as ongoing scholarly disagreement, not as settled conclusions."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The idea that people learn best in their preferred 'learning style'—visual, auditory, or kinesthetic—has shaped classrooms for decades, and surveys suggest most teachers believe it. Yet controlled studies have repeatedly failed to find that matching instruction to a student's preferred style improves learning outcomes. Psychologists who criticize the theory do not dismiss the underlying intuition entirely: students do differ in what they enjoy, and enjoyment can sustain motivation. What the research challenges is the stronger claim that tailoring content to a style produces measurably better results."
+  },
+  "stem": "Which choice best describes how the text develops its central idea?",
+  "answer_type": "mc",
+  "choices": [
+   "It traces the history of an idea from its origins to its current popularity.",
+   "It presents a popular belief, reports evidence against it, and acknowledges a narrower version that survives.",
+   "It compares the methods used by psychologists and classroom teachers.",
+   "It argues that all educational theories should be tested empirically."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The text first notes the learning-styles belief's popularity, then cites repeated failures to find matching effects, and finally concedes a weaker claim—that enjoyment can motivate—while rejecting the stronger tailoring claim. B captures this qualify-then-complicate development.",
+   "wrong": {
+    "A": "No historical origins or timeline of the theory is given.",
+    "C": "Psychologists and teachers are not compared as groups; the contrast is between belief and evidence.",
+    "D": "The text critiques one specific theory; it does not generalize to all educational theories."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nSupporters of modern zoos argue that accredited institutions do more than entertain: they fund field conservation programs, maintain assurance populations of endangered species, and educate millions of visitors each year who would otherwise never encounter a living rhinoceros or orangutan. A single visit, they contend, can turn a child's casual interest into a lifetime of environmental concern—and that constituency is the real product of the modern zoo.\n\nText 2\nCritics counter that most zoo animals spend their lives in enclosures a fraction of the size of their natural ranges, pacing the same few yards for decades. Money spent on a single elephant habitat, they note, could instead protect thousands of acres of wild land—an investment that helps every species at once rather than a handful on display. For them, the zoo's real product is spectacle, and conservation is a marketing veneer."
+  },
+  "stem": "The authors of Text 1 and Text 2 would most likely disagree about which of the following?",
+  "answer_type": "mc",
+  "choices": [
+   "Whether accredited zoos attract large numbers of visitors each year.",
+   "Whether some animal species face extinction in the wild.",
+   "Whether children learn about animals during zoo visits.",
+   "Whether the resources zoos spend on captive animals represent the best use of conservation money."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 1 treats zoo spending on animals and conservation as worthwhile; Text 2 argues the same money would protect more species in the wild. They fundamentally disagree about whether zoo resources are the best conservation investment.",
+   "wrong": {
+    "A": "Neither text disputes that zoos draw large crowds; Text 2's objection is what the money buys, not attendance.",
+    "B": "Both texts assume endangered species exist; neither disputes extinction itself.",
+    "C": "Text 2 calls the product 'spectacle' but does not explicitly deny educational value, so this is a weaker disagreement than D."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nYouth sports coaches and scouts increasingly urge children to specialize in a single sport by early adolescence, reasoning that early, focused practice builds the elite skills—timing, position sense, game IQ—that cannot be developed later. Colleges and professional teams, the argument runs, recruit athletes who have logged thousands of hours in one discipline before they turn eighteen.\n\nText 2\nSports medicine researchers counter that early specialization produces more burnout than excellence: overuse injuries, psychological fatigue, and dropout rates all climb when children train year-round in one sport. Studies tracking elite athletes find that most reached the top through sampling multiple sports first, which develops general athleticism and, crucially, the motivation that sustains a career. Early specialization, they argue, trades long-term development for short-term drilling."
+  },
+  "stem": "How would the author of Text 2 most likely respond to Text 1's claim that early specialization builds skills that cannot be developed later?",
+  "answer_type": "mc",
+  "choices": [
+   "By arguing that colleges and professional teams should lower their recruiting standards.",
+   "By claiming that game IQ can be developed through casual play rather than structured practice.",
+   "By citing evidence that elite athletes often sampled multiple sports and that early specialization increases injury and dropout.",
+   "By agreeing that early specialization is necessary but urging shorter seasons."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 2 directly rebuts the 'skills cannot be developed later' claim by noting most elite athletes sampled multiple sports, and adds injury/dropout costs. C restates that response.",
+   "wrong": {
+    "A": "Text 2 never addresses recruiting standards; it disputes the training model itself.",
+    "B": "Text 2 does not claim casual play builds game IQ; it cites multi-sport development.",
+    "D": "Text 2 rejects specialization itself, not merely its intensity."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a proposal, a student has taken the following notes:\n- A time bank lets members trade hours of service—one hour of tutoring earns one hour of home repair.\n- The town's time bank has logged about 4,000 exchanges since 2021.\n- In a survey, 70 percent of members reported joining a neighborhood association after participating.\n- Many members say they formed lasting friendships through repeated exchanges.\n- Critics note that time banking cannot replace paid professional services."
+  },
+  "stem": "The student wants to convince readers that a time bank can strengthen community bonds. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The town time bank has logged about 4,000 exchanges since 2021.",
+   "Members trade hours of service, and surveys show most participants later joined neighborhood groups, suggesting the exchanges build lasting community ties.",
+   "Critics note that time banking cannot replace paid professional services.",
+   "One hour of tutoring earns one hour of home repair."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The goal is to argue community-building effects, and the correct choice combines the survey result (70 percent later joined neighborhood associations) with the friendship note—direct evidence of strengthened bonds. The other choices are bare facts or a limitation that does not serve the goal.",
+   "wrong": {
+    "A": "The exchange count alone does not demonstrate community bonds.",
+    "C": "The critics' point is a limitation, not evidence that the time bank strengthens bonds.",
+    "D": "Explains the mechanics of trading hours but says nothing about community impact."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a report, a student has taken the following notes:\n- Alexander Graham Bell received U.S. patent 174,465 for the telephone in 1876.\n- Elisha Gray filed a caveat describing a similar device on the same day.\n- Bell's laboratory notebooks contain ambiguous entries about the order of experiments.\n- Gray later claimed priority, and courts and historians have debated the question ever since.\n- Bell's design used a liquid transmitter; Gray's used a water transmitter."
+  },
+  "stem": "The student wants to present Bell's role in the invention of the telephone as historically contested rather than settled. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "Bell's laboratory notebooks contain ambiguous entries.",
+   "Elisha Gray's water transmitter differed technically from Bell's liquid transmitter.",
+   "Bell received patent 174,465 in 1876, though Gray filed a competing claim the same day and the priority question has never been fully resolved.",
+   "Bell received U.S. patent 174,465 for the telephone in 1876."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "To show the role is contested, the sentence must include both Bell's achievement and the unresolved rival claim. C does both; the other choices are either isolated facts or irrelevant technical detail.",
+   "wrong": {
+    "A": "Ambiguous notebook entries hint at uncertainty but never mention Gray or the dispute.",
+    "B": "The transmitter difference is technical trivia that says nothing about contested priority.",
+    "D": "States only the patent fact, which presents the invention as settled—exactly what the goal rejects."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a proposal, a student has taken the following notes:\n- Opening the high school stadium to the community on weekends could generate rental income.\n- Local sports leagues lack affordable field space in the winter.\n- Insurance costs would rise, and the field would need resodding twice a year.\n- A neighboring district's pilot program cut vandalism by letting residents use school facilities after hours.\n- Coaches worry about wear on the turf before the spring season."
+  },
+  "stem": "The student wants to recommend a compromise that addresses both the benefits and the concerns of opening the stadium to the community. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The school should open the stadium to community leagues on weekends in exchange for a rental fee, while scheduling rest periods and resodding to protect the field.",
+   "The stadium should remain closed to the public because insurance costs would rise.",
+   "Community leagues should rent fields at commercial sports complexes instead.",
+   "The school should open the stadium every day, including practice hours, to maximize income."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "A compromise must capture the benefit (income, field access) and answer the concerns (insurance, turf wear) with conditions—fee plus rest periods and resodding. Only the first choice does all of this.",
+   "wrong": {
+    "B": "Considers only the concern and abandons the benefits; not a compromise.",
+    "C": "Ignores the school's stadium entirely and is not supported by the notes.",
+    "D": "Maximizes income but worsens the turf-wear concern coaches raised."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The ferry added a bicycle deck for commuters last spring. ___, weekday ridership rose by nearly a fifth.",
+  "answer_type": "mc",
+  "choices": [
+   "As a result,",
+   "However,",
+   "For instance,",
+   "Similarly,"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The ridership increase is presented as a consequence of adding the bicycle deck, so a result transition ('As a result,') is correct.",
+   "wrong": {
+    "B": "However signals contrast; the sentences show cause and effect, not opposition.",
+    "C": "For instance introduces an example of a general claim; the second sentence is an outcome, not an example.",
+    "D": "Similarly signals comparison between two parallel cases; there is no second case here."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Economists predicted that the startup's subscription model would fail within a year. ___, it signed up 40,000 users in its first six months.",
+  "answer_type": "mc",
+  "choices": [
+   "Consequently,",
+   "For example,",
+   "In addition,",
+   "Yet,"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The second sentence contradicts the prediction in the first, so a contrast transition ('Yet,') is needed.",
+   "wrong": {
+    "A": "Consequently signals a result of the prediction, but the outcome contradicts rather than follows from it.",
+    "B": "For instance introduces an example; the user growth is not an example of the prediction.",
+    "C": "In addition merely adds information and misses the opposition between expectation and outcome."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Although the recipe called for two hours of rising ___ the dough was ready in forty minutes.",
+  "answer_type": "mc",
+  "choices": [
+   ";",
+   ",",
+   ":",
+   "and"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Although the recipe called for two hours of rising' is a dependent clause and must be separated from the independent clause by a comma.",
+   "wrong": {
+    "A": "A semicolon cannot join a dependent clause to an independent clause.",
+    "C": "A colon does not mark the boundary between a dependent and an independent clause.",
+    "D": "'And' cannot join a dependent clause to an independent clause here; a comma is required."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The bridge closed for emergency repairs in March ___ traffic on the detour route doubled.",
+  "answer_type": "mc",
+  "choices": [
+   ",",
+   ":",
+   ";",
+   "and"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Both sides are independent clauses, so they need a semicolon (or a period), not a comma.",
+   "wrong": {
+    "A": "A comma alone creates a comma splice between two independent clauses.",
+    "B": "A colon introduces an explanation or list; the second clause is a result, not an elaboration of the first.",
+    "D": "'And' cannot join two independent clauses without a comma before it, and even then it would change the boundary tested here."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The expedition carried only essentials ___ water, rope, and a satellite phone.",
+  "answer_type": "mc",
+  "choices": [
+   ":",
+   ",",
+   ";",
+   "and"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "A colon correctly introduces the list of essentials that follows the independent clause.",
+   "wrong": {
+    "B": "A comma after 'essentials' does not properly introduce the list; the items are not in apposition to a single noun.",
+    "C": "A semicolon must join two independent clauses, not introduce a list.",
+    "D": "'And' would merge the list into the sentence incorrectly ('only essentials and water, rope...')."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The museum's new wing, ___ designed by a local firm, opens in May.",
+  "answer_type": "mc",
+  "choices": [
+   "that was",
+   "which",
+   "it was",
+   "which was"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The clause 'designed by a local firm' is a nonrestrictive modifier set off by commas, so it requires 'which was' (or simply 'which,' with a following verb). 'Which was designed' is the grammatical completion.",
+   "wrong": {
+    "A": "'That' cannot introduce a nonrestrictive clause set off by commas.",
+    "B": "'Which' alone leaves the clause without a verb ('which designed' is ungrammatical).",
+    "C": "'It was' creates an ungrammatical run-on inside the parenthetical: 'wing, it was designed by a local firm, opens.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The bouquet of roses on the mantel ___ a faint citrus scent.",
+  "answer_type": "mc",
+  "choices": [
+   "smells",
+   "smell",
+   "have smelled",
+   "are smelling"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The subject is 'bouquet' (singular); 'of roses' is a prepositional phrase that does not change the number. The present-tense singular 'smells' agrees.",
+   "wrong": {
+    "B": "'Smell' would agree with 'roses,' but the subject is 'bouquet.'",
+    "C": "'Have smelled' is plural and does not agree with the singular subject.",
+    "D": "'Are smelling' is plural progressive; it disagrees with 'bouquet' and is awkward here."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Seldom ___ such a clear example of civic courage.",
+  "answer_type": "mc",
+  "choices": [
+   "we see",
+   "do we see",
+   "we do see",
+   "seeing"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "When a negative or limiting adverb like 'seldom' begins a sentence, the subject and auxiliary verb invert: 'Seldom do we see...'",
+   "wrong": {
+    "A": "'We see' keeps normal word order, which is incorrect after the sentence-initial 'Seldom.'",
+    "C": "'We do see' uses emphatic order, not the required inversion after 'Seldom.'",
+    "D": "'Seeing' leaves the sentence without a finite verb and without inversion."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "To qualify for the grant, applicants must ___ a complete application by March 1.",
+  "answer_type": "mc",
+  "choices": [
+   "submits",
+   "submitting",
+   "submit",
+   "submitted"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "After the modal verb 'must,' the base form of the verb is required: 'must submit.'",
+   "wrong": {
+    "A": "'Submits' is a finite present-tense form and cannot follow 'must.'",
+    "B": "'Submitting' is a gerund/participle and cannot serve as the main verb after 'must.'",
+    "D": "'Submitted' is a past/participle form and cannot follow 'must' in this construction."
+   }
+  },
+  "source": "test"
+ }
+]
