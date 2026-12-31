@@ -1,0 +1,817 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the school district of Marlowe replaced its diesel bus fleet with electric vehicles in 2021, officials expected the biggest payoff to be financial: lower fuel and maintenance bills. Three years later, though, the change that reshaped daily operations was scheduling. With no refueling windows to protect, route planners consolidated nine morning routes into six, trimming the fleet by a third while keeping every stop time identical."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Electric buses have proved more reliable than diesel buses in Marlowe's fleet.",
+      "The district's switch to electric buses produced its most significant change in route scheduling rather than in cost savings.",
+      "Marlowe's route planners were unusually skilled at consolidating bus routes.",
+      "Fuel costs in Marlowe rose after the district adopted electric buses."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage opens with the expectation of financial savings but pivots to scheduling as 'the change that reshaped daily operations.' The main idea is that the switch's biggest effect was route consolidation, not cost.",
+      "wrong": {
+        "A": "Reliability is never discussed; the passage only compares scheduling and cost outcomes.",
+        "C": "The planners' skill is not the point; the passage credits the elimination of refueling windows, not talent.",
+        "D": "This directly contradicts the passage, which says officials expected lower fuel costs and never reports a rise."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For decades, ethnographers treated the recording of oral histories as a neutral act of preservation: ask elders to speak, transcribe their words, archive the tapes. Recent scholarship complicates this picture. Interviews are co-produced performances shaped by the questions asked, the presence of the recorder, and the audience an elder imagines decades later. A story told in 1975 to a visiting graduate student may differ in emphasis, detail, and even moral framing from the same story told to grandchildren. Preservation, then, is never simple storage; it is an act of interpretation that fixes one version of a tradition while quietly setting others aside."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Oral histories are less reliable sources than written records.",
+      "Ethnographers should stop recording oral histories.",
+      "Recording oral histories inevitably involves interpretation that determines which versions of a tradition survive.",
+      "Elders tell different stories depending on their audience."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage argues that oral-history recording is 'an act of interpretation that fixes one version of a tradition.' Choice C captures this central claim, including its consequence for what survives.",
+      "wrong": {
+        "A": "The text never compares oral histories to written records on reliability.",
+        "B": "The author critiques the idea of neutral preservation but does not call for ending oral-history work.",
+        "D": "This is a supporting detail about how stories vary, not the passage's main claim about preservation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In the 1890s, engineers in the coastal town of Sorrell built three tide mills that harnessed the ebb and flow of the harbor to grind grain without fuel. The mills ran for barely two decades before steam power made them obsolete, and their economic impact was modest. Their legacy, however, lies elsewhere. The mills forced the town to rebuild its harbor walls, dredge channels, and standardize water rights, work that laid the groundwork for Sorrell's modern fishing fleet. In this sense the tide mills failed as mills but succeeded as infrastructure."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Tide mills were a short-lived but profitable technology in nineteenth-century Sorrell.",
+      "Sorrell's fishing fleet was built entirely by the engineers who designed the tide mills.",
+      "Steam power ended the era of tidal energy in coastal towns.",
+      "Although economically modest, the tide mills' lasting significance was the harbor infrastructure work they prompted."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage concedes the mills' economic impact was 'modest' and short-lived, then argues their real legacy was the harbor work that enabled the fishing fleet. D states this balance.",
+      "wrong": {
+        "A": "Contradicts the text: the mills ran barely two decades and their economic impact was modest, not profitable.",
+        "B": "The passage says the mills' work 'laid the groundwork' for the fleet; it does not claim the same engineers built it.",
+        "C": "The passage is about one town's mills and says nothing about steam power ending tidal energy generally."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Urban ecologist Dr. Amara Osei argues that gulls nesting on city rooftops gain a survival advantage over gulls that nest on sea cliffs.\n\nOver five breeding seasons, her team tracked 120 marked pairs along the coast. Rooftop nests were hotter and noisier than cliff nests but were largely free of mammalian predators. Cliff nests, by contrast, offered cooler temperatures yet suffered frequent raids by foxes and rats.\n\nChick survival varied widely. Pairs nesting on flat warehouse roofs fledged an average of 2.6 chicks per season, while cliff pairs fledged 1.8. The researchers caution that rooftop pairs clustered in industrial districts with abundant food scraps, a factor that may inflate the rooftop advantage."
+    },
+    "stem": "Which quotation from the text most effectively illustrates the claim that rooftop nesting can benefit gulls?",
+    "answer_type": "mc",
+    "choices": [
+      "\"Rooftop nests were hotter and noisier than cliff nests but were largely free of mammalian predators.\"",
+      "\"Cliff nests, by contrast, offered cooler temperatures yet suffered frequent raids by foxes and rats.\"",
+      "\"Pairs nesting on flat warehouse roofs fledged an average of 2.6 chicks per season, while cliff pairs fledged 1.8.\"",
+      "\"The researchers caution that rooftop pairs clustered in industrial districts with abundant food scraps, a factor that may inflate the rooftop advantage.\""
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The claim is that rooftop nesting gives gulls a survival advantage. Only the fledging-rate comparison directly demonstrates a survival benefit: 2.6 versus 1.8 chicks per season.",
+      "wrong": {
+        "A": "This describes trade-offs of rooftop nests but does not show a net survival advantage.",
+        "B": "This describes disadvantages of cliff nests, which is related but does not by itself establish rooftop success.",
+        "D": "This is a caveat that potentially weakens the claim rather than illustrating it."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows the number of wells tested for contamination and the number found to be contaminated in Halvern County's annual well-monitoring program.",
+      "columns": [
+        "Year",
+        "Wells tested",
+        "Contaminated wells detected"
+      ],
+      "rows": [
+        [
+          "2015",
+          "400",
+          "40"
+        ],
+        [
+          "2017",
+          "520",
+          "52"
+        ],
+        [
+          "2019",
+          "700",
+          "56"
+        ],
+        [
+          "2021",
+          "900",
+          "63"
+        ],
+        [
+          "2022",
+          "1,000",
+          "65"
+        ]
+      ]
+    },
+    "stem": "A county official claims that between 2015 and 2022 the monitoring program found a growing share of contaminated wells. Which choice best describes data in the table and its relationship to the claim?",
+    "answer_type": "mc",
+    "choices": [
+      "The claim is supported because the number of contaminated wells detected rose from 40 to 65 over the period.",
+      "The claim is supported because testing expanded, which necessarily means detection rates improved.",
+      "The claim is undermined because although raw detections rose, the share of tested wells found contaminated fell from 10% to 6.5%.",
+      "The claim is undermined because the number of wells tested grew faster than the county's population."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The claim concerns the share (percentage) of wells contaminated. In 2015, 40/400 = 10%; in 2022, 65/1,000 = 6.5%. The share declined even though raw counts rose, so the data undermine the claim.",
+      "wrong": {
+        "A": "Raw counts rising does not address the claim about a growing share; the proportion actually fell.",
+        "B": "Testing more wells does not imply a higher detection share; the table shows the share fell.",
+        "D": "Population data are not in the table and would not by themselves refute the share claim."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the city of Duncairn began offering free annual septic inspections, uptake was low during the first year. After inspectors started scheduling visits on weekday evenings and Saturdays, participation more than doubled within twelve months, and waiting lists formed for the remaining slots."
+    },
+    "stem": "Which choice most logically completes the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Many residents likely wanted inspections but could not attend during standard workday hours.",
+      "Septic systems in Duncairn are older and need more frequent inspections than in other cities.",
+      "Residents in Duncairn are generally more health-conscious than residents elsewhere.",
+      "The city should expand its septic program to commercial properties."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The only change described is scheduling: evening and Saturday visits coincided with a doubling of participation and even waiting lists. The most supported inference is that timing, not awareness or cost, was the barrier.",
+      "wrong": {
+        "B": "Nothing in the text compares Duncairn's septic systems to other cities'.",
+        "C": "General attitudes toward health are not addressed; the change was purely logistical.",
+        "D": "The text discusses residential uptake only; extending to commercial properties is an unsupported extrapolation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Visitors who used the new audio guide at the Calder Art Museum spent an average of nine minutes in each gallery, compared with fourteen minutes for visitors who did not use one. Exit surveys, however, showed no difference in overall satisfaction or in visitors' ability to identify the museum's signature works."
+    },
+    "stem": "Which choice is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The audio guide causes visitors to rush through galleries without learning anything.",
+      "Visitors who avoid the audio guide retain more information than guide users.",
+      "The audio guide allows visitors to see more works while maintaining comparable engagement and learning outcomes.",
+      "Exit surveys at the Calder Art Museum are unreliable measures of visitor learning."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Guide users spent less time per gallery (suggesting they covered more) yet scored equal on satisfaction and identification of key works. The supported inference is that the guide increases coverage without hurting engagement.",
+      "wrong": {
+        "A": "Equal identification scores contradict the claim that visitors learn nothing.",
+        "B": "The surveys show no difference in learning outcomes, so there is no basis to claim non-users retain more.",
+        "D": "The text gives no evidence that the surveys are unreliable; it treats them as valid."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The field notebook was ______, recording each trial's temperature, humidity, and duration alongside the raw measurements."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "meticulous",
+      "cursory",
+      "haphazard",
+      "vague"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence emphasizes thorough, precise record-keeping, which 'meticulous' captures.",
+      "wrong": {
+        "B": "'Cursory' means superficial or hasty, the opposite of the detailed recording described.",
+        "C": "'Haphazard' implies disorder, contradicting the systematic detail listed.",
+        "D": "'Vague' implies imprecision, the opposite of noting exact conditions."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Asked whether the merger would proceed, the spokesperson's answer was ______: \"We are evaluating all possibilities.\""
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "conclusive",
+      "exhaustive",
+      "definitive",
+      "equivocal"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The quoted answer neither confirms nor denies the merger; 'equivocal' means deliberately ambiguous or open to multiple interpretations.",
+      "wrong": {
+        "A": "'Conclusive' means settling the matter, but the answer explicitly leaves it open.",
+        "B": "'Exhaustive' describes completeness of coverage, not the ambiguity shown.",
+        "C": "'Definitive' means final and unambiguous, contradicting 'evaluating all possibilities.'"
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The ambassador's speech was ______: rather than touting the treaty's achievements, she devoted half her remarks to its unresolved disputes."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "laudatory",
+      "evasive",
+      "candid",
+      "perfunctory"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Devoting half the speech to unresolved disputes is the opposite of celebration; 'candid' means truthful and straightforward, willing to acknowledge shortcomings.",
+      "wrong": {
+        "A": "'Laudatory' means full of praise, contradicted by the focus on disputes.",
+        "B": "'Evasive' means avoiding the subject; she directly addressed the treaty's problems.",
+        "D": "'Perfunctory' means done with minimal effort, but the speech shows deliberate, substantial treatment of disputes."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1872 the United States conducted its first national literacy survey, asking every household whether members over age ten could read. The census takers' returns revealed startling disparities: literacy exceeded 90 percent in some New England towns but fell below 30 percent in parts of the South and West. Reformers seized on the figures as evidence that public schooling, still patchy outside the Northeast, was failing to reach millions of children."
+    },
+    "stem": "The author cites the 1872 census primarily to",
+    "answer_type": "mc",
+    "choices": [
+      "establish that literacy rates differed sharply across regions of the country",
+      "illustrate how census enumerators collected literacy data",
+      "prove that public school funding was unequal between states",
+      "show that reformers exaggerated the census results"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The census is cited for its findings: literacy 'exceeded 90 percent' in New England but 'fell below 30 percent' in the South and West — a demonstration of sharp regional disparity.",
+      "wrong": {
+        "B": "The method is mentioned only briefly ('asking every household'); the emphasis is on the results.",
+        "C": "Funding is never discussed; the passage concerns literacy outcomes, not money.",
+        "D": "The text presents the figures as revealing real disparities, not as exaggerated."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In March 1987, a spillway gate failed at the Tamsin River dam, sending a wall of water through three downstream towns. Six lives were lost and damage ran into the millions. The disaster was not unique. Federal records show that more than forty dam failures of comparable scale have occurred in the United States since 1970, most involving gates or spillways that inspectors had flagged years earlier. Engineers now argue that the Tamsin breach should be read not as an accident but as a predictable outcome of deferred maintenance."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It contrasts two competing explanations for the 1987 dam failure.",
+      "It describes a problem, rejects a proposed solution, and offers a new one.",
+      "It presents evidence in chronological order without drawing a conclusion.",
+      "It moves from a specific disaster to a broader pattern and then to its implications."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text opens with the concrete 1987 breach, widens to 'more than forty' comparable failures since 1970, and closes with engineers' interpretation. That is a case-to-pattern-to-implication structure.",
+      "wrong": {
+        "A": "No competing explanations are presented; there is one interpretation offered at the end.",
+        "B": "No solution is proposed or rejected; the passage is analytical, not problem-solution.",
+        "C": "The passage does draw a conclusion ('predictable outcome of deferred maintenance'), so it is not merely chronological."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2011, the Port of Vane launched a pilot program deploying two autonomous ferries on its harbor route. The vessels attracted international attention and won design awards. By 2014, however, both boats had been withdrawn: their sensor systems repeatedly failed in fog, forcing manual intervention that erased any labor savings. Supporters called the shutdown premature, arguing the sensors needed more testing time; critics called it proof that the technology was not ready for passengers. What the episode revealed, observers note, is less about autonomous ships than about how badly harbor pilots can misjudge readiness when publicity outruns engineering."
+    },
+    "stem": "Which choice best states the primary purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To argue that autonomous ferries will soon replace crewed vessels worldwide",
+      "To describe the engineering specifications of the Port of Vane's ferries",
+      "To explain why a well-publicized innovation failed and what the failure reveals",
+      "To compare the Port of Vane's pilot program with similar programs in other ports"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text narrates the pilot's rise and withdrawal, then concludes that the episode shows 'how badly harbor pilots can misjudge readiness.' The purpose is to explain the failure and its lesson.",
+      "wrong": {
+        "A": "The passage describes a withdrawn pilot; it makes no prediction about worldwide replacement.",
+        "B": "Technical specifications are not given; the focus is on the program's outcome and meaning.",
+        "D": "No other ports are mentioned or compared."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe city of Bracken should install license-plate recognition cameras at its metered parking spaces. In a six-month pilot on two streets, confirmed parking violations fell by 40 percent, and meter revenue rose enough to cover the cameras' operating costs within a year. Drivers, the pilot showed, respond quickly to credible enforcement.\n\nText 2\nA 40 percent drop in tickets does not prove that violations fell; it may only prove that enforcement became cheaper and more constant. Bracken's cameras would record every vehicle's movements at all hours, building a database of residents' travel patterns that the city has not shown it can secure. The pilot measured ticketing, not privacy, and the privacy cost is permanent while the revenue benefit is speculative."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the pilot results cited in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "She would accept the 40 percent figure as proof that cameras change driver behavior.",
+      "She would argue the figure reflects increased enforcement capacity rather than reduced violations, and weigh it against privacy costs.",
+      "She would concede the cameras are affordable but deny they generate revenue.",
+      "She would claim the pilot was too short to measure any effect at all."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 explicitly says the drop 'does not prove that violations fell' and calls enforcement 'cheaper and more constant,' then raises privacy costs. B captures both moves.",
+      "wrong": {
+        "A": "Text 2 rejects exactly this interpretation of the figure.",
+        "C": "Text 2 calls the revenue benefit 'speculative,' not nonexistent; it does not deny revenue entirely.",
+        "D": "Text 2 attacks what the pilot measured (ticketing, not privacy), not the pilot's duration."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nMarine biologist Dr. Lena Marsh argues that captive breeding programs for endangered species are a necessary last resort. When wild populations fall below a critical threshold, she writes, breeding centers are the only tool that can prevent extinction while habitat restoration proceeds on its own slower timeline.\n\nText 2\nConservation ecologist Dr. Ravi Anand agrees that some species face imminent extinction, but he argues that captive breeding is routinely overfunded relative to its results. Animals bred for release often lack the survival skills of wild-bred counterparts, and breeding facilities consume resources that could protect the habitat all wild members of the species depend on. For Anand, the question is not whether extinction is near but whether breeding centers are the best use of limited conservation funds."
+    },
+    "stem": "On which point do the authors of Text 1 and Text 2 disagree?",
+    "answer_type": "mc",
+    "choices": [
+      "Whether endangered species face a real risk of extinction",
+      "Whether habitat restoration is needed to save endangered species",
+      "Whether captive breeding deserves priority funding as a conservation tool",
+      "Whether captive-bred animals can survive after release"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Both acknowledge extinction risk and the need for habitat work. They disagree on priority: Marsh treats breeding centers as a necessary tool; Anand calls them 'overfunded' relative to habitat protection.",
+      "wrong": {
+        "A": "Both accept that species face extinction risk; this is common ground, not disagreement.",
+        "B": "Both support habitat restoration; Anand even says breeding funds could go to habitat.",
+        "D": "Anand raises survival-skill concerns, but Marsh does not directly contest release survival; the core clash is funding priority."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n\n• The Night Basket is a community fridge at the corner of 5th and Main in the town of Alder Creek.\n• It operates 24 hours a day and is stocked entirely by donations from local restaurants and residents.\n• Volunteers check and clean the fridge twice daily.\n• About 120 households used the fridge in its first year."
+    },
+    "stem": "The student wants to introduce the Night Basket program to readers who know nothing about it. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The Night Basket, a donation-stocked community fridge at 5th and Main in Alder Creek, is open around the clock and maintained by volunteers.",
+      "About 120 households used the Night Basket in its first year, making it one of the busiest fridges in the state.",
+      "Local restaurants and residents donate food to the Night Basket, which volunteers clean twice a day.",
+      "The Night Basket has operated for over a year and continues to serve Alder Creek residents."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To introduce an unfamiliar program, the sentence should convey what it is, where it is, how it works, and who maintains it. Choice A combines location, hours, sourcing, and volunteers.",
+      "wrong": {
+        "B": "A usage statistic alone does not explain what the program is; 'busiest in the state' is also unsupported by the notes.",
+        "C": "This describes operations but omits where the fridge is, when it is open, and that it is a community fridge.",
+        "D": "This gives almost no substantive information about the program itself."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n\n• Kettle Moraine State Forest's shuttle buses have carried 22 percent more riders since 2021.\n• Each shuttle removes roughly 30 cars from the park's access roads on busy weekends.\n• The forest's trailhead parking lots still overflow on peak days.\n• Park staff want more visitors to leave cars at home."
+    },
+    "stem": "The student wants to explain to park visitors why taking the shuttle supports conservation. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The shuttle has carried 22 percent more riders since 2021 and is expected to keep growing.",
+      "Trailhead parking lots overflow on peak days, frustrating visitors who arrive late.",
+      "Park staff prefer that visitors use the shuttle instead of driving to the trailheads.",
+      "By taking the shuttle, visitors help keep about 30 cars off congested access roads each weekend, reducing traffic pressure on the park."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is to persuade visitors that shuttling supports conservation. Choice B links ridership to a concrete conservation-relevant benefit: removing cars from park roads.",
+      "wrong": {
+        "A": "A ridership statistic alone does not explain the conservation benefit to visitors.",
+        "B": "Parking overflow is a problem statement, not an argument for why the shuttle helps conservation.",
+        "C": "This reports staff preference without giving visitors a reason the shuttle matters environmentally."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a topic, a student has taken the following notes:\n\n• The Fernbank Makerspace offers free membership to all high school students.\n• It needs volunteers to run its Tuesday and Thursday evening workshops.\n• No prior experience is required; training is provided on site.\n• Volunteers commit about three hours per week.\n• Workshops cover woodworking, electronics, and textiles."
+    },
+    "stem": "The student wants to persuade fellow students to volunteer at the Fernbank Makerspace. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The Fernbank Makerspace hosts workshops in woodworking, electronics, and textiles every week.",
+      "Volunteering at the Fernbank Makerspace costs nothing, requires no experience, and takes only about three hours a week.",
+      "The makerspace offers free membership to all high school students who sign up.",
+      "Tuesday and Thursday evenings are when the Fernbank Makerspace holds its workshops."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To persuade students to volunteer, the sentence should remove barriers: no cost, no experience needed, small time commitment. Choice B does all three.",
+      "wrong": {
+        "A": "Listing workshop topics describes the space, not the volunteer opportunity or its low demands.",
+        "C": "Free membership is a benefit of joining, not of volunteering, and does not address the commitment.",
+        "D": "Schedule details alone do not persuade anyone to volunteer."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The ferry operator cut two evening crossings from its March timetable. ______, ridership on the remaining sailings rose by 9 percent."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Consequently,",
+      "For example,",
+      "In other words,",
+      "Nevertheless,"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Reducing service would normally reduce ridership; instead it rose. The transition must signal contrast: 'Nevertheless.'",
+      "wrong": {
+        "A": "'Consequently' signals cause and effect, but fewer crossings causing higher ridership is unexpected, not a direct result.",
+        "B": "'For example' introduces an illustration; the second sentence is a contrasting outcome, not an example.",
+        "C": "'In other words' signals restatement; the second sentence adds new, contrasting information."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Early reviewers dismissed the new carbon-fiber weave as too brittle for bridge use. ______, redesigned versions of the material now appear in the decks of several pedestrian spans."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Consequently,",
+      "Instead,",
+      "Specifically,",
+      "Meanwhile,"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence reports the material's rejection; the second reports its later successful use. 'Instead' marks the reversal between the earlier judgment and the later reality. A time marker such as 'Today' would also work, but among the choices 'Instead' best captures the contrast.",
+      "wrong": {
+        "A": "'Consequently' implies the dismissal caused the later use, which reverses the actual logic.",
+        "C": "'Specifically' narrows a general claim; there is no general claim being specified.",
+        "D": "'Meanwhile' signals simultaneity; the sentences describe different time periods."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The musicians rehearsed for three hours ______ the hall remained empty until noon."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      ", but",
+      ", however,",
+      "but,",
+      "however,"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Two independent clauses need either a comma plus coordinating conjunction or a semicolon. 'But' is a coordinating conjunction, so ', but' correctly joins them.",
+      "wrong": {
+        "B": "'However' is a conjunctive adverb and cannot be spliced between two independent clauses with commas alone; it would need a semicolon or period before it.",
+        "C": "A comma after 'but' wrongly separates the conjunction from the clause it introduces.",
+        "D": "'However' alone cannot join the clauses; without a preceding semicolon or period it produces a run-on."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The exhibit features pottery, textiles, and carved tools ______ all from three coastal regions."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      ",",
+      ":",
+      ";",
+      "."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The phrase 'all from three coastal regions' renames and comments on the preceding list; a colon correctly introduces this explanatory element.",
+      "wrong": {
+        "A": "A comma cannot introduce this kind of summarizing comment after a complete list in this construction; it creates a comma splice-like ambiguity.",
+        "C": "A semicolon must join two independent clauses; what follows is a phrase, not a clause.",
+        "D": "A period would leave 'all from three coastal regions' as a sentence fragment."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Despite the crew's best efforts the fire spread to the eastern ridge by evening."
+    },
+    "stem": "Which choice corrects the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "Despite the crew's best efforts, the fire spread to the eastern ridge by evening.",
+      "Despite the crew's best efforts the fire spread to the eastern ridge, by evening.",
+      "Despite the crew's best efforts; the fire spread to the eastern ridge by evening.",
+      "Despite the crew's best efforts. The fire spread to the eastern ridge by evening."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An introductory dependent clause ('Despite the crew's best efforts') must be followed by a comma before the main clause.",
+      "wrong": {
+        "B": "The comma before 'by evening' wrongly separates the adverbial phrase from the clause it modifies.",
+        "C": "A semicolon cannot follow a dependent clause; semicolons join independent clauses.",
+        "D": "A period after 'efforts' leaves 'Despite the crew's best efforts' as a fragment."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The town's oldest bakery founded in 1898 still uses a wood-fired oven."
+    },
+    "stem": "Which choice corrects the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The town's oldest bakery, founded in 1898 still uses a wood-fired oven.",
+      "The town's oldest bakery, founded in 1898, still uses a wood-fired oven.",
+      "The town's oldest bakery founded in 1898, still uses a wood-fired oven.",
+      "The town's oldest bakery; founded in 1898 still uses a wood-fired oven."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Founded in 1898' is a nonrestrictive participial phrase that must be set off with a pair of commas; only B has both.",
+      "wrong": {
+        "A": "Opens the phrase with a comma but never closes it, leaving the sentence unbalanced.",
+        "C": "Closes the phrase with a comma but never opens it.",
+        "D": "A semicolon cannot introduce a nonrestrictive phrase mid-sentence."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The report and its appendix ______ available online."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "are",
+      "is",
+      "be",
+      "been"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is a compound joined by 'and' — 'the report and its appendix' — so the plural verb 'are' is required.",
+      "wrong": {
+        "B": "'Is' would agree with only one item; the compound subject requires a plural verb.",
+        "C": "'Be' is the base form and cannot serve as the finite verb here.",
+        "D": "'Been' requires an auxiliary verb (e.g., 'have been') and cannot stand alone."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Walking along the harbor wall at dusk, ______"
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "the lighthouse came into view",
+      "the fog began to lift over the water",
+      "the fishing boats returned to the marina",
+      "we watched the lighthouse come into view"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An opening participial phrase must modify the subject of the main clause. Only 'we' can be the ones walking, so B is correct.",
+      "wrong": {
+        "A": "This dangles: the lighthouse cannot be 'walking along the harbor wall.'",
+        "B": "The fog cannot be walking along the wall; dangling modifier.",
+        "C": "The boats cannot be walking along the wall; dangling modifier."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The number of visitors who attended the exhibit ______ higher than organizers expected."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "were",
+      "was",
+      "are",
+      "have been"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'the number,' which is singular; the plural 'visitors' sits inside the modifier 'who attended the exhibit.' A singular verb 'was' is required.",
+      "wrong": {
+        "A": "'Were' agrees with the nearby plural 'visitors,' but the actual subject 'number' is singular.",
+        "C": "'Are' is plural and also wrong in tense for a completed exhibition.",
+        "D": "'Have been' is plural, agreeing with 'visitors' rather than the singular subject 'number.'"
+      }
+    },
+    "source": "test"
+  }
+]
