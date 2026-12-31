@@ -1,0 +1,398 @@
+[
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In right triangle DEF, the right angle is at E. The hypotenuse DF has length 26 and cos F = 12/13. What is the length of EF?",
+    "answer_type": "mc",
+    "choices": ["10", "13", "24", "26"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Relative to angle F, side EF is adjacent and DF is the hypotenuse, so cos F = EF/DF = 12/13. Then EF = (12/13) × 26 = 24.",
+      "wrong": {
+        "A": "10 is the length of DE, the side opposite F (since DE = 26 × 5/13), not the side adjacent to F.",
+        "B": "13 is half the hypotenuse; it comes from treating 12/13 as a literal length rather than a ratio.",
+        "D": "26 is the hypotenuse itself, not a leg."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "An isosceles right triangle has a hypotenuse of length 14\u221a2. What is the length of each leg?",
+    "answer_type": "mc",
+    "choices": ["7", "14", "14\u221a2", "7\u221a2"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "In a 45-45-90 triangle, leg = hypotenuse / \u221a2, so each leg is 14\u221a2 / \u221a2 = 14. Check: 14\u00b2 + 14\u00b2 = 196 + 196 = 392 = (14\u221a2)\u00b2.",
+      "wrong": {
+        "A": "7 results from dividing the hypotenuse by 2\u221a2 instead of \u221a2.",
+        "C": "14\u221a2 is the hypotenuse length, not the leg length.",
+        "D": "7\u221a2 comes from incorrectly halving the hypotenuse first."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In right triangle JKL, the right angle is at L. Angle J has tan J = 5/12, and the side JL adjacent to angle J has length 60. What is the length of the hypotenuse JK?",
+    "answer_type": "mc",
+    "choices": ["25", "60", "85", "65"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "tan J = opposite/adjacent = KL/JL, so KL = (5/12)(60) = 25. Then JK = \u221a(60\u00b2 + 25\u00b2) = \u221a(3600 + 625) = \u221a4225 = 65 (a 5-12-13 triangle scaled by 5).",
+      "wrong": {
+        "A": "25 is the length of the side opposite angle J, not the hypotenuse.",
+        "B": "60 is the adjacent leg, not the hypotenuse.",
+        "C": "85 comes from adding the two legs (60 + 25), which is not how the hypotenuse is found."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In right triangle ABC, the right angle is at C, and sin A = 3/5. What is the value of cos B?",
+    "answer_type": "mc",
+    "choices": ["4/5", "3/5", "5/3", "5/4"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Angles A and B are complementary, and the sine of one acute angle equals the cosine of the other. Equivalently, sin A = BC/AB (side opposite A over hypotenuse) and cos B = BC/AB (side adjacent to B over hypotenuse) — the same ratio. So cos B = 3/5.",
+      "wrong": {
+        "A": "4/5 is cos A (or sin B), not cos B.",
+        "C": "5/3 is the reciprocal of 3/5, which would exceed 1 and cannot be a cosine of an acute angle.",
+        "D": "5/4 is also greater than 1, so it cannot be the cosine of an acute angle."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A lighthouse stands on a cliff 100 feet above the sea. From a boat directly offshore, the angle of depression to the base of the cliff is 30\u00b0. What is the horizontal distance, in feet, from the boat to the base of the cliff?",
+    "answer_type": "mc",
+    "choices": ["50\u221a3", "100\u221a3", "100", "100/\u221a3"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The angle of depression equals the angle of elevation from the boat to the top of the cliff, 30\u00b0. In the right triangle, the vertical leg is 100 and tan 30\u00b0 = 100/d, so d = 100/(1/\u221a3) = 100\u221a3 feet.",
+      "wrong": {
+        "A": "50\u221a3 uses sin 30\u00b0 = 1/2 as if the 100-foot side were the hypotenuse, but it is a leg.",
+        "C": "100 treats the height as equal to the horizontal distance, which would only hold at a 45\u00b0 angle.",
+        "D": "100/\u221a3 comes from multiplying by tan 30\u00b0 instead of dividing by it."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A linear model relates x, the number of weeks a seedling has been growing, to y, its height in centimeters: y = 1.8x + 6. What does the value 1.8 represent in this context?",
+    "answer_type": "mc",
+    "choices": ["The height of the seedling when it was first measured", "The predicted height of the seedling after 1.8 weeks", "The total height the seedling is predicted to reach", "The predicted average increase in height, in centimeters, for each additional week of growth"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "In a linear model y = mx + b, the slope m is the predicted change in y per unit increase in x. Here m = 1.8, so the seedling's height is predicted to increase by about 1.8 cm for each additional week.",
+      "wrong": {
+        "A": "The height at the first measurement is the y-intercept, 6, not the slope 1.8.",
+        "B": "This confuses the slope with evaluating the model at x = 1.8; the question asks what 1.8 itself represents.",
+        "C": "The model has no fixed total height; y keeps increasing as x increases."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A line of best fit for a scatterplot passes through the points (3, 10) and (9, 22). According to this model, what is the predicted value of y when x = 6?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "16",
+    "accepted_answers": ["16"],
+    "explanation": {
+      "solution": "Slope = (22 - 10)/(9 - 3) = 12/6 = 2. Using (3, 10): y - 10 = 2(x - 3). At x = 6, y - 10 = 2(3) = 6, so y = 16. Equivalently, x = 6 is halfway between 3 and 9, so y is halfway between 10 and 22, which is 16."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A scatterplot relates x, hours of daily sunlight, to y, afternoon temperature in \u00b0F, for days where x ranges from 6 to 14. A line of best fit is y = 5x + 30. For which value of x should the researcher be most cautious about using the model's prediction?",
+    "answer_type": "mc",
+    "choices": ["x = 8", "x = 12", "x = 18", "x = 35"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A line of best fit is only reliable for interpolation within the observed range of x-values (6 to 14). x = 8 and x = 12 are inside the range; x = 18 is a modest extrapolation, but x = 35 lies far beyond the data, so its prediction is the least trustworthy.",
+      "wrong": {
+        "A": "x = 8 is well within the observed range, so interpolation is reliable.",
+        "B": "x = 12 is inside the observed range and safe to use.",
+        "C": "x = 18 is outside the range, but only slightly; x = 35 is a far more extreme extrapolation."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The line of best fit for a scatterplot is y = 2x + 5. Which additional data point, if added to the scatterplot, would most likely increase the slope of the line of best fit?",
+    "answer_type": "mc",
+    "choices": ["(1, 20)", "(4, 12)", "(7, 18)", "(10, 25)"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The predicted value at x = 1 is 2(1) + 5 = 7, so (1, 20) lies 13 units far above the line at a low x-value. A high point on the left pulls the left side of the line up, which steepens (increases) the slope. The other points lie essentially on or below the line near the middle or right end.",
+      "wrong": {
+        "B": "(4, 12) is just below the predicted value of 13 at x = 4, slightly flattening the line.",
+        "C": "(7, 18) is about one unit below the predicted value of 19 at x = 7, a negligible downward pull.",
+        "D": "(10, 25) lies exactly on the line, so it would not change the slope."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For a scatterplot, the line of best fit is y = 0.9x + 4. For the data point where x = 10, the actual value of y is 15. What is the residual for this point, defined as actual y minus predicted y?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "2",
+    "accepted_answers": ["2"],
+    "explanation": {
+      "solution": "Predicted y = 0.9(10) + 4 = 9 + 4 = 13. Residual = actual - predicted = 15 - 13 = 2."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A trapezoid has parallel sides of length 10 and 16 and a height of 7. What is the area of the trapezoid?",
+    "answer_type": "mc",
+    "choices": ["112", "182", "91", "26"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Area of a trapezoid = (1/2)(sum of the parallel sides)(height) = (1/2)(10 + 16)(7) = (1/2)(26)(7) = 13 \u00d7 7 = 91.",
+      "wrong": {
+        "A": "112 comes from using only one base (16 \u00d7 7) and ignoring the other parallel side.",
+        "B": "182 is (10 + 16) \u00d7 7 = 182, which forgets the factor of 1/2 in the trapezoid area formula.",
+        "D": "26 is just the sum of the two parallel sides, not an area."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A cube has a total surface area of 96 square units. What is the volume of the cube, in cubic units?",
+    "answer_type": "mc",
+    "choices": ["16", "96", "24", "64"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A cube has 6 congruent square faces, so each face has area 96/6 = 16, giving an edge length of \u221a16 = 4. Volume = 4\u00b3 = 64 cubic units.",
+      "wrong": {
+        "A": "16 is the area of one face, not the volume.",
+        "B": "96 is the surface area itself; volume requires finding the edge length first.",
+        "C": "24 comes from computing 6 \u00d7 4 (number of faces times edge length) instead of cubing the edge length."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A sphere has a radius of 6 centimeters. What is the volume of the sphere, in terms of \u03c0?",
+    "answer_type": "mc",
+    "choices": ["288\u03c0", "144\u03c0", "216\u03c0", "48\u03c0"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "V = (4/3)\u03c0r\u00b3 = (4/3)\u03c0(6\u00b3) = (4/3)\u03c0(216) = 288\u03c0 cubic centimeters.",
+      "wrong": {
+        "B": "144\u03c0 is the surface area, 4\u03c0r\u00b2 = 4\u03c0(36), not the volume.",
+        "C": "216\u03c0 forgets the 4/3 factor and just uses \u03c0r\u00b3.",
+        "D": "48\u03c0 comes from using r\u00b2 instead of r\u00b3, computing (4/3)\u03c0(36) rather than (4/3)\u03c0(216)."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Two rectangular prisms are similar. The smaller prism has a volume of 27 cubic units. Each linear dimension of the larger prism is twice the corresponding dimension of the smaller prism. What is the volume of the larger prism, in cubic units?",
+    "answer_type": "mc",
+    "choices": ["54", "108", "216", "432"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "For similar solids, volumes scale by the cube of the linear scale factor. Here the scale factor is 2, so the volume scale factor is 2\u00b3 = 8. Larger volume = 8 \u00d7 27 = 216 cubic units.",
+      "wrong": {
+        "A": "54 doubles the volume, but volume scales with the cube, not the first power, of the linear factor.",
+        "B": "108 multiplies by 4 (the square of the scale factor), which applies to surface area, not volume.",
+        "D": "432 multiplies by 16, using the fourth power of the scale factor instead of the cube."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A city librarian argues that ending late fines at the public library's branches caused the sharp rise in the return rate of overdue books last year. Although the library also launched a new catalog app during the same period, she notes that returns rose most among members who had previously accumulated fines and therefore had the strongest reason to avoid bringing books back."
+    },
+    "stem": "Which finding, if true, would most directly support the librarian's argument?",
+    "answer_type": "mc",
+    "choices": [
+      "In the first month after fines ended, members with unpaid fines returned books at a higher rate than members who had never been fined.",
+      "Total checkouts across all branches increased by roughly the same percentage as returns did.",
+      "The new catalog app included a feature that automatically emailed overdue notices to members.",
+      "Most of the returned books were fiction titles, the library's most popular category."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The librarian credits the return-rate increase specifically to removing the penalty for lateness. Finding A shows the increase concentrated among the members most affected by the old fine policy, directly supporting that causal claim.",
+      "wrong": {
+        "B": "A general rise in both checkouts and returns could reflect increased overall use or the new app rather than the end of fines.",
+        "C": "An automated reminder feature is an alternative cause for more returns, which would weaken rather than support the fines explanation.",
+        "D": "The genre of returned books is unrelated to why the return rate changed."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A city transportation department credits its new bus-only lane on Main Street with the 18% decline in downtown traffic measured this year. The department points out that the lane opened in March, and traffic counts on Main Street fell sharply after that date."
+    },
+    "stem": "Which finding, if true, would most directly weaken the department's argument?",
+    "answer_type": "mc",
+    "choices": [
+      "Buses using the lane average higher speeds during rush hour than they did before it opened.",
+      "Daily ridership on the buses that use the lane has increased by about 12% since March.",
+      "A comparable downtown corridor in a neighboring city, which has no bus lane, also saw traffic fall by roughly 18% over the same period.",
+      "Traffic counts on Main Street are collected by sensors that do not register bicycles or pedestrians."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The department attributes the traffic decline to the bus lane. If a similar corridor without a lane saw the same decline, the drop is better explained by a broader trend (seasonal, economic, regional), undermining the claim that the lane caused it.",
+      "wrong": {
+        "A": "Faster buses are consistent with the lane working as intended and do not challenge the traffic-decline claim.",
+        "B": "Higher ridership supports the idea that the lane is functioning well, which is not what the argument needs to be weakened on.",
+        "D": "A measurement limitation applies equally before and after the lane opened and does not offer an alternative cause for the decline."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A school district researcher claims that its free breakfast-in-classrooms program improves students' standardized test scores. A critic responds that schools volunteering for the program tend to have more involved parents, who would boost scores regardless of whether breakfast is served."
+    },
+    "stem": "Which finding, if true, would most directly strengthen the researcher's claim against the critic's objection?",
+    "answer_type": "mc",
+    "choices": [
+      "The program costs the district less per student than the previous cafeteria-only breakfast service.",
+      "Teachers report that students who eat breakfast in class are more attentive during morning lessons.",
+      "Schools that adopted the program saw average attendance rise during the first semester.",
+      "In a pilot year, the program was assigned by lottery to half the classrooms within the same schools, and students in participating classrooms scored higher on average than their non-participating classmates."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The critic's objection is that differences in parental involvement, not the program, drive the score gains. The lottery design holds school and parent populations constant and randomly assigns the treatment, so higher scores among participants directly counter that confound.",
+      "wrong": {
+        "A": "Cost savings say nothing about test scores or the parental-involvement confound.",
+        "B": "Improved attentiveness is a plausible mechanism but does not rule out that more involved parents caused both participation and higher scores.",
+        "C": "Higher attendance is an unrelated outcome and does not address the critic's specific objection."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "A marine biologist argues that the recovery of a kelp forest off the Oregon coast is primarily the result of a government program that removed sea urchins, not warmer ocean temperatures. She notes that water temperatures rose gradually across the entire region, yet kelp returned only at sites where urchin densities had been reduced."
+    },
+    "stem": "Which finding, if true, would most directly support the biologist's argument?",
+    "answer_type": "mc",
+    "choices": [
+      "Kelp grown in laboratory tanks thrives at the higher temperatures now typical of the region.",
+      "At two monitored sites where the urchin-removal program was suspended for budget reasons, kelp failed to recover even though water temperatures there rose just as much as at program sites.",
+      "Sea urchin populations declined at every monitored site, including sites where no removal program operated.",
+      "The removal program eliminated roughly 95% of urchins at the sites where it was active."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The biologist claims culling, not warming, drove recovery. Finding B creates a natural comparison: equal warming but no recovery where urchins remained, isolating urchin removal as the cause of kelp return.",
+      "wrong": {
+        "A": "Lab results showing kelp likes warmth support the competing temperature explanation, not the biologist's claim.",
+        "C": "Urchin declines everywhere would suggest kelp recovery is not tied to the removal program, undermining her argument.",
+        "D": "Showing the program was thorough is consistent with her claim but does not help distinguish culling from warming as the cause."
+      }
+    }
+  }
+]
