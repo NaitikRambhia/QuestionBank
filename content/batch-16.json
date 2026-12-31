@@ -1,0 +1,502 @@
+[
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A researcher randomly selects 200 students from a large high school and finds that 68% prefer submitting homework online rather than on paper. The margin of error for this estimate is ±5%. Which interval is the most plausible range for the true percent of all students at the school who prefer online submissions?",
+    "answer_type": "mc",
+    "choices": [
+      "63% to 73%",
+      "68% to 73%",
+      "58% to 68%",
+      "58% to 78%"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A confidence interval is built by adding and subtracting the margin of error from the point estimate. Here, 68% ± 5% gives the interval from 68 − 5 = 63 to 68 + 5 = 73, so 63% to 73%.",
+      "wrong": {
+        "B": "This interval only extends above the estimate and ignores the lower half of the margin of error.",
+        "C": "This interval only extends below the estimate and ignores the upper half of the margin of error.",
+        "D": "This doubles the margin of error on both sides (68 ± 10), which is not what ±5% means."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A polling agency estimates that 45% of adults in a county support a proposed hiking trail, based on a random sample of county adults. The margin of error for the estimate is ±6%. Which statement is best supported by the results?",
+    "answer_type": "mc",
+    "choices": [
+      "Exactly 45% of adults in the county support the proposal.",
+      "The county will approve the proposal.",
+      "It is likely that between 39% and 51% of all adults in the county support the proposal.",
+      "Between 39% and 51% of the adults surveyed support the proposal."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The margin of error applies to the population estimate, not to the sample itself. The plausible range for the true percent of county adults is 45% ± 6%, or 39% to 51%.",
+      "wrong": {
+        "A": "45% is only the sample estimate; the true population value is unlikely to be exactly 45% because of sampling variability.",
+        "B": "The poll measures support for a trail, not whether the county will approve it, and a poll result cannot determine a future vote.",
+        "D": "The margin of error describes uncertainty about the population, not about the sample: the surveyed group produced a single estimate of 45%."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of 400 members of a fitness chain produces an estimate with a margin of error of ±4%. A second random sample of 1,600 members of the same chain is taken under similar conditions. Assuming the variability in the population stays the same, what is the approximate margin of error for the second estimate?",
+    "answer_type": "mc",
+    "choices": [
+      "1%",
+      "4%",
+      "8%",
+      "2%"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The margin of error is approximately inversely proportional to the square root of the sample size. The sample size increased from 400 to 1,600, which is a factor of 4, so the margin of error is divided by √4 = 2: 4% / 2 = 2%.",
+      "wrong": {
+        "A": "Halving the margin of error again would require multiplying the sample size by another factor of 4, giving 6,400 members.",
+        "B": "The margin of error does not stay constant; larger samples produce smaller margins of error.",
+        "C": "This doubles the margin of error, which would result from decreasing the sample size, not increasing it."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A city conducted two independent random polls of 500 residents each about a proposed transit measure, one year apart. The first poll estimated support at 52% with a margin of error of ±4%, and the second poll estimated support at 64% with a margin of error of ±4%. Which conclusion is best supported by the results of the two polls?",
+    "answer_type": "mc",
+    "choices": [
+      "Support for the measure increased by exactly 12 percentage points between the two polls.",
+      "Support for the measure was higher in the second poll than in the first poll.",
+      "The true percentage of residents who support the measure is 64%.",
+      "Support for the measure did not change between the two polls."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first poll's interval is 48% to 56% and the second's is 60% to 68%; these intervals do not overlap, so the data support the conclusion that support was higher in the second poll. The exact size of the difference is uncertain because each estimate carries a margin of error.",
+      "wrong": {
+        "A": "The point estimates differ by 12 percentage points, but the margins of error mean the true difference could be smaller (or larger) than 12 points, so 'exactly' overstates the precision.",
+        "C": "64% is only the second poll's estimate, not the true population value; the true value could be anywhere in the interval 60% to 68%.",
+        "D": "The confidence intervals do not overlap, so the results do provide evidence that support changed rather than stayed the same."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A random sample of 80 marathon finishers has a mean finish time of 3 hours 50 minutes, with a margin of error of ±6 minutes. Which interval is the most reasonable estimate for the mean finish time of all finishers in the marathon?",
+    "answer_type": "mc",
+    "choices": [
+      "3 hours 44 minutes to 3 hours 56 minutes",
+      "3 hours 38 minutes to 3 hours 56 minutes",
+      "3 hours 50 minutes to 3 hours 56 minutes",
+      "3 hours 44 minutes to 4 hours 2 minutes"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add and subtract the margin of error from the sample mean: 3 hours 50 minutes minus 6 minutes is 3 hours 44 minutes, and plus 6 minutes is 3 hours 56 minutes.",
+      "wrong": {
+        "B": "This subtracts 12 minutes (double the margin of error) from the lower bound while using the correct upper bound.",
+        "C": "This interval starts at the point estimate instead of subtracting the margin of error, so it only covers half of the plausible range.",
+        "D": "This adds 12 minutes (double the margin of error) to the upper bound."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which ordered pair (x, y) is a solution of the equation 2x + 3y = 12?",
+    "answer_type": "mc",
+    "choices": [
+      "(0, 5)",
+      "(3, 2)",
+      "(2, 3)",
+      "(4, 2)"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute each pair into 2x + 3y. For (3, 2): 2(3) + 3(2) = 6 + 6 = 12, so (3, 2) is a solution.",
+      "wrong": {
+        "A": "2(0) + 3(5) = 15, which is not 12.",
+        "C": "2(2) + 3(3) = 4 + 9 = 13, which is not 12.",
+        "D": "2(4) + 3(2) = 8 + 6 = 14, which is not 12."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the slope of the line given by the equation 6x − 4y = 10?",
+    "answer_type": "mc",
+    "choices": [
+      "3/2",
+      "−3/2",
+      "2/3",
+      "−2/3"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Rewrite in slope-intercept form: 6x − 4y = 10 → −4y = −6x + 10 → y = (3/2)x − 5/2. The slope is 3/2.",
+      "wrong": {
+        "B": "This has the correct magnitude but the wrong sign; solving for y gives a positive coefficient of x.",
+        "C": "This is the reciprocal of the correct slope, which would result from dividing the wrong terms.",
+        "D": "This is the negative reciprocal of the correct slope, which is the slope of a perpendicular line, not this line."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of the equation y = mx + 7 in the xy-plane passes through the point (2, 1). What is the value of m?",
+    "answer_type": "mc",
+    "choices": [
+      "−3",
+      "−4",
+      "3",
+      "4"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute x = 2 and y = 1: 1 = m(2) + 7 → 2m = −6 → m = −3.",
+      "wrong": {
+        "B": "This comes from computing (1 − 7)/2 incorrectly as −8 instead of −6.",
+        "C": "This has the correct magnitude but the wrong sign; solving 1 = 2m + 7 gives m = −3.",
+        "D": "This results from a sign error when moving 7 to the other side of the equation."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of the equation 2x − 5y = 10 in the xy-plane crosses the x-axis at (a, 0) and the y-axis at (0, b). What is the value of a + b?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "3",
+    "accepted_answers": ["3"],
+    "explanation": {
+      "solution": "For the x-intercept, set y = 0: 2x = 10 → x = 5, so a = 5. For the y-intercept, set x = 0: −5y = 10 → y = −2, so b = −2. Therefore a + b = 5 + (−2) = 3. Check: (5, 0) gives 2(5) − 5(0) = 10 ✓ and (0, −2) gives 2(0) − 5(−2) = 10 ✓."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Line ℓ has equation 2x + 3y = 12. Line m is perpendicular to line ℓ and passes through the point (6, 0). What is the y-intercept of line m?",
+    "answer_type": "mc",
+    "choices": [
+      "9",
+      "6",
+      "−9",
+      "−6"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Line ℓ in slope-intercept form is y = −(2/3)x + 4, so its slope is −2/3. A perpendicular line has slope 3/2. Line m passes through (6, 0), so y = (3/2)(x − 6) = (3/2)x − 9, giving a y-intercept of −9.",
+      "wrong": {
+        "A": "This drops the negative sign; the line falls as x decreases from 6, so the intercept is below the x-axis.",
+        "B": "This confuses the x-coordinate of the given point (6) with the y-intercept; the y-intercept is −9.",
+        "D": "This has the wrong magnitude; the slope of 3/2 multiplied by the horizontal distance 6 gives a vertical drop of 9."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In the xy-plane, a circle has center (−4, 3) and radius 6. Which equation represents the circle?",
+    "answer_type": "mc",
+    "choices": [
+      "(x − 4)² + (y + 3)² = 36",
+      "(x + 4)² + (y − 3)² = 6",
+      "(x − 4)² + (y + 3)² = 6",
+      "(x + 4)² + (y − 3)² = 36"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The standard form is (x − h)² + (y − k)² = r² with center (h, k) = (−4, 3) and r = 6. The signs inside the parentheses are reversed relative to the center, giving (x + 4)² + (y − 3)² = 36.",
+      "wrong": {
+        "A": "This reverses the center to (4, −3) instead of (−4, 3).",
+        "B": "This has the correct center form but uses r = 6 instead of r² = 36.",
+        "C": "This uses the wrong center (4, −3) and also writes the radius instead of its square."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The equation of a circle in the xy-plane is (x − 5)² + (y + 2)² = 49. What are the coordinates of the center of the circle?",
+    "answer_type": "mc",
+    "choices": [
+      "(−5, 2)",
+      "(5, 2)",
+      "(5, −2)",
+      "(−5, −2)"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The standard form is (x − h)² + (y − k)² = r², where the center is (h, k). Here (x − 5)² means h = 5 and (y + 2)² = (y − (−2))² means k = −2, so the center is (5, −2).",
+      "wrong": {
+        "A": "This reverses both signs; the center coordinates are the values subtracted inside the parentheses, with the y-sign flipped.",
+        "B": "This flips only the y-coordinate; (y + 2)² corresponds to k = −2, not 2.",
+        "D": "This flips only the x-coordinate; (x − 5)² corresponds to h = 5, not −5."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The points (2, 7) and (8, 13) are the endpoints of a diameter of a circle in the xy-plane. Which equation represents the circle?",
+    "answer_type": "mc",
+    "choices": [
+      "(x − 5)² + (y − 10)² = 18",
+      "(x − 5)² + (y − 10)² = 36",
+      "(x − 2)² + (y − 7)² = 18",
+      "(x − 5)² + (y − 10)² = 6"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The center is the midpoint of the diameter: ((2 + 8)/2, (7 + 13)/2) = (5, 10). The radius is half the distance between the endpoints: the distance is √(6² + 6²) = √72 = 6√2, so the radius is 3√2 and r² = 18. The equation is (x − 5)² + (y − 10)² = 18.",
+      "wrong": {
+        "B": "This uses r² = 36 instead of 18, corresponding to a radius of 6 rather than the correct radius of 3√2.",
+        "C": "This incorrectly uses an endpoint of the diameter, (2, 7), as the center.",
+        "D": "This uses r² = 6 instead of 18, undercounting the radius squared."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In the xy-plane, the circle with equation x² + y² = 25 intersects the vertical line x = 4 at two points. Which ordered pair is one of the points of intersection?",
+    "answer_type": "mc",
+    "choices": [
+      "(4, 4)",
+      "(4, 5)",
+      "(4, 3)",
+      "(3, 4)"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Points on the line x = 4 must have x-coordinate 4. Substitute into the circle equation: 4² + y² = 25 → 16 + y² = 25 → y² = 9 → y = 3 or y = −3. So (4, 3) is a point of intersection (and (4, −3) is the other).",
+      "wrong": {
+        "A": "(4, 4) lies on the line x = 4 but gives 16 + 16 = 32 ≠ 25, so it is outside the circle.",
+        "B": "(4, 5) lies on the line x = 4 but gives 16 + 25 = 41 ≠ 25, so it is outside the circle.",
+        "D": "(3, 4) satisfies the circle equation but has x = 3, so it does not lie on the line x = 4."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The equation x² + y² − 8x + 6y − 11 = 0 represents a circle in the xy-plane. What is the radius of the circle?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "6",
+    "accepted_answers": ["6", "6.0"],
+    "explanation": {
+      "solution": "Complete the square for each variable: x² − 8x becomes (x − 4)² − 16, and y² + 6y becomes (y + 3)² − 9. Substituting: (x − 4)² − 16 + (y + 3)² − 9 − 11 = 0 → (x − 4)² + (y + 3)² = 36. Since r² = 36, the radius is 6."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Two lines intersect, forming two pairs of vertical angles. The measures of two vertical angles are (7x + 10)° and (3x + 50)°. What is the value of x?",
+    "answer_type": "mc",
+    "choices": [
+      "5",
+      "12",
+      "15",
+      "10"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Vertical angles have equal measures, so 7x + 10 = 3x + 50 → 4x = 40 → x = 10. Check: both angles measure 7(10) + 10 = 80°.",
+      "wrong": {
+        "A": "Setting the angles equal with x = 5 gives 45° and 65°, which are not equal.",
+        "B": "Setting the angles equal with x = 12 gives 94° and 86°, which are not equal.",
+        "C": "Setting the angles equal with x = 15 gives 115° and 95°, which are not equal."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In triangle ABC, AB = AC, so angles B and C are congruent. The measure of angle A is 40° and the measure of angle B is (2x + 10)°. What is the value of x?",
+    "answer_type": "mc",
+    "choices": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The angles of a triangle sum to 180°. Since angles B and C are congruent, each measures (180 − 40)/2 = 70°. Then 2x + 10 = 70 → 2x = 60 → x = 30.",
+      "wrong": {
+        "A": "x = 20 gives angle B = 50°, making the angle sum 40 + 50 + 50 = 140°, not 180°.",
+        "B": "x = 25 gives angle B = 60°, making the angle sum 40 + 60 + 60 = 160°, not 180°.",
+        "D": "x = 35 gives angle B = 80°, making the angle sum 40 + 80 + 80 = 200°, which exceeds 180°."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Lines ℓ and m are parallel and are cut by a transversal. An angle measuring (3x + 15)° and an angle measuring (5x − 25)° are corresponding angles. What is the value of x?",
+    "answer_type": "mc",
+    "choices": [
+      "25",
+      "20",
+      "15",
+      "10"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Corresponding angles formed by a transversal cutting parallel lines are congruent, so 3x + 15 = 5x − 25 → 40 = 2x → x = 20. Check: both angles measure 3(20) + 15 = 75°.",
+      "wrong": {
+        "A": "x = 25 gives angles of 90° and 100°, which are not equal.",
+        "C": "x = 15 gives angles of 60° and 50°, which are not equal.",
+        "D": "x = 10 gives angles of 45° and 25°, which are not equal."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following sets of lengths could be the side lengths of a triangle?",
+    "answer_type": "mc",
+    "choices": [
+      "6, 8, 13",
+      "4, 5, 9",
+      "5, 7, 13",
+      "3, 4, 8"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sum of any two sides of a triangle must be greater than the third side. For 6, 8, 13: 6 + 8 = 14 > 13, 6 + 13 = 19 > 8, and 8 + 13 = 21 > 6, so these lengths can form a triangle.",
+      "wrong": {
+        "B": "4 + 5 = 9, which equals the third side rather than exceeding it, so these lengths cannot form a triangle.",
+        "C": "5 + 7 = 12 < 13, so the two shorter sides cannot reach the longest side.",
+        "D": "3 + 4 = 7 < 8, so the two shorter sides cannot reach the longest side."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In the xy-plane, line ℓ has equation y = 2x + 1 and line m has equation y = −x + 7. The two lines intersect at a point P, forming four angles. What is the tangent of the measure of one of the acute angles formed at P?",
+    "answer_type": "mc",
+    "choices": [
+      "1/3",
+      "−3",
+      "1",
+      "3"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The angle θ between two lines with slopes m₁ and m₂ satisfies tan θ = |(m₁ − m₂)/(1 + m₁m₂)|. Here m₁ = 2 and m₂ = −1, so tan θ = |(2 − (−1))/(1 + 2(−1))| = |3/(−1)| = 3 for the acute angle.",
+      "wrong": {
+        "A": "This is the reciprocal of the correct value, which would come from inverting the tangent formula.",
+        "B": "This is the tangent of the obtuse angle formed at the intersection; the acute angle has tangent 3.",
+        "C": "This results from using only the difference of slopes (or an incorrect formula) rather than the full tangent-of-angle-between-lines expression."
+      }
+    }
+  }
+]
