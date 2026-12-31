@@ -1,0 +1,332 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 8x − 15 = 5x + 6, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["9", "7", "−3", "3"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 5x from both sides: 3x − 15 = 6. Add 15 to both sides: 3x = 21. Divide by 3: x = 7. Check: 8(7) − 15 = 56 − 15 = 41 and 5(7) + 6 = 41.",
+      "wrong": {
+        "A": "Comes from adding 15 and 6 incorrectly or dividing 27 by 3; the correct right side is 6 + 15 = 21, not 27.",
+        "C": "Results from moving the 15 the wrong direction: computing 6 − 15 = −9 and dividing by 3.",
+        "D": "Results from dividing 21 by 7 or otherwise losing track of which side each term belongs to; the coefficient of x after combining is 3, not 7."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 5(3x − 2) = 2(7x + 3) − 4, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["8", "16", "12", "20"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Distribute on both sides: 15x − 10 = 14x + 6 − 4, which simplifies to 15x − 10 = 14x + 2. Subtract 14x: x − 10 = 2. Add 10: x = 12. Check: 5(34) = 170 and 2(87) − 4 = 170.",
+      "wrong": {
+        "A": "Comes from treating −4 as +4 when distributing on the right: 15x − 10 = 14x + 10 gives x = 20, not 8; this choice reflects a sign error earlier in the work.",
+        "B": "Comes from forgetting to subtract the 4, solving 15x − 10 = 14x + 6 to get x = 16.",
+        "D": "Comes from dropping the −4 entirely and adding it instead: 15x − 10 = 14x + 10 gives x = 20."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (3x + 2)/5 = x − 4, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["11", "3", "−3", "9"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Multiply both sides by 5: 3x + 2 = 5x − 20. Subtract 3x: 2 = 2x − 20. Add 20: 22 = 2x, so x = 11. Check: (33 + 2)/5 = 7 and 11 − 4 = 7.",
+      "wrong": {
+        "B": "Comes from only multiplying part of the right side, solving 3x + 2 = 5x − 4 to get 2x = 6 and x = 3.",
+        "C": "Comes from a sign error when isolating x, moving the constant to the wrong side of the equation.",
+        "D": "Comes from subtracting 20 instead of adding it during isolation, producing 2x = 18 and x = 9."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x = −2 is the solution to the equation 4x + k = 9x − 6, what is the value of k?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "−16",
+    "accepted_answers": ["-16"],
+    "explanation": {
+      "solution": "Substitute x = −2 into the equation: 4(−2) + k = 9(−2) − 6, so −8 + k = −18 − 6 = −24. Add 8 to both sides: k = −16. Check: 4(−2) + (−16) = −24 and 9(−2) − 6 = −24."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which ordered pair (x, y) lies on the graph of y = (2/5)x + 6?",
+    "answer_type": "mc",
+    "choices": ["(10, 12)", "(5, 8)", "(−5, 2)", "(15, 14)"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Test each point by substituting its x-value. For (5, 8): (2/5)(5) + 6 = 2 + 6 = 8, which matches the y-value, so (5, 8) lies on the line.",
+      "wrong": {
+        "A": "(2/5)(10) + 6 = 4 + 6 = 10, not 12; the student likely added the fraction to 6 instead of to the product.",
+        "C": "(2/5)(−5) + 6 = −2 + 6 = 4, not 2; the sign of the product was dropped.",
+        "D": "(2/5)(15) + 6 = 6 + 6 = 12, not 14; the y-value does not match the equation."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function g is defined by g(x) = −3x + b. If g(2) = 5, what is the value of g(−4)?",
+    "answer_type": "mc",
+    "choices": ["5", "11", "17", "23"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "First find b: g(2) = −3(2) + b = 5, so −6 + b = 5 and b = 11. Then g(−4) = −3(−4) + 11 = 12 + 11 = 23.",
+      "wrong": {
+        "A": "This is g(2) itself; the student stopped after finding that the function value at 2 is 5.",
+        "B": "This is the value of b, the y-intercept, not g(−4).",
+        "C": "This comes from computing −3(−4) − 11 or another sign slip; the correct calculation is 12 + 11 = 23."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "The table shows selected values of the linear function f.",
+      "columns": ["x", "f(x)"],
+      "rows": [["0", "7"], ["2", "13"], ["4", "19"], ["6", "25"]]
+    },
+    "stem": "What is the slope of the graph of f in the xy-plane?",
+    "answer_type": "mc",
+    "choices": ["4", "6", "7", "3"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Use two rows, for example (0, 7) and (2, 13): slope = (13 − 7)/(2 − 0) = 6/2 = 3. Any pair of rows gives the same slope.",
+      "wrong": {
+        "A": "4 is the horizontal distance between adjacent table rows, not the rate of change.",
+        "B": "6 is the difference in x-values across the whole table, not the slope.",
+        "C": "7 is the y-intercept f(0), not the slope."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is linear, with f(−2) = 5 and f(4) = −1. If f(a) = −7, what is the value of a?",
+    "answer_type": "mc",
+    "choices": ["10", "−4", "4", "−10"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The slope is m = (−1 − 5)/(4 − (−2)) = −6/6 = −1. Using f(4) = −1: f(x) = −(x − 4) − 1 = −x + 3. Set −a + 3 = −7, so a = 10.",
+      "wrong": {
+        "B": "−4 comes from solving −a + 3 = −7 with a sign error, e.g. a = −7 − 3 = −10 then dropping the negative inconsistently.",
+        "C": "4 is the x-value already used in the problem; f(4) = −1, not −7, so it cannot be a.",
+        "D": "−10 comes from the equation a = 7 − 3 with a sign slip; substituting a = −10 gives f(−10) = 13, not −7."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 4x + 3y = 19 and 2x + 3y = 11, what is the value of x in the solution to the system?",
+    "answer_type": "mc",
+    "choices": ["1", "8", "−4", "4"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract the second equation from the first: (4x + 3y) − (2x + 3y) = 19 − 11, so 2x = 8 and x = 4. Then 2(4) + 3y = 11 gives y = 1.",
+      "wrong": {
+        "A": "1 is the value of y, not x; the student solved for the wrong variable.",
+        "B": "8 is the value of 2x before dividing by 2; the student stopped one step early.",
+        "C": "−4 results from subtracting the equations in the wrong order or mishandling signs."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the value of y in the solution to the system of equations y = 4x − 3 and x + y = 12?",
+    "answer_type": "mc",
+    "choices": ["3", "12", "9", "15"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Substitute 4x − 3 for y in the second equation: x + (4x − 3) = 12, so 5x − 3 = 12 and 5x = 15, giving x = 3. Then y = 4(3) − 3 = 9.",
+      "wrong": {
+        "A": "3 is the value of x, not y.",
+        "B": "12 is the constant from the second equation; it is not a coordinate of the solution.",
+        "D": "15 is the value of 5x before dividing; the student forgot to divide by 5."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x, y) is the solution to the system of equations 5x + 2y = 16 and 2x − y = 1, what is the value of x + y?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "5",
+    "accepted_answers": ["5"],
+    "explanation": {
+      "solution": "From the second equation, y = 2x − 1. Substitute into the first: 5x + 2(2x − 1) = 16, so 9x − 2 = 16 and 9x = 18, giving x = 2. Then y = 2(2) − 1 = 3, and x + y = 2 + 3 = 5. Check: 5(2) + 2(3) = 16 and 2(2) − 3 = 1."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A ferry travels 36 kilometers downstream in 2 hours and the same 36 kilometers upstream in 3 hours. What is the speed of the current, in kilometers per hour?",
+    "answer_type": "mc",
+    "choices": ["6", "3", "15", "30"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Downstream speed = 36/2 = 18 km/h; upstream speed = 36/3 = 12 km/h. Let b be the boat's speed in still water and c the current's speed: b + c = 18 and b − c = 12. Adding gives 2b = 30, so b = 15 and c = 3 km/h.",
+      "wrong": {
+        "A": "6 comes from averaging incorrectly or subtracting the speeds and dividing by the wrong number; the difference 18 − 12 = 6 equals 2c, so c = 3.",
+        "C": "15 is the boat's speed in still water, not the current's speed.",
+        "D": "30 is the sum of the two travel speeds (18 + 12), which is not a speed of anything physical here."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following represents all solutions to the inequality 4x − 9 > 11?",
+    "answer_type": "mc",
+    "choices": ["x > 5", "x < 5", "x > 0.5", "x < 0.5"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add 9 to both sides: 4x > 20. Divide by 4 (positive, so the inequality direction stays the same): x > 5.",
+      "wrong": {
+        "B": "x < 5 reverses the inequality; dividing by the positive 4 does not flip the direction.",
+        "C": "x > 0.5 comes from subtracting 9 incorrectly (4x > 2 instead of 4x > 20).",
+        "D": "x < 0.5 combines both the subtraction error and an unnecessary reversal of the inequality."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following represents all solutions to the inequality (2/3)x − 4 ≤ (1/2)x + 1?",
+    "answer_type": "mc",
+    "choices": ["x ≥ 30", "x ≤ 18", "x ≤ 6", "x ≤ 30"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Multiply both sides by 6 to clear fractions: 4x − 24 ≤ 3x + 6. Subtract 3x: x − 24 ≤ 6. Add 24: x ≤ 30.",
+      "wrong": {
+        "A": "x ≥ 30 reverses the inequality; no division by a negative number occurs, so the direction does not flip.",
+        "B": "x ≤ 18 comes from an arithmetic slip when combining constants (e.g. −24 + 6 = −18 instead of moving terms correctly).",
+        "C": "x ≤ 6 comes from forgetting to multiply the constant terms correctly when clearing the fractions."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A water tank can hold at most 600 liters. The tank already contains 210 liters and is being filled at a rate of 30 liters per minute. For how many minutes can the tank be filled before it reaches capacity?",
+    "answer_type": "mc",
+    "choices": ["14", "13", "20", "26"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Let m be the number of minutes. The amount of water is 210 + 30m, and the tank holds at most 600 liters, so 210 + 30m ≤ 600. Subtract 210: 30m ≤ 390, so m ≤ 13. The tank can be filled for at most 13 minutes (at 13 minutes it contains exactly 600 liters).",
+      "wrong": {
+        "A": "14 comes from rounding 13 up, but at 14 minutes the tank would contain 630 liters, exceeding capacity.",
+        "C": "20 comes from dividing 600 by 30 and ignoring the 210 liters already in the tank.",
+        "D": "26 comes from setting up the inequality incorrectly, such as adding 210 to 600 before dividing."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The inequality ax + 12 > 4 has the solution set x > −4. What is the value of a?",
+    "answer_type": "mc",
+    "choices": ["−2", "4", "2", "−4"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 12: ax > −8. Since the solution is x > −4 (greater than, not less than), dividing by a must not flip the inequality, so a > 0 and x > −8/a. Setting −8/a = −4 gives a = 2. Check: 2x + 12 > 4 gives 2x > −8, so x > −4.",
+      "wrong": {
+        "A": "−2 would flip the inequality when dividing, producing x < 4 rather than x > −4.",
+        "B": "4 would give the boundary −8/4 = −2, so the solution would be x > −2, not x > −4.",
+        "D": "−4 is negative and would reverse the inequality direction, giving a solution of the form x < something."
+      }
+    }
+  }
+]
