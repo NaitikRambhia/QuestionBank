@@ -1,0 +1,562 @@
+[
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1934, the town of Elba erected a wooden lookout tower on the summit of Graymere Ridge to spot wildfires. By the mid-1950s, however, fire spotters' planes made the tower obsolete, and Elba considered tearing it down. In 1987, a group of volunteers formed the Friends of the Ridge and began maintaining the structure by hand. Today, climbers still reach the summit by a stairway of 214 steps, and last October a lookout's radio call helped crews contain a grass fire within two hours."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "A chronological account of the tower's history that ends by showing its continued usefulness",
+      "A comparison of the tower with a newer fire-detection technology",
+      "An argument that fire lookout towers should be replaced by drones",
+      "A description of the dangers involved in climbing the ridge"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text moves through time (1934, mid-1950s, 1987, today) and ends with an episode proving the tower still serves a purpose. That is a chronological account ending in demonstrated usefulness.",
+      "wrong": {
+        "B": "The text mentions fire spotters' planes only in passing; it does not compare the tower to another technology in detail.",
+        "C": "Nothing in the text argues the tower should be replaced; its final episode argues the opposite.",
+        "D": "The stairway is mentioned only as a detail; the text is not about climbing dangers."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Few visitors to the coastal town of Sanudo notice the salt flats behind the harbor, yet those flats are essential to the region's ecology. The shallow, mineral-rich water supports millions of tiny shrimp and algae, which in turn feed the migratory shorebirds that stop here each spring. Conservationists estimate that the flats host nearly a third of the eastern population's red knots during peak migration, and local officials have begun fencing off sections to keep off-road vehicles from disturbing the feeding grounds."
+    },
+    "stem": "What is the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To criticize officials for failing to protect the shorebirds",
+      "To argue that visitors should be banned from the harbor area",
+      "To describe the history of salt production in the coastal town",
+      "To explain the ecological importance of a little-noticed feature of Sanudo"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text opens by noting visitors overlook the salt flats, then explains how they support shrimp, algae and shorebirds, and ends with protective fencing. Its purpose is to educate readers about the flats' ecological role.",
+      "wrong": {
+        "B": "The text mentions fencing to protect feeding grounds but never proposes banning visitors outright.",
+        "C": "Salt production history is never discussed; 'salt flats' refers to the landscape, not an industry.",
+        "A": "Officials are described as taking protective action, not failing to act."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Built in 1911, the foghorn on Brannock Pier warned ships away from a reef that claimed three vessels in a single winter. For over a century its deep blast sounded whenever visibility dropped below a quarter mile. In 2014, sensors automated the horn, and keepers no longer lived at the station. Today, the horn still sounds, triggered by the same instruments, yet longtime residents say the silence of the empty keeper's quarters feels stranger than the noise itself."
+    },
+    "stem": "What is the function of the final sentence in the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It provides a technical detail about how the sensors operate",
+      "It summarizes the main argument that automation was a mistake",
+      "It emphasizes the station's lasting emotional significance even after automation",
+      "It introduces an unrelated subject about the keeper's personal life"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The final sentence contrasts the continuing horn with the empty quarters, and the residents' comment about 'strange' silence highlights emotional attachment to the station's history. It underscores the site's enduring significance beyond its function.",
+      "wrong": {
+        "A": "The sentence says nothing about how the sensors work; 'triggered by the same instruments' is the prior clause's detail.",
+        "B": "The text never argues automation was a mistake; it only notes residents' feelings.",
+        "D": "The keeper's quarters are mentioned as part of the station's legacy, not as a new unrelated topic."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Entomologist Dr. Priya Nandakumar has spent a decade documenting where peregrine falcons nest in the city's high-rise buildings. Her team mapped nests across forty towers, recording which ledges the birds preferred and how often they reused them. In 2022, however, the researchers found pairs nesting on three sites where no falcon had ever been recorded. These discoveries, Nandakumar argues, show that urban falcons were overlooked rather than absent."
+    },
+    "stem": "What is the function of the sentence beginning 'These discoveries' in the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It draws a broader conclusion from the findings just described",
+      "It introduces the methodology the researchers used to find nests",
+      "It presents a counterargument to earlier studies of urban wildlife",
+      "It describes the physical characteristics of the falcons' nests"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence 'These discoveries... show that urban falcons were overlooked rather than absent' interprets the 2022 findings, generalizing from specific nests to a claim about the birds' history in the city.",
+      "wrong": {
+        "B": "Methodology was described in the earlier sentences; this sentence interprets results.",
+        "C": "The sentence supports the researchers' own argument; it does not counter earlier studies.",
+        "D": "Ledge preference was mentioned earlier, but this sentence is about what the discoveries mean, not nest appearance."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "During the spring of 2020, when schools closed, teacher Anouk Verhoeven spent two hours each evening phoning families one by one to check which students had internet access and quiet places to work. She kept handwritten notes on her kitchen table and adjusted assignments as she learned each household's limits. Verhoeven's experience illustrates a broader pattern documented in national surveys: the disruptions of remote learning fell unevenly on students whose homes lacked the resources that in-person schooling had quietly provided."
+    },
+    "stem": "What is the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To persuade readers that remote learning should be abandoned entirely",
+      "To recount an anecdote about a teacher while supporting a broader claim about unequal disruption",
+      "To describe the daily routine of a teacher during school closures",
+      "To explain the technical requirements for effective online instruction"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text devotes its first two sentences to Verhoeven's specific actions, then uses the final sentence to frame her story as an 'illustration' of a national pattern. The purpose is anecdote in service of a larger argument.",
+      "wrong": {
+        "A": "The text never evaluates whether remote learning should continue; it only notes uneven impacts.",
+        "C": "Her routine is described, but it serves as evidence for the closing claim, so description alone is incomplete.",
+        "D": "No technical or instructional requirements are discussed."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe city should require new apartment buildings to include green roofs. The layered plantings absorb heat, reduce storm runoff, and can lower summer temperatures in surrounding blocks by several degrees, benefits that justify modest construction costs.\n\nText 2\nGreen roofs do reduce heat on the buildings that can support them, but their added cost, weight limits, and maintenance demands make them impractical for most affordable housing projects, where every dollar in the budget affects whether units get built at all."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the final claim of Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By arguing that the temperature benefits are real but do not justify imposing green roofs on all new construction",
+      "By conceding that green roofs are too expensive but praising their runoff benefits",
+      "By claiming that apartment buildings cannot physically support green roofs",
+      "By agreeing that modest construction costs are justified by the temperature reductions"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1's final claim is that benefits 'justify modest construction costs.' Text 2 acknowledges the heat reduction but argues cost, weight and maintenance make green roofs impractical for affordable housing \u2014 i.e., the benefits do not justify a blanket requirement.",
+      "wrong": {
+        "B": "Text 2 does not praise runoff benefits; it focuses on heat only and never endorses the policy.",
+        "C": "Text 2 says weight limits make roofs impractical for some projects, not that buildings cannot support them at all.",
+        "D": "Text 2 reaches the opposite conclusion, finding the costs unjustified in affordable housing."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nSchools should expand learning beyond the traditional six-hour day. Because students absorb material at different rates, rigid start and finish times leave some behind and bore others; flexible extended schedules would let every student work at a pace that suits them.\n\nText 2\nStudents are not interchangeable parts on an assembly line. A uniform school schedule forces teenagers, whose sleep cycles shift naturally, into hours designed for adults; schools should instead redesign the day around student wellbeing, even if that means shorter instructional blocks."
+    },
+    "stem": "Which choice best states a point on which the authors of the two texts would most likely agree?",
+    "answer_type": "mc",
+    "choices": [
+      "Schools should keep the six-hour day but improve teaching quality",
+      "The current school schedule is too rigid to serve students' varied needs",
+      "Schools should eliminate homework assignments entirely",
+      "Extending the school day improves academic outcomes for all students"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 criticizes 'rigid start and finish times' that ignore different learning rates; Text 2 criticizes the 'uniform school schedule' that ignores teenagers' biology. Both object to the inflexible schedule, though they propose different fixes.",
+      "wrong": {
+        "A": "Text 1 explicitly argues for extending learning beyond six hours; neither text defends the status quo.",
+        "C": "Homework is never mentioned in either text.",
+        "D": "Text 2 argues for shorter instructional blocks, directly opposing longer days."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe Aldervale Museum's virtual tour program should be expanded. High-quality online access lets people in remote regions and with limited mobility experience the collection, and viewership data show that digital visitors now outnumber on-site visitors in most months.\n\nText 2\nDigital tours broaden access but cannot replicate what makes a museum visit meaningful: the scale of the objects, the architecture of the galleries, and the serendipity of wandering. Funding should therefore prioritize restoring the physical galleries so that visitors who do come away leave transformed."
+    },
+    "stem": "Which choice best describes a difference between the texts' positions?",
+    "answer_type": "mc",
+    "choices": [
+      "Text 1 believes virtual tours attract more visitors overall, while Text 2 believes they attract fewer",
+      "Text 1 focuses on viewership data, while Text 2 rejects the use of data entirely",
+      "Text 1 argues that physical visits are uniquely valuable, while Text 2 argues digital visits are",
+      "Text 1 prioritizes expanding digital access, while Text 2 prioritizes improving the physical museum experience"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 urges expanding the virtual tour program; Text 2 argues funding should instead go to restoring physical galleries. The core disagreement is where to invest: digital reach or the in-person experience.",
+      "wrong": {
+        "A": "Text 2 never disputes the viewership numbers; it argues about value, not visitor counts.",
+        "C": "The texts take the opposite stances: Text 1 champions digital access, Text 2 champions physical visits.",
+        "B": "Text 2 does not reject data; it simply makes a different argument about what matters."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe city's transit agency should expand its real-time bus tracking app. Because the app posts each vehicle's location, riders can plan trips confidently, and agencies that provide this transparency consistently see ridership grow \u2014 accuracy of information is what builds public trust in the system.\n\nText 2\nRiders' trust in tracking apps is fragile. When vehicles deviate from posted positions \u2014 as they frequently do during traffic or detours \u2014 passengers learn to ignore the data entirely, and surveys show trust falling faster than the on-time rates themselves."
+    },
+    "stem": "Which choice best states an assumption underlying Text 1 that Text 2 challenges?",
+    "answer_type": "mc",
+    "choices": [
+      "That riders currently lack any way to plan their trips in advance",
+      "That providing accurate real-time information is enough to maintain riders' trust",
+      "That bus ridership is declining across the city",
+      "That tracking apps require expensive new technology to function"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 assumes accurate information builds trust. Text 2 counters that trust depends on the data being accurate in practice \u2014 frequent deviations cause riders to ignore the app, undermining the assumed link between transparency and trust.",
+      "wrong": {
+        "A": "Text 1 never claims riders lack planning options; it argues the app improves planning.",
+        "C": "Text 1 actually claims ridership grows with such apps, the opposite of declining ridership.",
+        "D": "Neither text discusses the cost of the technology."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThis year's Harborview street festival was a clear success for the neighborhood. Organizers reported record attendance, and local business owners said sales during the weekend were the strongest of the year.\n\nText 2\nHarborview's festival figures deserve scrutiny. Organizers acknowledged that most of the food and merchandise vendors were out-of-town chains, while several resident artists who had applied for booths were priced out this year \u2014 suggesting the 'local' success story may be narrower than advertised."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely characterize the claim made in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "As overstated, because much of the reported economic benefit flowed to nonlocal vendors while local artists were excluded",
+      "As accurate but incomplete, because the festival's attendance figures were understated",
+      "As irrelevant, because street festivals do not affect local businesses",
+      "As false, because the festival actually lost money for local vendors"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 does not dispute attendance or revenue but questions who benefited: out-of-town chains dominated, local artists were priced out. It would therefore call Text 1's 'clear success for the neighborhood' claim overstated.",
+      "wrong": {
+        "B": "Text 2 never suggests the figures themselves were understated; it challenges their interpretation.",
+        "C": "Text 2 accepts the festival matters economically but narrows who benefits; it does not call the topic irrelevant.",
+        "D": "Text 2 offers no evidence the festival lost money; it argues the benefits were distributed unevenly."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a speech, a student has taken the following notes:\n- The city opened the 3-mile Greenway Trail along a former rail corridor last spring.\n- The trail logged 1.2 million visits in its first year, exceeding the projected 800,000.\n- Foot traffic to nearby shops rose, and several merchants reported sales increases of about 15 percent.\n- The trail costs the parks department about $40,000 per year in maintenance.\n- Some residents have complained about limited parking near trailheads."
+    },
+    "stem": "The student wants to convince the city council to renew funding for trail maintenance by emphasizing the trail's success. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The Greenway Trail is popular but inconvenient, drawing complaints about parking near its trailheads.",
+      "Built on a former rail corridor, the Greenway Trail now serves more than three miles of walking paths.",
+      "The trail's first year exceeded projections with 1.2 million visits and boosted nearby shops' sales, justifying its $40,000 annual maintenance cost.",
+      "Although the trail requires ongoing maintenance funding, residents have praised its convenience."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is to persuade by emphasizing success. Choice B combines the exceeded usage projection, the economic benefit to shops and the maintenance cost into an argument for continued funding \u2014 the only option that makes the success case.",
+      "wrong": {
+        "A": "This emphasizes a complaint, which argues against the funding goal.",
+        "B": "It gives background facts but nothing about success or funding.",
+        "D": "'Convenience' is not supported by the notes (the complaint was parking), and the statement undercuts the goal."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- Eastview High's robotics team won the regional championship in 2024.\n- The team's annual budget is about $1,200, funded almost entirely by donations.\n- The team grew from 8 members in 2021 to 22 members in 2024.\n- The coach is a volunteer who teaches engineering full-time.\n- The team built its competition rover in six weeks using donated parts."
+    },
+    "stem": "The student is writing an article about the team's growth and wants to persuade the school board to keep supporting it. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Eastview's robotics team depends heavily on donated parts and a volunteer coach to compete.",
+      "The team completed its competition rover in just six weeks, faster than most rival programs.",
+      "The robotics coach at Eastview High is a full-time engineering teacher who volunteers his time.",
+      "Despite a modest donation-funded budget and a volunteer coach, the team grew from 8 to 22 members and won the 2024 regional championship."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To persuade the board to keep supporting the team, the best sentence foregrounds achievement despite low resources: growth (8\u219222) and the championship, framed against the modest budget and volunteer coach. Only B combines these persuasively.",
+      "wrong": {
+        "A": "This emphasizes dependence on donations and volunteers, which could argue the program is fragile rather than worth supporting.",
+        "C": "It describes the coach's situation without connecting it to the team's success or growth.",
+        "B": "'Faster than most rival programs' is unsupported by the notes, and building speed alone doesn't make the persuasion case."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- The Willow Creek mushroom cooperative unites nine small family farms.\n- Member farms sell their mushrooms at farmers markets at prices about 20 percent higher than supermarket mushrooms.\n- Cooperatively grown mushrooms are certified organic and praised by chefs for flavor.\n- Members share the costs of equipment, packaging, and market fees.\n- A cooperative fund covers liability insurance for all members."
+    },
+    "stem": "The student wants to emphasize the advantages of the cooperative model over farms selling independently. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Willow Creek's cooperative charges prices about 20 percent higher than supermarkets for its organically certified mushrooms.",
+      "By sharing equipment, packaging, insurance and market fees, the nine-farm cooperative lets small producers earn premium prices for organic mushrooms they could not sell as easily alone.",
+      "Nine small family farms in Willow Creek joined together to form a mushroom cooperative several years ago.",
+      "Chefs have praised Willow Creek's mushrooms for their flavor at local restaurants."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is to show advantages of cooperation over independent selling. B synthesizes the shared costs (equipment, packaging, insurance, fees) with the premium price and organic quality, directly demonstrating the cooperative advantage.",
+      "wrong": {
+        "A": "The higher prices alone don't show why cooperation is advantageous; they omit the shared-cost mechanism.",
+        "C": "It states a fact about formation but gives no advantage.",
+        "D": "Chef praise is a product-quality detail, not an advantage of the cooperative model."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a grant proposal, a student has taken the following notes:\n- The Greenbank Observatory, completed in 2019, spent three years surveying dwarf galaxies.\n- The survey discovered 11 previously unknown galaxies.\n- All survey data were archived publicly upon completion.\n- More than 400 researchers worldwide have accessed the archive since 2022.\n- The observatory's annual operating cost is approximately $900,000."
+    },
+    "stem": "The student wants to persuade the funding agency that the observatory produces lasting scientific value beyond its original survey. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The observatory's survey cost $900,000 per year to operate after its completion in 2019.",
+      "The survey discovered 11 previously unknown dwarf galaxies during its three-year run.",
+      "Because the survey data were archived publicly, more than 400 researchers worldwide have used them for new studies since 2022.",
+      "Completed in 2019, the Greenbank Observatory surveyed dwarf galaxies for three years."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Lasting scientific value beyond its original survey' requires showing ongoing use of the data. C is the only choice linking public archiving to 400+ researchers reusing the data \u2014 value extending beyond the survey itself.",
+      "wrong": {
+        "A": "The operating cost does not demonstrate scientific value; if anything it argues against funding.",
+        "B": "The 11 discoveries are the survey's own output, not value beyond it.",
+        "D": "This restates basic facts without showing ongoing impact."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- In 2023, the county piloted drone inspections on 12 of its 340 road bridges.\n- Drones identified defects in 9 of the 12 bridges inspected.\n- Two of those defects had been missed by the previous human inspection.\n- Drone inspection cost about 30 percent less per bridge than crew-based inspection.\n- Only three FAA-certified drone operators currently work in the county."
+    },
+    "stem": "The student wants to explain why expanding the drone program to all bridges is currently difficult. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Drone inspections found defects in 9 of the 12 bridges they examined in 2023.",
+      "Although drones are cheaper and found defects human crews missed, expanding to all 340 bridges is limited by the scarcity of FAA-certified operators in the county.",
+      "The county plans to inspect each of its 340 bridges with drones once the program expands.",
+      "Drone inspections cost about 30 percent less per bridge than inspections by human crews."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To explain why expansion is difficult, the sentence must connect the program's promise (cheaper, catches missed defects) to the bottleneck (only three certified operators). Only B does both.",
+      "wrong": {
+        "A": "This reports success but says nothing about why expansion is difficult.",
+        "C": "This states a plan, not a difficulty, and 'plans to' is not in the notes.",
+        "D": "The cost savings support expansion rather than explain its difficulty."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city's new shuttle route cut average commute times by about 20 minutes. ______, several riders reported arriving later because the buses could not maintain the promised frequency."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "However,",
+      "For example,",
+      "As a result,",
+      "Similarly,"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence reports shorter commutes; the second reports riders arriving later \u2014 an opposing outcome. A contrast transition is needed: 'However,'.",
+      "wrong": {
+        "C": "'As a result' would mean the lateness was caused by the route, but the sentences contrast rather than connect cause and effect.",
+        "B": "The second sentence is not an example of the first claim; it contradicts it.",
+        "D": "'Similarly' signals agreement, but the two statements describe opposite outcomes."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "______ the village of Tarn sits only 40 miles from the capital, it has kept traditions that its neighbors long abandoned."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Although,",
+      "Because,",
+      "Moreover,",
+      "Meanwhile,"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Proximity to the capital would be expected to erode traditions, yet Tarn kept them \u2014 a concession. 'Although' correctly signals that the first clause is surprising given the second.",
+      "wrong": {
+        "B": "'Because' would mean proximity caused the traditions to survive, which is illogical.",
+        "C": "'Moreover' adds a similar point; here the clauses contrast.",
+        "D": "'Meanwhile' suggests two simultaneous unrelated events, not a concessive relationship."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The observatory's new camera can capture images in near darkness. ______, astronomers can now observe objects that previously required moonless nights."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "For example,",
+      "In contrast,",
+      "As a result,",
+      "Similarly,"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The camera's low-light capability (first sentence) is the cause; the ability to observe more objects (second sentence) is the effect. 'As a result' marks this cause-and-effect relationship.",
+      "wrong": {
+        "A": "The second sentence is not a specific example of the first; it is a consequence of it.",
+        "B": "Nothing is being contrasted; both sentences align in the same direction.",
+        "D": "'Similarly' compares like things; here one statement produces the other."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The city council praised the housing report as 'comprehensive and urgent.' ______, several members questioned whether its recommendations could realistically be funded within the proposed budget."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "For instance,",
+      "In other words,",
+      "Accordingly,",
+      "Yet"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The council praised the report, but members then raised doubts about funding \u2014 a turn from approval to skepticism. 'Yet' marks this contrast.",
+      "wrong": {
+        "A": "The second sentence is not an example of the praise; it qualifies it.",
+        "B": "'In other words' would restate the praise, but the second sentence introduces a different, opposing point.",
+        "C": "'Accordingly' implies the questions followed logically from the praise, but they push back against it."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The two mayoral candidates agree on the overall level of funding the transit system needs. ______, they disagree sharply about how that money should be spent."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Similarly,",
+      "On the other hand,",
+      "For example,",
+      "Therefore,"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The candidates agree on one dimension (funding level) and disagree on another (allocation). 'On the other hand' signals the pivot from agreement to disagreement within the same comparison.",
+      "wrong": {
+        "A": "'Similarly' would extend the point of agreement, but the second sentence introduces disagreement.",
+        "C": "The second sentence is not an example of the first; it contrasts with it.",
+        "D": "'Therefore' implies the disagreement is a consequence of the agreement, which is illogical."
+      }
+    }
+  }
+]
