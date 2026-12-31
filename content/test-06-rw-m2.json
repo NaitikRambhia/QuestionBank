@@ -1,0 +1,796 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For much of the nineteenth century, physicists believed the Earth was no more than a few hundred million years old. William Thomson, later Lord Kelvin, arrived at this estimate by assuming the planet began as a molten sphere and has been cooling ever since; his calculations of cooling rates yielded an age of roughly 20 to 400 million years, depending on the assumptions used. By the early twentieth century, however, the discovery of radioactivity had changed the picture: geologists showed that the decay of uranium and thorium generates heat within the Earth, slowing its cooling and extending its plausible age to billions of years."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Kelvin's cooling calculations were flawed because he assumed the Earth began as a completely solid sphere rather than a molten one.",
+      "The discovery of radioactivity overturned Kelvin's estimate of Earth's age by revealing an internal source of heat.",
+      "Nineteenth-century physicists rejected geological evidence in favor of mathematical models of planetary cooling.",
+      "Geologists proved that Earth's core remains molten because of ongoing radioactive decay."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage moves from Kelvin's cooling-based estimate (20-400 million years) to the early twentieth-century discovery that radioactive decay generates internal heat, which 'extending its plausible age to billions of years.' The main idea is that radioactivity overturned the earlier estimate. Choice B captures both halves of this arc.",
+      "wrong": {
+        "A": "Kelvin did assume a molten starting sphere; the passage does not call his premise flawed in that way.",
+        "C": "The passage describes physicists arriving at the estimate through calculation, not rejecting geological evidence.",
+        "D": "The passage says radioactive decay slows cooling; it never claims the core's current state was 'proven.'"
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2016, the nonprofit Common Table began collecting surplus produce from farms and grocery stores that would otherwise be discarded and delivering it, free of charge, to food banks across the region. Within five years, the network had grown from 12 partner farms to more than 200, and the food banks it supplied reported that nearly a third of their distributed food came through the program. Organizers credit much of the growth to two changes: a refrigerated truck fleet and agreements that let farmers deduct gleaning labor from their taxes."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Farmers in the region have adopted gleaning as a profitable substitute for selling their harvests at market.",
+      "Food banks across the region have shifted exclusively to farm-sourced produce since 2016.",
+      "Common Table has become a major supplier of food-bank food by solving transportation and cost barriers.",
+      "Tax deductions have made gleaning more profitable for farms than selling produce at market prices."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage tracks Common Table's growth from 12 to 200+ partner farms, notes it supplies nearly a third of food-bank food, and attributes the expansion to logistics (refrigerated trucks) and cost incentives (tax deductions). Choice C summarizes this whole arc.",
+      "wrong": {
+        "A": "The produce is delivered 'free of charge'; the passage never says gleaning is a profitable substitute for selling.",
+        "B": "'Nearly a third' is not 'exclusively,' and the passage does not claim food banks abandoned other sources.",
+        "D": "The deductions cover gleaning labor, not produce sales; nothing says gleaning out-earns the market."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For most of the twentieth century, linguists treated pidgins and creoles as 'broken' or 'debased' versions of European languages—interesting, perhaps, but fundamentally deficient. That view collapsed as fieldwork revealed the opposite: creoles display the full complexity of any natural language, with systematic grammar, rich vocabularies, and expressive resources shaped as much by their speakers' histories as by their European lexifiers. By the 1980s, creoles had moved from the margins of linguistics to its center, furnishing crucial evidence about how languages form and change."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Pidgins and creoles are simpler than European languages because they emerged from limited contact between speakers.",
+      "Once dismissed as deficient, pidgins and creoles are now valued as evidence of how languages form and change.",
+      "Linguists abandoned the study of European languages after discovering the grammatical complexity of creoles.",
+      "Creole grammars derive entirely from the languages of the European colonizers who imposed them."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage contrasts the old view (creoles as 'broken' or 'debased') with the modern one (full complexity, central to the field, evidence about language formation). Choice B states this reversal and its significance.",
+      "wrong": {
+        "A": "The passage argues the opposite: creoles have 'systematic grammar' and 'rich vocabularies,' not simplicity.",
+        "C": "Nothing says linguists stopped studying European languages; creoles moved to the 'center,' not replaced other research.",
+        "D": "The passage says creoles were shaped 'as much by their speakers' histories as by their European lexifiers'—not entirely by colonizers."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Health services researcher Dr. Naomi Nair argues that telehealth should be understood not as a pandemic-era substitute for office visits but as a distinct mode of care with its own advantages. In a two-year study of rural clinics, video visits eliminated three-hour round trips for patients, and clinicians reported that follow-up adherence actually improved because patients could join calls from home. Nair cautions that the model fails for conditions requiring hands-on examination and that broadband gaps exclude some patients entirely. Even so, she contends, for routine follow-ups telehealth is not second-best care but differently shaped care."
+    },
+    "stem": "Which quotation from the text best supports Nair's claim that telehealth offers advantages beyond mere convenience?",
+    "answer_type": "mc",
+    "choices": [
+      "video visits eliminated three-hour round trips for patients",
+      "follow-up adherence actually improved because patients could join calls from home",
+      "the model fails for conditions requiring hands-on examination",
+      "broadband gaps exclude some patients entirely"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The claim is that telehealth has advantages 'beyond mere convenience.' Eliminating travel (A) is the convenience itself. Choice B shows a clinical benefit—improved follow-up adherence—which is an advantage beyond convenience. C and D are Nair's stated limitations, which weaken rather than support the claim.",
+      "wrong": {
+        "A": "Eliminating travel time is exactly the 'convenience' the claim moves beyond; it does not support the stronger claim.",
+        "C": "This is a limitation Nair herself raises; it argues against, not for, telehealth's advantages.",
+        "D": "This is another limitation (unequal access), not evidence of an advantage."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A workforce analyst claims that across four regional job-training programs, lower program completion rates were associated with larger median wage gains one year after graduation.",
+      "columns": [
+        "Program",
+        "Share of enrollees completing the program (%)",
+        "Median wage increase one year later (%)"
+      ],
+      "rows": [
+        ["Program A", "91", "3"],
+        ["Program B", "74", "7"],
+        ["Program C", "58", "11"],
+        ["Program D", "43", "15"]
+      ]
+    },
+    "stem": "Which statement is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "The data support the claim: as completion rates fall from 91 to 43 percent, median wage gains rise from 3 to 15 percent.",
+      "The data contradict the claim because the program with the highest completion rate also produced the largest wage gains.",
+      "The data show that completion rate has no relationship to wage gains because all four programs produced gains.",
+      "The data prove that lower completion rates cause larger wage gains."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Reading the table in order: completion falls 91 → 74 → 58 → 43 while median wage gain rises 3 → 7 → 11 → 15. That inverse pattern is exactly what the analyst claims. Choice A states this supported conclusion.",
+      "wrong": {
+        "B": "Program A has the highest completion (91%) but the smallest wage gain (3%), the opposite of what this choice asserts.",
+        "C": "All programs did produce gains, but the gains are not uniform—they rise steadily as completion falls, so a relationship is visible.",
+        "D": "The table shows an association only; 'prove' and 'cause' overstate what observational data can establish."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the Vellence Recreation Center replaced its two indoor ice rinks with six pickleball courts in March 2020, total facility visits rose 12 percent over the next year. Yet enrollment in the center's learn-to-skate program—which still operates at a smaller off-site rink—fell by half, and its waitlist disappeared. Center staff note that the program continues to advertise at schools and costs the same as before."
+    },
+    "stem": "Which inference is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Families lost interest in skating because pickleball proved more popular than ice skating.",
+      "The enrollment decline is better explained by the loss of on-site skating than by waning interest, since the program's price and outreach are unchanged.",
+      "The learn-to-skate program was quietly discontinued after the rinks closed.",
+      "Families now prefer off-site rinks for skating lessons."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The program still runs at the same price and still recruits at schools, yet enrollment halved right after the main facility lost its ice rinks. The most supported inference is that the decline reflects reduced on-site access/visibility rather than lost interest.",
+      "wrong": {
+        "A": "No data compare the popularity of pickleball and skating; the text only notes overall visits rose.",
+        "C": "The passage explicitly says the program 'still operates' at the off-site rink, so it was not discontinued.",
+        "D": "The program was already at the off-site rink before; nothing shows families newly prefer it."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2019, the county park district replaced two underused tennis courts with a fenced dog park. Attendance at the district's other amenities—picnic shelters, trails, and the outdoor pool—rose that summer, even though the district changed nothing about them. District managers attribute the increase partly to publicity but mostly to a simple observation: many dog owners who came for the park stayed for an hour or more, and a third said they had never visited the other amenities before."
+    },
+    "stem": "Which statement is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The dog park drew new visitors who then used other park amenities during their visits.",
+      "The tennis courts were more popular with visitors than the dog park was.",
+      "The rise in attendance at other amenities was caused entirely by the district's publicity campaign.",
+      "Attendance at the outdoor pool declined after the tennis courts were removed."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Managers say the increase is 'mostly' due to dog owners staying an hour or more and a third having never visited other amenities before—i.e., new visitors from the dog park used the other amenities.",
+      "wrong": {
+        "B": "The tennis courts were described as 'underused,' and no comparison of popularity is given.",
+        "C": "Managers attribute the rise 'mostly' to visitors staying longer, with publicity only 'partly' responsible.",
+        "D": "The pool is listed among amenities whose attendance rose, not declined."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The editor praised the manuscript's ______ style: in a single paragraph the novelist conveyed a family's twenty-year estrangement through the contents of one kitchen drawer."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "verbose",
+      "ornate",
+      "succinct",
+      "circuitous"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The novelist conveys a whole family's 'twenty-year estrangement' in 'a single paragraph' through one small detail—an economy of expression. 'Succinct' means briefly and clearly expressed, fitting exactly.",
+      "wrong": {
+        "A": "'Verbose' means wordy—the opposite of compressing a twenty-year story into one paragraph.",
+        "B": "'Ornate' means elaborately decorated, which says nothing about the compression being praised.",
+        "D": "'Circuitous' means roundabout or indirect, not economical."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The airline's apology for the twelve-hour tarmac delay was ______: a single sentence, issued eleven hours after passengers finally deplaned, offering a voucher 'good for future travel' and nothing more."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "heartfelt",
+      "exhaustive",
+      "profuse",
+      "pro forma"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "A one-sentence apology sent eleven hours late with a token voucher and 'nothing more' was performed merely as a formality. 'Pro forma' means done as a routine or customary gesture rather than out of genuine feeling, matching the description.",
+      "wrong": {
+        "A": "'Heartfelt' means sincere and deeply felt—the curt, delayed wording contradicts sincerity.",
+        "B": "'Exhaustive' means thorough and complete—the apology is the opposite: a single sentence.",
+        "C": "'Profuse' means lavish or abundant—the apology is minimal, not abundant."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The conservator dismissed rumors that the canvas was a modern fake, noting that the forger had been ______: not only did he copy the composition, but he replicated the craquelure of the varnish and the weave of the original linen."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "perfunctory",
+      "derivative",
+      "scrupulous",
+      "cursory"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Copying the composition is ordinary, but replicating the craquelure and the linen weave shows painstaking attention to detail. 'Scrupulous' here means extremely careful and thorough, which explains why the conservator takes the forgery seriously.",
+      "wrong": {
+        "A": "'Perfunctory' means done carelessly or as a minimum—contradicted by the obsessive detail.",
+        "B": "'Derivative' means copied from something else; it describes the painting's origin but not the care evident in the work.",
+        "D": "'Cursory' means hasty and superficial—the opposite of replicating craquelure and weave."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The modern zipper began not on clothing but on mailbags. In 1893, Whitcomb Judson patented a 'clasp locker'—a series of interlocking teeth drawn together by a slider—for sealing heavy canvas mail sacks. Judson's device proved unreliable and found little use until Swedish-born engineer Gideon Sundback redesigned it in 1913 with far more teeth per inch and a smoother mechanism. Sundback's 'separable fastener,' marketed first to boots and later to garments, became the zipper we know today."
+    },
+    "stem": "Which choice best states the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To argue that zippers gradually replaced buttons as the most common clothing fastener.",
+      "To describe the engineering methods Sundback used to manufacture his fastener.",
+      "To trace the zipper's evolution from a mailbag fastener to a garment staple.",
+      "To explain why canvas mail sacks were difficult to seal without specialized equipment."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text moves chronologically from Judson's 1893 mailbag 'clasp locker' through Sundback's 1913 redesign to the modern garment zipper. Its purpose is to trace that evolution.",
+      "wrong": {
+        "A": "The passage never compares zippers to buttons or discusses their adoption rate.",
+        "B": "The passage mentions only the design change (more teeth per inch, smoother mechanism), not manufacturing methods.",
+        "D": "The mailbag context is background for the zipper's origin, not the subject of an explanation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 1858, after two failed attempts, engineers finally laid a telegraph cable across the Atlantic Ocean, linking Britain and North America for the first time. Queen Victoria and President Buchanan exchanged congratulatory messages that took hours to transmit. The celebration was brief, however: within weeks the cable failed, and it would take another eight years and several more attempts before a durable link was established."
+    },
+    "stem": "How does the final sentence contribute to the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It describes in detail why the cable failed so soon after it was laid.",
+      "It tempers the celebration by revealing the link was short-lived and later success required years of further effort.",
+      "It praises the engineers' persistence in completing the project on schedule.",
+      "It explains how the cable's design was improved for the next attempt."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The final sentence contrasts the 'brief' celebration with the cable's rapid failure and the eight more years needed for a durable link—qualifying the earlier triumph.",
+      "wrong": {
+        "A": "The passage gives no technical explanation for the failure.",
+        "C": "The sentence undercuts the triumph rather than praising anyone's persistence or schedule.",
+        "D": "No design improvements are described; the passage only notes further attempts were needed."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Daniel Burnham's plan for the 1893 World's Columbian Exposition in Chicago called for classical, orderly 'White City' architecture. Into this serene scheme, fair officials inserted an audacious counterpoint: a 264-foot steel wheel designed by George Washington Gale Ferris Jr., taller than anything then built. Critics dismissed the wheel as a vulgar toy unworthy of a serious exposition. Yet it became the fair's most popular attraction, drawing millions of riders, and its success proved that spectacle could coexist with—and even outdraw—the fair's high-minded ideals."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It presents the wheel as a deliberate contrast to the fair's design and shows that the critics' judgment was ultimately overturned.",
+      "It describes the engineering challenges of building the wheel in chronological order.",
+      "It compares the 1893 exposition with earlier world's fairs to explain the wheel's origins.",
+      "It argues that the exposition abandoned its classical ideals in favor of profit."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text sets the wheel ('audacious counterpoint') against the 'White City' scheme, records critics' dismissal, then shows the wheel became the most popular attraction—overturning their judgment.",
+      "wrong": {
+        "B": "No engineering process is described; the focus is the wheel's place in the fair and its reception.",
+        "C": "No other world's fairs are mentioned.",
+        "D": "The wheel coexisted with the ideals rather than replacing them; the passage says spectacle could 'coexist with' them."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nState legislatures should make the first two years of community college free for all residents. Community college is the most direct route for working adults and recent high school graduates to earn credentials, and removing tuition removes the largest single barrier to enrollment. States that have tried the policy report enrollment gains within the first year.\n\nText 2\nUniversal free community college is poorly targeted: most students who enroll already planned to attend and could afford the tuition, while the students most in need are often priced out by living costs, not tuition. Targeted grants tied to family income would help far more students per dollar spent."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal described in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By endorsing it, because removing tuition removes the largest barrier to enrollment.",
+      "By arguing that it would spend money on students who do not need help while leaving the neediest students still unable to attend, and that targeted aid would be more effective.",
+      "By claiming that community colleges lack the capacity to absorb the additional students.",
+      "By proposing that all public colleges, not just community colleges, should become tuition-free."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 directly attacks the universality of Text 1's proposal: it says most enrollees could already afford tuition, that the truly needy are blocked by living costs, and that targeted grants would help 'far more students per dollar.' Choice B captures this objection and alternative.",
+      "wrong": {
+        "A": "This is Text 1's position; Text 2 explicitly calls the targeting 'poor.'",
+        "C": "Capacity is never mentioned in either text.",
+        "D": "Text 2 proposes income-targeted grants, not extending free tuition to all public colleges."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nNASA should transition low-Earth orbit to commercially operated space stations within the decade. Government-led stations cost billions per year to maintain, while private companies have already demonstrated they can build and launch crew vehicles at a fraction of the price. Handing routine orbital operations to industry would free NASA's budget for deep-space exploration.\n\nText 2\nCommercial stations can handle cargo and perhaps short tourist visits, but continuous crewed research requires reliability, security clearances, and scientific priorities that profit-driven operators cannot guarantee. A government station, though expensive, remains the only platform where long-term microgravity research can proceed without interruption."
+    },
+    "stem": "On which point do the authors of the texts disagree?",
+    "answer_type": "mc",
+    "choices": [
+      "Whether private companies have the technical ability to build crew vehicles.",
+      "Whether a government-led station should eventually be replaced by commercial stations.",
+      "Whether low-Earth orbit research requires a continuously crewed presence.",
+      "Whether deep-space exploration should be NASA's top priority."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 argues for transitioning to commercial stations; Text 2 argues government stations must remain because commercial operators cannot guarantee the reliability and priorities continuous research needs. That is the point of disagreement. Both texts accept that commercial vehicles exist (A is not disputed), and neither denies research happens in orbit.",
+      "wrong": {
+        "A": "Both texts acknowledge private crew-vehicle success; Text 2's objection is about stations, not vehicles.",
+        "C": "Text 2 explicitly says continuous crewed research is required; Text 1 does not deny it—it just thinks commercial stations could host it.",
+        "D": "Text 1 mentions freeing budget for deep space, but Text 2 never addresses exploration priorities."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- The Corby Aquatic Center reopened in May after an $11 million renovation.\n- It now offers a 50-meter lap pool, a warm-water therapy pool, and a splash pad for children under five.\n- New accessible lifts serve all three pools.\n- Summer membership costs $45 per person or $120 per family.\n- In its first month, the center recorded 18,000 visits—40 percent more than the same month last year."
+    },
+    "stem": "The student wants to introduce readers to the renovated center's new features. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The renovated Corby Aquatic Center now offers a 50-meter lap pool, a warm-water therapy pool, and a splash pad, all with accessible lifts for swimmers with disabilities.",
+      "The Corby Aquatic Center reopened in May after an $11 million renovation and recorded 18,000 visits in its first month.",
+      "Summer membership at the Corby Aquatic Center costs $45 per person or $120 per family.",
+      "The Corby Aquatic Center's new splash pad serves children under five, though its therapy pool is reserved for medical referrals."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is to introduce the new features. Choice A lists all three new pools and the accessible lifts—the features. Choice B reports cost and attendance, C reports pricing, and D invents a restriction ('reserved for medical referrals') not in the notes.",
+      "wrong": {
+        "B": "It emphasizes renovation cost and attendance, not the features themselves.",
+        "C": "Membership pricing is irrelevant to introducing features.",
+        "D": "The notes say nothing about the therapy pool being restricted; this adds unsupported information."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- The city of Oakhurst is weighing a proposal to build an anaerobic digester at its wastewater treatment plant.\n- The digester would convert up to 40,000 tons of food waste per year into biogas for the plant's generators.\n- Officials estimate the facility could supply about 8 percent of the plant's electricity needs.\n- Construction would cost roughly $12 million, with a state grant covering half.\n- Nearby residents have raised concerns about truck traffic and odors; engineers say a biofilter and enclosed bays would limit both.\n- If approved, construction would take about 18 months."
+    },
+    "stem": "The student wants to present both the advantages and the drawbacks of the digester proposal. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The proposed digester would convert up to 40,000 tons of food waste into biogas yearly, potentially supplying about 8 percent of the plant's electricity, though nearby residents have raised concerns about truck traffic and odors.",
+      "The city of Oakhurst plans to build an anaerobic digester that will supply all of the wastewater plant's electricity needs for an estimated $12 million.",
+      "An anaerobic digester at the Oakhurst wastewater plant would create jobs and eliminate the city's landfill entirely, according to engineers.",
+      "Residents near the Oakhurst wastewater plant oppose the digester proposal because of truck traffic, odor, and the $12 million cost."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires both benefits and obstacles. Choice A gives the waste-to-energy benefit (40,000 tons, 8% of electricity) and the residents' concerns. Choice B exaggerates ('all' vs 8%), C invents benefits not in the notes (jobs, eliminating landfill), and D presents only obstacles and omits the engineers' mitigation and the benefits.",
+      "wrong": {
+        "B": "The notes say about 8 percent of electricity needs, not 'all.'",
+        "C": "The notes mention no job creation and no claim that the landfill would be eliminated.",
+        "D": "This is one-sided: it omits the benefits entirely and misstates the $12 million as a resident concern rather than a construction cost partly covered by a grant."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a proposal, a student has taken the following notes:\n- The student-run IT club refurbishes donated laptops for local families.\n- Last year the club repaired 140 devices; 60 percent went to households earning below the median income.\n- Parts and software licenses cost the club about $3,100 annually, funded by small donations.\n- The club requests $5,000 from the school to hire a part-time technician and expand to Chromebooks and tablets.\n- A survey of 200 families on the waitlist found that 70 percent need a device for a student in the household."
+    },
+    "stem": "The student wants to convince the board to fund the program's expansion. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The IT club repaired 140 donated laptops last year and requests $5,000 to hire a technician and expand its device-refurbishing program.",
+      "The IT club's refurbishing program serves households earning below the median income, and a survey found that 70 percent of waitlisted families need a device for a student.",
+      "The IT club requests $5,000 from the school, an amount equal to roughly 1.6 times its current annual parts budget.",
+      "The IT club was founded by students and has repaired donated laptops for local families since last year."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To persuade, the sentence should connect demonstrated need and impact to the request. Choice B shows who is served (below-median-income households), documented demand (70% of waitlist need devices for students), and implicitly justifies expansion. Choice A is factual but flat; C uses an irrelevant budget ratio; D is vague history.",
+      "wrong": {
+        "A": "It states facts but does not make a persuasive case linking need to the funding ask.",
+        "C": "Comparing the ask to the parts budget is arithmetic, not persuasion, and omits who benefits.",
+        "D": "It gives background but no evidence of impact or reason to fund now."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The vineyard's new wind machines protected the blossoms during the April freeze. ______, the farm's crop insurance premium fell by nearly a fifth the following year."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "However,",
+      "As a result,",
+      "For instance,",
+      "In contrast,"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence describes a consequence of the first: because the wind machines saved the crop, the insurance premium dropped. 'As a result' marks that cause-effect relationship.",
+      "wrong": {
+        "A": "'However' signals contrast, but the premium fell because of the protection, not despite it.",
+        "C": "'For instance' introduces an example, but the premium drop is a consequence, not an illustration.",
+        "D": "'In contrast' again signals opposition where the relationship is causal."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The sailing team's membership doubled after it moved practices to the gym's mezzanine. ______, its budget stayed flat, since dues cover only boards, sails, and launch fees."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "For example,",
+      "Similarly,",
+      "Therefore,",
+      "However,"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Doubling membership would normally mean higher costs, yet the budget stayed flat—a contrast. 'However' signals that unexpected opposition.",
+      "wrong": {
+        "A": "The flat budget is not an example of membership growth; it cuts against expectations.",
+        "B": "'Similarly' implies the budget stayed flat in the same way membership doubled, which is not the relationship.",
+        "C": "'Therefore' would make the flat budget a consequence of growth, but it is actually a surprising exception explained by dues covering only equipment."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The award ceremony begins at seven doors open thirty minutes earlier."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The award ceremony begins at seven doors open thirty minutes earlier.",
+      "The award ceremony begins at seven, doors open thirty minutes earlier.",
+      "The award ceremony begins at seven; doors open thirty minutes earlier.",
+      "The award ceremony begins at seven and, doors open thirty minutes earlier."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence contains two independent clauses ('The award ceremony begins at seven' and 'doors open thirty minutes earlier') joined by nothing. A semicolon correctly separates them.",
+      "wrong": {
+        "A": "This is a run-on: two complete sentences fused with no punctuation.",
+        "B": "A comma alone cannot join two independent clauses; this is a comma splice.",
+        "D": "The comma after 'and' is misplaced—it wrongly splits the second clause rather than joining the first two properly."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The director of the program a former teacher announced the winners on Saturday."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The director of the program a former teacher announced the winners on Saturday.",
+      "The director of the program, a former teacher announced the winners on Saturday.",
+      "The director of the program, a former teacher, announced the winners on Saturday.",
+      "The director of the program; a former teacher, announced the winners on Saturday."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'A former teacher' is a nonrestrictive appositive renaming 'the director of the program.' Nonrestrictive elements must be set off by a pair of commas—one before and one after.",
+      "wrong": {
+        "A": "Without commas, 'a former teacher' reads as part of the subject and the sentence loses its appositive structure.",
+        "B": "Only the opening comma is present; the closing comma is missing, leaving the appositive unclosed.",
+        "D": "A semicolon cannot set off an appositive, and the resulting fragments are ungrammatical."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The restaurateur kept the café's original recipes which had changed little since 1962 and added a small bakery counter."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The restaurateur kept the café's original recipes which had changed little since 1962 and added a small bakery counter.",
+      "The restaurateur kept the café's original recipes, which had changed little since 1962 and added a small bakery counter.",
+      "The restaurateur kept the café's original recipes, which had changed little since 1962, and added a small bakery counter.",
+      "The restaurateur kept the café's original recipes which had changed little since 1962, and added a small bakery counter."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'Which had changed little since 1962' is a nonrestrictive clause and needs commas on both sides. The second comma also marks where the clause ends and the compound predicate 'and added' resumes, so both commas are required.",
+      "wrong": {
+        "A": "The nonrestrictive clause is unpunctuated, and the sentence becomes ambiguous about what 'added' refers to.",
+        "B": "Only the opening comma is present; without the closing comma, 'and added a small bakery counter' is trapped inside the which-clause.",
+        "D": "The comma after '1962' appears but the opening comma before 'which' is missing, so the clause is still not properly set off."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The results however surprised even the most optimistic researchers."
+    },
+    "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "The results however, surprised even the most optimistic researchers.",
+      "The results, however surprised even the most optimistic researchers.",
+      "The results however surprised, even the most optimistic researchers.",
+      "The results, however, surprised even the most optimistic researchers."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'However' is a nonessential interrupter within the sentence and must be set off by a pair of commas: 'The results, however, surprised...'",
+      "wrong": {
+        "A": "Only the second comma is present; the interrupter is not fully set off.",
+        "B": "Only the first comma is present; the interrupter is not fully set off.",
+        "C": "The comma after 'surprised' wrongly separates the verb from its object and leaves 'however' unpunctuated."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For decades the manuscripts ______ untouched in a climate-controlled vault beneath the library."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "lay",
+      "laid",
+      "lie",
+      "lain"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The manuscripts 'recline' or 'rest'—the intransitive verb 'lie.' The sentence needs the simple past, which is 'lay.' ('For decades' signals a completed past state.)",
+      "wrong": {
+        "B": "'Laid' is the past tense of transitive 'lay' (to put something down); it requires an object, which 'untouched manuscripts' cannot supply here.",
+        "C": "'Lie' is the present tense; 'for decades' calls for the past.",
+        "D": "'Lain' is the past participle, which needs an auxiliary like 'had' or 'have.'"
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The agency's inspector general released ______ findings on Tuesday, noting that three of the five studies it reviewed had 'methodological gaps.'"
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "it's",
+      "their",
+      "its",
+      "there"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The blank needs the singular possessive pronoun for 'the agency's inspector general': 'its findings.' Although the inspector general is a person, the pronoun refers to the office/agency as a singular entity, and the possessive (not the contraction 'it's' = 'it is') is required.",
+      "wrong": {
+        "A": "'It's' means 'it is'—a contraction, not a possessive.",
+        "B": "'Their' is plural; the subject 'inspector general' is singular, so the possessive must be 'its.'",
+        "D": "'There' indicates location or introduces a clause; it cannot show possession."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The volunteer ______ the coordinator praised most was a retired civil engineer."
+    },
+    "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "who",
+      "whose",
+      "which",
+      "whom"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The relative pronoun is the object of 'praised' (the coordinator praised the volunteer), so the objective case 'whom' is required: 'the volunteer whom the coordinator praised most.'",
+      "wrong": {
+        "A": "'Who' is the subject/nominative case; here the pronoun receives the action of 'praised,' so the objective 'whom' is needed.",
+        "B": "'Whose' shows possession and does not fit the object-of-verb slot.",
+        "C": "'Which' refers to things, not people."
+      }
+    },
+    "source": "test"
+  }
+]

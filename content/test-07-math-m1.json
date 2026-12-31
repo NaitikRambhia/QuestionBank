@@ -1,0 +1,548 @@
+[
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 2(3x - 1) = 5x + 7, what is the value of x?",
+  "answer_type": "mc",
+  "choices": [
+   "-5",
+   "5",
+   "8",
+   "9"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Distribute the 2: 6x - 2 = 5x + 7. Subtract 5x from both sides: x - 2 = 7. Add 2: x = 9. Check: 2(3(9) - 1) = 2(26) = 52 and 5(9) + 7 = 52.",
+   "wrong": {
+    "A": "This comes from a sign error when moving terms, such as writing 6x - 5x = -7 - 2.",
+    "B": "This comes from subtracting 2 instead of adding it: 6x - 5x = 7 - 2 gives x = 5.",
+    "C": "This comes from distributing incorrectly as 6x - 1 = 5x + 7, which gives x = 8."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If (2x + 7)/5 = 3, what is the value of x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "4",
+  "accepted_answers": [
+   "4"
+  ],
+  "explanation": {
+   "solution": "Multiply both sides by 5: 2x + 7 = 15. Subtract 7: 2x = 8. Divide by 2: x = 4. Check: (2(4) + 7)/5 = 15/5 = 3."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which ordered pair (x, y) is a solution to the equation 2x + 7y = 33?",
+  "answer_type": "mc",
+  "choices": [
+   "(3, 6)",
+   "(6, 3)",
+   "(5, 5)",
+   "(1, 4)"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Substitute each pair. For (6, 3): 2(6) + 7(3) = 12 + 21 = 33, which matches. The other pairs give 48, 45, and 30 respectively.",
+   "wrong": {
+    "A": "2(3) + 7(6) = 6 + 42 = 48, not 33.",
+    "C": "2(5) + 7(5) = 10 + 35 = 45, not 33.",
+    "D": "2(1) + 7(4) = 2 + 28 = 30, not 33."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The linear function f satisfies f(1) = 10 and f(5) = 2. What is the x-intercept of the graph of y = f(x) in the xy-plane?",
+  "answer_type": "mc",
+  "choices": [
+   "(6, 0)",
+   "(0, 6)",
+   "(-6, 0)",
+   "(12, 0)"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The slope is (2 - 10)/(5 - 1) = -8/4 = -2, so f(x) = -2x + b. Using f(1) = 10: 10 = -2(1) + b, so b = 12 and f(x) = -2x + 12. The x-intercept occurs where f(x) = 0: 0 = -2x + 12 gives x = 6, so the intercept is (6, 0).",
+   "wrong": {
+    "B": "(0, 6) is the y-intercept of the line, not the x-intercept; the y-intercept is actually (0, 12).",
+    "C": "A sign error in solving -2x + 12 = 0 produces -6 instead of 6.",
+    "D": "12 is the y-intercept value of the function, not an x-coordinate of an intercept."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function V(t) = 8400 - 350t models the value, in dollars, of a machine t years after it is purchased. What is the value of the machine, in dollars, 10 years after it is purchased?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "4900",
+  "accepted_answers": [
+   "4900"
+  ],
+  "explanation": {
+   "solution": "Substitute t = 10: V(10) = 8400 - 350(10) = 8400 - 3500 = 4900. The machine is worth $4,900 after 10 years."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 2x + y = 13 and x + 2y = 14, what is the value of x + y in the solution to the system?",
+  "answer_type": "mc",
+  "choices": [
+   "4",
+   "5",
+   "9",
+   "27"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Adding the two equations gives 3x + 3y = 27, so x + y = 9. (Solving fully: x = 4 and y = 5, and indeed 4 + 5 = 9.)",
+   "wrong": {
+    "A": "4 is the value of x in the solution, not x + y.",
+    "B": "5 is the value of y in the solution, not x + y.",
+    "D": "27 is 3x + 3y, the sum of the left sides; it must be divided by 3 to get x + y."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If (x, y) is the solution to the system of equations x + 2y = 11 and 3x - y = 5, what is the value of x + y?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "7",
+  "accepted_answers": [
+   "7"
+  ],
+  "explanation": {
+   "solution": "From the second equation, y = 3x - 5. Substitute into the first: x + 2(3x - 5) = 11, so 7x - 10 = 11 and x = 3. Then y = 3(3) - 5 = 4, and x + y = 3 + 4 = 7. Check: 3 + 2(4) = 11 and 3(3) - 4 = 5."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear inequalities in 1 or 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following represents all solutions to the inequality 4x + 3 >= 19?",
+  "answer_type": "mc",
+  "choices": [
+   "x < 4",
+   "x <= 4",
+   "x >= 4",
+   "x > 4"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Subtract 3 from both sides: 4x >= 16. Divide by 4 (a positive number, so the inequality direction stays the same): x >= 4.",
+   "wrong": {
+    "A": "This reverses the inequality direction; dividing by the positive 4 does not flip the sign.",
+    "B": "The endpoint 4 is included because the inequality is >=, not <.",
+    "D": "The endpoint 4 must be included since 4(4) + 3 = 19 satisfies the inequality."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following is equivalent to (x + 9)(x - 4)?",
+  "answer_type": "mc",
+  "choices": [
+   "x^2 - 5x - 36",
+   "x^2 + 5x - 36",
+   "x^2 + 5x + 36",
+   "x^2 + 13x - 36"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Apply FOIL: (x + 9)(x - 4) = x^2 - 4x + 9x - 36 = x^2 + 5x - 36.",
+   "wrong": {
+    "A": "This results from subtracting the middle terms instead of adding them: -4x - 9x = -13x is not used here; the correct middle term is +5x.",
+    "C": "This keeps the correct middle term but uses the wrong sign on the constant: 9 times -4 gives -36, not +36.",
+    "D": "This adds 9 + 4 = 13 for the middle coefficient instead of combining -4x + 9x = 5x."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "For x not equal to -3/2, the expression (6x^2 + 13x + 6)/(2x + 3) is equivalent to 3x + k, where k is a constant. What is the value of k?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "2",
+  "accepted_answers": [
+   "2"
+  ],
+  "explanation": {
+   "solution": "Factor the numerator: 6x^2 + 13x + 6 = (2x + 3)(3x + 2), since (2x + 3)(3x + 2) = 6x^2 + 4x + 9x + 6. Dividing by (2x + 3) leaves 3x + 2, so k = 2."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following is a solution to the equation x^2 - 5x - 14 = 0?",
+  "answer_type": "mc",
+  "choices": [
+   "2",
+   "7",
+   "-7",
+   "5"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Factor: x^2 - 5x - 14 = (x - 7)(x + 2), so the solutions are x = 7 and x = -2. Of the choices, only 7 is a solution.",
+   "wrong": {
+    "A": "Substituting 2 gives 4 - 10 - 14 = -20, not 0.",
+    "C": "Substituting -7 gives 49 + 35 - 14 = 70, not 0.",
+    "D": "Substituting 5 gives 25 - 25 - 14 = -14, not 0."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the solution to the equation sqrt(2x + 3) = 5?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "11",
+  "accepted_answers": [
+   "11"
+  ],
+  "explanation": {
+   "solution": "Square both sides: 2x + 3 = 25. Subtract 3: 2x = 22. Divide by 2: x = 11. Check: sqrt(2(11) + 3) = sqrt(25) = 5."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Two consecutive positive even integers have a product of 168. What is the larger of the two integers?",
+  "answer_type": "mc",
+  "choices": [
+   "12",
+   "16",
+   "18",
+   "14"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Let the smaller even integer be n, so the larger is n + 2. Then n(n + 2) = 168, so n^2 + 2n - 168 = 0. Factoring: (n + 14)(n - 12) = 0, giving n = 12 (positive). The larger integer is 12 + 2 = 14. Check: 12 x 14 = 168.",
+   "wrong": {
+    "A": "12 is the smaller of the two integers; the question asks for the larger one.",
+    "B": "16 and 18 are not consecutive even integers with product 168: 16 x 18 = 288.",
+    "C": "18 does not pair with a consecutive even integer to give 168: 16 x 18 = 288 and 18 x 20 = 360."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = 2x^2 + 3x - 4. What is the value of f(3)?",
+  "answer_type": "mc",
+  "choices": [
+   "23",
+   "31",
+   "27",
+   "14"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "f(3) = 2(3)^2 + 3(3) - 4 = 2(9) + 9 - 4 = 18 + 9 - 4 = 23.",
+   "wrong": {
+    "B": "31 comes from a sign error on the constant term: 18 + 9 + 4 instead of 18 + 9 - 4.",
+    "C": "27 comes from dropping the -4 term: 18 + 9 = 27.",
+    "D": "14 comes from omitting the 3x term entirely: 18 - 4 = 14."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x^2 + bx + c, where b and c are constants. The graph of y = f(x) in the xy-plane has a vertex at the point (4, -9). What is the value of c?",
+  "answer_type": "mc",
+  "choices": [
+   "-9",
+   "7",
+   "-25",
+   "-57"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The x-coordinate of the vertex is -b/2 = 4, so b = -8. Since the vertex is on the graph, f(4) = -9: 16 + (-8)(4) + c = -9, so 16 - 32 + c = -9 and c = 7.",
+   "wrong": {
+    "A": "-9 is the y-coordinate of the vertex, not the value of c.",
+    "C": "This ignores the bx term: solving 16 + c = -9 gives c = -25, but the vertex x-coordinate forces b = -8.",
+    "D": "This results from using b = 8 instead of b = -8: 16 + 32 + c = -9 gives c = -57."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = ax^2 + bx + c, where a, b, and c are constants and a is not equal to 0. The graph of y = f(x) in the xy-plane has x-intercepts at (-3, 0) and (5, 0), and f(0) = -15. What is the minimum value of f(x)?",
+  "answer_type": "mc",
+  "choices": [
+   "-16",
+   "-15",
+   "-10",
+   "1"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "With x-intercepts -3 and 5, f(x) = a(x + 3)(x - 5). Then f(0) = a(3)(-5) = -15a = -15, so a = 1 and f(x) = x^2 - 2x - 15. The vertex is at x = -(-2)/2 = 1, and f(1) = 1 - 2 - 15 = -16.",
+   "wrong": {
+    "B": "-15 is the y-intercept f(0), not the minimum value of the function.",
+    "C": "This comes from evaluating at the wrong point or an arithmetic error in f(x) = x^2 - 2x - 15.",
+    "D": "1 is the x-coordinate of the vertex, not the minimum value."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Percentages",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The number of members of a club increased from 240 to 300. By what percent did the number of members increase?",
+  "answer_type": "mc",
+  "choices": [
+   "20%",
+   "60%",
+   "125%",
+   "25%"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The increase is 300 - 240 = 60 members. The percent increase is 60/240 x 100% = 25%.",
+   "wrong": {
+    "A": "20% comes from dividing the increase 60 by the new total 300 instead of the original 240.",
+    "B": "60% treats the raw difference of 60 members as a percentage without dividing by the original value.",
+    "C": "125% is 300/240 x 100%, which is the new value as a percent of the old, not the percent increase."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Probability and conditional probability",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A committee of 2 people is to be selected at random from a group consisting of 5 men and 4 women. What is the probability that the committee includes exactly one woman?",
+  "answer_type": "mc",
+  "choices": [
+   "5/9",
+   "5/18",
+   "13/18",
+   "1/6"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The total number of committees is C(9, 2) = 36. Exactly one woman means choosing 1 of 4 women and 1 of 5 men: 4 x 5 = 20 committees. The probability is 20/36 = 5/9.",
+   "wrong": {
+    "B": "5/18 comes from using 9 x 8 = 72 ordered pairs in the denominator without accounting for unordered committees properly, or from a partial counting error.",
+    "C": "13/18 is the probability of at least one woman on the committee, not exactly one.",
+    "D": "1/6 is the probability that both members are women, C(4, 2)/36 = 6/36."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "One quart of paint covers 40 square feet of wall. A room has 300 square feet of wall to paint. How many quarts of paint are needed to cover the wall?",
+  "answer_type": "mc",
+  "choices": [
+   "6",
+   "7",
+   "8",
+   "7.5"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The rate is 40 square feet per quart, so the number of quarts needed is 300/40 = 7.5.",
+   "wrong": {
+    "A": "6 quarts would cover only 240 square feet, not 300.",
+    "B": "7 quarts would cover only 280 square feet, short of 300.",
+    "C": "8 quarts covers 320 square feet, more than needed; the exact amount is 7.5 quarts."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A right pyramid has a square base with side length 9 and a height of 12. What is the volume of the pyramid?",
+  "answer_type": "mc",
+  "choices": [
+   "108",
+   "243",
+   "972",
+   "324"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The volume of a pyramid is (1/3) x base area x height. The base area is 9^2 = 81, so the volume is (1/3)(81)(12) = 27 x 12 = 324.",
+   "wrong": {
+    "A": "108 comes from dividing by an extra factor or using a base area of 27 instead of 81.",
+    "B": "243 comes from multiplying 81 x 3 instead of applying the 1/3 factor correctly.",
+    "C": "972 is 81 x 12, which forgets the 1/3 factor in the pyramid volume formula."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The sum of the interior angles of a polygon is 1260 degrees. How many sides does the polygon have?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "9",
+  "accepted_answers": [
+   "9"
+  ],
+  "explanation": {
+   "solution": "The sum of the interior angles of an n-sided polygon is (n - 2)(180). Set (n - 2)(180) = 1260: n - 2 = 7, so n = 9. Check: a nonagon has (9 - 2)(180) = 1260 degrees."
+  },
+  "source": "test"
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A right triangle has a hypotenuse of length 15 and one acute angle measuring 28 degrees. Which of the following expressions represents the length of the longer leg of the triangle?",
+  "answer_type": "mc",
+  "choices": [
+   "15 sin(28°)",
+   "15 tan(28°)",
+   "15 cos(28°)",
+   "15/cos(28°)"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The longer leg is adjacent to the 28° angle (the side next to it that is not the hypotenuse). By right-triangle trigonometry, adjacent = hypotenuse x cos(angle), so the longer leg is 15 cos(28°).",
+   "wrong": {
+    "A": "15 sin(28°) gives the side opposite the 28° angle, which is the shorter leg.",
+    "B": "15 tan(28°) mixes up the ratio; tangent is opposite over adjacent, not a length formula from the hypotenuse.",
+    "D": "15/cos(28°) inverts the cosine ratio incorrectly; adjacent equals hypotenuse times cosine, not divided by it."
+   }
+  },
+  "source": "test"
+ }
+]
