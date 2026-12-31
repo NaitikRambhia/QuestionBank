@@ -1,0 +1,465 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 5(x - 3) = 2x + 9, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["-2", "4", "8", "12"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Distribute the 5: 5x - 15 = 2x + 9. Subtract 2x from both sides: 3x - 15 = 9. Add 15: 3x = 24. Divide by 3: x = 8. Check: 5(8 - 3) = 5(5) = 25 and 2(8) + 9 = 25.",
+      "wrong": {
+        "A": "Comes from a sign error when moving the 15: solving 3x = -6 gives x = -2.",
+        "B": "Comes from distributing incorrectly as 5x - 3 = 2x + 9, which gives 3x = 12 and x = 4.",
+        "D": "Comes from dividing 24 by 2 instead of by 3 after reaching 3x = 24."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 6(x + 2) = 4(x + 5) + 10, what is the value of x?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "9",
+    "accepted_answers": ["9", "9.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "Distribute on both sides: 6x + 12 = 4x + 20 + 10, which simplifies to 6x + 12 = 4x + 30. Subtract 4x: 2x + 12 = 30. Subtract 12: 2x = 18. Divide by 2: x = 9. Check: 6(11) = 66 and 4(14) + 10 = 56 + 10 = 66."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The point (t, 3t - 1) lies on the line given by the equation 4x - y = 5. What is the value of t?",
+    "answer_type": "mc",
+    "choices": ["4", "-4", "5", "6"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Substitute x = t and y = 3t - 1 into 4x - y = 5: 4t - (3t - 1) = 5. Distribute the negative sign: 4t - 3t + 1 = 5, so t + 1 = 5 and t = 4. Check: the point is (4, 11), and 4(4) - 11 = 16 - 11 = 5.",
+      "wrong": {
+        "B": "Comes from a sign error, such as solving t + 1 = 5 as t = -4 or mishandling the negative sign in -(3t - 1).",
+        "C": "Comes from dropping the +1, solving 4t - 3t = 5 to get t = 5 without distributing the negative sign correctly.",
+        "D": "Comes from writing t - 1 = 5 after combining terms incorrectly, then adding 1 to get t = 6."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of the linear function f passes through the points (2, 10) and (6, 2) in the xy-plane. What is the x-coordinate of the x-intercept of the graph?",
+    "answer_type": "mc",
+    "choices": ["-7", "2", "14", "7"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The slope is (2 - 10)/(6 - 2) = -8/4 = -2. Using (2, 10): f(x) = -2x + b gives 10 = -4 + b, so b = 14 and f(x) = -2x + 14. The x-intercept occurs when f(x) = 0: -2x + 14 = 0 gives x = 7.",
+      "wrong": {
+        "A": "Comes from a sign error in the slope or intercept, producing x = -7 instead of x = 7.",
+        "B": "2 is the x-coordinate of one of the given points, not the x-intercept.",
+        "C": "14 is the y-intercept of the line, not the x-intercept."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is linear, and f(x + 2) = f(x) + 6 for all values of x. What is the slope of the graph of y = f(x)?",
+    "answer_type": "mc",
+    "choices": ["1/3", "2", "3", "6"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "For a linear function f(x) = mx + b, an increase of 2 in the input changes the output by m(2) = 2m. The given condition says this change equals 6, so 2m = 6 and m = 3. Check with f(x) = 3x + b: f(x + 2) = 3x + 6 + b = f(x) + 6 for any b.",
+      "wrong": {
+        "A": "Comes from inverting the ratio, computing 2/6 instead of 6/2.",
+        "B": "Comes from treating the input shift of 2 as the slope without dividing the output change by 2.",
+        "D": "Comes from reporting the output change of 6 as the slope without accounting for the input shift of 2."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 2x + 3y = 19 and x - y = 2, what is the value of x^2 - y^2?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "16",
+    "accepted_answers": ["16", "16.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "From x - y = 2, y = x - 2. Substitute into 2x + 3y = 19: 2x + 3(x - 2) = 19, so 5x - 6 = 19 and 5x = 25, giving x = 5 and y = 3. Then x^2 - y^2 = 25 - 9 = 16. (Equivalently, x^2 - y^2 = (x + y)(x - y) = 8(2) = 16.)"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the value of y in the solution to the system of equations 4x - y = 9 and 2x + y = 3?",
+    "answer_type": "mc",
+    "choices": ["1", "3", "5", "-1"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Add the two equations to eliminate y: (4x - y) + (2x + y) = 9 + 3 gives 6x = 12, so x = 2. Substitute into 2x + y = 3: 4 + y = 3, so y = -1. Check: 4(2) - (-1) = 9 and 2(2) + (-1) = 3.",
+      "wrong": {
+        "A": "Comes from a sign error when solving 4 + y = 3, reporting y = 1 instead of y = -1.",
+        "B": "3 is the constant term on the right side of 2x + y = 3, not the value of y.",
+        "C": "Comes from adding 4 + y = 3 incorrectly to get y = 5 or from substituting into the wrong equation."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 5(2x - 1) - 3(x + 4) > 2(x - 7) + 9, which of the following represents all solutions for x?",
+    "answer_type": "mc",
+    "choices": ["x > 12/5", "x < 12/5", "x > -12/5", "x < -12/5"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Distribute on both sides: 10x - 5 - 3x - 12 > 2x - 14 + 9, which simplifies to 7x - 17 > 2x - 5. Subtract 2x: 5x - 17 > -5. Add 17: 5x > 12. Divide by 5 (positive, so the inequality direction is unchanged): x > 12/5.",
+      "wrong": {
+        "B": "Reverses the inequality direction even though both sides were only added to and multiplied by positive numbers.",
+        "C": "Comes from a sign error when moving the 17, producing 5x > -12 instead of 5x > 12.",
+        "D": "Combines both errors: a sign error producing -12/5 and a reversed inequality direction."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which expression is equivalent to (3x - 2)(x + 4)?",
+    "answer_type": "mc",
+    "choices": ["3x^2 + 6x - 8", "3x^2 + 14x - 8", "3x^2 + 10x + 8", "3x^2 + 10x - 8"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Apply FOIL: (3x)(x) + (3x)(4) + (-2)(x) + (-2)(4) = 3x^2 + 12x - 2x - 8 = 3x^2 + 10x - 8.",
+      "wrong": {
+        "A": "Comes from an incorrect middle term, such as computing 12x - 2x as 4x instead of 10x.",
+        "B": "Comes from adding the middle terms with the wrong sign, computing 12x + 2x = 14x instead of 12x - 2x.",
+        "C": "Comes from a sign error on the constant term, writing +8 instead of -8."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x ≠ -4, which expression is equivalent to (x^2 + x - 12)/(x + 4)?",
+    "answer_type": "mc",
+    "choices": ["x + 3", "x - 12", "x - 3", "x^2 - 3"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Factor the numerator: x^2 + x - 12 = (x + 4)(x - 3). The expression becomes (x + 4)(x - 3)/(x + 4) = x - 3 for x ≠ -4.",
+      "wrong": {
+        "A": "Comes from factoring the numerator as (x + 4)(x + 3), a sign error in finding two numbers that multiply to -12 and add to 1.",
+        "B": "Comes from canceling only part of the numerator, treating the quotient as if it were x - 12.",
+        "D": "Comes from failing to factor at all and simply dropping the denominator."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the sum of the solutions to the equation x^2 - 9x + 20 = 0?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "9",
+    "accepted_answers": ["9", "9.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "Factor: x^2 - 9x + 20 = (x - 4)(x - 5) = 0, so the solutions are x = 4 and x = 5. Their sum is 4 + 5 = 9. (This also follows from Vieta's formulas: the sum of the roots equals -(-9)/1 = 9.)"
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x^2 + y^2 = 25 and x + y = 7, what is the value of xy?",
+    "answer_type": "mc",
+    "choices": ["11", "12", "13", "24"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Square the second equation: (x + y)^2 = 49, so x^2 + 2xy + y^2 = 49. Substitute x^2 + y^2 = 25: 25 + 2xy = 49, so 2xy = 24 and xy = 12.",
+      "wrong": {
+        "A": "Comes from an off-by-one arithmetic error after reaching 2xy = 24.",
+        "C": "Comes from an arithmetic slip when subtracting 25 from 49 or dividing by 2.",
+        "D": "Comes from forgetting to divide by 2, reporting 49 - 25 = 24 as the value of xy instead of 2xy."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "How many distinct real solutions does the equation (x - 3)(x + 2) = (x - 1)^2 have?",
+    "answer_type": "mc",
+    "choices": ["1", "0", "2", "Infinitely many"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Expand both sides: the left side is x^2 - x - 6 and the right side is x^2 - 2x + 1. Setting them equal gives x^2 - x - 6 = x^2 - 2x + 1. The x^2 terms cancel: -x - 6 = -2x + 1, so x = 7. This is a single linear equation with exactly one solution.",
+      "wrong": {
+        "B": "Comes from assuming the equation has no solution after the x^2 terms cancel, or from a sign error that produces a contradiction.",
+        "C": "Comes from assuming a quadratic equation always has two solutions, without noticing the equation reduces to a linear one.",
+        "D": "Comes from canceling the x^2 terms on both sides and incorrectly treating the remaining equation as an identity."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the minimum value of f(x) = x^2 - 12x + 38?",
+    "answer_type": "mc",
+    "choices": ["6", "2", "14", "38"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The parabola opens upward, so its minimum occurs at the vertex. The vertex is at x = -(-12)/(2·1) = 6. Then f(6) = 36 - 72 + 38 = 2. Equivalently, f(x) = (x - 6)^2 + 2, whose minimum value is 2.",
+      "wrong": {
+        "A": "6 is the x-coordinate of the vertex, not the minimum value of the function.",
+        "C": "Comes from an arithmetic error when evaluating f(6) or completing the square.",
+        "D": "38 is the constant term of the function, not its minimum value."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graphs of f(x) = x^2 - 6x + 10 and g(x) = -x^2 + 6x - 8 intersect at how many points?",
+    "answer_type": "mc",
+    "choices": ["0", "2", "1", "4"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Set f(x) = g(x): x^2 - 6x + 10 = -x^2 + 6x - 8. Bring all terms to one side: 2x^2 - 12x + 18 = 0, or x^2 - 6x + 9 = 0, which factors as (x - 3)^2 = 0. This has exactly one solution, x = 3, so the graphs intersect at exactly one point, (3, 1).",
+      "wrong": {
+        "A": "Comes from miscomputing the discriminant of x^2 - 6x + 9 as negative, or from assuming the upward and downward parabolas cannot meet.",
+        "B": "Comes from assuming two quadratic graphs always intersect twice, missing that the equation has a repeated root.",
+        "D": "Comes from adding the degrees of the two functions or otherwise overcounting possible intersection points."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If f(x) = x^2 + 3x - 4, what is the value of f(-3)?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "-4",
+    "accepted_answers": ["-4", "-4.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "f(-3) = (-3)^2 + 3(-3) - 4 = 9 - 9 - 4 = -4."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The ratio of members who prefer hiking to members who prefer biking in a club is 4 to 3. If the club has 35 members, how many members prefer hiking?",
+    "answer_type": "mc",
+    "choices": ["15", "20", "21", "25"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The ratio 4:3 means 7 equal parts in total. Each part represents 35/7 = 5 members. Hikers correspond to 4 parts: 4 × 5 = 20 members.",
+      "wrong": {
+        "A": "15 is the number of members who prefer biking (3 parts × 5), not hiking.",
+        "C": "Comes from dividing 35 by 5 instead of 7 to find the part size, or another incorrect partition of the ratio.",
+        "D": "Comes from using 5 parts for hikers instead of 4, giving 5 × 5 = 25."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A coach recorded the number of hours x that each of four club members practiced per week and their score y on a skills assessment.",
+      "columns": ["Hours practiced (x)", "Score (y)"],
+      "rows": [["1", "64"], ["3", "72"], ["5", "80"], ["7", "88"]]
+    },
+    "stem": "Based on a linear model fitted to the data, what is the predicted score when a member has practiced for 10 hours?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "100",
+    "accepted_answers": ["100", "100.0"],
+    "source": "test",
+    "explanation": {
+      "solution": "The data are perfectly linear: each increase of 2 hours in x corresponds to an increase of 8 in y, so the slope is 8/2 = 4. Using (1, 64): 64 = 4(1) + b gives b = 60, so the model is y = 4x + 60. At x = 10: y = 4(10) + 60 = 100."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "At a middle school, the 30 students with the lowest scores on a diagnostic test were enrolled in a new tutoring program. On the next test, their average score rose by 9 points, while the school-wide average stayed essentially flat. School officials conclude that the tutoring program caused the improvement. Which statement best identifies a flaw in this reasoning?",
+    "answer_type": "mc",
+    "choices": [
+      "The sample of 30 students is too small to support any conclusion about the program's effectiveness.",
+      "The school-wide average staying flat proves that the tutoring program had no effect on the students who received it.",
+      "The diagnostic test and the follow-up test measured different mathematical skills.",
+      "Students selected for having the lowest scores were likely to score higher on a later test even without tutoring, so the gain may reflect regression toward the mean rather than the program."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "The students were selected precisely because they scored lowest, and unusually low scores tend to be followed by higher scores on a subsequent test even without intervention (regression toward the mean). With no comparison group of similar low-scoring students who did not receive tutoring, the 9-point gain cannot be confidently attributed to the program.",
+      "wrong": {
+        "A": "A sample of 30 can support conclusions; the real problem is the absence of a control group and the regression-to-the-mean effect, not the sample size.",
+        "B": "A flat school-wide average is consistent with the tutoring helping only the enrolled students; it does not disprove an effect.",
+        "C": "Nothing in the study indicates the two tests measured different skills; this is an unsupported assumption."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The measure of an acute angle is 24 degrees less than the measure of its complement. What is the measure, in degrees, of the angle?",
+    "answer_type": "mc",
+    "choices": ["33", "24", "57", "66"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "Let the angle measure x degrees. Its complement measures 90 - x degrees. The angle is 24 degrees less than its complement: x = (90 - x) - 24. Then 2x = 66, so x = 33. Check: the complement is 57 degrees, and 57 - 24 = 33.",
+      "wrong": {
+        "B": "24 is the stated difference between the angle and its complement, not the measure of the angle.",
+        "C": "57 is the measure of the complement; this comes from swapping which angle is 24 degrees smaller.",
+        "D": "66 comes from computing 90 - 24 without accounting for the fact that the angle itself must also be subtracted."
+      }
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In a 30°-60°-90° triangle, the hypotenuse has length 14. What is the length of the shorter leg?",
+    "answer_type": "spr",
+    "choices": [],
+    "correct_answer": "7",
+    "accepted_answers": ["7", "7.0", "7/1"],
+    "source": "test",
+    "explanation": {
+      "solution": "In a 30°-60°-90° triangle, the side opposite the 30° angle (the shorter leg) is half the hypotenuse. So the shorter leg is 14/2 = 7."
+    }
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Circles",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "From a point P outside a circle, a tangent segment PT has length 12, and a secant from P intersects the circle at points A and B, where A is the nearer intersection and PA = 8. What is the length of PB?",
+    "answer_type": "mc",
+    "choices": ["10", "18", "20", "36"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "source": "test",
+    "explanation": {
+      "solution": "By the tangent-secant power theorem, PT^2 = PA · PB. So 12^2 = 8 · PB, giving 144 = 8 · PB and PB = 18.",
+      "wrong": {
+        "A": "10 is the length of the chord AB (PB - PA = 18 - 8), not the distance PB from P to the farther intersection.",
+        "C": "20 comes from adding the tangent length and the near segment (12 + 8) instead of applying the power-of-a-point relationship.",
+        "D": "36 comes from dividing 144 by 4 instead of by 8 when solving 144 = 8 · PB."
+      }
+    }
+  }
+]
