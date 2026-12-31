@@ -1,0 +1,466 @@
+[
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If 3(2x \u2212 5) = 4x + 7, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["4", "6", "11", "22"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Distribute on the left: 6x \u2212 15 = 4x + 7. Subtract 4x from both sides: 2x \u2212 15 = 7. Add 15 to both sides: 2x = 22. Divide by 2: x = 11. Check: 3(2(11) \u2212 5) = 3(17) = 51 and 4(11) + 7 = 51.",
+      "wrong": {
+        "A": "This comes from a sign error when moving the constant term, such as writing 2x \u2212 15 = \u22127 or 2x = 8.",
+        "B": "This comes from distributing incorrectly, for example treating 3(2x \u2212 5) as 6x \u2212 5, which gives 6x \u2212 5 = 4x + 7 and x = 6.",
+        "D": "This is the value of 2x before dividing by 2; the equation was solved only partway."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 1 variable",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What value of x satisfies the equation 7x \u2212 3(2x \u2212 4) = 19?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "7",
+    "accepted_answers": ["7"],
+    "explanation": {
+      "solution": "Distribute: 7x \u2212 6x + 12 = 19, which simplifies to x + 12 = 19. Subtract 12 from both sides: x = 7. Check: 7(7) \u2212 3(2(7) \u2212 4) = 49 \u2212 3(10) = 49 \u2212 30 = 19."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The equation 4x \u2212 2y = 10 can be rewritten as which of the following?",
+    "answer_type": "mc",
+    "choices": ["y = 2x + 5", "y = \u22122x + 5", "x = 2y \u2212 5", "y = 2x \u2212 5"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Isolate y: subtract 4x from both sides to get \u22122y = \u22124x + 10, then divide both sides by \u22122 to get y = 2x \u2212 5.",
+      "wrong": {
+        "A": "This results from a sign error when dividing \u22124x + 10 by \u22122, keeping the +5 instead of \u22125.",
+        "B": "This results from dividing only part of the equation correctly and mishandling the sign of the x-term.",
+        "C": "This swaps the roles of x and y; solving 4x \u2212 2y = 10 for x would give x = (1/2)y + (5/2), not this equation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If f(x) = \u22124x + 7, what is the value of f(2) + f(5)?",
+    "answer_type": "mc",
+    "choices": ["\u221214", "\u22129", "14", "\u221210"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "f(2) = \u22124(2) + 7 = \u22121 and f(5) = \u22124(5) + 7 = \u221213. Their sum is \u22121 + (\u221213) = \u221214.",
+      "wrong": {
+        "B": "This results from adding the outputs incorrectly, such as computing \u22124(2) + 7 + (\u22124)(5) + 7 as \u22128 + 7 \u2212 20 + 7 and then dropping a sign.",
+        "C": "This is the negative of the correct sum; the sign was dropped when combining \u22121 and \u221213.",
+        "D": "This comes from evaluating f(2) + f(5) as \u22124(2 + 5) + 7 = \u221221, then making an arithmetic slip, or from computing only f(5) \u2212 f(2) with an error."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The graph of a linear function in the xy-plane passes through the points (\u22123, 4) and (2, 14). What is the y-intercept of the graph?",
+    "answer_type": "mc",
+    "choices": ["4", "10", "2", "\u22122"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The slope is m = (14 \u2212 4)/(2 \u2212 (\u22123)) = 10/5 = 2. Using point (2, 14): 14 = 2(2) + b, so b = 10. The y-intercept is 10.",
+      "wrong": {
+        "A": "This is the y-coordinate of the first given point, not the y-intercept of the line.",
+        "C": "This is the slope of the line, not the y-intercept.",
+        "D": "This results from a sign error when solving 14 = 4 + b or from using the wrong point in the equation."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If (x, y) is the solution to the system of equations x + y = 11 and 2x \u2212 y = 7, what is the value of x?",
+    "answer_type": "mc",
+    "choices": ["5", "7", "6", "18"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Add the two equations: (x + y) + (2x \u2212 y) = 11 + 7, so 3x = 18 and x = 6. Check: y = 11 \u2212 6 = 5, and 2(6) \u2212 5 = 7.",
+      "wrong": {
+        "A": "This is the value of y in the solution, not x.",
+        "B": "This comes from confusing the constant term 7 in the second equation with the value of x.",
+        "D": "This is 3x before dividing by 3; the solution was only partially completed."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Systems of 2 linear equations in 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "An art supply store sells sketchbooks for $9 each and paint sets for $18 each. In one week, the store sold 36 of these items for a total of $540. How many paint sets were sold?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "24",
+    "accepted_answers": ["24"],
+    "explanation": {
+      "solution": "Let p be the number of paint sets and s the number of sketchbooks. Then p + s = 36 and 18p + 9s = 540. Substitute s = 36 \u2212 p: 18p + 9(36 \u2212 p) = 540, so 18p + 324 \u2212 9p = 540, giving 9p = 216 and p = 24. Check: 24 paint sets cost $432 and 12 sketchbooks cost $108, totaling $540."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Algebra",
+    "skill": "Linear inequalities in 1 or 2 variables",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If \u22124x + 9 \u2265 25, which of the following represents all solutions to the inequality?",
+    "answer_type": "mc",
+    "choices": ["x \u2264 \u22124", "x \u2265 \u22124", "x \u2264 4", "x \u2265 4"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Subtract 9 from both sides: \u22124x \u2265 16. Divide both sides by \u22124, reversing the inequality sign: x \u2264 \u22124.",
+      "wrong": {
+        "B": "This results from forgetting to reverse the inequality sign when dividing by the negative number \u22124.",
+        "C": "This results from both forgetting to reverse the sign and mishandling the negative constant, effectively solving 4x \u2264 16.",
+        "D": "This results from dropping the negative sign on x entirely and solving 4x \u2265 16 without reversing."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Which of the following is equivalent to (2x + 3)(x \u2212 4) \u2212 x(5 \u2212 2x)?",
+    "answer_type": "mc",
+    "choices": ["4x\u00b2 \u2212 13x \u2212 12", "4x\u00b2 \u2212 5x \u2212 12", "4x\u00b2 \u2212 10x \u2212 12", "\u221212"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Expand the first product: (2x + 3)(x \u2212 4) = 2x\u00b2 \u2212 8x + 3x \u2212 12 = 2x\u00b2 \u2212 5x \u2212 12. Expand the second: x(5 \u2212 2x) = 5x \u2212 2x\u00b2. Subtract: (2x\u00b2 \u2212 5x \u2212 12) \u2212 (5x \u2212 2x\u00b2) = 2x\u00b2 \u2212 5x \u2212 12 \u2212 5x + 2x\u00b2 = 4x\u00b2 \u2212 10x \u2212 12.",
+      "wrong": {
+        "A": "This comes from distributing incorrectly in the first product or combining the x-terms with the wrong coefficients.",
+        "B": "This results from forgetting to distribute the subtraction across both terms of x(5 \u2212 2x); the \u22125x term was not subtracted.",
+        "D": "This results from adding x(5 \u2212 2x) instead of subtracting it, causing the x\u00b2 terms to cancel and leaving only \u221212."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Equivalent expressions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For x \u2260 0 and x \u2260 5, which expression is equivalent to (x\u00b2 \u2212 25)/(x\u00b2 \u2212 10x + 25)?",
+    "answer_type": "mc",
+    "choices": ["(x \u2212 5)/(x + 5)", "1", "x + 5", "(x + 5)/(x \u2212 5)"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Factor the numerator as a difference of squares: x\u00b2 \u2212 25 = (x \u2212 5)(x + 5). Factor the denominator: x\u00b2 \u2212 10x + 25 = (x \u2212 5)\u00b2. The expression becomes (x \u2212 5)(x + 5)/(x \u2212 5)\u00b2 = (x + 5)/(x \u2212 5), valid for x \u2260 5.",
+      "wrong": {
+        "A": "This inverts the simplified fraction; the factor (x + 5) belongs in the numerator.",
+        "B": "This results from canceling (x + 5) with (x \u2212 5) as if they were identical factors; they are different.",
+        "C": "This results from canceling only one factor of (x \u2212 5) in the denominator without accounting for the remaining (x \u2212 5)."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If x and y are positive numbers such that x\u00b2 + y\u00b2 = 34 and x \u2212 y = 2, what is the value of x + y?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "8",
+    "accepted_answers": ["8"],
+    "explanation": {
+      "solution": "Squaring the second equation: (x \u2212 y)\u00b2 = 4, so x\u00b2 \u2212 2xy + y\u00b2 = 4. Substituting x\u00b2 + y\u00b2 = 34 gives 34 \u2212 2xy = 4, so xy = 15. Then (x + y)\u00b2 = x\u00b2 + y\u00b2 + 2xy = 34 + 30 = 64, and since x + y is positive, x + y = 8. Check: x = 5 and y = 3 give x\u00b2 + y\u00b2 = 25 + 9 = 34 and x \u2212 y = 2."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The system of equations y = x\u00b2 \u2212 4x + 6 and y = 2x + k has exactly one solution, where k is a constant. What is the value of k?",
+    "answer_type": "mc",
+    "choices": ["\u22123", "3", "\u22126", "6"],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Set the expressions equal: x\u00b2 \u2212 4x + 6 = 2x + k, which gives x\u00b2 \u2212 6x + (6 \u2212 k) = 0. For exactly one solution, the discriminant must be zero: (\u22126)\u00b2 \u2212 4(1)(6 \u2212 k) = 0, so 36 \u2212 24 + 4k = 0, giving 4k = \u221212 and k = \u22123. Check: with k = \u22123 the equation becomes x\u00b2 \u2212 6x + 9 = (x \u2212 3)\u00b2 = 0, which has the single solution x = 3.",
+      "wrong": {
+        "B": "This is the correct magnitude with the wrong sign; setting the discriminant equal to zero requires k = \u22123, not 3.",
+        "C": "This results from an arithmetic error in the discriminant, such as computing 36 \u2212 4(6 \u2212 k) incorrectly.",
+        "D": "This sign error would make the constant term 6 \u2212 k negative; substituting k = 6 gives discriminant 36 \u2212 0 = 36, which yields two solutions."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "What is the solution set of the equation (x\u00b2 \u2212 16)/(x \u2212 4) = x + 8 for x \u2260 4?",
+    "answer_type": "mc",
+    "choices": ["{4}", "no solution", "{\u22124}", "all real numbers x \u2260 4"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "For x \u2260 4, factor the numerator: (x \u2212 4)(x + 4)/(x \u2212 4) = x + 4. The equation becomes x + 4 = x + 8, which simplifies to 4 = 8, a false statement. Therefore the equation has no solution.",
+      "wrong": {
+        "A": "x = 4 is excluded by the domain restriction and would also make the original denominator zero.",
+        "C": "Substituting x = \u22124 gives \u22124 + 4 = 0 on the left side of the simplified equation and \u22124 + 8 = 4 on the right, which is not true.",
+        "D": "The two sides differ by a constant of 4, so they are never equal; the expressions are not identical."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 1,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "If f(x) = 4(1/2)^x, what is the value of f(3)?",
+    "answer_type": "mc",
+    "choices": ["1/8", "2", "8", "1/2"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "f(3) = 4(1/2)\u00b3 = 4 \u00d7 1/8 = 1/2.",
+      "wrong": {
+        "A": "This is the value of (1/2)\u00b3 without multiplying by the coefficient 4.",
+        "B": "This results from computing 4 \u00d7 (1/2)\u00b3 incorrectly, such as multiplying by 16 instead of 4 or mishandling the exponent.",
+        "C": "This is the value of 4 \u00d7 2, treating (1/2)\u00b3 as 2 rather than 1/8."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = x\u00b2 + 2x \u2212 1. The function g is defined by g(x) = f(x + 3). Which of the following is equivalent to g(x)?",
+    "answer_type": "mc",
+    "choices": ["x\u00b2 + 6x + 14", "x\u00b2 + 8x + 11", "x\u00b2 + 8x + 14", "x\u00b2 + 2x + 14"],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "g(x) = f(x + 3) = (x + 3)\u00b2 + 2(x + 3) \u2212 1 = x\u00b2 + 6x + 9 + 2x + 6 \u2212 1 = x\u00b2 + 8x + 14.",
+      "wrong": {
+        "A": "This results from expanding (x + 3)\u00b2 as x\u00b2 + 9 and then adding the linear terms incorrectly.",
+        "B": "This results from an arithmetic error in the constant term, such as computing 9 + 6 \u2212 1 as 11 instead of 14.",
+        "D": "This results from failing to substitute x + 3 into the linear term 2x and the quadratic term consistently, effectively keeping parts of f(x) unchanged."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Advanced Math",
+    "skill": "Nonlinear functions",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "The function f is defined by f(x) = 2x\u00b2 \u2212 12x + 7. What is the minimum value of f(x)?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "-11",
+    "accepted_answers": ["-11"],
+    "explanation": {
+      "solution": "The x-coordinate of the vertex is x = \u2212b/(2a) = 12/4 = 3. Then f(3) = 2(9) \u2212 12(3) + 7 = 18 \u2212 36 + 7 = \u221211. Since the coefficient of x\u00b2 is positive, the parabola opens upward and this is the minimum value."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Two-variable data: Models and scatterplots",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "For a scatterplot relating the number of hours of direct sunlight a plant receives each day (x) to the plant's height in centimeters (y), the line of best fit is y = 1.6x + 4. Which of the following is the best interpretation of 1.6?",
+    "answer_type": "mc",
+    "choices": [
+      "For each additional hour of direct sunlight per day, the predicted height increases by about 1.6 centimeters.",
+      "The predicted height of the plant is 1.6 centimeters when it receives no direct sunlight.",
+      "The correlation between hours of sunlight and plant height is 1.6.",
+      "The plant's height increases by 1.6 centimeters for each additional day."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "In a linear model y = mx + b, the slope m represents the predicted change in y for each one-unit increase in x. Here m = 1.6, so each additional hour of sunlight is associated with a predicted increase of about 1.6 cm in height.",
+      "wrong": {
+        "B": "The y-intercept, 4, gives the predicted height when x = 0, not the slope 1.6.",
+        "C": "A correlation coefficient cannot equal 1.6; correlations range from \u22121 to 1. The value 1.6 is a slope, not a correlation.",
+        "D": "The model relates hours of sunlight per day to height, not height to number of days; the slope does not describe a per-day rate of growth."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Inference from sample statistics and margin of error",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A polling organization wants to estimate the proportion of residents who support a ballot measure. For large random samples, the margin of error for such a proportion estimate is approximately 1/\u221an, where n is the sample size. What is the least sample size that would keep the margin of error at or below 2 percentage points?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "2500",
+    "accepted_answers": ["2500"],
+    "explanation": {
+      "solution": "The margin of error must satisfy 1/\u221an \u2264 0.02. Then \u221an \u2265 1/0.02 = 50, so n \u2265 2500. The least sample size is 2500. Check: 1/\u221a2500 = 1/50 = 0.02, exactly 2 percentage points."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Problem-Solving and Data Analysis",
+    "skill": "Evaluating statistical claims: Observational studies and experiments",
+    "difficulty": 3,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "Researchers randomly assigned 240 volunteers to either a daily meditation app or a no-app control group and found that the app group reported lower stress after 6 weeks. The volunteers were recruited through a university psychology department's email list. A critic argues that the results may not apply to the general adult population. This criticism is based on which of the following?",
+    "answer_type": "mc",
+    "choices": [
+      "The study lacked a control group, so no comparison was possible.",
+      "The sample may not be representative of all adults.",
+      "The outcome was measured subjectively, so the results are unreliable.",
+      "The study lasted only 6 weeks, which is too short to measure stress."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The study used random assignment, so it is a valid experiment for establishing a causal effect within the sample. However, the volunteers came from a single university email list, which may not represent the general adult population; this is a sampling bias concern about generalizability, not a flaw in the experimental design.",
+      "wrong": {
+        "A": "The study did include a no-app control group, and participants were randomly assigned, so this criticism is factually incorrect.",
+        "C": "Self-reported stress is a limitation, but the specific criticism about applying results to the general adult population concerns who was sampled, not how the outcome was measured.",
+        "D": "The duration of the study is not the basis for the claim that results may not generalize to all adults; the issue is the composition of the volunteer sample."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Area and volume",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A sphere with radius 3 centimeters is melted and reshaped into a right circular cylinder with radius 3 centimeters. What is the height of the cylinder, in centimeters?",
+    "answer_type": "spr",
+    "choices": null,
+    "correct_answer": "4",
+    "accepted_answers": ["4"],
+    "explanation": {
+      "solution": "The volume of the sphere is (4/3)\u03c0(3)\u00b3 = 36\u03c0 cubic centimeters. The volume of the cylinder is \u03c0(3)\u00b2h = 9\u03c0h. Setting them equal: 9\u03c0h = 36\u03c0, so h = 4. Check: the cylinder volume is \u03c0(9)(4) = 36\u03c0, matching the sphere."
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Lines, angles, and triangles",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "In isosceles triangle ABC, AB = AC. If the measure of angle A is 4x\u00b0 and the measure of each of angles B and C is (2x + 10)\u00b0, what is the measure of angle A?",
+    "answer_type": "mc",
+    "choices": ["50\u00b0", "60\u00b0", "70\u00b0", "80\u00b0"],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Since AB = AC, angles B and C are equal (the base angles). The angle sum gives 4x + 2(2x + 10) = 180, so 8x + 20 = 180, 8x = 160, and x = 20. Angle A measures 4(20) = 80\u00b0. Check: angles are 80\u00b0, 50\u00b0, and 50\u00b0, which sum to 180\u00b0.",
+      "wrong": {
+        "A": "This is the measure of each base angle (2(20) + 10 = 50), not angle A.",
+        "B": "This does not correspond to any angle in the triangle; it may come from solving for x incorrectly or stopping at an intermediate value.",
+        "C": "This results from a sign or arithmetic error when solving 8x + 20 = 180."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "math",
+    "domain": "Geometry and Trigonometry",
+    "skill": "Right triangles and trigonometry",
+    "difficulty": 2,
+    "stimulus_type": "none",
+    "stimulus": null,
+    "stem": "A vertical communication tower is 36 meters tall. A support cable runs from the top of the tower to an anchor point on level ground 48 meters from the base of the tower. What is the measure, to the nearest degree, of the angle the cable makes with the ground?",
+    "answer_type": "mc",
+    "choices": ["27\u00b0", "37\u00b0", "53\u00b0", "63\u00b0"],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The tower, the ground, and the cable form a right triangle. Relative to the angle \u03b8 the cable makes with the ground, the opposite side is 36 and the adjacent side is 48, so tan \u03b8 = 36/48 = 3/4. Thus \u03b8 = arctan(0.75) \u2248 36.87\u00b0, which rounds to 37\u00b0.",
+      "wrong": {
+        "A": "This comes from using the wrong trigonometric ratio or inverting the tangent and making an arithmetic error; arctan(48/36) gives about 53\u00b0, not 27\u00b0.",
+        "C": "This is approximately the angle the cable makes with the tower (90\u00b0 \u2212 37\u00b0), found by computing arctan(48/36) instead of arctan(36/48).",
+        "D": "This results from using sine or cosine with mismatched sides, such as computing arcsin(36/60) incorrectly or mixing up which angle is being measured."
+      }
+    },
+    "source": "test"
+  }
+]
