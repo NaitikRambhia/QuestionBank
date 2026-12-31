@@ -1,0 +1,461 @@
+[
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 7x − 12 = 5x + 8, what is the value of x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "10",
+  "accepted_answers": ["10"],
+  "source": "test",
+  "explanation": {
+   "solution": "Subtract 5x from both sides: 2x − 12 = 8. Add 12: 2x = 20. Divide by 2: x = 10. Check: 7(10) − 12 = 58 and 5(10) + 8 = 58."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 1 variable",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 9x − 14 = 4x + 16, what is the value of x?",
+  "answer_type": "mc",
+  "choices": ["−6", "0.4", "30", "6"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Subtract 4x from both sides: 5x − 14 = 16. Add 14: 5x = 30. Divide by 5: x = 6. Check: 9(6) − 14 = 40 and 4(6) + 16 = 40.",
+   "wrong": {
+    "A": "Comes from a sign error when moving terms, giving 5x = −30.",
+    "B": "Comes from subtracting the constants incorrectly (16 − 14 = 2 instead of adding 14 to get 30), giving 5x = 2.",
+    "C": "This is the value of 5x, found by stopping before dividing by 5."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If the line y = mx + 4 passes through the point (6, −2), what is the value of m?",
+  "answer_type": "mc",
+  "choices": ["−6", "−1", "1", "6"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Substitute x = 6 and y = −2 into the equation: −2 = 6m + 4. Subtract 4: −6 = 6m. Divide by 6: m = −1.",
+   "wrong": {
+    "A": "Comes from finding 6m = −6 but reporting −6 instead of dividing by 6.",
+    "C": "Comes from a sign error, solving 6 = 6m to get m = 1.",
+    "D": "Comes from reporting 6m = 6 or the coefficient of m without dividing."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The graph of the linear function f in the xy-plane intersects the y-axis at (0, 6) and the x-axis at (9, 0). What is the value of f(3)?",
+  "answer_type": "mc",
+  "choices": ["0", "2", "4", "6"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The slope is (0 − 6)/(9 − 0) = −6/9 = −2/3, and the y-intercept is 6, so f(x) = −(2/3)x + 6. Then f(3) = −(2/3)(3) + 6 = −2 + 6 = 4.",
+   "wrong": {
+    "A": "0 is the y-value at the x-intercept (9, 0), not at x = 3.",
+    "B": "Comes from using a slope of −4/3 or making an arithmetic error when evaluating −(2/3)(3) + 6.",
+    "D": "Comes from using only the y-intercept and ignoring the slope, reporting f(3) = 6."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The graph of the linear function f in the xy-plane is parallel to the line y = −3x + 8 and passes through the point (2, 5). What is the value of f(4)?",
+  "answer_type": "mc",
+  "choices": ["−1", "−7", "−13", "5"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Parallel lines have the same slope, so f has slope −3 and f(x) = −3x + b. Since f(2) = 5, 5 = −6 + b, so b = 11 and f(x) = −3x + 11. Then f(4) = −12 + 11 = −1.",
+   "wrong": {
+    "B": "Comes from finding the correct slope but using the wrong intercept, for example computing b = −1 and evaluating incorrectly.",
+    "C": "Comes from finding b incorrectly (such as b = −1) and then computing f(4) = −3(4) − 1 = −13.",
+    "D": "Comes from reporting the y-value of the given point (2, 5) rather than evaluating f(4)."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If x + 3y = 14 and x − y = 2, what is the value of y in the solution to the system?",
+  "answer_type": "mc",
+  "choices": ["3", "5", "7", "9"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Subtract the second equation from the first: (x + 3y) − (x − y) = 14 − 2, so 4y = 12 and y = 3. Check: x = y + 2 = 5, and 5 + 3(3) = 14.",
+   "wrong": {
+    "B": "This is the value of x, not y; it comes from solving for the wrong variable.",
+    "C": "Comes from an arithmetic error such as 4y = 28.",
+    "D": "Comes from adding the equations instead of subtracting, giving 2x + 2y = 16 and then misreading the result."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Systems of 2 linear equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "At a school fundraiser, a vendor sells handmade candles for $8 each and photo frames for $15 each. On Saturday the vendor sold 45 items for a total of $500. How many photo frames were sold?",
+  "answer_type": "mc",
+  "choices": ["15", "20", "25", "30"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Let f be the number of photo frames and c the number of candles. Then f + c = 45 and 15f + 8c = 500. Substituting c = 45 − f gives 15f + 8(45 − f) = 500, so 7f + 360 = 500 and 7f = 140, so f = 20. Check: 20 frames and 25 candles give revenue 20(15) + 25(8) = 300 + 200 = 500.",
+   "wrong": {
+    "A": "Comes from an arithmetic error when solving 7f = 140, or from solving for the wrong quantity with a slip.",
+    "C": "This is the number of candles sold, not photo frames.",
+    "D": "Comes from a sign or substitution error in the system, such as adding the item counts incorrectly."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Algebra",
+  "skill": "Linear inequalities in 1 or 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The solution set of the compound inequality −3 ≤ 5 − 2x < 7 can be written as a < x ≤ b, where a and b are constants. What is the value of b − a?",
+  "answer_type": "mc",
+  "choices": ["3", "4", "5", "6"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Split the compound inequality. From 5 − 2x ≥ −3, get −2x ≥ −8, so x ≤ 4. From 5 − 2x < 7, get −2x < 2, so x > −1. Thus a = −1 and b = 4, and b − a = 4 − (−1) = 5.",
+   "wrong": {
+    "A": "Comes from computing b + a = 4 + (−1) = 3 instead of b − a.",
+    "B": "Comes from reporting only the value of b, the upper endpoint, rather than the difference b − a.",
+    "D": "Comes from mishandling the negative sign when subtracting, computing 4 − (−2) = 6."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "Which of the following is equivalent to (2x − 5)(3x + 2) − 6x²?",
+  "answer_type": "mc",
+  "choices": ["6x² − 11x − 10", "−11x − 10", "−11x + 10", "6x² + 11x − 10"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Expand the product: (2x − 5)(3x + 2) = 6x² + 4x − 15x − 10 = 6x² − 11x − 10. Subtracting 6x² gives −11x − 10.",
+   "wrong": {
+    "A": "Comes from forgetting to subtract the 6x² term after expanding.",
+    "C": "Comes from a sign error on the constant term when expanding, keeping +10 instead of −10.",
+    "D": "Comes from a sign error on the x term (keeping +11x) and from not subtracting 6x²."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "For x ≠ 0 and y ≠ 0, which of the following is equivalent to (x⁴y²)/(xy³)?",
+  "answer_type": "mc",
+  "choices": ["x³y", "x⁵/y", "y/x³", "x³/y"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Divide the coefficients of like factors: x⁴/x = x³ and y²/y³ = y⁻¹ = 1/y. So the expression equals x³/y.",
+   "wrong": {
+    "A": "Comes from a sign error on the y exponents, treating y²/y³ as y instead of 1/y.",
+    "B": "Comes from adding the x exponents (4 + 1 = 5) instead of subtracting them.",
+    "C": "Comes from inverting the entire fraction or misplacing the x exponent."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "What is the larger solution to the equation 3x² + 2x − 8 = 0?",
+  "answer_type": "mc",
+  "choices": ["−4/3", "−2", "4/3", "2"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Factor: 3x² + 2x − 8 = (x + 2)(3x − 4) = 0, giving x = −2 or x = 4/3. The larger solution is 4/3. Check: 3(16/9) + 2(4/3) − 8 = 16/3 + 8/3 − 8 = 24/3 − 8 = 0.",
+   "wrong": {
+    "A": "Comes from a sign error when solving 3x − 4 = 0 or 3x + 4 = 0.",
+    "B": "This is the smaller solution, not the larger one.",
+    "D": "Comes from incorrectly setting 3x − 4 = 0 up as x = 4/3 but then mishandling, or from solving 3x = 6."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If x² − y² = 27 and x − y = 3, where x and y are positive numbers, what is the value of xy?",
+  "answer_type": "mc",
+  "choices": ["3", "6", "9", "18"],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Factor the difference of squares: x² − y² = (x − y)(x + y) = 27. Since x − y = 3, x + y = 9. Solving the system x + y = 9 and x − y = 3 gives x = 6 and y = 3, so xy = 18. Check: 36 − 9 = 27 and 6 − 3 = 3.",
+   "wrong": {
+    "A": "This is the value of x − y, given directly in the problem.",
+    "B": "This is the value of x, not xy.",
+    "C": "This is the value of x + y, found from (x − y)(x + y) = 27, not the product xy."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in 1 variable and systems of equations in 2 variables",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If 9ˣ = 27ˣ⁻¹, what is the value of x?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "3",
+  "accepted_answers": ["3"],
+  "source": "test",
+  "explanation": {
+   "solution": "Rewrite both sides with base 3: 9ˣ = 3²ˣ and 27ˣ⁻¹ = 3³⁽ˣ⁻¹⁾ = 3³ˣ⁻³. Since the bases are equal, 2x = 3x − 3, so x = 3. Check: 9³ = 729 and 27² = 729."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The function f is defined by f(x) = x² if x < 0 and f(x) = 3x if x ≥ 0. What is the value of f(−3) + f(2)?",
+  "answer_type": "mc",
+  "choices": ["12", "15", "18", "21"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Since −3 < 0, f(−3) = (−3)² = 9. Since 2 ≥ 0, f(2) = 3(2) = 6. The sum is 9 + 6 = 15.",
+   "wrong": {
+    "A": "Comes from evaluating f(2) as 3 instead of 6, or using the wrong branch for one of the inputs.",
+    "C": "Comes from using the x² branch for x = 2 as well, giving 9 + 4 = 13, or squaring 2 and adding incorrectly to reach 18.",
+    "D": "Comes from misapplying the branches, such as computing f(−3) = 3(−3) = −9 and then adjusting, or adding 9 + 12."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "The graph of y = f(x), where f(x) = 2x² + bx + 8 and b is a constant, has an x-intercept at (4, 0). What is the value of b?",
+  "answer_type": "mc",
+  "choices": ["−10", "−8", "8", "10"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "An x-intercept means f(4) = 0. Substitute: 2(16) + 4b + 8 = 0, so 40 + 4b = 0 and b = −10. Check: f(x) = 2x² − 10x + 8, and f(4) = 32 − 40 + 8 = 0.",
+   "wrong": {
+    "B": "Comes from an arithmetic error in solving 40 + 4b = 0, such as getting b = −8.",
+    "C": "Comes from dropping the negative sign when solving for b.",
+    "D": "Comes from moving 40 to the wrong side or dividing incorrectly, giving b = 10."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "If f(x) = 5x² − 2x + 1, what is the value of f(−3)?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "52",
+  "accepted_answers": ["52"],
+  "source": "test",
+  "explanation": {
+   "solution": "f(−3) = 5(−3)² − 2(−3) + 1 = 5(9) + 6 + 1 = 45 + 6 + 1 = 52."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A drip irrigation system releases water at a constant rate of 1.5 liters per minute. At this rate, how many liters of water does the system release in 3.5 hours?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "315",
+  "accepted_answers": ["315"],
+  "source": "test",
+  "explanation": {
+   "solution": "Convert hours to minutes: 3.5 hours = 210 minutes. Multiply by the rate: 1.5 liters/minute × 210 minutes = 315 liters."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Two-variable data: Models and scatterplots",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "For a data set, the correlation coefficient between variables x and y is r = 0.7. A new variable z is defined by z = −2y. What is the correlation coefficient between x and z?",
+  "answer_type": "mc",
+  "choices": ["−0.7", "0.7", "−1.4", "1.4"],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The correlation coefficient is unchanged in magnitude by multiplying a variable by a nonzero constant, but multiplying y by a negative number reverses the direction of the association. Since z = −2y reverses the direction, the new correlation is −0.7.",
+   "wrong": {
+    "B": "Comes from treating z = −2y as if the negative sign did not affect the direction of the association.",
+    "C": "Comes from multiplying the correlation coefficient itself by −2, which is not how correlation transforms.",
+    "D": "Comes from multiplying r by 2 without accounting for the negative sign."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Inference from sample statistics and margin of error",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A polling organization computes a 95% confidence interval for the mean commute time of all residents of a city, based on a random sample. If the organization increases the confidence level to 99% while keeping the same sample size and the same sample standard deviation, what happens to the margin of error?",
+  "answer_type": "mc",
+  "choices": ["It decreases", "It increases", "It stays the same", "It cannot be determined from the information given"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "For a fixed sample size and sample standard deviation, a higher confidence level requires a larger critical value, which makes the margin of error larger. So the margin of error increases.",
+   "wrong": {
+    "A": "Comes from confusing the effect of confidence level with the effect of sample size; a larger sample would decrease the margin of error, but the sample size is unchanged here.",
+    "C": "Comes from assuming the margin of error depends only on sample size and standard deviation, ignoring the critical value.",
+    "D": "The margin of error formula shows the effect of the confidence level through the critical value, so the direction of the change can be determined."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": 3,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "In triangle ABC, segment AD is an altitude to side BC, with D on segment BC. If AB = 13, AC = 15, and BD = 5, what is the length of DC?",
+  "answer_type": "mc",
+  "choices": ["6", "8", "9", "12"],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "Since AD ⊥ BC, triangle ABD is a right triangle with hypotenuse AB = 13 and leg BD = 5. Then AD² = 13² − 5² = 169 − 25 = 144, so AD = 12. In right triangle ADC, DC² = AC² − AD² = 15² − 12² = 225 − 144 = 81, so DC = 9.",
+   "wrong": {
+    "A": "Comes from an arithmetic error when computing DC² or taking the square root.",
+    "B": "Comes from computing DC as AC − AD = 15 − 12 = 3 with a further slip, or from using incorrect leg lengths.",
+    "D": "This is the length of the altitude AD, not the segment DC."
+   }
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": 1,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A right triangle has legs of length 15 and 20. What is the length of the hypotenuse?",
+  "answer_type": "spr",
+  "choices": null,
+  "correct_answer": "25",
+  "accepted_answers": ["25"],
+  "source": "test",
+  "explanation": {
+   "solution": "By the Pythagorean theorem, the hypotenuse is √(15² + 20²) = √(225 + 400) = √625 = 25. Check: 15² + 20² = 625 = 25²."
+  }
+ },
+ {
+  "section": "math",
+  "domain": "Geometry and Trigonometry",
+  "skill": "Circles",
+  "difficulty": 2,
+  "stimulus_type": "none",
+  "stimulus": null,
+  "stem": "A circle has a circumference of 50π. A central angle of the circle measures 72°. What is the length of the arc intercepted by this central angle, in terms of π?",
+  "answer_type": "mc",
+  "choices": ["5π", "10π", "20π", "25π"],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "source": "test",
+  "explanation": {
+   "solution": "The arc length is the fraction 72/360 = 1/5 of the circumference: (1/5)(50π) = 10π.",
+   "wrong": {
+    "A": "Comes from using the fraction 72/720 or an incorrect simplification of 72/360.",
+    "C": "Comes from using 72/180 = 2/5 of the circumference instead of 72/360.",
+    "D": "Comes from using half the circumference regardless of the angle measure."
+   }
+  }
+ }
+]
