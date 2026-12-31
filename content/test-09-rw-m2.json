@@ -1,0 +1,792 @@
+[
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For years, the town of Vireo relied on a single aging snowplow, and whenever it broke down during a storm, side streets stayed impassable for days. Rather than buy a second plow, the town council in 2022 converted four pickup trucks into a volunteer plowing rotation, fitting each with a lightweight blade and requiring a two-hour training session. Response times on side streets fell from two days to under six hours, and the program cost less than a tenth of a new plow."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Vireo's pickup trucks are more effective at clearing snow than industrial plows.",
+      "A volunteer truck rotation restored fast snow clearing at a fraction of the cost of a new plow.",
+      "The town council should have purchased a second industrial snowplow instead.",
+      "Vireo's winters have grown milder, reducing the need for frequent plowing."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage describes a problem (one plow, multi-day outages), an intervention (four trained volunteer trucks), and results (response times under six hours, cost under a tenth of a new plow). The main idea is that the low-cost volunteer rotation solved the problem.",
+      "wrong": {
+        "A": "The text compares cost, not effectiveness; it never claims pickups outperform industrial plows.",
+        "C": "The passage presents the volunteer program as a success, not as an inferior substitute for a second plow.",
+        "D": "Nothing in the text mentions changing winter severity; the improvement came from the new program."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2019, the city of Pelham announced it would close the municipal golf course, which had lost half its members in a decade and required about $2 million a year in maintenance. Critics called the move shortsighted, arguing that golf was one of the few affordable outdoor sports available to working-class residents. Supporters countered that the land could support a park, a trail network, and playing fields serving far more residents. The dispute over the course has become, in the words of one council member, 'a referendum on who public land is for.'"
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Pelham's golf course closed because the sport is losing popularity nationwide.",
+      "The golf course's decline proves that public recreation programs are too expensive to maintain.",
+      "Council members disagreed about whether the course should close in the spring or the fall.",
+      "The fight over the golf course reflects a deeper disagreement about who public land should serve."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage gives the facts of the closure, then the two sides of the argument, and ends by framing the dispute as a referendum on who public land is for. The main idea is the underlying conflict over the purpose of public land, not the golf details themselves.",
+      "wrong": {
+        "A": "The text says the course lost half its members locally; it does not claim a nationwide trend as the reason or the point.",
+        "B": "The supporters' case is that the land could serve more people; the passage does not conclude that public programs are generally unaffordable.",
+        "C": "No disagreement about timing is mentioned; the conflict is about whether to close the course at all."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Central Ideas and Details",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In the 1990s, forest ecologist Dr. Soren Hale proposed that trees in a forest exchange nutrients and distress signals through underground fungal networks. Many of his peers dismissed the idea as metaphorical at best. Hale spent the next two decades testing it, tagging individual trees with isotopic tracers and tracking how carbon moved between species. His data showed that shaded hemlocks received measurable carbon from nearby Douglas firs, and that damaged trees sent chemical warnings through the shared fungal web. The findings did not prove that forests 'cooperate' in any conscious sense, but they demonstrated that the trees are far more interconnected than ecologists had assumed."
+    },
+    "stem": "Which choice best states the main idea of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Hale's tracer studies revealed that trees exchange resources and signals through shared fungal networks.",
+      "Fungal networks carry nutrients only between trees of the same species.",
+      "Douglas firs and hemlocks compete for resources through underground networks.",
+      "Hale's work proved that forests possess a kind of collective consciousness."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage describes a dismissed hypothesis, decades of testing, and data showing carbon transfer between species and chemical warnings through fungal networks. The main idea is that Hale's research demonstrated real resource and signal exchange between trees.",
+      "wrong": {
+        "B": "The text explicitly says carbon moved 'between species,' the opposite of only within species.",
+        "C": "The findings describe exchange and warning, not competition; nothing suggests the trees compete through the networks.",
+        "D": "The passage explicitly denies conscious cooperation, saying the findings do not prove forests 'cooperate' in any conscious sense."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Textual)",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Cognitive psychologist Dr. Nadia Rahman argues that students retain lecture material longer when they test themselves on it than when they simply re-read their notes. Retrieval practice, she says, forces the brain to reconstruct knowledge, strengthening the memory trace in a way that passive review does not."
+    },
+    "stem": "Which finding, if true, would most directly support Rahman's claim?",
+    "answer_type": "mc",
+    "choices": [
+      "In a controlled study, students who took practice quizzes on lecture material scored higher on a delayed test than students who re-studied the same material for the same amount of time.",
+      "Students who re-read their notes report feeling more confident about the material than students who quiz themselves.",
+      "Most college students say they prefer re-reading notes to taking practice tests.",
+      "Practice quizzes are easier to administer than re-reading sessions in large lecture courses."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Rahman claims self-testing produces better long-term retention than re-reading. A controlled comparison showing quiz-takers outperforming re-readers on a delayed test directly confirms that mechanism.",
+      "wrong": {
+        "B": "Confidence is not retention; feeling surer does not show the material is remembered longer.",
+        "C": "Student preference says nothing about which study method produces better retention.",
+        "D": "Ease of administration is a practical matter unrelated to the claim about memory."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": 3,
+    "stimulus_type": "table",
+    "stimulus": {
+      "body": "A community fitness center tracked how many members renewed their memberships after one year, by plan type.",
+      "columns": ["Plan", "Members", "Renewed after one year"],
+      "rows": [
+        ["Annual unlimited", "800", "640"],
+        ["Monthly flexible", "1,200", "600"],
+        ["Student", "400", "360"],
+        ["Family", "500", "300"]
+      ]
+    },
+    "stem": "Which statement is best supported by the data in the table?",
+    "answer_type": "mc",
+    "choices": [
+      "The monthly flexible plan had the lowest renewal rate of the four plans.",
+      "The annual unlimited plan had the same renewal rate as the student plan.",
+      "More family-plan members renewed than student-plan members.",
+      "The student plan had the most members of any plan."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Compute each renewal rate: annual unlimited 640/800 = 80%, monthly flexible 600/1200 = 50%, student 360/400 = 90%, family 300/500 = 60%. The monthly flexible plan's 50% is the lowest, supporting A. The annual plan's 80% does not equal the student plan's 90%, so B fails; 300 family renewals are fewer than 360 student renewals, so C fails; the student plan's 400 members are fewer than the monthly plan's 1,200, so D fails.",
+      "wrong": {
+        "B": "80% (annual) is not equal to 90% (student).",
+        "C": "300 family members renewed versus 360 student members, so fewer family members renewed.",
+        "D": "The student plan has 400 members; the monthly flexible plan has 1,200, the most of any plan."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2022, St. Anne's Hospital opened a satellite clinic inside the Riverside Mall, about eight miles from its main campus. Walk-in patient volume at the mall clinic exceeded projections within its first year, and the hospital's main-campus emergency room logged a 15 percent drop in non-emergency visits. Administrators noted that many mall patients were people who had delayed care because the main campus was a forty-minute drive away."
+    },
+    "stem": "Which inference is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "The satellite clinic attracted patients who had previously avoided or delayed treatment because of the distance to the main campus.",
+      "The mall clinic is more profitable per square foot than the hospital's main campus.",
+      "Non-emergency visits declined because the hospital reduced its services at the main campus.",
+      "Most mall clinic patients were tourists visiting Riverside Mall."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The mall clinic drew more patients than expected, and administrators say many had delayed care due to the forty-minute drive. Meanwhile non-emergency visits at the main campus fell. The supported inference is that the convenient location captured patients who previously could not or would not make the trip.",
+      "wrong": {
+        "B": "The passage gives no financial data; profitability is never discussed.",
+        "C": "The drop is explained by patients shifting to the mall clinic, not by reduced services; nothing says services were cut.",
+        "D": "The passage identifies patients who delayed care because of distance, not tourists."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Information and Ideas",
+    "skill": "Inferences",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the city of Pellinore proposed converting its old train depot into a teen center, organizers were heartened that 71 percent of the 500 survey respondents supported the plan. Yet only 38 residents attended the two public hearings held about it. One organizer noted that many supporters had instead submitted written comments through the city's online portal, and that several had told staff they could not attend evening meetings because of work or childcare."
+    },
+    "stem": "Which inference is best supported by the text?",
+    "answer_type": "mc",
+    "choices": [
+      "Most opponents of the teen center stayed away from the hearings because they felt their views would not matter.",
+      "A large share of supporters preferred to express their views in writing rather than attend the evening hearings in person.",
+      "The survey overstated support because it only reached residents who already favored the plan.",
+      "The depot conversion is unlikely to proceed because so few residents attended the hearings."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "High survey support (71%) contrasts with tiny meeting attendance (38 of 500), and the organizer supplies the explanation: supporters used the online portal and cited work and childcare conflicts. The best-supported inference is that many supporters chose written comments over evening attendance.",
+      "wrong": {
+        "A": "The passage gives no information about opponents' motivations; it only discusses supporters.",
+        "C": "Nothing suggests the survey was biased toward supporters; the text treats the 71% figure as genuine support.",
+        "D": "The passage never connects hearing attendance to the project's prospects; attendance is explained by scheduling and preference, not opposition."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The emergency broadcast's wording was so ______ that listeners hundreds of miles away understood exactly what precautions to take."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "vague",
+      "optional",
+      "unambiguous",
+      "routine"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Listeners 'understood exactly what precautions to take,' so the wording left no room for confusion. 'Unambiguous' captures that meaning.",
+      "wrong": {
+        "A": "'Vague' means unclear, the opposite of wording that produced exact understanding.",
+        "B": "'Optional' describes whether something is required, not how clearly it is expressed.",
+        "D": "'Routine' means ordinary or usual, which says nothing about clarity."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the two chefs ran kitchens on opposite sides of the city, their approaches were remarkably ______: both built each dish around a single local ingredient and let the season decide the menu."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "erratic",
+      "elaborate",
+      "cautious",
+      "consistent"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The colon explains that despite running different kitchens, both chefs followed the same method — one local ingredient, seasonal menu. That shared method makes their approaches 'consistent.'",
+      "wrong": {
+        "A": "'Erratic' means unpredictable; the colon describes a stable shared method, the opposite.",
+        "B": "'Elaborate' describes complexity, not similarity between the two chefs.",
+        "C": "'Cautious' describes carefulness or wariness, not the sameness the colon illustrates."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Words in Context",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The glaciologist was ______ in her measurements: every reading was taken twice with different instruments, and she discarded any pair of readings that disagreed by more than a tenth of a percent."
+    },
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "answer_type": "mc",
+    "choices": [
+      "careless",
+      "hasty",
+      "rigorous",
+      "impressionistic"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The colon details extreme care: duplicate readings with different instruments and discarding any disagreeing pair. 'Rigorous' — strict and precise — best fits this standard of measurement.",
+      "wrong": {
+        "A": "'Careless' is the opposite of the described double-checking and discarding procedure.",
+        "B": "'Hasty' implies rushed work, contradicted by taking every reading twice.",
+        "D": "'Impressionistic' means based on general impression rather than precise measurement, the opposite of instrument-verified readings."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The Founders' Day picnic began in 1924 as a potluck lunch on the town green, organized by a single women's club. By the 1950s it had grown into a two-day festival with bands, a midway, and a parade. Today the event draws thousands, though the organizing club now shares duties with the parks department and local businesses. What began as one club's modest gathering has become the town's largest annual celebration."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It describes a problem with a community event and the steps taken to solve it.",
+      "It traces how a small community tradition grew into the town's biggest annual event.",
+      "It compares two rival harvest festivals and explains why one endured.",
+      "It argues that the picnic should return to its simpler potluck format."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text moves chronologically: a 1924 potluck, growth into a 1950s festival, and today's large event. It traces the evolution of one tradition from small gathering to major celebration.",
+      "wrong": {
+        "A": "No problem is described; the text presents growth, not a difficulty being fixed.",
+        "C": "Only one festival is discussed; there is no comparison between two events.",
+        "D": "The text is descriptive, not argumentative; it never advocates returning to the potluck format."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The town of Halcyon is linked to the valley's hospital and markets by a single mountain road, the Tarn Pass road, which climbs to 6,200 feet and closes with snow for up to four months each winter. When an early-season storm closed the road for nine days last November, residents could not reach the valley hospital, and the nearest alternate route added two hours to the trip. The county is now evaluating a rail-based evacuation corridor as backup access."
+    },
+    "stem": "The mention of the 'two hours' added by the alternate route most likely serves to:",
+    "answer_type": "mc",
+    "choices": [
+      "emphasize the consequences of relying on a single access route, motivating the search for an alternative",
+      "explain why mountain roads are generally more hazardous than valley roads",
+      "describe how the county plans to widen the Tarn Pass road",
+      "suggest that residents should move closer to the valley hospital"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The 'two hours' quantifies how bad the detour was when the only road closed. The detail shows the severity of dependence on one route, which sets up the county's evaluation of a backup corridor.",
+      "wrong": {
+        "B": "The passage compares routes during one closure; it makes no general claim that mountain roads are more hazardous.",
+        "C": "The county is evaluating a rail-based evacuation corridor, not widening the road.",
+        "D": "Nothing suggests residents should relocate; the solution under discussion is infrastructure, not moving."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The last drive-in theater in the county, the Starlight, closed in 2019 after sixty years of operation. Developers proposed converting the five-acre site into a self-storage facility, but a local nonprofit leased the property instead. The theater now screens a reduced summer schedule, and a small museum in the old projection booth displays the original carbon-arc projector. Attendance is a fraction of what it was, yet the site still draws families on Friday nights who remember when a tank of gas could buy an evening's entertainment. Though the business model is gone, the experience the Starlight was built to provide—cars, a giant screen, and a shared night sky—endures in a form its founders would recognize."
+    },
+    "stem": "Which choice best describes the function of the final sentence in the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It explains why drive-in theaters declined across the country.",
+      "It argues that the nonprofit should have purchased the site outright.",
+      "It affirms that the drive-in's essential character survives even though its commercial success does not.",
+      "It describes the technical restoration of the Starlight's original projector."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The text builds from closure and near-conversion, to nonprofit rescue and partial revival, to reduced attendance. The final sentence resolves the tension: the business is gone but the experience endures, affirming that the drive-in's essence survives.",
+      "wrong": {
+        "A": "The final sentence is about this theater's survival, not a national explanation for drive-in decline.",
+        "B": "The text never evaluates whether the nonprofit should have bought the property; it leased it.",
+        "D": "The projector is displayed in a museum; no restoration work is described, and the sentence is about the theater's experience, not equipment."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe city should convert the vacant Merrow Elementary into a senior center. The building already has accessible entrances and wide hallways, and the east side of the city currently has no day program for older residents.\n\nText 2\nWhile seniors do need services, converting the school would cost roughly $2 million in renovations, and the school district still holds the option to reopen the building for enrollment growth. A senior center would serve perhaps forty people a day, while the same building could eventually accommodate hundreds of students."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By denying that older residents need a local day program",
+      "By arguing that the building's value as a school outweighs the cost of serving a small group of seniors",
+      "By proposing that the senior center be built at a different location",
+      "By claiming that the building is too structurally unsound to reuse"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 concedes the need ('while seniors do need services') but weighs renovation cost, the district's option to reopen the school, and the small daily reach of a senior center against the building's potential to serve hundreds of students. That is an argument that the building's value as a school outweighs the conversion's benefits.",
+      "wrong": {
+        "A": "Text 2 explicitly acknowledges that seniors need services; it does not deny the need.",
+        "C": "No alternative site is suggested; Text 2 questions the conversion itself.",
+        "D": "Structural unsoundness is never mentioned; the objections are cost and opportunity cost."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nThe city should adopt ranked-choice voting for mayoral elections so that winners earn majority support rather than mere pluralities. Under the current system, a candidate can win with 35 percent of the vote while two-thirds of voters preferred someone else.\n\nText 2\nRanked-choice voting is appealing in theory, but it demands new ballot designs, voter education, and a recount process the county has never administered. Before adopting it citywide, the city should run it in one low-stakes election and publish the results, since two neighboring counties reported long lines and confused voters during their first ranked-choice elections."
+    },
+    "stem": "Based on the texts, how would the author of Text 2 most likely respond to the proposal in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By rejecting the premise that plurality winners lack majority support",
+      "By urging the city to adopt ranked-choice voting immediately in all elections",
+      "By arguing that the proposal is worth testing cautiously rather than implementing outright, given the administrative risks",
+      "By claiming that ranked-choice ballots are too complicated for any voter to understand"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 calls ranked-choice voting 'appealing in theory' but cites implementation burdens and real-world confusion in neighboring counties. Its counterproposal—a single pilot election with published results—is a cautious-testing response, not a rejection or an endorsement.",
+      "wrong": {
+        "A": "Text 2 never disputes the plurality problem; it accepts the theory and questions execution.",
+        "B": "Text 2 recommends a pilot first, the opposite of immediate citywide adoption.",
+        "D": "Text 2 reports confusion in two counties' first elections, not that ballots are incomprehensible to all voters."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- The Juniper Street Bicycle Kitchen opened in a donated garage in 2016.\n- Volunteers repair donated bicycles and teach owners basic maintenance.\n- Last year the kitchen redistributed about 900 refurbished bikes to low-income residents.\n- New members pay a $10 annual fee; repairs are free.\n- Every Saturday morning, volunteers run open workshops on flat repairs and brake adjustment."
+    },
+    "stem": "The student wants to describe how the kitchen makes bicycle ownership affordable for low-income residents. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Founded in a donated garage in 2016, the Juniper Street Bicycle Kitchen relies entirely on volunteers to repair donated bicycles.",
+      "The kitchen redistributes refurbished bikes for a $10 annual membership fee and teaches owners maintenance through free Saturday workshops, keeping ownership costs low.",
+      "In its first decade, the kitchen redistributed roughly 900 refurbished bicycles to residents across the city.",
+      "Every Saturday morning, volunteers at the kitchen run open workshops on flat repairs and brake adjustment."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is affordability. The notes' relevant facts are the low membership fee, free repairs, and free maintenance workshops. Only B combines these into a statement about keeping ownership costs low.",
+      "wrong": {
+        "A": "This describes the kitchen's origins and staffing but says nothing about cost to residents.",
+        "C": "The 900-bike figure shows scale of service, not affordability.",
+        "D": "This mentions only the workshops; it omits the low fee and free repairs that make ownership affordable."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- Harborline Brewing introduced a refillable growler program in 2023.\n- Customers pay a $5 deposit and receive free refills on draft beers.\n- In the program's first year, it eliminated about 40,000 single-use cans.\n- The brewery also donates spent grain to local farms for animal feed.\n- Growler fills rose to 30 percent of total draft sales by mid-2024."
+    },
+    "stem": "The student wants to emphasize the program's environmental benefits. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Since 2023, Harborline Brewing has offered free refills on draft beers to customers who pay a $5 growler deposit.",
+      "Growler fills rose to 30 percent of Harborline Brewing's draft sales by mid-2024.",
+      "In its first year, the growler program eliminated about 40,000 single-use cans, and the brewery donates spent grain to local farms for animal feed.",
+      "The brewery's growler program requires customers to pay a deposit and return the container for refills."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Environmental benefits in the notes are the 40,000 cans eliminated and the spent-grain donations. Only C combines both of these environmentally relevant facts.",
+      "wrong": {
+        "A": "This explains how the program works mechanically but gives no environmental outcome.",
+        "B": "The 30 percent sales figure is a business metric, not an environmental benefit.",
+        "D": "Deposit and return mechanics say nothing about environmental impact."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a proposal, a student has taken the following notes:\n- The city plans to convert the shuttered Vance Street airport terminal into a convention center.\n- The terminal's vast open floor plan suits large exhibitions.\n- Renovation is projected to cost $80 million and take three years.\n- The project would preserve a historic 1930s Art Deco facade.\n- Nearby hotels have welcomed the plan, expecting more overnight visitors."
+    },
+    "stem": "The student wants to argue that the project offers benefits beyond its cost while acknowledging the expense. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Although renovation will cost $80 million and take three years, converting the terminal would preserve its historic facade and draw convention visitors who could boost nearby hotels.",
+      "The Vance Street terminal's open floor plan makes it well suited for hosting large exhibitions and trade shows.",
+      "Nearby hotels have welcomed the conversion plan because they expect an increase in overnight visitors.",
+      "The city projects spending $80 million over three years to convert the terminal into a convention center."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires conceding the cost while presenting benefits. A acknowledges the $80 million and three-year timeline ('although') and then supplies benefits: facade preservation and hotel-boosting visitors.",
+      "wrong": {
+        "B": "Suitability of the floor plan is a benefit but ignores both the cost concession and the broader payoff.",
+        "C": "Hotel support is one benefit but omits the cost entirely.",
+        "D": "This states only the expense with no benefits, the opposite of the goal."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The county DMV added Saturday appointments in 2023 in hopes of reducing weekday lines. ______, weekday appointment waits barely changed, while the new Saturday slots filled within days."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "For example",
+      "In contrast",
+      "As a result",
+      "However"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence reports an unexpected outcome: the policy meant to reduce weekday waits left them essentially unchanged. A concessive transition ('However') signals that the result runs counter to the expectation set up in the first sentence.",
+      "wrong": {
+        "A": "The second sentence is not an example of adding Saturday appointments; it reports the appointments' limited effect.",
+        "B": "'In contrast' typically compares two parallel things; here the issue is an unexpected result, not a contrast between two subjects.",
+        "C": "'As a result' would mean the Saturday slots caused the waits to stay the same, but the sentence describes a failure of the intended effect, not a consequence."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The publishing house combined its two imprints under one roof last year. ______, it kept each imprint's separate editorial staff, submission guidelines, and list."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Therefore",
+      "Nevertheless",
+      "For instance",
+      "Similarly"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence describes what happened despite the merger: the imprints kept their separate identities. That is a contrast with the expectation that combining them would unify them, so 'Nevertheless' fits.",
+      "wrong": {
+        "A": "'Therefore' signals a consequence; keeping separate staffs is not a result of the merger but a contrast to it.",
+        "C": "'For instance' introduces an example; the second sentence is not an example of combining the imprints.",
+        "D": "'Similarly' compares two like things; the sentences present an action and a surprising retention of separateness."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The trail crew cleared the blowdown from the upper loop however new deadfall appeared within days."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "loop however new deadfall appeared within days",
+      "loop, however new deadfall appeared within days",
+      "loop; however, new deadfall appeared within days",
+      "loop, however, new deadfall appeared within days"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'However' is a conjunctive adverb joining two independent clauses, so it needs a semicolon before it and a comma after it: 'The trail crew cleared the blowdown from the upper loop; however, new deadfall appeared within days.'",
+      "wrong": {
+        "A": "This leaves two independent clauses with no punctuation between them — a run-on.",
+        "B": "A single comma before 'however' creates a comma splice and leaves 'however' without its required following comma.",
+        "D": "Commas on both sides of 'however' still join the two independent clauses with only commas — a comma splice."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The museum's newest gallery features works by a single artist ___ the abstract painter Ilsa Vann."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "artist the abstract painter Ilsa Vann",
+      "artist, the abstract painter Ilsa Vann,",
+      "artist; the abstract painter Ilsa Vann",
+      "artist, the abstract painter Ilsa Vann"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'The abstract painter Ilsa Vann' is an appositive renaming 'a single artist,' so it takes a single comma before it and no punctuation after, since it ends the sentence.",
+      "wrong": {
+        "A": "Without the comma, the sentence becomes a confusing run-on in which 'the abstract painter Ilsa Vann' appears to be a second subject.",
+        "B": "The trailing comma after 'Vann' is unnecessary because the appositive ends the sentence; nothing follows it to set off.",
+        "C": "A semicolon must join two independent clauses, but 'the abstract painter Ilsa Vann' is a noun phrase, not a clause."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Although the hike was steep the view from the summit made it worthwhile."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "steep the view from the summit made it worthwhile",
+      "steep; the view from the summit made it worthwhile",
+      "steep, the view from the summit made it worthwhile",
+      "steep, and the view from the summit made it worthwhile"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "An introductory dependent clause ('Although the hike was steep') must be followed by a comma before the independent clause: 'Although the hike was steep, the view from the summit made it worthwhile.'",
+      "wrong": {
+        "A": "This omits the required comma after the introductory dependent clause.",
+        "B": "A semicolon cannot follow a dependent clause; it would wrongly separate the clause from the main clause.",
+        "D": "Adding 'and' after the comma produces the nonstandard sequence 'Although..., and...', which incorrectly treats the main clause as a second independent clause joined to a dependent one."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The recycling drive's turnout however exceeded every projection."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "turnout however exceeded every projection",
+      "turnout, however, exceeded every projection",
+      "turnout, however exceeded every projection",
+      "turnout however, exceeded every projection"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "When 'however' appears mid-sentence as a conjunctive adverb, it must be set off by a comma on each side: 'The recycling drive's turnout, however, exceeded every projection.'",
+      "wrong": {
+        "A": "With no commas, 'however' is ungrammatically fused into the sentence.",
+        "C": "A comma before 'however' without one after leaves the adverb improperly attached to 'exceeded.'",
+        "D": "A comma only after 'however' leaves the preceding element unseparated; both sides require commas."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The pair of ospreys that nested on the channel marker ______ been monitored by volunteers for six seasons."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "has",
+      "have",
+      "are",
+      "were"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The subject is 'The pair,' a singular noun; 'of ospreys' is a prepositional phrase that does not change the number. The singular 'has' agrees with 'pair.'",
+      "wrong": {
+        "B": "'Have' is plural; the singular subject 'pair' requires 'has.'",
+        "C": "'Are' is plural and also cannot combine with the past participle 'been' to form the needed perfect construction.",
+        "D": "'Were' is plural and would produce 'were been,' which is ungrammatical."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "When the diner first opened in 1954, it ______ only twelve customers at a time; today it serves more than two hundred a day."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "seats",
+      "seated",
+      "will seat",
+      "is seating"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'When the diner first opened in 1954' sets a past-time frame, so the verb must be past tense. 'Seated' is the simple past form needed to contrast with today's larger capacity.",
+      "wrong": {
+        "A": "'Seats' is present tense and conflicts with the 1954 time frame.",
+        "C": "'Will seat' is future tense, which cannot describe what the diner did when it opened.",
+        "D": "'Is seating' is present progressive, also incompatible with the past opening date."
+      }
+    },
+    "source": "test"
+  },
+  {
+    "section": "rw",
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "By the time the firefighters reached the attic, most of the roof ______."
+    },
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "answer_type": "mc",
+    "choices": [
+      "collapses",
+      "has collapsed",
+      "is collapsing",
+      "had collapsed"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "'By the time the firefighters reached' establishes a past reference point, and the collapse happened before that moment. The past perfect 'had collapsed' correctly orders the earlier event.",
+      "wrong": {
+        "A": "'Collapses' is present tense and cannot follow a past-time frame.",
+        "B": "'Has collapsed' is present perfect, which anchors to the present rather than to the past moment of reaching the attic.",
+        "C": "'Is collapsing' is present progressive and describes an ongoing present action, not a completed earlier one."
+      }
+    },
+    "source": "test"
+  }
+]
