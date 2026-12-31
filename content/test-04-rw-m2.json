@@ -1,0 +1,791 @@
+[
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Glowing mushrooms long seemed like a fantasy, but field surveys in Queensland's forests have catalogued more than 80 species of bioluminescent fungi. Their glow, produced by an enzyme-driven reaction involving a molecule called luciferin, peaks at night—precisely when the fungi's insect pollinators are active. Researchers note that only the gills emit light rather than the whole cap, suggesting the glow is aimed at an audience. The finding complicates an older assumption that fungal bioluminescence was a rare accident of chemistry."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Queensland's forests contain a greater variety of glowing fungi than any other region on Earth.",
+   "Fungal luciferin is chemically identical to the light-producing molecule found in fireflies.",
+   "Bioluminescence in fungi, once thought rare, is widespread and appears to function by attracting nocturnal pollinators.",
+   "Researchers doubt that the gills of glowing fungi emit more light than their caps."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage's arc is a revision: glowing fungi are more common than assumed (80+ species catalogued), the glow peaks at night when pollinators are active, and the gill-only pattern suggests function. C captures both the correction and the functional interpretation. A exaggerates one survey into a superlative, B invents a chemical comparison never made, and D distorts the researchers' observation into doubt.",
+   "wrong": {
+    "A": "The text reports one region's survey but never claims it is the most diverse region.",
+    "B": "No comparison between fungal and firefly luciferin appears in the passage.",
+    "D": "Researchers observed that only the gills glow; they do not doubt it."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For most of the twentieth century, histories of the Apollo program credited its guidance software almost entirely to a small team of celebrated engineers. Archival work by historian Maria Chen shows that much of the critical navigation code was written by women mathematicians—'computers' in the literal sense—whose work was folded into team reports and later attributed to their supervisors. Chen does not allege deliberate theft; the era's reporting conventions simply erased the distinction between computing and programming. The revision matters not only for fairness but for accuracy: the algorithms the women designed are still taught in aerospace courses today."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Archival research shows that women mathematicians' uncredited contributions to Apollo navigation code reshape the program's history.",
+   "The engineers who led Apollo's software project deliberately erased the women's contributions from the record.",
+   "Chen's research proves that nearly all of Apollo's guidance code was written by women mathematicians.",
+   "The algorithms designed by the women computers are now obsolete and no longer taught."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage's central claim is that archival evidence overturns the traditional credit for Apollo's guidance software, attributing key navigation code to women whose work was absorbed into team reports. A states that revision and its significance. B is explicitly denied ('Chen does not allege deliberate theft'), C overreaches ('much of the critical code,' not nearly all), and D contradicts the closing line that the algorithms are still taught.",
+   "wrong": {
+    "B": "The passage explicitly says Chen does not allege deliberate theft; the erasure was systemic, not intentional.",
+    "C": "'Much of the critical navigation code' is not 'nearly all' of the guidance code.",
+    "D": "The text says the algorithms 'are still taught in aerospace courses today'—the opposite of obsolete."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The Svalbard Global Seed Vault, carved into a mountainside on a Norwegian island, was built in 2008 as an 'insurance policy' against the loss of crop diversity. Depositors—seed banks from around the world—send duplicate samples to be stored at −18°C, far from political turmoil and natural disaster. Yet the vault's role has quietly expanded: some deposits now serve as the only remaining copies of varieties lost in the field, and a 2017 incident in which meltwater breached the entrance tunnel reminded designers that even permafrost is not permanent. The vault, in other words, functions less as a vault than as a node in a global network of backup—useful precisely because it is rarely needed."
+  },
+  "stem": "Which choice best states the main idea of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The Svalbard vault's permafrost defenses proved fundamentally flawed when meltwater breached its entrance in 2017.",
+   "Seed banks deposit their varieties at Svalbard primarily to generate revenue for their own collections.",
+   "The vault was designed mainly as a tourist attraction showcasing Norway's Arctic landscapes.",
+   "Conceived as disaster insurance, the vault has become a backup node in a broader network of seed conservation."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage traces the vault's evolution: built in 2008 as insurance, it now holds the last copies of lost varieties and functions 'as a node in a global network of backup.' D captures that arc. A overstates the 2017 incident (it 'reminded' designers, not proved fundamental flaws), B invents a revenue motive never mentioned, and C is unsupported by anything in the text.",
+   "wrong": {
+    "A": "The breach is one detail; the text says it 'reminded' designers that permafrost is not permanent, not that defenses failed fundamentally.",
+    "B": "No revenue motive appears; deposits are described as duplicate samples and backups.",
+    "C": "Tourism is never mentioned in the passage."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Restoration ecologist Dr. Priya Anand argues that removing small, obsolete culverts and tide gates from a coastal estuary is a more cost-effective way to restore tidal flow than installing engineered 'living shorelines.' Culverts, she notes, were built for drainage, not ecology; once removed, the natural sediment and vegetation processes resume on their own. She contrasts this with living shorelines, which require imported materials, permitting, and ongoing maintenance."
+  },
+  "stem": "Which finding, if true, would most directly support Dr. Anand's argument?",
+  "answer_type": "mc",
+  "choices": [
+   "Living shorelines cost an average of $150 per linear foot to install, according to a 2023 engineering survey.",
+   "Tidal marshes provide nursery habitat for juvenile fish, crabs, and shellfish.",
+   "The first engineered living shoreline was installed in the United States in 1998.",
+   "In three estuaries where obsolete culverts were removed, tidal marsh vegetation recolonized within three years at roughly one-tenth the cost of comparable living-shoreline projects."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Anand's claim has two parts: removal is cheaper and lets natural processes resume. D confirms both—marsh vegetation returned on its own within three years at a fraction of the cost. A supports only the cost comparison in the abstract, B supports a secondary benefit of marshes, and C is irrelevant history.",
+   "wrong": {
+    "A": "A cost figure alone does not show that culvert removal achieves the same ecological result more cheaply.",
+    "B": "Nursery habitat is a benefit of tidal marshes, not evidence that culvert removal restores flow better than shorelines.",
+    "C": "The date of the first living shoreline is unrelated to the cost-effectiveness claim."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "difficulty": 3,
+  "stimulus_type": "table",
+  "stimulus": {
+   "body": "A water utility claims that households enrolled in its rebate program for low-flow fixtures reduced their water use more than households that did not enroll.",
+   "columns": ["Household group", "Average daily water use before program (gallons)", "Average daily water use after program (gallons)"],
+   "rows": [
+    ["Received rebate, installed fixtures", "300", "230"],
+    ["Received rebate, did not install fixtures", "295", "292"],
+    ["No rebate", "310", "285"]
+   ]
+  },
+  "stem": "Which conclusion is best supported by the data in the table?",
+  "answer_type": "mc",
+  "choices": [
+   "The data do not support the claim: although rebate households that installed fixtures cut usage sharply, rebate households overall used slightly more water than non-rebate households.",
+   "The data support the claim because rebate households that installed fixtures reduced daily use by 70 gallons.",
+   "The data show that the rebate program had no effect on water use because non-installing rebate households barely changed.",
+   "The data suggest a direct relationship between rebate amounts and water savings."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Rebate households average (230 + 292)/2 = 261 gallons after the program, while non-rebate households average 285—a higher after-use for the enrolled group. The dramatic 70-gallon drop came only from those who actually installed fixtures, so the program as a whole cannot be credited with reducing use. The data therefore undermine the claim. B cites only the installer subgroup, C ignores the installers' large drop entirely, and D is impossible since no rebate amounts appear.",
+   "wrong": {
+    "B": "True arithmetic, but the claim covers all enrolled households; the non-installers' near-zero change means the group result does not support it.",
+    "C": "Overcorrects: it ignores the 70-gallon reduction among installers, so 'no effect' is too strong.",
+    "D": "The table gives no rebate amounts, so no dose-response relationship can be inferred."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "When the coastal town of Marrowgate capped the number of vacation rentals at 12 percent of its housing stock, officials expected two results: more year-round housing for residents and a decline in tourist spending. The first came to pass—vacancies fell and rents stabilized—but tourist spending did not decline. Weekday occupancy rose as property managers marketed units to remote workers, and weekend demand simply redistributed among the licensed rentals. The cap, managers note, did not shrink tourism; it professionalized it."
+  },
+  "stem": "Which choice is most logically supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "Most vacation rentals in Marrowgate were operating illegally before the cap was imposed.",
+   "Remote workers have replaced traditional tourists as the town's primary visitors.",
+   "The rental cap reduced housing scarcity without reducing tourist spending as officials had feared.",
+   "Property managers opposed the cap because it cut into their earnings."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage's logic: officials feared a tourism decline, but spending held steady while housing improved. C restates that inference. A invents illegality (the cap implies legality matters but nothing about prior violations), B overstates remote workers' role (they explain weekday occupancy, not the disappearance of tourists), and D contradicts managers' comment that the cap professionalized rather than harmed their business.",
+   "wrong": {
+    "A": "Nothing indicates the rentals were illegal before the cap; the text never mentions enforcement or violations.",
+    "B": "Remote workers filled weekday gaps, but weekend tourist demand persisted—'replaced' is too strong.",
+    "D": "Managers describe adapting successfully; there is no indication they opposed the cap or lost earnings."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "In 2016, the city of Brindleford began publishing weekly water-quality test results online, including levels of minerals and treatment chemicals that had previously been available only on request. Officials expected the data to reassure residents. Instead, complaints about the water's taste and odor rose 40 percent in the first year—even though laboratory measurements showed the water met every safety standard throughout. Researchers who studied the trend suggest that publishing the raw numbers made residents more attuned to normal variations in the supply, such as seasonal changes in reservoir levels."
+  },
+  "stem": "Which choice is most logically supported by the text?",
+  "answer_type": "mc",
+  "choices": [
+   "The city's drinking water became less safe after the results were published.",
+   "Residents distrust the city's laboratory and prefer to rely on independent testing.",
+   "Water-quality complaints tend to rise whenever utilities release their test data.",
+   "Publishing the raw numbers made residents notice ordinary fluctuations in the water supply they had previously ignored."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The puzzle is that complaints rose while measured quality stayed compliant; the researchers' explanation is that transparency heightened residents' sensitivity to normal variation. D states that inference. A is contradicted by the safety-standard measurements, B invents distrust the text never mentions, and C overgeneralizes from one city to all utilities.",
+   "wrong": {
+    "A": "The text says the water 'met every safety standard throughout'—quality did not decline.",
+    "B": "No statement about distrust of the laboratory or preference for independent testing appears.",
+    "C": "The passage describes one city's experience; it cannot support a claim about all utilities everywhere."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The poet's style is famously ______: she conveys grief in a handful of syllables, trusting silence and line breaks more than adjectives or explanation."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "spare",
+   "ornate",
+   "lavish",
+   "meandering"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Conveying grief in 'a handful of syllables' and trusting 'silence more than adjectives' describes an economy of expression. 'Spare' means lean and uncluttered, fitting exactly. 'Ornate' and 'lavish' imply decorative excess, the opposite of the described style, and 'meandering' implies wandering rather than compression.",
+   "wrong": {
+    "B": "'Ornate' means elaborately decorated—contradicted by the handful of syllables and absence of adjectives.",
+    "C": "'Lavish' means rich and abundant, the opposite of the poem's austerity.",
+    "D": "'Meandering' means wandering off-topic, not concise."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The historian's prose was so ______ that every argument seemed to dissolve under its own qualifications: each claim arrived wrapped in three layers of 'perhaps' and 'it might be argued.'"
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "assertive",
+   "lucid",
+   "trenchant",
+   "hedged"
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Claims 'wrapped in three layers of perhaps' and dissolving 'under their own qualifications' describe cautious, qualified language. 'Hedged' means deliberately noncommittal, matching precisely. 'Assertive' and 'trenchant' imply forceful commitment—opposites of the described style—and 'lucid' means clear, which is unrelated to the qualification problem.",
+   "wrong": {
+    "A": "'Assertive' means confident and forceful, contradicted by the heavy qualification.",
+    "B": "'Lucid' means clear and understandable; the passage complains about over-qualification, not clarity.",
+    "C": "'Trenchant' means sharply incisive—again the opposite of the hedged tone described."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The ambassador's statement was carefully ______: it praised the trade agreement's 'ambitious spirit' while pointedly declining to endorse its enforcement provisions."
+  },
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "answer_type": "mc",
+  "choices": [
+   "effusive",
+   "categorical",
+   "oblique",
+   "forthright"
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The statement praises one aspect while 'pointedly declining' to address another—a deliberately indirect, sideways approach to a sensitive point. 'Oblique' means roundabout or indirect, fitting the diplomatic maneuver. 'Effusive' means overflowing with praise (the praise here is strategic, not effusive), 'categorical' means absolute and unqualified, and 'forthright' means direct—each contradicts the evasive praise-and-dodge structure.",
+   "wrong": {
+    "A": "'Effusive' means unrestrained enthusiasm; the praise here is calculated and paired with refusal to endorse.",
+    "B": "'Categorical' means absolute and explicit—the statement deliberately avoids clear positions.",
+    "D": "'Forthright' means direct and honest—the ambassador is doing the opposite by praising while dodging."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Archaeologists excavating Çatalhöyük, a Neolithic settlement in modern Turkey, found something unexpected: no streets. The city was a honeycomb of attached mud-brick houses, each entered through a hole in its roof reached by ladder. The design baffled early excavators, who assumed streets were a basic requirement of urban life. Closer study suggested the arrangement made sense: shared walls kept the settlement warm, roofs doubled as walkways and workspaces, and the enclosed layout may have offered defense. Çatalhöyük's builders, in other words, solved urban problems differently—not worse—than later street-grid cities."
+  },
+  "stem": "Which choice best describes the main purpose of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "To argue that Çatalhöyük's builders lacked the knowledge to construct streets.",
+   "To describe how an ancient city's unusual streetless design met practical needs.",
+   "To compare the house layouts of Çatalhöyük with those of later street-grid cities.",
+   "To explain why most Neolithic settlements eventually adopted street grids."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage moves from the puzzling absence of streets, through early confusion, to evidence that the design served warmth, space, and defense—concluding the builders solved problems 'differently—not worse.' B captures that explanatory purpose. A is contradicted by the closing line, C reduces the text to a comparison the passage uses only briefly, and D invents a claim about other settlements' choices.",
+   "wrong": {
+    "A": "The text explicitly says the builders solved problems 'differently—not worse,' rejecting the ignorance interpretation.",
+    "C": "Later street-grid cities appear only in the closing comparison; the passage's subject is Çatalhöyük alone.",
+    "D": "The text never explains why other settlements adopted grids; it only contrasts outcomes."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "For decades, marine biologists assumed that coral reefs grow fastest in clear, warm, nutrient-poor water—the classic 'oligotrophic' model. Surveys of a remote Pacific atoll complicated that picture: the reef's fastest-growing corals thrived not in the clear lagoon but along the turbid channel where seasonal upwelling delivered nutrients. The finding does not overturn the model entirely—most reefs do favor clear water—but it shows that the model's boundary conditions matter more than its averages."
+  },
+  "stem": "Which choice best describes the function of the final sentence in the overall structure of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "It concedes that the atoll survey was methodologically flawed.",
+   "It argues that the oligotrophic model should be abandoned entirely.",
+   "It introduces a second counterexample that will be discussed next.",
+   "It indicates that the counterexample refines rather than replaces the established model."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage presents an established model, a counterexample, and then a closing qualification: the model is not overturned ('does not overturn... entirely') but its boundary conditions matter. D describes that qualifying function. A invents a methodological concession never made, B is contradicted by 'does not overturn,' and C falsely promises a second counterexample the text does not contain.",
+   "wrong": {
+    "A": "No flaw in the survey is mentioned; the text treats the findings as valid.",
+    "B": "The sentence explicitly says the model is not overturned and most reefs still fit it.",
+    "C": "The sentence looks backward at the single atoll case; it introduces nothing new."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "When the town of Alder Falls replaced the signalized intersection at its main street and rail crossing with a roundabout in 2019, officials expected gridlock. Instead, average crossing time fell by a third and injury crashes—especially the severe right-angle collisions the old signal produced—dropped sharply. The one cost was capacity: during the twice-daily freight-train windows, queues stretched longer than before. The town kept the roundabout anyway, adding a second lane for peak hours rather than reverting to the signal."
+  },
+  "stem": "Which choice best describes the main purpose of the text?",
+  "answer_type": "mc",
+  "choices": [
+   "To argue that roundabouts are always superior to signalized intersections.",
+   "To explain why Alder Falls abandoned its roundabout and restored the traffic signal.",
+   "To trace the history of rail crossings through the town of Alder Falls.",
+   "To describe a traffic redesign's benefits and drawbacks and the town's response to them."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The passage reports the roundabout's gains (faster crossings, fewer injury crashes), its cost (longer queues during train windows), and the town's decision to keep it with a modification. D captures all three elements. A overgeneralizes from one intersection, B contradicts the ending (the town kept the roundabout), and C reduces the text to history the passage never provides.",
+   "wrong": {
+    "A": "The text describes one intersection's results; 'always superior' is an unsupported universal claim.",
+    "B": "The town 'kept the roundabout anyway'—the opposite of abandoning it.",
+    "C": "Rail crossings appear only as context for the design change; no history is traced."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nSchools should preserve handwriting instruction in the curriculum. Learning to form letters by hand builds fine motor control and slows thinking in ways that improve note-taking and memory. Keyboard fluency is valuable, but it cannot replicate the cognitive benefits of physically shaping each word.\n\nText 2\nKeyboard fluency is the skill students will actually need in modern workplaces, where nearly all communication is digital. Time spent drilling cursive and print handwriting—skills most adults rarely use after school—would be better spent teaching typing speed, digital organization, and media literacy."
+  },
+  "stem": "How would the author of Text 2 most likely respond to the argument in Text 1?",
+  "answer_type": "mc",
+  "choices": [
+   "By agreeing that handwriting builds motor skills but noting that schools lack the time to teach it well.",
+   "By arguing that digital skills matter more in modern workplaces, making handwriting instruction an outdated use of class time.",
+   "By claiming that handwriting instruction actively harms students' keyboard proficiency.",
+   "By proposing that handwriting be taught only in art classes rather than in language arts."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 2 directly counters Text 1's premise: it ranks keyboard fluency as the practically necessary skill and recasts handwriting as a rarely used one whose class time could teach digital competencies instead. B restates that response. A concedes Text 1's value claim, which Text 2 rejects outright; C invents a harm Text 2 never alleges; D offers a compromise neither text mentions.",
+   "wrong": {
+    "A": "Text 2 does not concede handwriting's benefits—it dismisses them as impractical.",
+    "C": "Text 2 argues handwriting is outdated, not that it harms keyboard skills.",
+    "D": "Neither text proposes relocating handwriting instruction to art classes."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Text 1\nThe city should ban single-use plastic bags at checkout. Plastic bags are among the most common items in coastal cleanups and are ingested by seabirds and turtles. Other cities that enacted bans reported measurable drops in bag litter within a year, and reusable bags are already widely available.\n\nText 2\nBag bans impose real costs on small retailers and shoppers, and the environmental case is weaker than advertised. Paper substitutes require more energy to produce and transport, and many 'reusable' bags are themselves made of plastic. Expanding curbside recycling would address litter without burdening businesses or consumers."
+  },
+  "stem": "Which choice best describes a point on which the authors of the two texts differ?",
+  "answer_type": "mc",
+  "choices": [
+   "Whether plastic bags contribute to marine pollution.",
+   "Whether other cities have implemented bag bans.",
+   "Whether banning single-use bags would produce a net environmental benefit.",
+   "Whether reusable bags are already widely available to shoppers."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "Text 1 treats the ban as an environmental win (less litter, reusable bags ready); Text 2 argues the substitutes carry their own footprint and the ban's costs outweigh the benefit. Their disagreement is precisely whether the ban yields a net environmental gain. A is conceded by Text 2, which calls the case 'weaker than advertised' rather than denying pollution exists; B is a fact neither text disputes; D is stated only in Text 1 and never challenged by Text 2.",
+   "wrong": {
+    "A": "Text 2 does not deny plastic bags pollute; it disputes whether banning them helps net.",
+    "B": "Text 1 cites other cities' bans as precedent; Text 2 never disputes that they occurred.",
+    "D": "Text 2 never questions the availability of reusable bags."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a flyer, a student has taken the following notes:\n- The Maple Street Night Market opened in June 2024.\n- It is held on the first Friday of each month from 5 to 9 p.m.\n- About 40 vendors sell food, crafts, and produce from local farms.\n- Live music performs on a small stage near the fountain.\n- Admission is free.\n- The June event drew an estimated 2,000 visitors."
+  },
+  "stem": "The student wants to convince classmates that the night market is worth attending. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The Maple Street Night Market, held free on the first Friday of each month, features 40 vendors and live music and drew about 2,000 visitors at its June event.",
+   "The Maple Street Night Market opened in June 2024 and is organized entirely by volunteers from the neighborhood association.",
+   "The night market is the most popular evening event in the region, according to local news coverage.",
+   "Admission to the Maple Street Night Market is free, and it takes place from 5 to 9 p.m. on the first Friday of each month."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "To persuade classmates to attend, the sentence should combine attractive features (vendors, music, free admission) with evidence of popularity (2,000 visitors). A does exactly that and stays accurate to the notes. B adds unsupported volunteer details, C invents a 'most popular' claim and news coverage not in the notes, and D gives logistics but no compelling reason to go.",
+   "wrong": {
+    "B": "The notes say nothing about who organizes the market or volunteer involvement.",
+    "C": "'Most popular in the region' and 'local news coverage' appear nowhere in the notes.",
+    "D": "Accurate but purely logistical; it gives no reason the market is worth attending."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a report, a student has taken the following notes:\n- The city is considering an ordinance banning gas-powered leaf blowers.\n- Health advocates say the machines emit harmful particulates and noise above 100 decibels.\n- Landscapers warn that battery-powered alternatives cost two to three times as much.\n- Several landscapers say the higher equipment costs would force them to raise prices or cut staff.\n- The city estimates enforcement would cost about $400,000 per year.\n- The ban would take effect in January if approved."
+  },
+  "stem": "The student wants to describe the proposal's benefits and challenges accurately. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The proposed leaf-blower ban would improve public health by eliminating noise and air pollution from landscaping equipment across the city.",
+   "Landscapers oppose the proposed ban because battery-powered blowers cost two to three times as much, potentially forcing price increases or staff cuts.",
+   "The ordinance would reduce noise pollution, though landscapers warn that costlier battery equipment could raise prices or reduce jobs, and the city estimates $400,000 in annual enforcement costs.",
+   "If approved in January, the ban would affect all power equipment used by city contractors and residents."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "C reports both sides faithfully: the benefit (reduced noise/health harm) and both obstacles (landscaper costs and the $400,000 enforcement estimate). A overstates ('eliminating' all pollution is too strong and ignores the challenges), B reports only the opposition, and D invents a scope (all power equipment, city contractors and residents) not in the notes.",
+   "wrong": {
+    "A": "One-sided and overbroad: it ignores the costs and 'eliminating' exceeds what the notes support.",
+    "B": "Accurate about landscapers but omits the health benefits and enforcement costs, failing the 'benefits and challenges' goal.",
+    "D": "The notes cover only gas-powered leaf blowers, not all power equipment or residents."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "While researching a grant proposal, a student has taken the following notes:\n- The Westside Community Fridge opened in 2022 and is run entirely by volunteers.\n- It distributes surplus perishables from 14 local markets and restaurants.\n- It currently serves about 180 households per week.\n- Roughly 15 percent of donated food spoils before it can be distributed.\n- Organizers request $8,000 to install a second, refrigerated unit and hire part-time coordinators."
+  },
+  "stem": "The student wants to persuade donors to fund the expansion. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "answer_type": "mc",
+  "choices": [
+   "The Westside Community Fridge, a volunteer-run program serving about 180 households weekly from surplus market food, has requested $8,000 to add a refrigerated unit and part-time coordinators.",
+   "The Westside Community Fridge opened in 2022 and is staffed entirely by unpaid volunteers from the neighborhood.",
+   "About 15 percent of the food donated to community fridges spoils before it can be distributed.",
+   "The Westside Community Fridge has received donations from 14 local markets and restaurants since 2022."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "A combines demonstrated reach (180 households weekly) and community support (14 donor businesses) with the specific $8,000 request—exactly what persuades donors. B gives background without the need or ask, C states a problem without connecting it to the fridge or the request, and D misstates the notes: the markets donate surplus food; they are not donors of funds.",
+   "wrong": {
+    "B": "True to the notes but lacks both evidence of impact and the funding request.",
+    "C": "A general statistic about community fridges overall; it does not tie to this program or its needs.",
+    "D": "The 14 markets donate surplus perishables, not money—this misreads the notes."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The renovated transit station added escalators and a second exit. ______, it installed digital departure boards on every platform."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "Additionally",
+   "However",
+   "For example",
+   "Instead"
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The second sentence adds another improvement to the station, continuing the same list of upgrades. An additive transition is required, and 'Additionally' supplies it. 'However' signals contrast, 'For example' would make the boards an example of escalators (they are not), and 'Instead' signals substitution.",
+   "wrong": {
+    "B": "The departure boards are another improvement, not a contrast to the escalators.",
+    "C": "The boards are a separate addition, not an illustration of the escalators or second exit.",
+    "D": "Nothing was substituted; the station gained both features."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Subscription sales for the city repertory theater have fallen for five straight years. ______, single-ticket purchases have grown, suggesting that audiences prefer flexibility to commitment."
+  },
+  "stem": "Which choice completes the text with the most logical transition?",
+  "answer_type": "mc",
+  "choices": [
+   "As a result",
+   "In contrast",
+   "For instance",
+   "In other words"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The first sentence reports declining subscription sales; the second reports the opposite trend in single-ticket sales for the theater. A contrast transition is needed, and 'In contrast' supplies it. 'As a result' would make ticket growth a consequence of subscription decline, 'For instance' would make it an example of the decline, and 'In other words' would treat the two trends as the same statement.",
+   "wrong": {
+    "A": "The ticket growth is not caused by the subscription decline; it moves in the opposite direction.",
+    "C": "Rising single-ticket sales are not an example of falling subscriptions—they are the contrasting case.",
+    "D": "The two sentences describe opposite trends, not the same idea restated."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 1,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "When the power failed the hospital switched to backup generators."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "When the power failed, the hospital switched to backup generators.",
+   "When the power failed the hospital, switched to backup generators.",
+   "When the power failed; the hospital switched to backup generators.",
+   "When, the power failed the hospital switched to backup generators."
+  ],
+  "correct_answer": "A",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'When the power failed' is a dependent clause and must be separated from the independent clause 'the hospital switched to backup generators' by a comma. A adds exactly that comma.",
+   "wrong": {
+    "B": "Leaves the dependent clause fused to the main clause with no punctuation at the boundary.",
+    "C": "A semicolon cannot join a dependent clause to an independent clause.",
+    "D": "The comma is misplaced inside the dependent clause, right after 'When.'"
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The survey reached 2,000 households across the county it took eleven months to complete."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The survey reached 2,000 households across the county it took eleven months to complete.",
+   "The survey reached 2,000 households across the county, it took eleven months to complete.",
+   "The survey reached 2,000 households across the county; it took eleven months to complete.",
+   "The survey reached 2,000 households across the county: it took eleven months to complete."
+  ],
+  "correct_answer": "C",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The sentence contains two independent clauses ('The survey reached...' and 'it took...') joined with no punctuation—a run-on. A semicolon correctly separates two related independent clauses, as in C.",
+   "wrong": {
+    "A": "Two independent clauses cannot be joined with no punctuation.",
+    "B": "A comma alone cannot join two independent clauses; this is a comma splice.",
+    "D": "A colon introduces a list or an explanation; the second clause merely adds a related fact rather than explaining the first."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The proposal which the planning board will vote on Thursday includes funding for two new positions and a revised hiring process."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The proposal which the planning board will vote on Thursday includes funding for two new positions and a revised hiring process.",
+   "The proposal, which the planning board will vote on Thursday includes funding for two new positions and a revised hiring process.",
+   "The proposal which, the planning board will vote on Thursday, includes funding for two new positions and a revised hiring process.",
+   "The proposal, which the planning board will vote on Thursday, includes funding for two new positions and a revised hiring process."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "'Which the planning board will vote on Thursday' is a nonrestrictive clause supplying incidental detail about the proposal; it must be set off by commas on both sides. Only D places the opening comma after 'proposal' and the closing comma after 'Thursday,' cleanly separating the clause from the main verb 'includes.'",
+   "wrong": {
+    "A": "No commas treats the 'which' clause as restrictive and leaves its boundary with 'includes' ambiguous.",
+    "B": "Only the opening comma is present; the clause runs into 'includes' without its closing comma.",
+    "C": "The comma is misplaced inside the clause, right after 'which,' and the opening comma after 'proposal' is still missing."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The recipe requires only three ingredients flour, water, and a pinch of salt."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "The recipe requires only three ingredients flour, water, and a pinch of salt.",
+   "The recipe requires only three ingredients, flour, water, and a pinch of salt.",
+   "The recipe requires only three ingredients; flour, water, and a pinch of salt.",
+   "The recipe requires only three ingredients: flour, water, and a pinch of salt."
+  ],
+  "correct_answer": "D",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The list 'flour, water, and a pinch of salt' elaborates 'three ingredients' by naming them; a colon correctly introduces such an explanatory list. B's comma after 'ingredients' produces an ungrammatical break before a fragment, and a semicolon requires an independent clause after it, which a list is not.",
+   "wrong": {
+    "A": "Leaves 'ingredients' fused to the list with no punctuation at the boundary.",
+    "B": "A comma cannot introduce a list that explains the preceding noun; it produces an ungrammatical break.",
+    "C": "A semicolon must join two independent clauses; 'flour, water, and a pinch of salt' is a noun phrase, not a clause."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "The hikers, ______ by the sudden storm, sought shelter in the nearest ranger station."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "surprising",
+   "surprised",
+   "to surprise",
+   "which surprised"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The blank modifies 'the hikers,' who received the surprise—the storm surprised them, so the participle must be the passive/past form 'surprised.' 'Surprising' would mean the hikers caused surprise, reversing the logic.",
+   "wrong": {
+    "A": "'Surprising' describes something that causes surprise; the hikers were the ones surprised, not the cause.",
+    "C": "'To surprise' is an infinitive and cannot function as a participial modifier here.",
+    "D": "'Which surprised' introduces a relative clause needing a verb and would require restructuring ('who were surprised'); it cannot sit in the modifier slot as written."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 2,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "Exhausted by the long climb, the view from the summit made the hikers forget their fatigue."
+  },
+  "stem": "Which choice corrects the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "Exhausted by the long climb, the view from the summit made the hikers forget their fatigue.",
+   "Exhausted by the long climb, the hikers forgot their fatigue when they reached the summit.",
+   "Exhausted by the long climb, the summit's view made the hikers forget their fatigue.",
+   "Exhausted by the long climb, forgetting their fatigue, the hikers enjoyed the view."
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The opening modifier 'Exhausted by the long climb' must attach to whoever is exhausted—the hikers. In the original it dangles, modifying 'the view,' which cannot be exhausted. B places 'the hikers' immediately after the modifier, fixing the logical attachment.",
+   "wrong": {
+    "A": "The original dangling modifier: the view, not the hikers, is described as exhausted.",
+    "C": "Still dangles—now 'the summit's view' is the exhausted subject.",
+    "D": "Grammatically broken: 'forgetting their fatigue' dangles and the modifier chain does not produce a coherent sentence."
+   }
+  },
+  "source": "test"
+ },
+ {
+  "section": "rw",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": 3,
+  "stimulus_type": "text",
+  "stimulus": {
+   "body": "If the team ______ the experiment earlier, it would have avoided the contamination that ruined the first trial."
+  },
+  "stem": "Which choice completes the sentence so that it conforms to the conventions of Standard English?",
+  "answer_type": "mc",
+  "choices": [
+   "ran",
+   "had run",
+   "has run",
+   "would run"
+  ],
+  "correct_answer": "B",
+  "accepted_answers": null,
+  "explanation": {
+   "solution": "The 'would have avoided' result clause signals a third conditional describing a counterfactual past, which requires the past perfect 'had run' in the if-clause: 'If the team had run the experiment earlier, it would have avoided...' The other forms mismatch either the tense sequence or the conditional structure.",
+   "wrong": {
+    "A": "Simple past 'ran' would pair with 'would avoid' (second conditional) for a present/future counterfactual, not the past result 'would have avoided.'",
+    "C": "Present perfect 'has run' cannot express the counterfactual past required by 'would have avoided.'",
+    "D": "'Would run' inside the if-clause doubles the conditional and is ungrammatical here."
+   }
+  },
+  "source": "test"
+ }
+]
