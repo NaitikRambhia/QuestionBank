@@ -1,0 +1,450 @@
+[
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For nearly a century, the town of Calloway kept its historic main street free of new development, fearing that shops and traffic would erase its character. In 2022, however, the town council voted to allow three boutique hotels, citing studies showing that the town's tax base had declined by nearly half since 1990. Mayor Elin Duarte argued that selective growth could fund restoration of the very landmarks preservationists wanted to protect."
+    },
+    "stem": "Which choice best describes the main purpose of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "To describe the architectural history of Calloway's main street",
+      "To argue that boutique hotels inevitably destroy small towns",
+      "To compare Calloway's policy with those of other historic towns",
+      "To explain the factors behind Calloway's recent development decision"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage presents the town's long-standing preservation stance, then explains why the council reversed course in 2022: a halved tax base and the argument that growth revenue could fund landmark restoration. Its purpose is to explain the motivations behind a recent policy change.",
+      "wrong": {
+        "A": "The text never describes the architecture or history of the buildings themselves; it discusses policy and economics.",
+        "B": "The passage describes one town's decision but never makes a general argument that boutique hotels destroy small towns.",
+        "C": "No other towns' policies are mentioned or compared."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "For decades, marine ecologists attributed the decline of kelp forests off the Oregon coast mainly to rising water temperatures. But recent experiments suggest an overlooked factor: when researchers reintroduced sea otters to sites where they had been absent for a century, kelp cover recovered markedly within two years, even in water warmer than historical averages. The findings do not rule out temperature stress, but they indicate that predator loss may have been an equally important driver."
+    },
+    "stem": "Which choice best describes the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It introduces a long-standing explanation and then presents evidence that complicates it.",
+      "It presents evidence that supports a single explanation for kelp decline.",
+      "It describes a problem and then proposes a novel solution to it.",
+      "It contrasts two explanations that the author treats as equally supported."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The first sentence states the established temperature explanation; the next two sentences present otter-reintroduction evidence that 'does not rule out' temperature but suggests predator loss was also important. That is a long-standing explanation followed by complicating evidence.",
+      "wrong": {
+        "B": "The text presents a competing explanation, not support for a single one.",
+        "C": "Otter reintroduction is discussed as research evidence, not as a proposed solution the author advocates.",
+        "D": "The temperature explanation is described as the long-standing view, while the otter finding is new evidence; the author does not treat them as equally supported."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "City officials long blamed vandalism for the cracked tiles in the subway's oldest station. But an inspection last spring suggested a different culprit. ________________ Tiles above the ventilation shafts were cracked and sagging, while identical tiles below them remained intact. Engineers concluded that the repeated heating and cooling of the shafts, not deliberate damage, was fracturing the ceramic."
+    },
+    "stem": "Which choice best describes the function of the underlined sentence in the overall structure of the text?",
+    "answer_type": "mc",
+    "choices": [
+      "It acknowledges a limitation of the engineers' new explanation.",
+      "It concedes that the original vandalism explanation may still be correct.",
+      "It presents a specific observation that distinguishes the two explanations.",
+      "It introduces a third possible cause of the cracked tiles."
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The sentence reports a spatial pattern — damage concentrated above the vents — which supports the thermal-stress explanation and undermines the vandalism theory, which would not predict such a precise pattern. Its function is to provide evidence that distinguishes the two explanations.",
+      "wrong": {
+        "A": "The sentence supports the new explanation; it does not acknowledge a limitation of it.",
+        "B": "Nothing in the sentence concedes ground to the vandalism theory; the pattern argues against random vandalism.",
+        "D": "The sentence does not introduce a new cause; it supplies evidence for the thermal explanation already hinted at."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "In 2015, archivists at the Kessler Institute began photographing its two-million-manuscript collection. The plan assumed that high-resolution images would allow researchers to study documents without handling fragile originals. Within two years, however, a survey of visiting scholars found that many still requested the physical originals — often because they needed to examine handwriting, ink, or page texture invisible in photographs. The institute therefore paired its imaging program with a conservation track that repaired and stabilized the most-requested manuscripts."
+    },
+    "stem": "The author includes the survey of visiting scholars primarily to",
+    "answer_type": "mc",
+    "choices": [
+      "summarize early results in order to justify expanding the imaging program",
+      "show that the plan's central assumption was only partly sufficient",
+      "introduce the conservation track that replaced the imaging program",
+      "argue that research libraries should abandon digitization efforts"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The passage sets up an assumption (images would substitute for originals), then the survey reveals scholars still needed physical features photographs cannot capture. The survey's role is to show the assumption was only partly correct — imaging helped but did not eliminate the need for conservation of originals.",
+      "wrong": {
+        "A": "The survey reports a shortfall in the plan, not evidence used to justify expanding it; expansion is never mentioned.",
+        "C": "The conservation track 'paired' with imaging; it did not replace it, and the survey's purpose is to reveal the gap, not to introduce the track.",
+        "D": "The passage endorses digitization alongside conservation; it does not argue for abandoning it."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nA panel of pediatricians recommends that schools remove snack vending machines during the school day. The panel argues that sugary drinks and chips contribute to childhood obesity and that schools have a responsibility to model healthy eating habits.\n\nText 2\nA survey of students at three high schools found that after snack vending machines were removed, many students bought snacks at a convenience store a block away instead, and the number of students skipping lunch increased."
+    },
+    "stem": "How would the author of Text 2 most likely respond to the recommendation in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By agreeing that schools should model healthy eating but noting that removal alone may not change students' snacking",
+      "By denying that sugary snacks contribute to childhood obesity",
+      "By arguing that convenience stores should be banned near schools",
+      "By claiming that skipping lunch is a healthier choice than eating snacks"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 2 reports that students substituted purchases elsewhere and skipped more lunches — evidence that removal alone may not achieve the intended effect. It does not dispute obesity concerns or the value of modeling; it qualifies the effectiveness of the policy.",
+      "wrong": {
+        "B": "Text 2 says nothing about whether snacks cause obesity; it addresses behavior after removal.",
+        "C": "Text 2 mentions the nearby store only to show substitution; it proposes no policy about stores.",
+        "D": "The text reports increased lunch-skipping as a negative side effect, not as a healthier outcome."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nHistorian Daniel Osei argues that the collapse of shipbuilding in the port town of Marlowe resulted mainly from automation: once welding robots and prefabrication techniques spread through the industry in the 1980s, the town's skilled trades could no longer compete.\n\nText 2\nEconomist Rosa Delgado contends that automation alone cannot explain Marlowe's decline, because comparable levels of automation were adopted at shipyards in three other port cities during the same period, yet only Marlowe's industry collapsed. She attributes the difference to trade policy: Marlowe depended on contracts that were shifted overseas by tariff changes."
+    },
+    "stem": "How does Text 2 most directly complicate the explanation offered in Text 1?",
+    "answer_type": "mc",
+    "choices": [
+      "By showing that automation never spread to Marlowe's shipyards",
+      "By arguing that skilled trades were actually more secure after automation",
+      "By presenting evidence that automation was widespread where decline did not occur, pointing instead to trade policy",
+      "By claiming that the collapse occurred before the 1980s"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 attributes collapse solely to automation. Text 2 counters with a natural experiment: other ports automated similarly but did not collapse, which undermines automation as the decisive cause and redirects attention to tariff-driven contract losses.",
+      "wrong": {
+        "A": "Text 2 assumes automation reached Marlowe ('comparable levels ... in the same period' elsewhere); it does not deny automation at Marlowe.",
+        "B": "Text 2 never claims trades became more secure; it disputes the causal weight of automation.",
+        "D": "Text 2 accepts the 1980s timeframe and does not relocate the collapse earlier."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nA climate scientist reports that restored wetlands along the Caddo River filter agricultural runoff, reducing nitrogen levels by an estimated 40 percent, and that the restored floodplain absorbed floodwaters that would otherwise have damaged downstream neighborhoods.\n\nText 2\nA county official acknowledges that the wetland's filtration and flood-mitigation benefits are real, but argues that restoring the full 800-acre site would cost $12 million in maintenance over a decade — funds the county says must be weighed against road repairs and school budgets, unless state or federal subsidies cover the long-term costs."
+    },
+    "stem": "Based on the texts, the authors would most likely disagree about",
+    "answer_type": "mc",
+    "choices": [
+      "whether wetlands can filter pollutants from runoff",
+      "whether the wetlands provide flood-mitigation benefits",
+      "how the costs of restoration should be weighed against its benefits",
+      "whether floods have increased in frequency along the Caddo River"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Both texts accept the environmental benefits — Text 2 explicitly says they 'are real.' The disagreement is over the cost-benefit calculus: Text 1 presents benefits without discussing cost, while Text 2 emphasizes $12 million in maintenance competing with other county needs.",
+      "wrong": {
+        "A": "Both texts agree wetlands filter pollutants; neither disputes it.",
+        "B": "Text 2 explicitly concedes the flood-mitigation benefits are real.",
+        "D": "Neither text discusses trends in flood frequency."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Craft and Structure",
+    "skill": "Cross-Text Connections",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Text 1\nAfter the school district moved to a four-day week in 2021, Superintendent Mara Voss announced that attendance rose by eight percent and suspensions fell by a third. She credited the condensed schedule with giving students more time for rest, family, and work, and called the results 'a clear win for student wellbeing.'\n\nText 2\nEducation researcher Tomas Hale examined the same district data but found that the gains were concentrated among students with reliable transportation and stable housing. For students in the district's two highest-poverty schools, attendance actually declined slightly, and interviews suggested many missed Fridays because of childcare and job obligations that the schedule change did not address."
+    },
+    "stem": "Text 2 most directly complicates Text 1 by",
+    "answer_type": "mc",
+    "choices": [
+      "denying that district-wide attendance figures improved at all",
+      "attributing the gains to unusually mild weather during the trial period",
+      "proposing that the four-day schedule be expanded to every district school",
+      "showing that the reported improvements were not shared equally across all students"
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "Text 1 reports district-wide gains and calls the policy 'a clear win.' Text 2 accepts that aggregate figures improved but shows they were driven by students with resources while the highest-poverty schools saw declines — complicating the claim that the policy uniformly improved wellbeing.",
+      "wrong": {
+        "A": "Text 2 does not deny the aggregate gains; it reanalyzes who benefited.",
+        "B": "Weather is never mentioned in either text.",
+        "C": "Text 2 offers no recommendation to expand the schedule; it identifies uneven effects."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a flyer, a student has taken the following notes:\n- The Alder Street Community Garden opened in 2019 on a vacant lot.\n- It contains 42 raised beds tended by about 60 volunteer families.\n- Last year it produced roughly 3,000 pounds of vegetables.\n- About half of the harvest goes to a free pantry at the neighborhood center.\n- The garden also hosts monthly workshops on composting and seed saving."
+    },
+    "stem": "The student wants to emphasize the garden's community impact. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Opened in 2019 on a vacant lot, the Alder Street Community Garden's 42 raised beds are tended by about 60 volunteer families who attend monthly workshops on composting and seed saving.",
+      "The Alder Street Community Garden produces roughly 3,000 pounds of vegetables each year, all of which are donated to a free pantry at the neighborhood center.",
+      "The Alder Street Community Garden opened in 2019 and is one of the largest community gardens in the region, according to local planners.",
+      "The Alder Street Community Garden, which provides about 1,500 pounds of free vegetables annually through a neighborhood pantry and engages 60 volunteer families, also hosts workshops on composting and seed saving."
+    ],
+    "correct_answer": "D",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "To emphasize community impact, the sentence should foreground what the garden gives the community: free produce via the pantry and volunteer participation. Choice D does that accurately — about half of 3,000 pounds is roughly 1,500 pounds free — while including supporting details. Choice B distorts the notes by claiming all the harvest is donated (only about half is), and A emphasizes logistics over impact.",
+      "wrong": {
+        "A": "Accurate but foregrounds the lot, beds, and workshops rather than community benefit, and buries the pantry and volunteer impact.",
+        "B": "Factually wrong: the notes say about half the harvest goes to the pantry, not all of it.",
+        "C": "Introduces a claim ('one of the largest', 'according to local planners') not supported by the notes."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching an article, a student has taken the following notes:\n- The town of Bellhaven installed its first public sculpture, 'River Gate,' in 2022.\n- The welded-steel arch spans the pedestrian bridge over the Bellhaven River.\n- The sculpture was funded by a state arts grant of $80,000.\n- In its first year, visitor counts at the bridge rose by 25 percent.\n- Local artists say the project has spurred interest in a planned outdoor gallery downtown."
+    },
+    "stem": "The student wants to introduce 'River Gate' to readers and convey its early success. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "Funded by an $80,000 state arts grant, 'River Gate' is a welded-steel arch that spans the pedestrian bridge over the Bellhaven River.",
+      "Installed in 2022, 'River Gate' — a welded-steel arch over the Bellhaven River bridge funded by an $80,000 state arts grant — was followed by a 25 percent rise in bridge visitors and new momentum for a downtown outdoor gallery.",
+      "'River Gate,' the first public sculpture in Bellhaven, cost $80,000 to build and was completed in 2022.",
+      "Local artists in Bellhaven hope that 'River Gate' will eventually lead to a planned outdoor gallery downtown."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal is to introduce the sculpture and convey early success, so the sentence needs both description and results. Choice B includes what it is, where it is, its funding, and the measurable successes (visitor increase, gallery momentum). Choices A and C describe the sculpture but omit success; D mentions only future hopes.",
+      "wrong": {
+        "A": "Accurate but gives only background; it does not convey any success.",
+        "C": "Provides dates and cost but no visitor or community impact.",
+        "D": "Covers only the hoped-for gallery, omitting what the sculpture is and its demonstrated early success."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a report, a student has taken the following notes:\n- A 2023 study tracked 1,200 adults who switched from driving to cycling for commutes under five miles.\n- After one year, participants reported an average 18 percent improvement in cardiovascular fitness scores.\n- The same group reported 22 percent fewer sick days than a matched group of drivers.\n- The study did not measure whether participants maintained the cycling habit beyond one year.\n- The researchers caution that the participants were self-selected and mostly aged 25–45."
+    },
+    "stem": "The student wants to present the study's findings accurately while noting its limitations. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "A 2023 study found that adults who cycled for short commutes had better cardiovascular fitness and fewer sick days than drivers, though the researchers noted the participants were self-selected and the study ran for only one year.",
+      "Cycling to work is proven to make people healthier: a study of 1,200 adults found an 18 percent fitness gain and 22 percent fewer sick days in just one year.",
+      "A study of 1,200 adults who cycled for commutes under five miles reported an average 18 percent improvement in cardiovascular fitness and 22 percent fewer sick days than drivers after one year.",
+      "Because the study's participants were self-selected, its finding of 22 percent fewer sick days among cyclists cannot be trusted."
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal requires both findings and limitations. Choice A reports the fitness and sick-day results while flagging the self-selection and one-year scope (matching the notes' caution that the habit beyond one year wasn't measured). B overclaims ('proven'), C omits all limitations, and D overstates the limitation into a dismissal the notes don't support.",
+      "wrong": {
+        "B": "'Proven' is too strong given the noted limitations, and the sentence omits them entirely.",
+        "C": "Accurate about findings but completely omits the study's limitations, so it fails the goal.",
+        "D": "The notes say researchers 'caution' about self-selection, not that the results 'cannot be trusted' — this overstates the caveat."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "While researching a proposal, a student has taken the following notes:\n- The transit agency proposes converting the Route 9 bus line to a bus rapid transit (BRT) corridor.\n- The plan adds dedicated lanes and signal priority along a 6-mile stretch downtown.\n- Projected cost is $34 million, funded by a state grant plus fare revenue.\n- The agency estimates travel times will drop by 20 percent during rush hour.\n- Riders surveyed support the plan 2-to-1, but the downtown merchants association opposes losing 40 curbside parking spaces."
+    },
+    "stem": "The student wants to summarize the proposal for a neighborhood newsletter, fairly representing both its benefits and the main objection. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "answer_type": "mc",
+    "choices": [
+      "The transit agency plans to spend $34 million converting Route 9 to bus rapid transit, which merchants oppose because the project will eliminate 40 parking spaces downtown.",
+      "The transit agency's $34 million plan to convert Route 9 into a bus rapid transit corridor with dedicated lanes would cut rush-hour travel times by an estimated 20 percent, a change riders support 2-to-1 though downtown merchants object to the loss of 40 curbside parking spaces.",
+      "Supported by riders 2-to-1, the Route 9 bus rapid transit proposal would reduce rush-hour travel times by 20 percent at a cost of $34 million.",
+      "The Route 9 bus rapid transit plan adds dedicated lanes and signal priority along a 6-mile stretch downtown and is funded by a state grant."
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The goal demands both benefits and the main objection. Choice B covers cost, travel-time benefit, rider support, and the merchants' parking objection. A covers the objection but omits the benefits; C covers benefits but omits the objection; D covers only logistics and funding.",
+      "wrong": {
+        "A": "Represents the objection but omits the projected benefits and rider support, so it is not a fair summary.",
+        "C": "Represents benefits and support but omits the merchants' objection entirely.",
+        "D": "Describes infrastructure and funding but neither the benefits to riders nor the objection."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 1,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Officials predicted that repairing the north bridge would cost less than $2 million. ______, the final bill came to $5.6 million after engineers discovered corrosion inside the support columns."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Instead",
+      "Similarly",
+      "For instance",
+      "In addition"
+    ],
+    "correct_answer": "A",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence contradicts the prediction in the first, so a contrast transition is needed. 'Instead' signals that the outcome replaced the expectation.",
+      "wrong": {
+        "B": "'Similarly' signals agreement, but the outcome contradicts the prediction.",
+        "C": "'For instance' introduces an example supporting a claim; the cost overrun is not an example of the prediction.",
+        "D": "'In addition' adds information; it does not capture the reversal between predicted and actual cost."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "Several species in the region have shifted their ranges or adjusted their breeding schedules in response to warmer temperatures. ______, the alpine newt now emerges from hibernation about two weeks earlier than it did in the 1990s."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Nevertheless",
+      "For example",
+      "As a result",
+      "In other words"
+    ],
+    "correct_answer": "B",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence gives a specific case (the alpine newt) illustrating the general claim about species adjusting to warmer temperatures, so an exemplification transition is needed.",
+      "wrong": {
+        "A": "'Nevertheless' signals contrast, but the newt's earlier emergence supports the general claim.",
+        "C": "'As a result' would make the newt a consequence of the claim itself; it is an instance of it, not its outcome.",
+        "D": "'In other words' signals restatement; the newt detail adds a specific example, not a paraphrase."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 2,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The launch of the harbor ferry was delayed by dense fog along the channel. ______, hundreds of commuters arrived late to morning shifts across the bay."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Nevertheless",
+      "For example",
+      "As a result",
+      "In other words"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The second sentence is a direct consequence of the fog delay, so a cause-and-effect transition is required.",
+      "wrong": {
+        "A": "'Nevertheless' signals contrast; late arrivals are not unexpected given the delay.",
+        "B": "'For example' would introduce an example of a claim; there is no general claim being illustrated.",
+        "D": "'Likewise' signals similarity to another stated situation, which is absent."
+      }
+    }
+  },
+  {
+    "section": "rw",
+    "domain": "Expression of Ideas",
+    "skill": "Transitions",
+    "difficulty": 3,
+    "stimulus_type": "text",
+    "stimulus": {
+      "body": "The drug trial enrolled only 84 participants, far fewer than the 500 the researchers had originally proposed. ______, the trial's results aligned closely with those of two earlier, much larger studies of the same compound."
+    },
+    "stem": "Which choice completes the text with the most logical transition?",
+    "answer_type": "mc",
+    "choices": [
+      "Because of this",
+      "In particular",
+      "Even so",
+      "Similarly"
+    ],
+    "correct_answer": "C",
+    "accepted_answers": null,
+    "explanation": {
+      "solution": "The small sample size is a limitation that would normally weaken confidence in the results; the agreement with larger studies cuts against that expectation, so a concession transition ('Even so') is needed.",
+      "wrong": {
+        "A": "'Because of this' signals that the alignment was caused by the small sample; the relationship is concessive, not causal.",
+        "B": "'In particular' narrows a general claim to a specific case; the second sentence is not a subset of the first.",
+        "D": "'Similarly' suggests the two clauses are alike; instead, the second clause works against the concern raised by the first."
+      }
+    }
+  }
+]
