@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { saveResponseAction, submitModuleAction, attemptStatusAction } from "./actions";
+import MathText from "@/components/MathText";
 
 type Saved = { answer: string | null; flagged: boolean; eliminated: string[]; time_ms: number } | null;
 type Q = {
@@ -16,14 +17,14 @@ function Stimulus({ q }: { q: Q }) {
   const s = q.stimulus;
   if (!s || q.stimulus_type === "none") return null;
   if (q.stimulus_type === "text") {
-    return <div className="mb-4 rounded-md border border-zinc-200 bg-white p-4 text-sm leading-6 text-zinc-800 whitespace-pre-wrap">{s.body}</div>;
+    return <div className="mb-4 rounded-md border border-zinc-200 bg-white p-4 text-sm leading-6 text-zinc-800"><MathText text={s.body} className="whitespace-pre-wrap" /></div>;
   }
   if (q.stimulus_type === "table" && Array.isArray(s.columns) && Array.isArray(s.rows)) {
     return (
       <div className="mb-4 overflow-x-auto rounded-md border border-zinc-200 bg-white p-3">
         <table className="w-full text-sm">
-          <thead><tr>{s.columns.map((c: string, i: number) => <th key={i} className="border-b border-zinc-200 px-3 py-1.5 text-left font-medium">{c}</th>)}</tr></thead>
-          <tbody>{s.rows.map((r: string[], i: number) => <tr key={i}>{r.map((c, j) => <td key={j} className="border-b border-zinc-100 px-3 py-1.5">{c}</td>)}</tr>)}</tbody>
+          <thead><tr>{s.columns.map((c: string, i: number) => <th key={i} className="border-b border-zinc-200 px-3 py-1.5 text-left font-medium"><MathText text={c} /></th>)}</tr></thead>
+          <tbody>{s.rows.map((r: string[], i: number) => <tr key={i}>{r.map((c, j) => <td key={j} className="border-b border-zinc-100 px-3 py-1.5"><MathText text={c} /></td>)}</tr>)}</tbody>
         </table>
       </div>
     );
@@ -210,7 +211,7 @@ export default function Player({ attemptId, moduleLabel, section, questions, dea
         <main className="min-w-0 flex-1">
           <Stimulus q={q} />
           <p className="text-xs font-medium uppercase tracking-wide text-zinc-400">Question {q.n} of {questions.length}{q.section === "math" ? " · Math" : ""}</p>
-          <h2 className="mt-2 text-base font-medium leading-7">{q.stem}</h2>
+          <h2 className="mt-2 text-base font-medium leading-7"><MathText text={q.stem} /></h2>
 
           {q.answer_type === "mc" ? (
             <div className="mt-4 space-y-2">
@@ -222,7 +223,7 @@ export default function Player({ attemptId, moduleLabel, section, questions, dea
                     <button
                       onClick={() => !eliminated && setAnswer(l)}
                       className="flex-1 text-left text-sm font-medium"
-                    >{l}) {q.choices?.[i]}</button>
+                    >{l}) <MathText text={q.choices?.[i]} /></button>
                     <button
                       onClick={() => toggleElim(l)}
                       title={eliminated ? "Restore choice" : "Eliminate choice"}

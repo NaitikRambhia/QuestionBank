@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useTransition } from "react";
 import { setQuestionStatusAction } from "./actions";
+import MathText from "@/components/MathText";
 
 type Q = {
   id: string;
@@ -35,7 +36,7 @@ export default function QuestionRow({ q }: { q: Q }) {
     <tr className="align-top hover:bg-zinc-50">
       <td className="max-w-md px-4 py-2">
         <Link href={`/admin/questions/${q.id}`} className="font-medium text-zinc-900 hover:underline">
-          {q.stem.length > 140 ? q.stem.slice(0, 140) + "…" : q.stem}
+          <MathText text={q.stem.length > 140 ? q.stem.slice(0, 140) + "…" : q.stem} className="font-medium text-zinc-900" />
         </Link>
         {q.stimulus_type !== "none" && (
           <span className="ml-2 rounded bg-zinc-100 px-1.5 py-0.5 text-xs text-zinc-500">{q.stimulus_type}</span>

@@ -3,6 +3,7 @@ import { redirect, notFound } from "next/navigation";
 import { getSessionUser } from "@/lib/auth";
 import { getAttempt } from "@/lib/attempts";
 import { sql } from "@/lib/db";
+import MathText from "@/components/MathText";
 
 export const metadata = { title: "Results" };
 
@@ -55,9 +56,9 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
             </summary>
             <div className="border-t border-zinc-100 px-4 py-4 text-sm">
               {q.stimulus_type === "text" && q.stimulus?.body && (
-                <div className="mb-3 whitespace-pre-wrap rounded bg-zinc-50 p-3 text-xs leading-5 text-zinc-700">{q.stimulus.body}</div>
+                <div className="mb-3 rounded bg-zinc-50 p-3 text-xs leading-5 text-zinc-700"><MathText text={q.stimulus.body} className="whitespace-pre-wrap" /></div>
               )}
-              <p className="font-medium">{q.stem}</p>
+              <p className="font-medium"><MathText text={q.stem} /></p>
               {q.answer_type === "mc" && q.choices && (
                 <ul className="mt-2 space-y-1">
                   {q.choices.map((c: string, j: number) => {
@@ -66,7 +67,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
                     const isYours = letter === q.answer;
                     return (
                       <li key={j} className={`rounded px-2 py-1 ${isCorrect ? "bg-emerald-50 font-medium text-emerald-900" : isYours ? "bg-red-50 text-red-900" : "text-zinc-600"}`}>
-                        {letter}) {c} {isCorrect && "✓"} {isYours && !isCorrect && "(your answer)"}
+                        {letter}) <MathText text={c} /> {isCorrect && "✓"} {isYours && !isCorrect && "(your answer)"}
                       </li>
                     );
                   })}
@@ -77,11 +78,11 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
               )}
               <div className="mt-3 rounded-md bg-zinc-50 p-3 text-xs leading-5 text-zinc-700">
                 <p className="font-medium text-zinc-900">Explanation</p>
-                <p className="mt-1 whitespace-pre-wrap">{q.explanation?.solution}</p>
+                <MathText text={q.explanation?.solution} className="whitespace-pre-wrap" />
                 {q.explanation?.wrong && Object.keys(q.explanation.wrong).length > 0 && (
                   <ul className="mt-2 space-y-1">
                     {Object.entries(q.explanation.wrong).map(([l, r]) => (
-                      <li key={l}><span className="font-medium">{l}:</span> {String(r)}</li>
+                      <li key={l}><span className="font-medium">{l}:</span> <MathText text={String(r)} /></li>
                     ))}
                   </ul>
                 )}

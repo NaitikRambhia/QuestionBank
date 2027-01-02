@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { numericAnswerMatches } from "@/lib/answers";
+import MathText from "@/components/MathText";
 
 type Stimulus = { body?: string; columns?: string[]; rows?: string[][] } | null;
 type Explanation = { solution?: string; wrong?: Record<string, string> } | null;
@@ -30,12 +31,12 @@ function StimulusView({ q }: { q: PreviewQuestion }) {
   if (q.stimulus_type === "table" && q.stimulus.columns) {
     return (
       <div className="mb-4">
-        {q.stimulus.body && <p className="mb-2 text-sm text-zinc-700">{q.stimulus.body}</p>}
+        {q.stimulus.body && <p className="mb-2 text-sm text-zinc-700"><MathText text={q.stimulus.body} /></p>}
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr>
               {q.stimulus.columns.map((c, i) => (
-                <th key={i} className="border border-zinc-300 bg-zinc-50 px-3 py-1.5 text-left font-medium text-zinc-700">{c}</th>
+                <th key={i} className="border border-zinc-300 bg-zinc-50 px-3 py-1.5 text-left font-medium text-zinc-700"><MathText text={c} /></th>
               ))}
             </tr>
           </thead>
@@ -43,7 +44,7 @@ function StimulusView({ q }: { q: PreviewQuestion }) {
             {(q.stimulus.rows ?? []).map((r, i) => (
               <tr key={i}>
                 {r.map((cell, j) => (
-                  <td key={j} className="border border-zinc-300 px-3 py-1.5 text-zinc-700">{cell}</td>
+                  <td key={j} className="border border-zinc-300 px-3 py-1.5 text-zinc-700"><MathText text={cell} /></td>
                 ))}
               </tr>
             ))}
@@ -53,7 +54,7 @@ function StimulusView({ q }: { q: PreviewQuestion }) {
     );
   }
   if (q.stimulus.body) {
-    return <div className="mb-4 whitespace-pre-wrap rounded-md bg-zinc-50 p-4 text-sm leading-6 text-zinc-800">{q.stimulus.body}</div>;
+    return <div className="mb-4 rounded-md bg-zinc-50 p-4 text-sm leading-6 text-zinc-800"><MathText text={q.stimulus.body} className="whitespace-pre-wrap" /></div>;
   }
   return null;
 }
@@ -115,7 +116,7 @@ export default function PreviewRunner({
 
       <div className="px-5 py-4">
         <StimulusView q={q} />
-        <p className="text-[15px] leading-7 text-zinc-900">{q.stem}</p>
+        <p className="text-[15px] leading-7 text-zinc-900"><MathText text={q.stem} /></p>
 
         {isMc && q.choices && (
           <div className="mt-4 space-y-2">
@@ -137,7 +138,7 @@ export default function PreviewRunner({
                   <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-zinc-300 text-xs font-medium">
                     {letter}
                   </span>
-                  <span className="flex-1">{q.choices![i]}</span>
+                  <span className="flex-1"><MathText text={q.choices![i]} /></span>
                   {checked && isAnswer && <span className="text-emerald-600">✓</span>}
                   {checked && isPicked && !isAnswer && <span className="text-red-500">✗</span>}
                 </button>
@@ -162,17 +163,17 @@ export default function PreviewRunner({
           <div className="mt-4 space-y-3">
             <div className={`rounded-md px-4 py-2.5 text-sm font-medium ${isCorrect ? "bg-emerald-50 text-emerald-800" : "bg-red-50 text-red-800"}`}>
               {isCorrect ? "Correct!" : "Incorrect."}
-              {isMc && <> Correct answer: {q.correct_answer}) {q.choices?.[LETTERS.indexOf(q.correct_answer)]}</>}
+              {isMc && <> Correct answer: {q.correct_answer}) <MathText text={q.choices?.[LETTERS.indexOf(q.correct_answer)]} /></>}
               {!isMc && <> Correct answer: <span className="font-mono">{q.correct_answer}</span></>}
             </div>
             {q.explanation?.solution && (
               <div className="rounded-md bg-zinc-50 p-4 text-sm leading-6 text-zinc-700">
                 <p className="mb-1 font-medium text-zinc-900">Explanation</p>
-                <p className="whitespace-pre-wrap">{q.explanation.solution}</p>
+                <MathText text={q.explanation.solution} className="whitespace-pre-wrap" />
                 {q.explanation.wrong && Object.keys(q.explanation.wrong).length > 0 && (
                   <ul className="mt-2 space-y-1 text-xs">
                     {Object.entries(q.explanation.wrong).map(([l, r]) => (
-                      <li key={l}><span className="font-medium">{l}:</span> {String(r)}</li>
+                      <li key={l}><span className="font-medium">{l}:</span> <MathText text={String(r)} /></li>
                     ))}
                   </ul>
                 )}
