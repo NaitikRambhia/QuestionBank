@@ -51,7 +51,6 @@ export default async function PlayPage({ params }: { params: Promise<{ id: strin
     <Player
       attemptId={id}
       moduleLabel={`${module.section === "rw" ? "Reading and Writing" : "Math"} — Module ${module.module_number}`}
-      section={module.section}
       questions={payload}
       deadline={attempt!.module_deadline}
       breakUntil={attempt!.break_until}

@@ -40,33 +40,8 @@ function fmt(ms: number) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
 }
 
-// ---------- calculator ----------
-function Calc({ onClose }: { onClose: () => void }) {
-  const [expr, setExpr] = useState("");
-  const press = (k: string) => setExpr((e) => {
-    if (k === "C") return "";
-    if (k === "⌫") return e.slice(0, -1);
-    if (k === "=") { try { const v = Function(`"use strict"; return (${e.replace(/×/g, "*").replace(/÷/g, "/").replace(/−/g, "-")})`)(); return String(Math.round(v * 1e10) / 1e10); } catch { return e; } }
-    return e + k;
-  });
-  const keys = ["7","8","9","÷","4","5","6","×","1","2","3","−","0",".","±","+","√","x²","π","1/x","(",")","%","C","⌫","="];
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4" onClick={onClose}>
-      <div className="w-72 rounded-xl bg-white p-4 shadow-xl" onClick={(e) => e.stopPropagation()}>
-        <input readOnly value={expr} className="mb-3 w-full rounded-md border border-zinc-300 px-3 py-2 text-right font-mono text-lg" />
-        <div className="grid grid-cols-6 gap-1.5">
-          {keys.map((k) => (
-            <button key={k} onClick={() => press(k)} className="rounded-md bg-zinc-100 py-2 text-sm font-medium hover:bg-zinc-200">{k}</button>
-          ))}
-        </div>
-        <button onClick={onClose} className="mt-3 w-full rounded-md bg-zinc-900 py-2 text-sm text-white">Done</button>
-      </div>
-    </div>
-  );
-}
-
-export default function Player({ attemptId, moduleLabel, section, questions, deadline, breakUntil, moduleIndex, totalModules }: {
-  attemptId: string; moduleLabel: string; section: string; questions: Q[];
+export default function Player({ attemptId, moduleLabel, questions, deadline, breakUntil, moduleIndex, totalModules }: {
+  attemptId: string; moduleLabel: string; questions: Q[];
   deadline: string | null; breakUntil: string | null; moduleIndex: number; totalModules: number;
 }) {
   const router = useRouter();
@@ -84,7 +59,6 @@ export default function Player({ attemptId, moduleLabel, section, questions, dea
     Object.fromEntries(questions.map((q) => [q.id, q.saved?.time_ms ?? 0])),
   );
   const [showNav, setShowNav] = useState(false);
-  const [showCalc, setShowCalc] = useState(false);
   const [remaining, setRemaining] = useState<number | null>(deadline ? new Date(deadline).getTime() - Date.now() : null);
   const [breakLeft, setBreakLeft] = useState<number | null>(breakUntil && new Date(breakUntil).getTime() > Date.now() ? new Date(breakUntil).getTime() - Date.now() : null);
   const [submitting, setSubmitting] = useState(false);
@@ -252,9 +226,6 @@ export default function Player({ attemptId, moduleLabel, section, questions, dea
             <button onClick={toggleFlag} className={`rounded-md border px-4 py-2 text-sm ${flags[q.id] ? "border-amber-400 bg-amber-50 text-amber-800" : "border-zinc-300"}`}>
               {flags[q.id] ? "⚑ Flagged" : "⚑ Flag"}
             </button>
-            {section === "math" && (
-              <button onClick={() => setShowCalc(true)} className="rounded-md border border-zinc-300 px-4 py-2 text-sm">Calculator</button>
-            )}
             <div className="flex-1" />
             <button onClick={() => setShowNav(true)} className="rounded-md border border-zinc-300 px-4 py-2 text-sm lg:hidden">Navigator</button>
           </div>
@@ -300,7 +271,6 @@ export default function Player({ attemptId, moduleLabel, section, questions, dea
         </div>
       )}
 
-      {showCalc && <Calc onClose={() => setShowCalc(false)} />}
     </div>
   );
 }

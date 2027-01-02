@@ -12,8 +12,18 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
   if (!user) redirect("/login");
   const { id } = await params;
   const attempt = await getAttempt(id);
-  if (!attempt || attempt.student_id !== user.id) notFound();
+  if (!attempt) notFound();
+  const isOwner = attempt.student_id === user.id;
+  if (!isOwner && user.role !== "admin") notFound();
   if (attempt.status !== "submitted") redirect(`/play/${id}`);
+
+  const [asgRows, studentRows] = await Promise.all([
+    attempt.assignment_id
+      ? sql`select show_explanations from assignments where id = ${attempt.assignment_id}`
+      : Promise.resolve([]),
+    isOwner ? Promise.resolve([]) : sql`select email, name from users where id = ${attempt.student_id}`,
+  ]);
+  const showExplanations = asgRows[0]?.show_explanations !== false;
 
   const rows = await sql`
     select q.id, q.section, q.domain, q.skill, q.stem, q.stimulus, q.stimulus_type,
@@ -35,6 +45,11 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
   return (
     <main className="mx-auto w-full max-w-3xl px-4 py-8">
       <h1 className="text-2xl font-semibold tracking-tight">Test complete</h1>
+      {!isOwner && (
+        <p className="mt-1 text-sm text-zinc-500">
+          Reviewing {studentRows[0]?.name || studentRows[0]?.email || "a student"}&apos;s attempt.
+        </p>
+      )}
       <p className="mt-1 text-sm text-zinc-500">
         Unofficial practice score — not a College Board scale score.
       </p>
@@ -76,6 +91,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
               {q.answer_type === "spr" && (
                 <p className="mt-2">Your answer: <span className="font-mono">{q.answer ?? "—"}</span> · Correct: <span className="font-mono font-medium">{q.correct_answer}</span></p>
               )}
+              {showExplanations && q.explanation?.solution && (
               <div className="mt-3 rounded-md bg-zinc-50 p-3 text-xs leading-5 text-zinc-700">
                 <p className="font-medium text-zinc-900">Explanation</p>
                 <MathText text={q.explanation?.solution} className="whitespace-pre-wrap" />
@@ -87,6 +103,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
                   </ul>
                 )}
               </div>
+              )}
             </div>
           </details>
         ))}

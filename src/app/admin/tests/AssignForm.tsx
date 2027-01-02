@@ -60,6 +60,10 @@ export default function AssignForm({ tests, students }: { tests: TestOpt[]; stud
         <input type="checkbox" name="timed" defaultChecked className="rounded border-zinc-300" />
         Timed (use the module time limits)
       </label>
+      <label className="mt-2 flex items-center gap-2 text-sm">
+        <input type="checkbox" name="show_explanations" defaultChecked className="rounded border-zinc-300" />
+        Show answer explanations in the review (uncheck for right/wrong only)
+      </label>
 
       {state?.error && <p className="mt-2 text-sm text-red-600">{state.error}</p>}
       {state?.ok && <p className="mt-2 text-sm text-emerald-700">Assignment created.</p>}

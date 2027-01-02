@@ -19,6 +19,7 @@ export async function createAssignmentAction(_prev: TResult | null, fd: FormData
   const testId = String(fd.get("test_id") ?? "");
   const studentIds = fd.getAll("student_ids").map(String).filter(Boolean);
   const timed = fd.get("timed") === "on";
+  const showExplanations = fd.get("show_explanations") === "on";
   const dueRaw = String(fd.get("due_at") ?? "").trim();
   const dueAt = dueRaw ? new Date(dueRaw) : null;
   if (dueRaw && (!dueAt || isNaN(dueAt.getTime()))) {
@@ -33,8 +34,8 @@ export async function createAssignmentAction(_prev: TResult | null, fd: FormData
 
   await sql.begin(async (tx) => {
     const [a] = await tx`
-      insert into assignments (creator_id, title, type, test_id, due_at, timed)
-      values (${admin.id}, ${test.title as string}, 'test', ${testId}, ${dueAt}, ${timed})
+      insert into assignments (creator_id, title, type, test_id, due_at, timed, show_explanations)
+      values (${admin.id}, ${test.title as string}, 'test', ${testId}, ${dueAt}, ${timed}, ${showExplanations})
       returning id
     `;
     for (const sid of studentIds) {

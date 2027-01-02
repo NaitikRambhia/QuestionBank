@@ -5,6 +5,7 @@ import { Fragment, type ReactNode } from "react";
    with real super/subscripts, stacked fractions, radicals, and symbols. */
 
 type Piece = { t: string } | { n: ReactNode };
+type StoreEntry = { sup: boolean; content: string };
 
 const ATOM = String.raw`(?:\((?:[^()]|\([^()]*\))*\)|sqrt\((?:[^()]*)\)|√\([^()]*\)|\|[^|]*\||\d+(?:\.\d+)?|[A-Za-z])`;
 const FRAC_RE = new RegExp(
@@ -75,29 +76,19 @@ function splitPieces(text: string, re: RegExp, make: (m: RegExpExecArray) => Rea
   return pieces.filter((p) => ("t" in p ? p.t.length > 0 : true));
 }
 
-function renderInline(text: string): ReactNode[] {
-  // 1) Pull super/subscripts out into sentinels so fraction/sqrt passes
-  //    can't break the "^" binding (e.g. x^(1/2)).
-  const store: { sup: boolean; content: string }[] = [];
-  const masked = text.replace(EXPO_RE, (_m, p1, p2, p3, p4) => {
-    const isSub = p4 !== undefined;
-    const content = isSub ? p4 : (p1 ?? p2 ?? p3 ?? "");
-    store.push({ sup: !isSub, content });
-    return `\uE000${store.length - 1}\uE001`;
-  });
-
-  // 2) Fractions, then radicals, on the masked string.
+// `masked` is text whose super/subscripts were already extracted into
+// `store` sentinels — so this stage must NOT run expo extraction again.
+function renderMasked(masked: string, store: StoreEntry[]): ReactNode[] {
   let pieces: Piece[] = splitPieces(masked, FRAC_RE, (m) => {
     const l = m[1].trim();
     const r = m[2].trim();
     if (NON_MATH_FRACS.has(`${l}/${r}`.toLowerCase())) return m[0];
-    return <Frac n={renderInline(stripAtom(l))} d={renderInline(stripAtom(r))} />;
+    return <Frac n={renderMasked(stripAtom(l), store)} d={renderMasked(stripAtom(r), store)} />;
   });
   pieces = pieces.flatMap((p) =>
-    "n" in p ? [p] : splitPieces(p.t, SQRT_RE, (m) => <Radical>{renderInline(m[1] ?? m[2])}</Radical>)
+    "n" in p ? [p] : splitPieces(p.t, SQRT_RE, (m) => <Radical>{renderMasked(m[1] ?? m[2], store)}</Radical>)
   );
 
-  // 3) Emit text pieces, restoring sentinels as <sup>/<sub>.
   const out: ReactNode[] = [];
   const emitText = (t: string) => {
     const r = new RegExp(SENT_RE.source, "g");
@@ -106,7 +97,11 @@ function renderInline(text: string): ReactNode[] {
     while ((m = r.exec(t))) {
       if (m.index > last) out.push(symbolize(t.slice(last, m.index)));
       const s = store[Number(m[1])];
-      out.push(s.sup ? <Sup>{renderInline(s.content)}</Sup> : <Sub>{renderInline(s.content)}</Sub>);
+      if (s) {
+        out.push(s.sup ? <Sup>{renderInline(s.content)}</Sup> : <Sub>{renderInline(s.content)}</Sub>);
+      } else {
+        out.push(t.slice(m.index, m.index + m[0].length));
+      }
       last = m.index + m[0].length;
     }
     if (last < t.length) out.push(symbolize(t.slice(last)));
@@ -117,6 +112,19 @@ function renderInline(text: string): ReactNode[] {
     else emitText(p.t);
   }
   return out;
+}
+
+function renderInline(text: string): ReactNode[] {
+  // Pull super/subscripts out into sentinels first so the fraction/radical
+  // passes can't break the "^"/"_" binding (e.g. x^(1/2), (x^2-25)/(x+5)).
+  const store: StoreEntry[] = [];
+  const masked = text.replace(EXPO_RE, (_m, p1, p2, p3, p4) => {
+    const isSub = p4 !== undefined;
+    const content = isSub ? p4 : (p1 ?? p2 ?? p3 ?? "");
+    store.push({ sup: !isSub, content });
+    return `\uE000${store.length - 1}\uE001`;
+  });
+  return renderMasked(masked, store);
 }
 
 function symbolize(s: string): string {
